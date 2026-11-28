@@ -1136,9 +1136,228 @@
     "searchEbooks": "E-poçt ünvanı",
     "searchCourses": "Axtarış kursları...",
     "ebookItems": "books",
-    "courseItems": "Kurslar"
+    "courseItems": "Kurslar",
+    "landingLanguage": "Qadın",
+    "landingBuy": "Yadda saxla",
+    "landingDelivery": "Satın alındıqdan sonra Instant digital çatdırma. checkout əvvəl məhsulları baxın.",
+    "landingStory": "STORY",
+    "landingStoryHeading": "Bu işin arxasındakı hesab",
+    "landingDetails": "DETAILS",
+    "landingDetailsHeading": "Oxunub:",
+    "landingRelated": "Daha çox",
+    "landingRelatedHeading": "HALL-dan daha çox oxu",
+    "landingPurchase": "E-poçt ünvanı",
+    "landingPurchaseHeading": "Bu işi dünyanıza gətirin.",
+    "landingReadMore": "Tam hesab",
+    "landingSecureCheckout": "Gumroad ilə Secure checkout",
+    "landingDigitalOnly": "Digital məhsul yalnız · Fiziki maddələr göstərilir",
+    "landingDetailProductType": "Məhsul növü",
+    "landingDetailDelivery": "Digital çatdırılma",
+    "landingDetailPhysical": "Fiziki maddələr",
+    "landingDetailPrinting": "Çap",
+    "landingDetailUsage": "Qeydiyyat",
+    "landingDetailFiles": "Fayl daxildir",
+    "landingDetailCollection": "Elanlar",
+    "landingMetaAuthor": "Author",
+    "landingMetaPublisher": "Oxunub",
+    "landingMetaLanguage": "Kitab dili",
+    "landingMetaStructure": "Structure",
+    "landingMetaFormat": "Qalereya",
+    "landingMetaDelivery": "Qeydiyyat",
+    "landingReaderValue": "Oxunub:",
+    "landingReaderValueHeading": "Oxunub:",
+    "landingAudience": "E-poçt ünvanı",
+    "landingAudienceHeading": "Bu kitab kimdir?",
+    "landingEdition": "Qeydiyyat",
+    "landingEditionHeading": "Proqram",
+    "landingPackage": "Qeydiyyat",
+    "landingPackageHeading": "Nə daxildir",
+    "landingCollection": "KOLLECİ",
+    "landingCollectionHeading": "Tam kolleksiyasını araşdırın",
+    "landingContinue": "KONTINUE",
+    "landingTrust": "Gumroad · Digital çatdırılması",
+    "landingDetailStructure": "Kitab strukturu"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "AI-based iqtisadiyyatın artması və güclər qəbul edir.",
+        "Müasir AI sistemləri işləyir, öyrənir və çıxışlar istehsal edir.",
+        "İnformasiya, çiplər, avadanlıq gücü və AI ardıcıl infrastruktur.",
+        "Global müsabiqə və texnologiyanın dəyişdirilməsi.",
+        "İş, bacarıqlar, biznes və insan əmlakının daimi qiymət.",
+        "İnformasiya məsləhəti, təhlükəsizliyi, qarşılıqları, hüquqları və məsuliyyətləri."
+      ],
+      "takeaways": [
+        "Bu gün AI dönüşüm anlayışı üçün açıq sözlər.",
+        "AI-nın iş, biznes və sənaye üçün effektlərini qiymətləndirmək üçün bir çəki.",
+        "Xüsusilik, təhlükəsizliyi, təhlükəsizliyi və məsuliyyətli istifadə üçün daha yaxşı suallar.",
+        "Ətraflı axtarış Playbook praktik next addımlar anlayış."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf — PDF formatında digital kitab.",
+        "THE AI POWER GAME",
+        "E-poçt ünvanı",
+        "E-poçt ünvanı",
+        "Ünvan INFORMATION.md — qeyd və məhsul məlumat.",
+        "PROING AND ACTION GUIDE.md - yansıması və proqram üçün bir yoldaş guide.",
+        "AI READINESS CHECKLIST",
+        "WELCOME AND THANK YOU.md - yayımdan bir mesaj.",
+        "SHA256SUMS.txt - fayl səviyyəsini doğrulamak üçün çeklər."
+      ],
+      "title": "AI POWER GAME",
+      "subtitle": "UNDERSTAND • ADAPT • THRIVE",
+      "strapline": "Yeni məlumat yaşını yeniləməyə qarşılaşdırmaq üçün praktik guide.",
+      "overview": "Artificial  Artificial  Artificial . . . . . . . . . . Lakin məhsullar bu dəyişikliklər altında sistemlər izah edir. Bu kitab AI-data, modellər, avadanlıq və infrastrukturun əsaslarını birləşdirir - bazarlar, kariyerlər, müştərilər və səhmiyyətlər üçün onların nəticələri. Bu, təhlükəsizlik, təhlükəsizlik, məsuliyyət və insan əməkdaşlığı həyata keçirir. Müasir anlayışa malikdir: oxucuların dəyişməsini tanımaq, daha yaxşı suallar sorğun, daha çox məlumat vermək.",
+      "audience": "Yadda saxla • Şifrəni unutmusunuz?",
+      "format": "PDF + EPUB",
+      "structure": "12 fayl + AI Readiness Playbook",
+      "delivery": "9 müştəri faylları olan bir ZIP download",
+      "cta": "Qüvvələri anlayın. Əməliyyat seçimi. Əvvəl gəlir.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacity və səriflik: AI sistemləri ortaya, gizləyir, və bilmək zor edir.",
+        "Modellər, təlim məlumatları, model öyrənmə və ümumileştirme.",
+        "Chips, avadanlıq resursları, məlumatlar və AI-nın ardıcı infrastrukturu.",
+        "Benchmarks, qiymət, etibarlıq və performans iddialarının limitləri.",
+        "İnformasiya və yorumlaynlıq - və izahlar təşkil edə bilər.",
+        "Bias, fəaliyyət, məsullar, AI agentləri, məlumatlar, sürətli enjeksiyon və insan idarə."
+      ],
+      "takeaways": [
+        "AI opacity müxtəlif formaları üçün daha net söz.",
+        "Modellərin necə öyrənməyi və çıxış yaratmaq daha güclü bir anlayış.",
+        "Tədqiqatları, performans iddialarını və AI izahlarını qiymətləndirmək üçün kritik alətlər.",
+        "Qarşılıq, fərqliyi, agent əməliyyat və təsvir."
+      ],
+      "package": [],
+      "title": "AI BLACK BOX",
+      "subtitle": "Tarixində Gizli Sistemlərini anlamaq",
+      "strapline": "cavabdan əvvəl görün. Sistemlərin, təhlükəsizliklərin və AI-nın ardıcıllığın qarşısını almaq.",
+      "overview": "Bir AI sistemi onun cavab necə istehsal edilmişdir ki, az görünürlük təklif edə bilər. AI BLACK BOX fərqli çıxış və real anlayış arasında boşluğu araşdırır. Modellərin necə təhlükəsiz olduğunu, məlumatların və informasiya infrastrukturunun onların imkanlarını necə formalaşdırdığını, ölçülərini və izahları bilməyə bilər - və bizi məlumatlaşdıra bilər, və qarşılıq, fərqli və məlumatları ortaya çıxır. Bu, AI agentləri, deled məlumatları, polad enjeksiyonu və insan bacarıqları daxil olan yeni problemləri gözləyir. Readers bir AI sisteminin qarşılaşdırılması zamanı mövcud performans iddialarına uyğun olaraq təmin olunur.",
+      "audience": "Uşaqlar, proqramçılar, müştərilər, proqramçılar, siyasətçilər, siyasətçilər, siyasətçilər, siyasətçilər, və meraklı olaraq, maşın öyrənmək lazımsız AI anlamaq və suallaşdırmaq istəyir.",
+      "format": "Digital ZIP paketi",
+      "structure": "12 səhifə",
+      "delivery": "Gumroad ilə Instant digital download",
+      "cta": "AI deyir ki, get. Onun sistemlərinin necə olduğunu anlayın - və görünməyin.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "İnsan səhifə, qadın və inkişafın əsas.",
+        "E-poçt ünvanı",
+        "Consciousness,  emotion, empati, və səviyyətlərin limitləri.",
+        "Sevgi, münasibətlər, xidmət və aid.",
+        "Gizlilik, əməliyyat, hüquq və insan agentliyi.",
+        "Təhsil, gənclər, iş, eşitsizlik, insan hüquqları və superintelligence tərəfindən hazırlanmış mümkün gəlir."
+      ],
+      "takeaways": [
+        "İnsan qiymətinin maşın xidmətini ayırmaq üçün bir çərçivəsi.",
+        "Ətraflı AI tələb olunan etik sualların daha net görünüşü.",
+        "Gizlilik, hüquq, qadınlıq və agentliyinin mühafizə etdiyi əsaslıq anlayışı.",
+        "Human-centred suallar texnologiya, təhsil və ictimai siyasətlərinə uyğundur."
+      ],
+      "package": [],
+      "title": "Haqqımızda",
+      "subtitle": "İnsanı Superintelligence Çağında saxlaya bilər?",
+      "strapline": "İnformasiya texnologiyasına insan əməkdaşlı sorğu mövcuddur.",
+      "overview": "Süni məsləhət daha dəstəkləyir kimi, mərkəzi soru maşın necə etmək mümkün olacaq. İnsanların texnologiya gücü genişləndirmək lazımdır. HUMANITY TEST səsmi insan həyatını formalaşdıran qiymətlərini inceləyir: qadın, şəkil, narahat, hissəlik, əməliyyat, gizlilik, hüquq və seçmək imkanı. Bu qiymətlərin daha çox uyğun sistemlər tərəfindən müraciət edə bilər və ziyarətlər, təhlükəsizlik və müştərilər həyata həyata həyata keçirmək üçün necə edə bilər.",
+      "audience": "AI, etika, fəaliyyət, insan hüquqları, təhlükəsizliyi, sosial siyasəti və insan agentliyinin gətirilməsi ilə əməkdaşlıq, təhsilçilər və qəbulçılar daxildir.",
+      "format": "Digital ZIP paketi",
+      "structure": "15 səhifə",
+      "delivery": "Gumroad ilə Instant digital download",
+      "cta": "İnkişafın qorunması lazımdır - və səhifəsiz insan olmayacaq.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Algoritmik enerji və məlumatların strateji komponent kimi əsasları.",
+        "İdman, avadanlıq gücü, bulud infrastrukturu, data məhsulları və enerji.",
+        "Platformlar, inteqrasiyalı təsvir, təhsil sistemləri və ictimai diqqqət.",
+        "Qeyd, avtomatlaşdırılmış qaydalar, ultrasəs enerji, təhlükəsizlik və strateji açıqlar.",
+        "Global müsabiqə, texnologiyalıq, və digital təsvir.",
+        "İdarəetmə, azadlıq, təhlükəsizliyi və texnologiya gücləndirilməsi."
+      ],
+      "takeaways": [
+        "Müasir AI dəstəkləyici infrastrukturun bir haritası.",
+        "Data, çip, bulud gücü və platformaların strateji əsaslıq anlayışı.",
+        "texnologiyaya və digital qarşılıqları araşdırmaq üçün bir çəki.",
+        "İdarəetmə, təhlükəsizlik, ticarət və təhlükəsizlik haqqında informasiya sualları."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMPIRE",
+      "subtitle": "Bizim Dünyamız nəzarət edir?",
+      "strapline": "Algoritmik enerjidə infrastruktur və mühitlərin araşdırılması.",
+      "overview": "Ekspert texnologiyası enerji infrastrukturudur. Onun təsir veriləndirir, yarıçaqlar, avadanlıq gücü, bulud platformaları, enerji, kapitalı və onlara daxil olan qaydalar. ALGORITHM EMPIRE özs, kontrollər, və digital dünya qarşılaşdırma sistemlərindən asılıdır. Bu, iqtisadi müsabiqə, milli təhlükəsizlik, digital təhlükəsizlik, ticarət və ictimai məlumat ilə texnologiya konsentrasiyasını birləşdirir. AI'yi müxtəlif bir texnologiya kimi müəyyən etmək istəyirəm, kitab onun əsas infrastrukturu üzərində nəzarət ölkələri, təhsilləri, biznesləri və gündəlik həyata edə bilər.",
+      "audience": "İnformasiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya, texnologiya",
+      "format": "Digital ZIP paketi",
+      "structure": "15 səhifə",
+      "delivery": "Gumroad ilə Instant digital download",
+      "cta": "İnfrastrukturu izləyin. Enerjiyi anlayın. Qaydaları qarşılayan suallar.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Niyə bir iş məlumatların siyahısı daha çoxdur - və hansı iş pozulması iş qorunması tahmin deyil.",
+        "Avtomatlaşdırmadan əməkdaşlıq və bunun arxasında müdafiə seçimi.",
+        "İşlər, səmiyyət, bacarıqlar, reabiling və təhsil.",
+        "AI işıqçıları, agentlər, səviyyətlər, və insan qarşısının davamlı rolu.",
+        "Kiçik biznes, əməkdaşlıq, qarşılaşdırma qarşıları və texnologiya bağımlılığı.",
+        "Alqoritmik idarəetmə, iş yeri monitorinq, işçi sənayesi, gizlilik, təhlükəsizlik və sənaye iş."
+      ],
+      "takeaways": [
+        "Avtomatlaşdırma və iş proqramları haqqında düşünmək üçün daha dəqiq bir yol.",
+        "Əməliyyatın idarə edilməsi və kimyə fayda vermək üçün bir qanun.",
+        "İşçilər, işçilər, təhsilçilər və siyasətçilər üçün praktik baxışlar.",
+        "Əməkdaşlıq və səhifə iş yerlərinin qəbul edilməsi üçün insan qəbul standart."
+      ],
+      "package": [],
+      "title": "Oxunub:",
+      "subtitle": "AI İşi necə çevirmək olacaq - və İnsanlar Sonra Necə",
+      "strapline": "İş, işçilər və səyahətin qarşısını almaq.",
+      "overview": "AI, insanların icra edilməsi, bacarıqları işlərinin dəyişdirilməsi, və yol təhlükəsizliklərinin strukturu işləyir. Lakin ne əvvəl iş qorunması və səfərsiz səfərlik birbaşa gəlir. LAST JOB bütün işlər haqqında iddialardan təhlükəsizliyi ayırır və texnologiyanın iş keyfiyyəti, iş keyfiyyəti, səyahət, və inkişaf edə bilər. Bu, işçilər, işçilər, təchizatçılar, biznes və qanunlar ilə qarşılıq, səviyyə, sənaye, səyahət, səyahət, səyahət, sənaye, sənaye və sənaye səyahət edən siyasət və praktik cavabları qarşılayır.",
+      "audience": "İşçi, tərəfdaşlar, iş avadanlıqları, təcrübəçilər, müştərilər, müştərilər, müştərilər, siyasət, iqtisadi dəyişiklik, iş yeri hüquqları və insan səmiyyətinin gəldiyi həyata keçirilir.",
+      "format": "Digital ZIP paketi",
+      "structure": "15 səhifə",
+      "delivery": "Gumroad ilə Instant digital download",
+      "cta": "İşin gələcəsi insan seçimidir. Qüvvələri anlayın - və nəticələri formaq.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER GAME — yeni əməliyyat yaşının əsaslarını və nəticələrini anlamaq.",
+        "AI BLACK BOX — gizli sistemləri, qiymətləndirmə, izah edilmə, və gözetim.",
+        "HUMANITY TEST - qeyd, kimlik, gizlilik, hüquq və insan agentliyi düşünün.",
+        "ALGORITHM EMPIRE - məlumatları, çipləri, platformaları, infrastrukturu və digital enerji araşdırmaq.",
+        "LAST JOB - iş, bacarıqlar, səmiyyət, sənaye və sənaye insan səyahətini araşdırır."
+      ],
+      "takeaways": [
+        "AI-nın bir dar görünüşündən daha beş bağlı baxışlar.",
+        "hype, qulaq və simplistik bacarıqların qarşısını almaq.",
+        "texnologiya, iqtisadiyyat, iqtisadiyyat, etika və idarəetmə arasında məlumat.",
+        "Xüsusi, təşkilatçı, təhsil və ictimai-siyasi qəbullar."
+      ],
+      "package": [],
+      "title": "AI AGE",
+      "subtitle": "THE  THE",
+      "strapline": "Beş əsas kitab. texniki məlumat yaşı ilə bağlı bir səyahət.",
+      "overview": "AI AGE, sənaye sənayesinin geniş bir görünüşü yaratmaq üçün beş tamamlayıcı kitab bir araya gəlir.  collection  from  from  from  from  from  from  the  the . . . . . . .  the  the .  the Hər bir dəfə eyni dönüşüm müxtəlif bir hissə edir; birlikdə iqtisadi, sosial, etik və korporativ suallarla texnologiya inkişaf edir. Bu, müxtəlif məhsullar və ya AI bir sənaye daha çox istəyən hər şey üçün yapılandırılmış bir oxumaq.",
+      "audience": "Uşaqlar, mütəxəssislər, proqramçılar, biznes liderləri, texnologiya, siyasətçilər, siyasətçilər və texnologiyalar geniş, insan səhifə anlayışı axtarır.",
+      "format": "Five-book digital kolleksiyası",
+      "structure": "5 tam kitab",
+      "delivery": "Gumroad alma kitabxanası ilə beş daxil olan Digital access",
+      "cta": "AI sistemləri, enerji, insan məsələsi və gənclərinin bağlı jurnalını oxuyun.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

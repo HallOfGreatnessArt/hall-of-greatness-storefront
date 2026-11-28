@@ -1136,9 +1136,228 @@
     "searchEbooks": "Arama e-kitaplar...",
     "searchCourses": "Arama eğitim kursları...",
     "ebookItems": "Kitaplar kitap kitapları",
-    "courseItems": "Kurslar"
+    "courseItems": "Kurslar",
+    "landingLanguage": "Dil seçin",
+    "landingBuy": "Buy / download",
+    "landingDelivery": "Satın aldıktan sonra Anında dijital teslimat. Kontrol etmeden önce ürün detaylarını gözden geçirin.",
+    "landingStory": "STORY",
+    "landingStoryHeading": "Bu çalışmanın arkasındaki hikaye",
+    "landingDetails": "DETAILS",
+    "landingDetailsHeading": "Ne dahil edilir ve ne bilmek",
+    "landingRelated": "►",
+    "landingRelatedHeading": "HALL OF GreatNESS'den daha fazlasını keşfedin",
+    "landingPurchase": "MAKE IT YOUS",
+    "landingPurchaseHeading": "Bu çalışmayı dünyaya getirin.",
+    "landingReadMore": "Tüm hikayeyi okuyun",
+    "landingSecureCheckout": "Gumroad aracılığıyla güvenli checkout",
+    "landingDigitalOnly": "Dijital ürün sadece · Hiçbir fiziksel eşya sevk edilecek",
+    "landingDetailProductType": "Ürün türü",
+    "landingDetailDelivery": "Dijital teslimat",
+    "landingDetailPhysical": "Fiziksel eşya",
+    "landingDetailPrinting": "Baskı",
+    "landingDetailUsage": "Kullanım ve lisanslama",
+    "landingDetailFiles": "Dosyalar dahil edilmiştir",
+    "landingDetailCollection": "Collection Content",
+    "landingMetaAuthor": "Yazar",
+    "landingMetaPublisher": "Publisher Publisher Publisher",
+    "landingMetaLanguage": "Kitap Dili",
+    "landingMetaStructure": "Yapı Yapısı",
+    "landingMetaFormat": "Biçim biçimi",
+    "landingMetaDelivery": "Teslimat",
+    "landingReaderValue": "DER VALUE",
+    "landingReaderValueHeading": "Okumaktan ne kazanacaksınız",
+    "landingAudience": "INTENDED DERS",
+    "landingAudienceHeading": "Bu kitap kim için?",
+    "landingEdition": "EDITION AND D",
+    "landingEditionHeading": "Edition information",
+    "landingPackage": "DOWNLOAD",
+    "landingPackageHeading": "What is included",
+    "landingCollection": "COLLECTION",
+    "landingCollectionHeading": "Tamam koleksiyonu keşfedin",
+    "landingContinue": "CONTINUE YOU DING",
+    "landingTrust": "Gumroad · Dijital teslimat",
+    "landingDetailStructure": "Book structure"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "AI odaklı ekonominin ve güçlerin yükselişi kabul edildi.",
+        "Modern AI sistemleri nasıl çalışır, öğrenir ve çıktılar üretir.",
+        "Veriler, çipler, bilgisayar kapasitesi ve AI'nın arkasındaki altyapı.",
+        "Global rekabet ve teknolojik etkisinin değişen dengesi.",
+        "İş, beceriler, iş ve insan katkısının kalıcı değeri.",
+        "Bilgi bütünlüğü, güvenlik, güven, kısıtlamalar, haklar ve sorumlu kullanım."
+      ],
+      "takeaways": [
+        "Bugünün AI dönüşümünü anlamak için açık, erişilebilir bir kelime.",
+        "AI'nın iş, iş ve toplum için etkilerini değerlendirmek için bir çerçeve.",
+        "Güvenilirlik, güvenlik, hesap verebilirlik ve sorumlu kullanım için daha iyi sorular.",
+        "Bir AI Readiness Playbook, pratik bir sonraki adımlara anlayış veren."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf - PDF formatındaki dijital kitap.",
+        "THE AI POWER GAME.epub - uyumlu e-readers ve okuma uygulamaları için yeniden kullanılabilir bir baskı.",
+        "ALER GUIDE.md – indirme ve kullanım rehberliği.",
+        "PERSONAL USE LICENSE.md - kişisel kullanım izni ve koşulları.",
+        "Ü INFORMATION.md - baskı ve ürün bilgileri.",
+        "DING AND ACTION GUIDE.md – yansıma ve uygulama için bir arkadaş rehberi.",
+        "AI READINESS CHECKLIST.md – pratik bir hazır kontrol listesi.",
+        "WELCOME AND THANK YOU.md – yayıncıdan bir mesaj.",
+        "SHA256SUMS.txt - dosya bütünlüğü doğrulama için kontroller."
+      ],
+      "title": "A AI G",
+      "subtitle": "UNDERSTAND • ADAPT • THRIVE",
+      "strapline": "Yeni istihbarat çağını yeniden şekillendirmeye yönelik pratik bir kılavuz.",
+      "overview": "Yapay zeka ekonomilerin nasıl büyüdüğünü yeniden şekillendiriyor, işletmeler rekabet ediyor, insanlar çalışıyor, bilgi dolaşımları ve uluslar egzersiz etkisi. Ancak manşetler nadiren bu değişikliklerin altında sistemleri açıklar. Bu kitap AI'nın temellerini birleştirir - modeller, bilgisayar ve altyapı - piyasalar, kariyerler, kurumlar ve toplum için sonuçları. Hem fırsatları hem de güven, güvenlik, sorumluluk ve insan katkısı etrafında zor soruları araştırıyor. Amaç pratik anlayıştır: okuyucuların neyin değiştiğini, daha iyi soruları sormalarına ve daha fazla bilgilendirilmiş seçimler yapmasına yardımcı olmak.",
+      "audience": "Okuyucular, öğrenciler, profesyoneller, girişimciler, iş liderleri, eğitimciler ve AI'nın bir programlama geçmişine ihtiyaç duymadan etkisini anlamak isteyen karar vericiler.",
+      "format": "PDF + EPUB",
+      "structure": "12 bölüm + AI Readiness Playbook",
+      "delivery": "9 müşteri dosyaları içeren bir ZIP indir",
+      "cta": "Güçleri anlayın. Bilgilendirilmiş seçimler yapın. Bir sonraki ne için hazırlanın.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opaklık ve şeffaflık: AI sistemleri ortaya çıkar, gizlenir ve bilmek zorlaşır.",
+        "Modeller, eğitim verileri, desen öğrenme ve genelleştirme.",
+        "Chips, bilgisayar kaynakları, veriler ve AI'nın arkasındaki altyapı.",
+        "Benchmarks, değerlendirme, güvenilirlik ve performans iddialarının sınırları.",
+        "Açıklanabilirlik ve yorumlanabilirlik – ve hangi açıklamalar kurulamaz.",
+        "Bias, belirsizlik, emin hatalar, AI ajanları, izinler, hızlı enjeksiyon ve insan gözetimi."
+      ],
+      "takeaways": [
+        "AI opakity'nin farklı formları için daha net bir kelime.",
+        "Modellerin nasıl öğrenildiğini ve çıktıları üretmeyi daha güçlü bir anlayış.",
+        "Karşılaştırmaları, performans iddialarını ve AI açıklamalarını değerlendirmek için kritik araçlar.",
+        "önyargının pratik farkındalığı, belirsizlik, ajan izinleri ve hesap verebilir."
+      ],
+      "package": [],
+      "title": "AI BLACK BOX",
+      "subtitle": "Yapay Zekanın Arkasında Gizli Sistemleri Anlayın",
+      "strapline": "Cevabın ötesine bakın. Sistemleri, kanıtları ve AI'nın ardındaki sınırları kontrol edin.",
+      "overview": "Bir AI sistemi, cevabının nasıl üretildiğine dair küçük görünürlük sunarken emin olabilir. AI BLACK BOX, akıcı çıkış ve gerçek anlayış arasındaki bu boşluğu araştırıyor. Modellerin nasıl eğitildiğini inceler, veri ve bilişim altyapısının yeteneklerini nasıl şekillendirdiğini, hangi kriterleri ve açıklamalarını ölçebilir - ve bize önyargı, belirsizlik ve emin hatalar ortaya çıkar. Ayrıca AI ajanları, delegeli izinler, hızlı enjeksiyon ve insan gözetimi içeren yeni zorluklar da göz önünde bulundurun. Okuyucular performans iddialarını sorgulamak ve bir AI sistemine güvenmenin haklı olduğunu değerlendirmek için donatılmıştır.",
+      "audience": "Öğrenciler, eğitimciler, profesyoneller, yöneticiler, geliştiriciler, politika yapıcılar ve AI'yı makine öğrenme uzmanları olmadan anlamak ve sorgulamak isteyen meraklı okuyucular.",
+      "format": "Digital ZIP paketi",
+      "structure": "12 bölüm",
+      "delivery": "Gumroad aracılığıyla anlık dijital indirme",
+      "cta": "AI’nın söylediklerinin ötesine geçin. Sisteminin ne yapabileceğini anlayın – ve göster.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "İnsan değer, saygınlık ve ilerlemenin anlamı.",
+        "Kimlik, özlük, hafıza ve kişisel anlatılar.",
+        "Bilinç, duygu, empati ve dış kanıtların sınırları.",
+        "Aşk, ilişkiler, bakım ve ait.",
+        "Gizlilik, gözetim, özgürlük, özerklik ve insan ajansı.",
+        "Eğitim, gelecek nesiller, iş, eşitsizlik, insan hakları ve superintelligence tarafından şekillendirilen olası gelecekler."
+      ],
+      "takeaways": [
+        "Makine yeteneğini insan değerlerinden ayırt etmek için bir çerçeve.",
+        "Giderek daha yetenekli AI tarafından yetiştirilen etik soruların daha net bir görüşü.",
+        "Gizlilik, özgürlük, saygınlık ve ajansın neden koruma gerektirdiği daha derin bir anlayış.",
+        "Teknoloji, kurumlar ve halk politikasına başvurmak için insan odaklı sorular."
+      ],
+      "package": [],
+      "title": "HUMANITY TEST",
+      "subtitle": "İnsanlık Superintelligence Çağında İnsan kalabilir mi?",
+      "strapline": "Değer teknolojisine insan odaklı bir araştırma, yersiz olmamalıdır.",
+      "overview": "Yapay zeka daha yetenekli büyüdükçe, merkezi soru sadece makinelerin yapabilecekleri değil. İnsanların teknolojik güç genişletildiği şey budur. HUMANITY TEST, anlamlı bir insan hayatını şekillendiren değerleri inceler: saygınlık, kimlik, bilinç, duygular, ilişkiler, bakım, mahremiyet, özgürlük ve seçme yeteneği. Bu değerlerin giderek daha yetenekli sistemler tarafından nasıl sorgulanabileceğini ve bireylerin, kurumların ve toplumların gelecekte insan refahı ve ajanslarını korumak için nasıl yapabileceğini düşünüyor.",
+      "audience": "Okuyucular AI, etik, felsefe, insan hakları, eğitim, sosyal politika ve insan ajansının geleceği ile ilgileniyor – öğrenciler, eğitimciler, profesyoneller ve karar vericiler.",
+      "format": "Digital ZIP paketi",
+      "structure": "15 bölüm",
+      "delivery": "Gumroad aracılığıyla anlık dijital indirme",
+      "cta": "İlerlemenin ne kadar korunması gerektiğini göz önünde bulundurun - ve derin bir insan olarak ne kalmalıdır.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Algoritma gücünün ve verilerin temelleri stratejik bir kaynak olarak.",
+        "Yarı iletkenler, bilgisayar kapasitesi, bulut altyapısı, veri merkezleri ve enerji.",
+        "Platformlar, konsantre etkiler, öneri sistemleri ve halk dikkati.",
+        "Şaşırtıcı, otomatik kararlar, siber güç, güvenlik ve stratejik açıklar.",
+        "Küresel rekabet, teknolojik bağımlılık ve dijital egemenlik.",
+        "Yönetim, özgürlük, hesap verebilir ve teknolojik gücü şekillendiren kurallar."
+      ],
+      "takeaways": [
+        "Modern AI'yı destekleyen altyapının bir haritası.",
+        "Verilerin, çiplerin, bulut kapasitesinin ve platformların stratejik önemini anlamak.",
+        "Teknolojik bağımlılık ve dijital egemenliği incelemek için bir çerçeve.",
+        "Yönetme, siber güvenlik, gözetim ve hesap verebilirlik hakkında bilgi sahibi sorular."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMPIRE",
+      "subtitle": "Dünyamızı Kontrol Eden Zekayı Kim Kontrol Ediyor?",
+      "strapline": "Algoritma gücünün arkasındaki altyapı ve kurumların araştırılması.",
+      "overview": "Yapay zeka da bir güç altyapısıdır. Onun etkisi verileri, yarı iletkenler, hesaplama kapasitesi, bulut platformları, enerji, sermaye ve onlara erişim sağlayan kurallar üzerinde geri dönüyor. ALGORITHM EMPIRE, bu temelleri kimin kendi kontrollerini incelemek ve dijital dünyayı şekillendiren sistemlere bağlıdır. Teknolojik konsantrasyonu ekonomik rekabet, ulusal güvenlik, dijital egemenlik, gözetim ve kamu hesabı ile birleştirir. AI'yı izole bir buluş olarak tedavi etmek yerine, kitap, altta yatan altyapının ülkeleri, kurumları, işletmeleri ve günlük yaşamı nasıl kontrol edebileceğini sorar.",
+      "audience": "Öğrenciler, iş liderleri, eğitimciler, politika yapıcılar, teknoloji uzmanları ve AI, geopolitics, teknoloji politikası, siber güvenlik, ekonomi ve uluslararası rekabet ile ilgilenen okuyucular.",
+      "format": "Digital ZIP paketi",
+      "structure": "15 bölüm",
+      "delivery": "Gumroad aracılığıyla anlık dijital indirme",
+      "cta": "altyapıyı takip edin. Gücü anlayın. Kuralları kim ayarlar?",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Neden bir iş bir görev listesinden daha fazlasıdır – ve neden görev maruziyeti iş kaybı tahmin değildir.",
+        "Otomasyondan işbirliğine ve arkasındaki organizasyon seçimlerine geçiş.",
+        "Değişen meslekler, verimlilik, beceriler, yeniden beceri ve eğitim.",
+        "AI iş arkadaşları, ajanlar, delege görevleri ve insan yargısının sürekli rolü.",
+        "Küçük işletmeler, girişimcilik, engelleri kabul etmek ve teknolojik bağımlılık.",
+        "Algoritma yönetimi, iş izleme, işçi sesi, mahremiyet, hesap verilebilirlik ve adil iş."
+      ],
+      "takeaways": [
+        "Otomasyon ve istihdam tahminlerini düşünmek için daha kesin bir yol.",
+        "Verimlilik değerlendirmek ve kimin faydalarını sormak için bir çerçeve.",
+        "İşçiler, işverenler, eğitimciler ve politika yapıcılar için pratik perspektifler.",
+        "Sorumlu kabul ve adil iş korumaları için insan odaklı bir standart."
+      ],
+      "package": [],
+      "title": "LAST JOB",
+      "subtitle": "AI Nasıl İşe Dönüştürecek - ve Insanlar Sonraki Ne Yapmalı",
+      "strapline": "Çalışma, işçiler ve adil bir geçişin arkasındaki seçimler hakkında net bir inceleme.",
+      "overview": "AI, insanların performans gösterdiği görevleri değiştiriyor, beceriler işveren değeri ve organizasyon yapısı işliyor. Ancak ne kitlesel iş kaybı ne de çabasız refah bir sonraki şeyin güvenilir bir açıklamasıdır. LAST JOB tüm meslekler hakkında iddia edilen görev otomasyonunu ayırır ve teknolojinin nasıl üretkenlik, iş kalitesi, ücretler, fırsat ve eşitsizlikleri inceleyebilir. İşçiler, işverenler, eğitimciler, işletmeler ve hükümetlerle karşı karşıya olan seçimleri düşünün - ve insanların onurlu, ses ve fırsat tutabilecekleri adil bir geçişe destek olabilecek politikalar ve pratik yanıtlar.",
+      "audience": "İşçiler, öğrenciler, iş arayanlar, eğitimciler, işverenler, yöneticiler, girişimciler, politika yapıcılar ve çalışanlar istihdam, ekonomik değişim, iş hakları ve insan katkısının geleceği hakkında endişeli.",
+      "format": "Digital ZIP paketi",
+      "structure": "15 bölüm",
+      "delivery": "Gumroad aracılığıyla anlık dijital indirme",
+      "cta": "Çalışmanın geleceği insan seçimidir. Güçleri anlayın - ve sonucu şekillendirmeye yardımcı olun.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AIMP – yeni zeka çağının temellerini ve sonuçlarını anlayın.",
+        "AI BLACK BOX – gizli sistemleri, değerlendirme, açıklanabilirliği ve gözetimi inceler.",
+        "HUMANITY TEST - saygınlık, kimlik, mahremiyet, özgürlük ve insan ajansı düşünün.",
+        "ALGORITHM EMPIRE - verileri, çipleri, platformları, altyapıyı ve dijital gücü araştırın.",
+        "THE LAST JOB – Değişen çalışma, becerileri, üretkenliği ve adil bir insan odaklı geçiş keşfedin."
+      ],
+      "takeaways": [
+        "AI'nın tek dar manzarası yerine beş bağlantılı perspektif.",
+        "hippi, korku ve basit tahminlerin ötesinde dengeli bir anlayış.",
+        "Teknoloji, ekonomi, toplum, etik ve yönetişim arasındaki bağlantılar.",
+        "Kişisel, örgütsel, eğitim ve halk-politik kararlar için sorular ve çerçeveler."
+      ],
+      "package": [],
+      "title": "AI AGE",
+      "subtitle": "BÜYÜK-BOOK COLLECTION",
+      "strapline": "Beş temel kitap. Yapay zeka çağında bağlantılı bir yolculuk.",
+      "overview": "AI AGE, yapay zeka ve onu çevreleyen seçimler hakkında daha geniş bir bakış oluşturmak için beş tamamlayıcı kitap getiriyor. Koleksiyon AI'nın temellerinden ve gizli çalışmalarından insan değerleri, teknolojik gücün küresel altyapısı ve çalışmanın geleceği için etkilerine geçiyor. Her hacim aynı dönüşümün farklı bir parçasıdır; birlikte, ekonomik, sosyal, etik ve kurumsal sorularla teknik gelişmeleri bağlarlar. Bu, izole başlıklar veya AI üzerinde tek bir perspektif isteyen herkes için yapılandırılmış bir okuma yolculuğudur.",
+      "audience": "Öğrenciler, profesyoneller, eğitimciler, girişimciler, iş liderleri, teknoloji uygulayıcıları, politika yapıcılar ve meraklı okuyucular AI ve sonuçları hakkında geniş, insan odaklı bir anlayış arıyorlar.",
+      "format": "Five-book dijital koleksiyon",
+      "structure": "5 tam kitap",
+      "delivery": "Gumroad satın alma kütüphaneniz aracılığıyla beş başlıktan dijital erişim",
+      "cta": "AI’nın sistemlerinin, güç, insan anlamını ve geleceğinin bağlantılı hikayesini okuyun.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

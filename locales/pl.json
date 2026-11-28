@@ -1136,9 +1136,228 @@
     "searchEbooks": "Przeszukaj e-książki...",
     "searchCourses": "Szukaj kursów edukacyjnych...",
     "ebookItems": "książki",
-    "courseItems": "kursy"
+    "courseItems": "kursy",
+    "landingLanguage": "Wybierz język",
+    "landingBuy": "Kup / pobierz",
+    "landingDelivery": "Natychmiastowa dostawa cyfrowa po zakupie. Sprawdź szczegóły produktu przed wymeldowaniem.",
+    "landingStory": "Opowieść",
+    "landingStoryHeading": "Historia stojąca za tą pracą",
+    "landingDetails": "SZCZEGÓŁOWE DANE DOTYCZĄCE PRODUKTÓW",
+    "landingDetailsHeading": "Co jest zawarte i co wiedzieć",
+    "landingRelated": "WIĘCEJ",
+    "landingRelatedHeading": "Odkryj więcej z Halla Wspaniałości",
+    "landingPurchase": "Niech to będzie twoje.",
+    "landingPurchaseHeading": "Przynieś tę pracę do swojego świata.",
+    "landingReadMore": "Przeczytaj całą historię",
+    "landingSecureCheckout": "Bezpieczne wymeldowanie przez Gumroad",
+    "landingDigitalOnly": "Tylko produkt cyfrowy · Żaden element fizyczny nie zostanie wysłany",
+    "landingDetailProductType": "Rodzaj produktu",
+    "landingDetailDelivery": "Dostawa cyfrowa",
+    "landingDetailPhysical": "Pozycja fizyczna",
+    "landingDetailPrinting": "Drukowanie",
+    "landingDetailUsage": "Wykorzystanie i licencja",
+    "landingDetailFiles": "Włączone pliki",
+    "landingDetailCollection": "Zawartość kolekcji",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Wydawca",
+    "landingMetaLanguage": "Język książki",
+    "landingMetaStructure": "Struktura",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Dostawa",
+    "landingReaderValue": "WAŻNOŚĆ READER",
+    "landingReaderValueHeading": "Co zyskasz czytając",
+    "landingAudience": "PRZEGLĄD PRZEGLĄDOWY",
+    "landingAudienceHeading": "Dla kogo jest ta książka?",
+    "landingEdition": "WYKONANIE I UDZIELENIE",
+    "landingEditionHeading": "Informacje o wydaniu",
+    "landingPackage": "TWOJA DOWNLOAD",
+    "landingPackageHeading": "Co zawiera",
+    "landingCollection": "GROMADZENIE",
+    "landingCollectionHeading": "Poznaj całą kolekcję",
+    "landingContinue": "Kontynuuj czytanie",
+    "landingTrust": "Bezpieczne wymeldowanie przez Gumroad · Dostawa cyfrowa",
+    "landingDetailStructure": "Struktura książki"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Wzrost gospodarki opartej na AIa i siły przyspieszające przyjęcie.",
+        "Jak nowoczesne systemy AI działają, uczą się i produkują produkty.",
+        "Dane, chipy, możliwości obliczeniowe i infrastruktura za AI.",
+        "Globalna konkurencja i zmiana równowagi wpływu technologicznego.",
+        "Praca, umiejętności, biznes i trwała wartość wkładu ludzkiego.",
+        "Integralność informacji, bezpieczeństwo, zaufanie, ograniczenia, prawa i odpowiedzialne wykorzystanie."
+      ],
+      "takeaways": [
+        "Jasne, dostępne słownictwo do zrozumienia dzisiejszej transformacji AI.",
+        "Ramy oceny skutków SI dla pracy, biznesu i społeczeństwa.",
+        "Lepsze pytania dotyczące oceny wiarygodności, bezpieczeństwa, odpowiedzialności i odpowiedzialnego wykorzystania.",
+        "Podręcznik AI Readiness, który zamienia zrozumienie w praktyczne kolejne kroki."
+      ],
+      "package": [
+        "THE _ AI _ POWER _ GAME.pdf - książka w formacie PDF.",
+        "THE _ AI _ POWER _ GAME.epub - wydanie zwrotne dla kompatybilnych czytników elektronicznych i aplikacji do czytania.",
+        "BUYER _ GUIDE.md - wytyczne dotyczące pobierania i stosowania.",
+        "Personal _ USE _ LICENSE.md - Personal-use Permissions and Terms.",
+        "PRODUKT _ CIATION.md - wydanie i informacja o produkcie.",
+        "READING _ AND _ ACTION _ GUIDE.md - przewodnik dla refleksji i stosowania.",
+        "AI _ READINESS _ CHECKLIST.md - praktyczna lista kontrolna gotowości.",
+        "WITAMY _ AND _ DZIĘKI _ YOU.MD - wiadomość od wydawcy.",
+        "SHA256SUMS.txt - sumy kontrolne do sprawdzania integralności pliku."
+      ],
+      "title": "AI POWER GAME",
+      "subtitle": "ZOBOWIĄZANIA • ADAPT • TRZECIA",
+      "strapline": "Praktyczny przewodnik po siłach zmieniających wiek inteligencji.",
+      "overview": "Sztuczna inteligencja zmienia sposób rozwoju gospodarki, konkuruje przedsiębiorstwa, ludzie pracują, informacje krążą, a narody wywierają wpływ. Jednak nagłówki rzadko wyjaśniają systemy poniżej tych zmian. Ta książka łączy fundamenty SI - dane, modele, komputery i infrastrukturę - z ich konsekwencjami dla rynków, kariery, instytucji i społeczeństwa. Rozpatruje zarówno możliwości, jak i trudne kwestie dotyczące zaufania, bezpieczeństwa, odpowiedzialności i wkładu ludzkiego. Celem jest praktyczne zrozumienie: pomaganie czytelnikom w rozpoznawaniu zmian, zadawaniu lepszych pytań i dokonywaniu bardziej świadomych wyborów.",
+      "audience": "Czytelnicy, studenci, profesjonaliści, przedsiębiorcy, liderzy biznesu, edukatorzy i decydenci, którzy chcą zrozumieć wpływ AI bez konieczności programowania tła.",
+      "format": "PDF + EPUB",
+      "structure": "12 rozdziałów + podręcznik \"Czystość AI\"",
+      "delivery": "Jeden pobrany plik ZIP zawierający 9 plików klientów",
+      "cta": "Zrozum siły. Dokonaj świadomych wyborów. Przygotuj się na to, co nastąpi.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Nieprzezroczystość i przejrzystość: co systemy AI ujawniają, ukrywają i utrudniają poznanie.",
+        "Modele, dane treningowe, uczenie się wzorców i generalizacja.",
+        "Chipy, zasoby obliczeniowe, dane i infrastruktura za SI.",
+        "Wskaźniki, ocena, niezawodność oraz granice roszczeń o wykonanie.",
+        "Rozwijanie i interpretacja - i czego wyjaśnienia nie mogą ustalić.",
+        "Bias, niepewność, pewne błędy, AI agentów, pozwolenia, szybkie wstrzyknięcie, i nadzór człowieka."
+      ],
+      "takeaways": [
+        "Jasniejsze słownictwo dla różnych form nieprzezroczystości AI.",
+        "Lepsze zrozumienie sposobu, w jaki modele uczą się i generują wyniki.",
+        "Krytyczne narzędzia oceny wskaźników referencyjnych, wniosków o wyniki oraz wyjaśnień dotyczących ptasiej grypy.",
+        "Praktyczna świadomość stronniczości, niepewności, uprawnień agentów i odpowiedzialności."
+      ],
+      "package": [],
+      "title": "BLACK BOX AI",
+      "subtitle": "Zrozumienie ukrytych systemów za sztuczną inteligencją",
+      "strapline": "Spójrz poza odpowiedź. Zbadaj systemy, dowody i granice za SI.",
+      "overview": "System ptasiej grypy może brzmieć pewne, a jednocześnie zapewniać niewielką widoczność w sposobie, w jaki powstała odpowiedź. BLACK BOX AI bada tę lukę między płynnym wyjściem a prawdziwym zrozumieniem. Analizuje, w jaki sposób modele są szkolone, w jaki sposób dane i infrastruktura obliczeniowa kształtują ich możliwości, jakie wskaźniki i wyjaśnienia mogą - i nie mogą - nam powiedzieć, oraz gdzie pojawiają się uprzedzenia, niepewność i pewne błędy. Uwzględnia również nowsze wyzwania związane z agentami ds. ptasiej grypy, przekazanymi zezwoleniami, szybkim wstrzyknięciem oraz nadzorem nad ludźmi. Czytelnicy są przygotowani do kwestionowania wniosków o wykonanie i oceny zasadności polegania na systemie SI.",
+      "audience": "Studenci, edukatorzy, profesjonaliści, menedżerowie, deweloperzy, decydenci i ciekawi czytelnicy, którzy chcą zrozumieć i kwestionować AI bez konieczności bycia specjalistami w zakresie uczenia się maszynowego.",
+      "format": "Pakiet cyfrowy ZIP",
+      "structure": "12 rozdziałów",
+      "delivery": "Natychmiastowy cyfrowy pobieranie przez Gumroad",
+      "cta": "Wyjść poza to, co mówi AI. Zrozum, co jego systemy mogą i nie mogą pokazać.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Ludzka wartość, godność i znaczenie postępu.",
+        "Tożsamość, jaźń, pamięć i osobiste narracje.",
+        "Świadomość, emocje, empatia i granice zewnętrznych dowodów.",
+        "Miłość, związki, troska i przynależność.",
+        "Prywatność, nadzór, wolność, autonomię i ludzką agencję.",
+        "Edukacja, przyszłe pokolenia, praca, nierówność, prawa człowieka i możliwa przyszłość ukształtowana przez superinteligencję."
+      ],
+      "takeaways": [
+        "Ramy pozwalające odróżnić zdolność maszyn od wartości ludzkiej.",
+        "jaśniejszy obraz kwestii etycznych związanych z coraz bardziej zdolną sztuczną inteligencją.",
+        "głębsze zrozumienie, dlaczego prywatność, wolność, godność i agencja wymagają ochrony.",
+        "Pytania skoncentrowane na kwestiach humanitarnych, które należy stosować do technologii, instytucji i polityki publicznej."
+      ],
+      "package": [],
+      "title": "BADANIE HUMANITY",
+      "subtitle": "Czy ludzkość może pozostać człowiekiem w epoce superinteligencji?",
+      "strapline": "Koncentrowane na człowieku dochodzenie w sprawie technologii wartości nie może się wypierać.",
+      "overview": "Kiedy sztuczna inteligencja staje się bardziej zdolna, głównym pytaniem nie jest to, co maszyny będą w stanie zrobić. To jest to, co ludzie muszą zachować w miarę rozwoju siły technologicznej. BADANIE HUMANITY analizuje wartości kształtujące znaczące życie ludzkie: godność, tożsamość, świadomość, emocje, relacje, opiekę, prywatność, wolność i możliwość wyboru. Rozważa, w jaki sposób te wartości mogą być kwestionowane przez coraz bardziej zdolne systemy oraz co jednostki, instytucje i społeczeństwa mogą zrobić, aby utrzymać dobrobyt człowieka i jego agencję w centrum decyzji dotyczących przyszłości.",
+      "audience": "Czytelnicy zainteresowani sztuczną inteligencją, etyką, filozofią, prawami człowieka, edukacją, polityką społeczną i przyszłością ludzkiej agencji - w tym studenci, edukatorzy, specjaliści i decydenci.",
+      "format": "Pakiet cyfrowy ZIP",
+      "structure": "15 rozdziałów",
+      "delivery": "Natychmiastowy cyfrowy pobieranie przez Gumroad",
+      "cta": "Zbadaj, jaki postęp powinien chronić - i co musi pozostać głęboko ludzkie.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Podstawy mocy algorytmicznej i danych jako strategicznego zasobu.",
+        "Półprzewodniki, zdolności obliczeniowe, infrastruktura w chmurze, centra danych i energia.",
+        "Platformy, skoncentrowany wpływ, systemy rekomendacji i uwaga publiczna.",
+        "Nadzór, zautomatyzowane decyzje, cybermoc, bezpieczeństwo i strategiczne słabości.",
+        "Globalna konkurencja, zależność technologiczna i suwerenność cyfrowa.",
+        "Zarządzanie, wolność, odpowiedzialność i przepisy kształtujące siłę technologiczną."
+      ],
+      "takeaways": [
+        "Mapa infrastruktury wspierającej nowoczesną sztuczną inteligencję.",
+        "zrozumienie strategicznego znaczenia danych, chipów, przepustowości chmur i platform.",
+        "Ramy analizy zależności technologicznej i suwerenności cyfrowej.",
+        "Poinformowane pytania dotyczące zarządzania, bezpieczeństwa cybernetycznego, nadzoru i odpowiedzialności."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMPIRE",
+      "subtitle": "Kto kontroluje wywiad, który kontroluje nasz świat?",
+      "strapline": "Badanie infrastruktury i instytucji za mocą algorytmiczną.",
+      "overview": "Sztuczna inteligencja jest również infrastrukturą energii. Jego wpływ spoczywa na danych, półprzewodnikach, zdolnościach obliczeniowych, platformach chmurowych, energii, kapitale oraz zasadach regulujących dostęp do nich. ALGORITHM EMPIRE podąża za tymi fundamentami, aby zbadać, kto jest właścicielem, kontroluje i zależy od systemów kształtujących świat cyfrowy. Łączy on koncentrację technologiczną z konkurencją gospodarczą, bezpieczeństwem narodowym, suwerennością cyfrową, nadzorem i odpowiedzialnością publiczną. Zamiast traktować sztuczną inteligencję jako wyizolowany wynalazek, książka pyta, jak kontrola nad jej bazową infrastrukturą może wpłynąć na kraje, instytucje, przedsiębiorstwa i życie codzienne.",
+      "audience": "Studenci, liderzy biznesu, edukatorzy, decydenci, specjaliści technologiczni i czytelnicy zainteresowani AI, geopolityka, polityka technologiczna, cyberbezpieczeństwo, ekonomia i międzynarodowa konkurencja.",
+      "format": "Pakiet cyfrowy ZIP",
+      "structure": "15 rozdziałów",
+      "delivery": "Natychmiastowy cyfrowy pobieranie przez Gumroad",
+      "cta": "Podążaj za infrastrukturą. Zrozum moc. Pytanie, kto ustala zasady.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Dlaczego praca jest czymś więcej niż listą zadań - i dlaczego narażenie na zadanie nie jest prognozą utraty pracy.",
+        "Przejście od automatyzacji do współpracy i wyborów organizacyjnych za nią.",
+        "Zmiana zawodów, produktywność, umiejętności, przekwalifikowanie i edukacja.",
+        "Współpracownicy, agenci, powierzone zadania oraz ciągła rola ludzkiego osądu.",
+        "Małe przedsiębiorstwa, przedsiębiorczość, bariery adopcyjne i zależność technologiczna.",
+        "Zarządzanie algorytmiczne, monitorowanie pracy, głos pracowników, prywatność, odpowiedzialność i sprawiedliwe zatrudnienie."
+      ],
+      "takeaways": [
+        "Bardziej precyzyjny sposób myślenia o automatyzacji i prognozach zatrudnienia.",
+        "Ramy oceny wydajności i pytania, kto skorzysta.",
+        "Praktyczne perspektywy dla pracowników, pracodawców, edukatorów i decydentów.",
+        "Skupiony na ludziach standard odpowiedzialnego przyjmowania i sprawiedliwych zabezpieczeń w miejscu pracy."
+      ],
+      "package": [],
+      "title": "Ostatnia praca",
+      "subtitle": "Jak AI przekształci pracę - i co ludzie muszą zrobić dalej",
+      "strapline": "Jasne badanie pracy, pracowników i wyborów za sprawiedliwą transformację.",
+      "overview": "AI zmienia zadania, które wykonują ludzie, wartość umiejętności pracodawców oraz strukturę organizacji. Ale ani masowa utrata pracy, ani bezproblemowy dobrobyt nie jest wiarygodnym opisem tego, co będzie dalej. LAST PRACA oddziela automatyzację zadań od twierdzeń o całych zawodach i bada, jak technologia może zmienić wydajność, jakość pracy, wynagrodzenia, szanse i nierówności. Rozważa wybory, przed którymi stoją pracownicy, pracodawcy, nauczyciele, przedsiębiorstwa i rządy, a także politykę i praktyczne rozwiązania, które mogą wspierać uczciwą transformację, w której ludzie zachowują godność, głos i możliwości.",
+      "audience": "Pracownicy, studenci, poszukujący pracy, edukatorzy, pracodawcy, menedżerowie, przedsiębiorcy, decydenci polityczni i czytelnicy troszczą się o zatrudnienie, zmiany gospodarcze, prawa do pracy i przyszłość wkładu ludzkiego.",
+      "format": "Pakiet cyfrowy ZIP",
+      "structure": "15 rozdziałów",
+      "delivery": "Natychmiastowy cyfrowy pobieranie przez Gumroad",
+      "cta": "Przyszłość pracy to ludzki wybór. Zrozumieć siły - i pomóc kształtować wynik.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER GAME - zrozumieć podstawy i konsekwencje nowej ery inteligencji.",
+        "BLACK BOX AI - zbadać ukryte systemy, ocena, wyjaśnienia i nadzoru.",
+        "BADANIE HUMANITY - rozważenie godności, tożsamości, prywatności, wolności i ludzkiej agencji.",
+        "EMPIRE ALGORITHM - badanie danych, chipów, platform, infrastruktury i energii cyfrowej.",
+        "OSTATNIA PRACA - zbadanie zmieniającej się pracy, umiejętności, produktywności i sprawiedliwego, skoncentrowanego na człowieku przejścia."
+      ],
+      "takeaways": [
+        "Pięć połączonych perspektyw, a nie jeden wąski widok na AI.",
+        "Zbalansowane zrozumienie wykraczające poza szum, strach i uproszczone przewidywania.",
+        "Połączenia między technologią, ekonomią, społeczeństwem, etyką i zarządzaniem.",
+        "Pytania i ramy dotyczące osobistych, organizacyjnych, edukacyjnych i publicznych decyzji politycznych."
+      ],
+      "package": [],
+      "title": "Wiek ptasiej grypy",
+      "subtitle": "KOLEJNE ZBIORENIE KOMPUTEROWEJ",
+      "strapline": "Pięć najważniejszych książek. Jedna połączona podróż przez epokę sztucznej inteligencji.",
+      "overview": "AI AGE gromadzi pięć uzupełniających się książek, aby stworzyć szerszy obraz sztucznej inteligencji i wyborów wokół niej. Kolekcja przenosi się od fundamentów i ukrytych prac SI do jej konsekwencji dla wartości ludzkich, globalnej infrastruktury mocy technologicznej i przyszłości pracy. Każdy wolumen podchodzi do innej części tej samej transformacji; łączą one wspólnie zmiany techniczne z kwestiami gospodarczymi, społecznymi, etycznymi i instytucjonalnymi. Jest to zorganizowana podróż czytania dla każdego, kto chce więcej niż pojedyncze nagłówki lub jedna perspektywa na AI.",
+      "audience": "Studenci, profesjonaliści, edukatorzy, przedsiębiorcy, liderzy biznesu, praktycy technologii, decydenci i ciekawi czytelnicy poszukujący szerokiego, skupionego na człowieku zrozumienia AI i jej konsekwencji.",
+      "format": "Kolekcja cyfrowa z książki pięcioosobowej",
+      "structure": "5 kompletnych książek",
+      "delivery": "Dostęp cyfrowy do pięciu tytułów za pośrednictwem biblioteki zakupów Gumroad",
+      "cta": "Przeczytaj powiązaną historię systemów, mocy, ludzkiego znaczenia i przyszłości AI.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

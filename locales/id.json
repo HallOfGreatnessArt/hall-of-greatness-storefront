@@ -1136,9 +1136,228 @@
     "searchEbooks": "Cari e-buku...",
     "searchCourses": "Cari kursus pendidikan...",
     "ebookItems": "buku",
-    "courseItems": "kursus"
+    "courseItems": "kursus",
+    "landingLanguage": "Pilih bahasa",
+    "landingBuy": "Beli / unduh",
+    "landingDelivery": "Pengiriman digital instan setelah pembelian. Tinjau rincian produk sebelum keluar.",
+    "landingStory": "CERITA",
+    "landingStoryHeading": "Cerita di balik pekerjaan ini",
+    "landingDetails": "PRODUCT DETAILS",
+    "landingDetailsHeading": "Apa yang termasuk dan apa yang harus diketahui",
+    "landingRelated": "LEDAKAN LEBIH",
+    "landingRelatedHeading": "Temukan lebih banyak lagi dari HALL OF GREATNESS",
+    "landingPurchase": "Buatlah jadi milikmu.",
+    "landingPurchaseHeading": "Bawa pekerjaan ini ke duniamu.",
+    "landingReadMore": "Baca cerita lengkapnya.",
+    "landingSecureCheckout": "Secure checkout through Gumroad",
+    "landingDigitalOnly": "Produk digital saja tak ada barang fisik yang akan dikirim",
+    "landingDetailProductType": "Jenis produk",
+    "landingDetailDelivery": "Pengiriman digital",
+    "landingDetailPhysical": "Butir fisik",
+    "landingDetailPrinting": "Mencetak",
+    "landingDetailUsage": "Penggunaan dan lisensi",
+    "landingDetailFiles": "Berkas termasuk",
+    "landingDetailCollection": "Isi koleksi",
+    "landingMetaAuthor": "Penulis",
+    "landingMetaPublisher": "Penerbit",
+    "landingMetaLanguage": "Bahasa buku",
+    "landingMetaStructure": "Struktur",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Pengiriman",
+    "landingReaderValue": "READER NILAI",
+    "landingReaderValueHeading": "Apa yang Anda akan mendapatkan dari membaca",
+    "landingAudience": "READERS INTENDED",
+    "landingAudienceHeading": "Untuk siapa buku ini?",
+    "landingEdition": "EDISI DAN DELISANGAT",
+    "landingEditionHeading": "Informasi Edisi",
+    "landingPackage": "DOWNLOAD ANDA",
+    "landingPackageHeading": "Apa yang termasuk",
+    "landingCollection": "COLLECTION",
+    "landingCollectionHeading": "Menjelajahi koleksi lengkap",
+    "landingContinue": "LANJUTKAN ANDA MEMBACA",
+    "landingTrust": "Secure checkout through Gumroad",
+    "landingDetailStructure": "Struktur buku"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Kebangkitan ekonomi yang didorong oleh udara dan kekuatan mempercepat adopsi.",
+        "Bagaimana sistem AI modern bekerja, belajar, dan menghasilkan hasil.",
+        "Data, chip, kapasitas komputasi, dan infrastruktur di belakang AI.",
+        "Kompetisi global dan perubahan keseimbangan pengaruh teknologi.",
+        "Pekerjaan, keterampilan, bisnis, dan nilai abadi dari kontribusi manusia.",
+        "Integritas informasi, keamanan, kepercayaan, keterbatasan, hak, dan penggunaan tanggung jawab."
+      ],
+      "takeaways": [
+        "Sebuah kosakata yang jelas dan dapat diakses untuk memahami perubahan AI hari ini.",
+        "Kerangka kerja untuk menilai implikasi AI untuk pekerjaan, bisnis, dan masyarakat.",
+        "Pertanyaan yang lebih baik untuk mengevaluasi keandalan, keamanan, akuntabilitas, dan penggunaan bertanggung jawab.",
+        "Sebuah Playbook Al Readiness yang mengubah pemahaman menjadi langkah praktis berikutnya."
+      ],
+      "package": [
+        "THE _ AI _ POWER _ GAME.pdf - buku digital dalam format PDF.",
+        "THE _ AI _ POWER _ GAME.epub - edisi refloable untuk kompatibel e- pembaca dan aplikasi membaca.",
+        "BUYER _ GUIDEMD - download dan menggunakan panduan.",
+        "PERSONAL _ USE _ LICENSEMD - personal- gunakan izin dan persyaratan.",
+        "PRODUCT _ INFORMATION.md - Edisi dan informasi produk.",
+        "READING _ AND _ AKSI _ GUIDE.md - panduan pendamping untuk refleksi dan aplikasi.",
+        "AI _ READINESS _ CHECLIST.md - sebuah checklist kesiapan praktis.",
+        "WELCOME _ AND _ thanks _ YOU.md - pesan dari penerbit.",
+        "SHA256SUMSTxt - checksums untuk memverifikasi integritas berkas."
+      ],
+      "title": "THE AI POWER GAME",
+      "subtitle": "UNDERSTAND ADAPT SAND THRIVE",
+      "strapline": "Sebuah panduan praktis untuk kekuatan membentuk kembali era kecerdasan baru.",
+      "overview": "Kecerdasan buatan adalah membentuk kembali bagaimana ekonomi tumbuh, bisnis bersaing, orang bekerja, beredar informasi, dan pengaruh olahraga negara. Namun berita utama jarang menjelaskan sistem di bawah perubahan ini. Buku ini menghubungkan dasar-dasar AI - data, model, komputasi, dan infrastruktur - konsekuensi mereka untuk pasar, karir, lembaga, dan masyarakat. Ini mengeksplorasi baik kesempatan dan pertanyaan sulit sekitar kepercayaan, keamanan, tanggung jawab, dan kontribusi manusia. Tujuannya adalah pemahaman praktis: membantu pembaca mengenali apa yang berubah, mengajukan pertanyaan yang lebih baik, dan membuat pilihan yang lebih penting.",
+      "audience": "Pembaca, siswa, profesional, pengusaha, pemimpin bisnis, pendidik, dan keputusan-pembuat yang ingin memahami pengaruh AI tanpa membutuhkan latar belakang pemrograman.",
+      "format": "PDF + EPUB",
+      "structure": "12 Bab + Al Readiness Playbook",
+      "delivery": "Satu ZIP download berisi 9 berkas pelanggan",
+      "cta": "Memahami kekuatan. Membuat pilihan informasi. Bersiaplah untuk apa yang akan terjadi selanjutnya.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opasitas dan transparansi: apa sistem AI mengungkapkan, menyembunyikan, dan membuat sulit untuk mengetahui.",
+        "Model, pelatihan data, pembelajaran pola, dan generalisasi.",
+        "Chips, computing sumberdaya, data, dan infrastruktur di belakang AI.",
+        "Benchmark, evaluasi, keandalan, dan batas klaim kinerja.",
+        "Sempurna dan interpretabilitas - dan apa penjelasan tidak dapat menetapkan.",
+        "Bias, ketidakpastian, kesalahan percaya diri, agen AI, hak akses, suntikan cepat, dan pengawasan manusia."
+      ],
+      "takeaways": [
+        "Sebuah kosakata yang lebih jelas untuk berbagai bentuk dari opasitas AI.",
+        "Sebuah pemahaman yang lebih kuat tentang bagaimana model belajar dan menghasilkan keluaran.",
+        "Alat kritis untuk menilai benchmark, klaim kinerja, dan penjelasan AI.",
+        "Kesadaran praktis bias, ketidakpastian, izin agen, dan akuntabilitas."
+      ],
+      "package": [],
+      "title": "THE AI HITAM BOX",
+      "subtitle": "Memahami Sistem Tersembunyi Di belakang Kecerdasan Buatan",
+      "strapline": "Lihat di luar jawabannya. Periksa sistem, bukti, dan batas belakang AI.",
+      "overview": "Sistem AI mungkin terdengar tertentu sambil menawarkan sedikit visibilitas ke dalam bagaimana jawabannya diproduksi. BOX AI HITAM menjelajahi celah antara output fasih dan pemahaman asli. Ini memeriksa bagaimana model dilatih, bagaimana infrastruktur data dan komputasi membentuk kemampuan mereka, apa benchmark dan penjelasan dapat - dan tidak dapat - memberitahu kita, dan di mana bias, ketidakpastian, dan kesalahan percaya diri muncul. Hal ini juga menganggap tantangan baru yang melibatkan agen AI, izin delegasi, suntikan cepat, dan pengawasan manusia. Pembaca dilengkapi untuk mempertanyakan klaim kinerja dan menilai ketika ketergantungan pada sistem AI dibenarkan.",
+      "audience": "Siswa, pendidik, profesional, manajer, pengembang, pembuat kebijakan, dan pembaca penasaran yang ingin memahami dan mempertanyakan AI tanpa perlu menjadi spesialis belajar mesin.",
+      "format": "Paket Digital ZIP",
+      "structure": "12 bab",
+      "delivery": "Unduhan digital Instan melalui Gumroad",
+      "cta": "Lebih dari apa yang Al katakan. Memahami apa yang sistem bisa - dan tidak bisa - menunjukkan.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Manusia layak, martabat, dan makna kemajuan.",
+        "Identitas, diri sendiri, memori, dan narasi pribadi.",
+        "Kesadaran, emosi, empati, dan batas-batas bukti luar.",
+        "Cinta, hubungan, peduli, dan milik.",
+        "Privasi, pengawasan, kebebasan, otonomi, dan badan manusia.",
+        "Pendidikan, generasi mendatang, pekerjaan, ketimpangan, hak asasi manusia, dan kemungkinan masa depan dibentuk oleh kecerdasan super."
+      ],
+      "takeaways": [
+        "Kerangka kerja untuk perbedaan kemampuan mesin dari nilai manusia.",
+        "Sebuah pandangan yang jelas dari pertanyaan etis yang dibesarkan oleh semakin mampu AI.",
+        "Sebuah pemahaman yang lebih dalam mengapa privasi, kebebasan, martabat, dan lembaga membutuhkan perlindungan.",
+        "Pertanyaan yang berpusat pada teknologi, lembaga, dan kebijakan publik."
+      ],
+      "package": [],
+      "title": "TUJUH",
+      "subtitle": "Dapatkah umat manusia tetap manusia di era kecerdasan super?",
+      "strapline": "Sebuah penyelidikan human- berpusat ke nilai teknologi tidak boleh menggantikan.",
+      "overview": "Ketika kecerdasan buatan tumbuh lebih mampu, pertanyaan sentral bukan hanya apa mesin akan mampu melakukannya. Ini adalah apa yang orang harus melestarikan sebagai kekuatan teknologi mengembang. TEST HUMANITY memeriksa nilai-nilai yang membentuk kehidupan manusia yang berarti: martabat, identitas, kesadaran, emosi, hubungan, perawatan, privasi, kebebasan, dan kemampuan untuk memilih. Ini mempertimbangkan bagaimana nilai-nilai ini mungkin ditantang oleh sistem yang semakin mampu, dan apa yang individu, lembaga, dan masyarakat dapat lakukan untuk menjaga kesejahteraan manusia dan lembaga-lembaga di pusat keputusan-keputusan tentang masa depan.",
+      "audience": "Pembaca-pembaca yang tertarik pada AI, etika, filsafat, hak asasi manusia, pendidikan, kebijakan sosial, dan masa depan lembaga manusia - termasuk siswa, pengajar, profesional, dan pembuat-keputusan.",
+      "format": "Paket Digital ZIP",
+      "structure": "15 bab",
+      "delivery": "Unduhan digital Instan melalui Gumroad",
+      "cta": "Periksa kemajuan apa yang harus dilindungi dan apa yang harus tetap sangat manusia.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Pondasi kekuasaan algoritmik dan data sebagai sumber daya strategis.",
+        "Semikonduktor, kapasitas komputasi, infrastruktur awan, pusat data, dan energi.",
+        "Platform, pengaruh terkonsentrasi, sistem rekomendasi, dan perhatian publik.",
+        "Pengawasan, keputusan otomatis, kekuatan cyber, keamanan, dan kerentanan strategis.",
+        "Kompetisi global, ketergantungan teknologi, dan kedaulatan digital.",
+        "Pemerintahan, kebebasan, akuntabilitas, dan aturan membentuk kekuatan teknologi."
+      ],
+      "takeaways": [
+        "Peta infrastruktur mendukung AI modern.",
+        "Pemahaman tentang strategi pentingnya data, chip, kapasitas awan, dan platform.",
+        "Sebuah kerangka untuk memeriksa ketergantungan teknologi dan kedaulatan digital.",
+        "Menimbulkan pertanyaan tentang pemerintahan, keamanan cyber, pengawasan, dan akuntabilitas."
+      ],
+      "package": [],
+      "title": "EMPIRE ALGORITHM",
+      "subtitle": "Siapa yang mengendalikan Intelijen yang mengendalikan dunia kita?",
+      "strapline": "Penyelidikan infrastruktur dan institusi di balik kekuatan algoritma.",
+      "overview": "Kecerdasan buatan juga merupakan infrastruktur kekuasaan. Pengaruhnya terletak pada data, semikonduktor, kapasitas komputasi, platform awan, energi, modal, dan aturan yang mengatur akses ke mereka. EMPIRE ALGORITHM mengikuti dasar-dasar ini untuk memeriksa siapa yang memiliki, mengontrol, dan tergantung pada sistem membentuk dunia digital. Ini menghubungkan konsentrasi teknologi dengan kompetisi ekonomi, keamanan nasional, kedaulatan digital, pengawasan, dan akuntabilitas publik. Daripada memperlakukan AI sebagai penemuan yang terisolasi, buku ini bertanya bagaimana kontrol atas infrastruktur yang mendasari dapat mempengaruhi negara, lembaga, bisnis, dan kehidupan sehari-hari.",
+      "audience": "Siswa, pemimpin bisnis, pendidik, pembuat kebijakan, profesional teknologi, dan pembaca yang tertarik pada AI, geopolitik, kebijakan teknologi, keamanan cyber, ekonomi, dan kompetisi internasional.",
+      "format": "Paket Digital ZIP",
+      "structure": "15 bab",
+      "delivery": "Unduhan digital Instan melalui Gumroad",
+      "cta": "Ikuti infrastruktur. Memahami kekuasaan. Pertanyaan yang menetapkan aturan.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Mengapa pekerjaan lebih dari sekedar daftar tugas - dan mengapa paparan tugas bukanlah perkiraan kehilangan pekerjaan.",
+        "Pergantian dari otomatisasi menjadi kolaborasi dan pilihan organisasi di belakangnya.",
+        "Mengubah pekerjaan, produktivitas, keterampilan, pembunuhan kembali, dan pendidikan.",
+        "Al rekan kerja, agen, delegasi tugas, dan peran terus menilai manusia.",
+        "Bisnis kecil, kewirausahaan, hambatan adopsi, dan ketergantungan teknologi.",
+        "Manajemen algoritma, pemantauan tempat kerja, suara pekerja, privasi, akuntabilitas, dan pekerjaan yang adil."
+      ],
+      "takeaways": [
+        "Cara yang lebih tepat untuk berpikir tentang prakiraan otomatisasi dan pekerjaan.",
+        "Kerangka kerja untuk mengevaluasi produktivitas dan meminta keuntungan.",
+        "perspektif praktis bagi pekerja, pengusaha, pendidik, dan pembuat kebijakan.",
+        "Standar human- berpusat untuk adopsi bertanggung jawab dan tempat kerja yang adil."
+      ],
+      "package": [],
+      "title": "Pekerjaan terakhir",
+      "subtitle": "Bagaimana AI Akan Mengubah Kerja - dan Apa Manusia Harus Lakukan Berikutnya",
+      "strapline": "Pemeriksaan yang jelas dari pekerjaan, pekerja, dan pilihan di balik transisi yang adil.",
+      "overview": "AI mengubah tugas-tugas yang dilakukan orang-orang, keterampilan mempekerjakan nilai, dan cara struktur organisasi bekerja. Tapi baik kehilangan pekerjaan massal maupun kemakmuran tanpa usaha adalah deskripsi yang dapat diandalkan dari apa yang akan datang berikutnya. Pekerjaan terakhir memisahkan tugas otomatisasi dari klaim tentang seluruh pekerjaan, dan memeriksa bagaimana teknologi dapat membentuk produktivitas, kualitas pekerjaan, upah, kesempatan, dan ketimpangan. Hal ini mempertimbangkan pilihan-pilihan yang dihadapi para pekerja, majikan, pendidik, bisnis, pemerintah - dan kebijakan dan respon praktis yang dapat mendukung transisi yang adil di mana orang-orang mempertahankan martabat, suara, dan kesempatan.",
+      "audience": "Pekerja, siswa, pencari pekerjaan, pendidik, pengusaha, manajer, wirausahawan, pembuat kebijakan, dan pembaca yang peduli tentang pekerjaan, perubahan ekonomi, hak kerja, dan masa depan kontribusi manusia.",
+      "format": "Paket Digital ZIP",
+      "structure": "15 bab",
+      "delivery": "Unduhan digital Instan melalui Gumroad",
+      "cta": "Masa depan pekerjaan adalah pilihan manusia. Memahami kekuatan - dan membantu membentuk hasil.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "THE AI POWER GAME - memahami dasar-dasar dan konsekuensi era kecerdasan baru.",
+        "BOX AI HITAM - memeriksa sistem tersembunyi, evaluasi, penjelasan, dan pengawasan.",
+        "TEST HUMANITY - pertimbangkan martabat, identitas, privasi, kebebasan, dan badan manusia.",
+        "EMPIRE ALGORITM menyelidiki data, chip, platform, infrastruktur, dan kekuatan digital.",
+        "Pekerjaan terakhir - menjelajahi perubahan pekerjaan, keterampilan, produktivitas, dan manusia yang adil transisi."
+      ],
+      "takeaways": [
+        "Lima perspektif yang terhubung daripada satu pandangan sempit dari AI.",
+        "Sebuah pemahaman seimbang melampaui hype, takut, dan prediksi sederhana.",
+        "Hubungan antara teknologi, ekonomi, masyarakat, etika, dan pemerintahan.",
+        "Pertanyaan dan framework untuk pribadi, organisasi, pendidikan, dan keputusan kebijakan publik."
+      ],
+      "package": [],
+      "title": "THE AI UMUR",
+      "subtitle": "THE COMPLETE FIVE- BOOK COLLECTION",
+      "strapline": "Lima buku penting. Satu perjalanan terhubung melalui usia kecerdasan buatan.",
+      "overview": "The AI usia membawa bersama-sama lima buku komplementer untuk menciptakan pandangan yang lebih luas kecerdasan buatan dan pilihan sekitarnya. Koleksi bergerak dari dasar dan kerja tersembunyi dari AI untuk implikasinya terhadap nilai-nilai manusia, infrastruktur global dari kekuatan teknologi, dan masa depan kerja. Setiap volume mendekati bagian yang berbeda dari transformasi yang sama; bersama-sama, mereka menghubungkan perkembangan teknis dengan ekonomi, sosial, etis, dan pertanyaan institusi. Ini adalah perjalanan membaca terstruktur bagi siapa saja yang ingin lebih dari berita utama terisolasi atau perspektif tunggal pada AI.",
+      "audience": "Siswa, profesional, pendidik, wiraswasta, pemimpin bisnis, praktisi teknologi, pembuat kebijakan, dan pembaca penasaran mencari pemahaman yang luas tentang AI dan konsekuensinya.",
+      "format": "Koleksi digital Buku Lima",
+      "structure": "5 buku lengkap",
+      "delivery": "Akses digital ke lima judul yang disertakan melalui pustaka pembelian Gumroad Anda",
+      "cta": "Baca kisah terhubung dari sistem AI, kekuasaan, makna manusia, dan masa depan.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

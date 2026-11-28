@@ -1136,9 +1136,228 @@
     "searchEbooks": "Kutafuta E-vitabu ...",
     "searchCourses": "Kutafuta mafunzo ya ...",
     "ebookItems": "Vitabu vya Vitabu",
-    "courseItems": "Mafunzo ya kozi"
+    "courseItems": "Mafunzo ya kozi",
+    "landingLanguage": "Chagua lugha",
+    "landingBuy": "Kununua / Pakua",
+    "landingDelivery": "Kutoa huduma ya digital baada ya kununua. Angalia maelezo ya bidhaa kabla ya Checkout.",
+    "landingStory": "Historia ya",
+    "landingStoryHeading": "Historia ya kazi hii",
+    "landingDetails": "Mradi wa DETAILS",
+    "landingDetailsHeading": "Nini na nini cha kujua",
+    "landingRelated": "zaidi ya",
+    "landingRelatedHeading": "Jifunze zaidi kutoka kwa nguvu zote",
+    "landingPurchase": "Fanya iwe yako",
+    "landingPurchaseHeading": "Fanya kazi hii katika ulimwengu wako.",
+    "landingReadMore": "Soma hadithi nzima",
+    "landingSecureCheckout": "Tahadhari kwa njia ya Gumroad",
+    "landingDigitalOnly": "Bidhaa ya Digital tu · Hakuna bidhaa ya kimwili itasafirishwa",
+    "landingDetailProductType": "Aina ya Bidhaa",
+    "landingDetailDelivery": "Uwasilishaji wa Digital",
+    "landingDetailPhysical": "Mambo ya kimwili",
+    "landingDetailPrinting": "Uchapishaji wa Uchapishaji",
+    "landingDetailUsage": "Matumizi na Leseni",
+    "landingDetailFiles": "Nyaraka zilizojumuishwa",
+    "landingDetailCollection": "Ukusanyaji wa Maudhui",
+    "landingMetaAuthor": "Mwandishi",
+    "landingMetaPublisher": "Publisher Publisher Publisher",
+    "landingMetaLanguage": "Lugha ya Kitabu",
+    "landingMetaStructure": "Muundo wa muundo",
+    "landingMetaFormat": "Fomu ya Format Format",
+    "landingMetaDelivery": "Uwasilishaji",
+    "landingReaderValue": "Soma zaidi",
+    "landingReaderValueHeading": "Nini unaweza kupata kutoka kwa kusoma",
+    "landingAudience": "Waandishi wa Habari",
+    "landingAudienceHeading": "Kitabu hiki kimeandikwa na nani?",
+    "landingEdition": "Picha na Maisha",
+    "landingEditionHeading": "Taarifa ya habari",
+    "landingPackage": "Download yako",
+    "landingPackageHeading": "Nini kinajumuishwa",
+    "landingCollection": "Uamuzi wa",
+    "landingCollectionHeading": "Kuchunguza ukusanyaji kamili",
+    "landingContinue": "Endelea kusoma yako",
+    "landingTrust": "Checkout salama kupitia Gumroad · Utoaji wa Digital",
+    "landingDetailStructure": "Muundo wa Kitabu"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Kuongezeka kwa uchumi unaoendeshwa na AI na vikosi vinavyoharakisha kupitishwa.",
+        "Jinsi mifumo ya kisasa ya AI inafanya kazi, kujifunza, na kuzalisha matokeo.",
+        "Data, chips, uwezo wa kompyuta, na miundombinu nyuma ya AI.",
+        "Ushindani wa kimataifa na usawa wa mabadiliko ya ushawishi wa teknolojia.",
+        "Kazi, ujuzi, biashara, na thamani ya kudumu ya mchango wa binadamu.",
+        "uadilifu wa habari, usalama, uaminifu, mapungufu, haki, na matumizi ya uwajibikaji."
+      ],
+      "takeaways": [
+        "Neno la wazi, linalopatikana kwa kuelewa mabadiliko ya AI leo.",
+        "Mfumo wa kutathmini matokeo ya AI kwa kazi, biashara, na jamii.",
+        "Maswali bora ya kutathmini uaminifu, usalama, uwajibikaji, na matumizi ya uwajibikaji.",
+        "Kitabu cha usomaji wa AI ambacho hugeuka ufahamu katika hatua zinazofuata."
+      ],
+      "package": [
+        "The AI POWER GAME.pdf - kitabu cha digital katika muundo wa PDF.",
+        "The AI POWER GAME.epub - toleo la reflowable kwa wasomaji wa e na programu za kusoma.",
+        "[TD=\"width: 456\"] [FONT=&amp](2)[/FONT][FONT=&amp]Bila kuathiri masharti ya kifungu kidogo (1) cha kifungu hiki, Tume itakuwa na mamlaka ya kuajiri mtaalamu yeyote kwa ajili ya shughuli maalumu au kwa muda mfupi.[/FONT]",
+        "PERSONAL USE LICENSE.md - idhini ya matumizi ya kibinafsi na maneno.",
+        "PRODUCT INFORMATION.md - toleo na habari ya bidhaa.",
+        "READING AND ACTION GUIDE.md - mwongozo wa rafiki kwa kutafakari na matumizi.",
+        "AI READINESS CHECKLIST.md - orodha ya utayarishaji wa vitendo.",
+        "Picha zote na Wizara ya Mambo ya Ndani ya Nchi. ....................................................................",
+        "SHA256SUMS.txt - hundi kwa ajili ya kuthibitisha uadilifu wa faili."
+      ],
+      "title": "Nguvu ya mchezo",
+      "subtitle": "Picha zote na Wizara ya Mambo ya Ndani ya Nchi. ....................................................................",
+      "strapline": "Mwongozo wa vitendo kwa vikosi vinavyorekebisha umri mpya wa akili.",
+      "overview": "akili bandia ni reshaping jinsi uchumi kukua, biashara kushindana, watu kazi, habari huzunguka, na mataifa zoezi ushawishi. Hata hivyo, ni nadra sana kwa vyombo vya habari kueleza mabadiliko haya. Kitabu hiki kinaunganisha misingi ya AI-data, mifano, kompyuta, na miundombinu-kwa matokeo yao kwa masoko, kazi, taasisi, na jamii. Inachunguza fursa zote na maswali magumu kuhusu uaminifu, usalama, wajibu, na mchango wa binadamu. Lengo ni ufahamu wa vitendo: kusaidia wasomaji kutambua kile kinachobadilika, kuuliza maswali bora, na kufanya uchaguzi wa habari zaidi.",
+      "audience": "Wasomaji, wanafunzi, wataalamu, wajasiriamali, viongozi wa biashara, business, na watunga maamuzi ambao wanataka kuelewa athari za AI bila kuhitaji historia ya programu.",
+      "format": "PDF ya EPUB",
+      "structure": "12 sura + AI kusoma kitabu",
+      "delivery": "Upakuaji wa ZIP una faili za wateja wa 9",
+      "cta": "kuelewa nguvu za Fanya maamuzi ya busara. kujiandaa kwa kile kitakachofuata.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Uwazi na uwazi: mifumo ya AI inaonyesha, kuficha, na kufanya vigumu kujua.",
+        "Mifano, data ya mafunzo, kujifunza muundo, na generalization.",
+        "Chips, rasilimali za kompyuta, data, na miundombinu nyuma ya AI.",
+        "Benchmarks, tathmini, kuaminika, na mipaka ya madai ya utendaji.",
+        "Ufafanuzi na ufafanuzi - na nini maelezo hayawezi kuanzisha.",
+        "Bia, kutokuwa na uhakika, makosa ya ujasiri, mawakala wa AI, ruhusa, sindano ya haraka, na uangalizi wa binadamu."
+      ],
+      "takeaways": [
+        "Neno wazi kwa aina tofauti za opacity.",
+        "Uelewa mkubwa wa jinsi mifano inavyojifunza na kuzalisha matokeo.",
+        "Zana muhimu za kutathmini vigezo, madai ya utendaji, na maelezo ya AI.",
+        "Ufahamu wa vitendo wa upendeleo, kutokuwa na uhakika, ruhusa za wakala, na uwajibikaji."
+      ],
+      "package": [],
+      "title": "Rangi ya Black Box",
+      "subtitle": "Kuelewa mifumo ya siri nyuma ya akili bandia",
+      "strapline": "Angalia zaidi ya jibu. Kuchunguza mifumo, ushahidi, na mipaka nyuma ya AI.",
+      "overview": "Mfumo wa AI unaweza kusikika wakati unatoa mwonekano mdogo katika jinsi jibu lake lilitolewa. AI nyeusi sanduku kuchunguza kwamba pengo kati ya pato ufasaha na uelewa wa kweli. Inachunguza jinsi mifano inavyofundishwa, jinsi miundombinu ya data na kompyuta inavyounda uwezo wao, ni vigezo gani na maelezo gani yanaweza-na haiwezi-tueleze, na ambapo upendeleo, kutokuwa na uhakika, na makosa ya ujasiri hutokea. Pia inazingatia changamoto mpya zinazohusisha mawakala wa AI, ruhusa zilizotumwa, sindano ya haraka, na uangalizi wa binadamu. Wasomaji wana vifaa vya kuhoji madai ya utendaji na kutathmini wakati wa kutegemea mfumo wa AI ni haki.",
+      "audience": "Wanafunzi, educator, wataalamu, mameneja, watengenezaji, watunga sera, na wasomaji wenye shauku ambao wanataka kuelewa na kuuliza AI bila kuhitaji kuwa wataalamu wa kujifunza mashine.",
+      "format": "Mfuko wa Digital ZIP",
+      "structure": "Sura ya 12",
+      "delivery": "Upakuaji wa haraka wa digital kupitia Gumroad",
+      "cta": "Nenda zaidi ya kile anachosema. Kuelewa nini mifumo yake inaweza - na haiwezi kuonyesha.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Thamani ya binadamu, heshima na maana ya maendeleo.",
+        "Utambulisho, ubinafsi, kumbukumbu, na maelezo ya kibinafsi.",
+        "Ufahamu, hisia, huruma, na mipaka ya ushahidi wa nje.",
+        "Upendo, mahusiano, utunzaji, na mali.",
+        "faragha, ufuatiliaji, uhuru, uhuru, uhuru, na shirika la binadamu.",
+        "Elimu, vizazi vya baadaye, kazi, ukosefu wa usawa, haki za binadamu, na mustakabali unaowezekana unaoundwa na akili."
+      ],
+      "takeaways": [
+        "Mfumo wa kutofautisha uwezo wa mashine kutoka kwa thamani ya binadamu.",
+        "Mtazamo wazi wa maswali ya kimaadili yaliyotolewa na AI inayozidi uwezo.",
+        "Kuelewa zaidi kwa nini faragha, uhuru, heshima, na shirika zinahitaji ulinzi.",
+        "Maswali yanayohusiana na binadamu kuomba teknolojia, taasisi, na sera ya umma."
+      ],
+      "package": [],
+      "title": "Haki za Binadamu",
+      "subtitle": "Je, Binadamu Anaweza Kuwa Binadamu Katika Umri wa Akili?",
+      "strapline": "Uchunguzi wa kibinadamu juu ya teknolojia ya maadili haipaswi kuacha.",
+      "overview": "Kama akili bandia kukua uwezo zaidi, swali kuu si tu nini mashine itakuwa na uwezo wa kufanya. Ni kitu ambacho watu wanapaswa kuhifadhi wakati nguvu ya teknolojia inakua. TEST HUMANITY inachunguza maadili ambayo huunda maisha ya maana ya binadamu: heshima, utambulisho, ufahamu, hisia, mahusiano, huduma, faragha, uhuru, na uwezo wa kuchagua. Inazingatia jinsi maadili haya yanaweza kupingwa na mifumo inayozidi uwezo, na kile watu binafsi, taasisi, na jamii zinaweza kufanya ili kuweka ustawi wa binadamu na shirika katikati ya maamuzi kuhusu siku zijazo.",
+      "audience": "Wasomaji wanaopenda AI, maadili, falsafa, haki za binadamu, elimu, sera ya kijamii, na baadaye ya shirika la binadamu - ikiwa ni pamoja na wanafunzi, students, wataalamu, na watoa maamuzi.",
+      "format": "Mfuko wa Digital ZIP",
+      "structure": "Sura ya 15",
+      "delivery": "Upakuaji wa haraka wa digital kupitia Gumroad",
+      "cta": "Angalia ni maendeleo gani yanapaswa kulinda - na ni nini kinapaswa kubaki binadamu sana.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Msingi wa nguvu ya algorithmic na data kama rasilimali ya kimkakati.",
+        "Semiconductors, uwezo wa kompyuta, miundombinu ya wingu, vituo vya data, na nishati.",
+        "Jukwaa, ushawishi mkubwa, mifumo ya mapendekezo, na tahadhari ya umma.",
+        "Ufuatiliaji, maamuzi ya automatiska, nguvu za mtandao, usalama, na udhaifu wa kimkakati.",
+        "Ushindani wa kimataifa, utegemezi wa teknolojia, na uhuru wa digital.",
+        "Utawala, uhuru, uwajibikaji, na sheria zinazounda nguvu za teknolojia."
+      ],
+      "takeaways": [
+        "Ramani ya miundombinu inayosaidia AI ya kisasa.",
+        "Uelewa wa umuhimu wa kimkakati wa data, chips, uwezo wa wingu, na majukwaa.",
+        "Mfumo wa kuchunguza utegemezi wa teknolojia na uhuru wa digital.",
+        "Maswali yanayohusiana na utawala, cybersecurity, ufuatiliaji, na uwajibikaji."
+      ],
+      "package": [],
+      "title": "Hali ya hewa",
+      "subtitle": "Nani anadhibiti akili inayodhibiti ulimwengu wetu?",
+      "strapline": "Uchunguzi wa miundombinu na taasisi nyuma ya nguvu ya algorithmic.",
+      "overview": "Akili bandia pia ni miundombinu ya nguvu. Ushawishi wake hutegemea data, semiconductors, uwezo wa kompyuta, majukwaa ya wingu, nishati, mji mkuu, na sheria zinazosimamia upatikanaji wao. ALGORIM EMPIRE hufuata misingi hii kuchunguza nani anamiliki, udhibiti, na inategemea mifumo ya kuunda ulimwengu wa digital. Inaunganisha mkusanyiko wa teknolojia na ushindani wa kiuchumi, usalama wa kitaifa, uhuru wa digital, ufuatiliaji, na uwajibikaji wa umma. Badala ya kutibu AI kama uvumbuzi wa pekee, kitabu kinauliza jinsi udhibiti wa miundombinu yake ya msingi inaweza kuathiri nchi, taasisi, biashara, na maisha ya kila siku.",
+      "audience": "Wanafunzi, viongozi wa biashara, policymakers, watunga sera, wataalamu wa teknolojia, na wasomaji wanaopenda AI, geopolitics, sera ya teknolojia, cybersecurity, uchumi, na ushindani wa kimataifa.",
+      "format": "Mfuko wa Digital ZIP",
+      "structure": "Sura ya 15",
+      "delivery": "Upakuaji wa haraka wa digital kupitia Gumroad",
+      "cta": "kufuata miundombinu hiyo. Tunaelewa nguvu. Swali ni nani anayeweka sheria.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Kwa nini kazi ni zaidi ya orodha ya kazi-na kwa nini mfiduo wa kazi sio utabiri wa kupoteza kazi.",
+        "Mabadiliko kutoka automatisering kwa ushirikiano na uchaguzi wa shirika nyuma yake.",
+        "Mabadiliko ya kazi, uzalishaji, ujuzi, reskilling, na elimu.",
+        "Wafanyakazi wa AI, mawakala, kazi za kutumwa, na jukumu la kuendelea la hukumu ya binadamu.",
+        "Biashara ndogo, ujasiriamali, vikwazo vya kupitishwa, na utegemezi wa teknolojia.",
+        "Usimamizi wa algorithmic, ufuatiliaji wa mahali pa kazi, sauti ya mfanyakazi, faragha, uwajibikaji, na ajira ya haki."
+      ],
+      "takeaways": [
+        "Njia sahihi zaidi ya kufikiri juu ya automatisering na utabiri wa ajira.",
+        "Mfumo wa kutathmini uzalishaji na kuuliza nani faida.",
+        "Mtazamo wa vitendo kwa wafanyakazi, waajiri, policymakers, na watunga sera.",
+        "Kiwango cha kibinadamu cha kupitishwa kwa uwajibikaji na ulinzi wa mahali pa kazi wa haki."
+      ],
+      "package": [],
+      "title": "Kazi ya mwisho",
+      "subtitle": "Jinsi AI Itakavyobadilisha Kazi—na Nini Mwanadamu Anapaswa Kufanya Baadaye",
+      "strapline": "Uchunguzi wa wazi wa kazi, wafanyakazi, na uchaguzi nyuma ya mabadiliko ya haki.",
+      "overview": "AI inabadilisha kazi ambazo watu hufanya, waajiri wa ujuzi thamani, na jinsi mashirika hufanya kazi. Lakini hakuna kupoteza kazi nyingi au ustawi usio na nguvu ni maelezo ya kuaminika ya kile kinachokuja baadaye. Kazi ya mwisho hutenganisha kazi ya automatisering kutoka kwa madai kuhusu kazi nzima, na huchunguza jinsi teknolojia inaweza kurekebisha uzalishaji, ubora wa kazi, mshahara, fursa, na usawa. Inazingatia uchaguzi unaowakabili wafanyakazi, waajiri, businesses, biashara, na serikali-na sera na majibu ya vitendo ambayo yanaweza kusaidia mabadiliko ya haki ambayo watu huhifadhi heshima, sauti, na fursa.",
+      "audience": "Wafanyakazi, wanafunzi, wanaotafuta kazi, employers, waajiri, mameneja, wajasiriamali, watunga sera, na wasomaji wanaohusika na ajira, mabadiliko ya kiuchumi, haki za mahali pa kazi, na baadaye ya mchango wa binadamu.",
+      "format": "Mfuko wa Digital ZIP",
+      "structure": "Sura ya 15",
+      "delivery": "Upakuaji wa haraka wa digital kupitia Gumroad",
+      "cta": "Maisha ya baadaye ya kazi ni chaguo la binadamu. Kuelewa nguvu - na kusaidia kuunda matokeo.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "Nguvu ya AI - kuelewa misingi na matokeo ya umri mpya wa akili.",
+        "AI BLACK BOX - kuchunguza mifumo ya siri, tathmini, ufafanuzi, na uangalizi.",
+        "TEST HUMANITY – kuzingatia heshima, utambulisho, faragha, uhuru, na shirika la binadamu.",
+        "ALGORIM EMPIRE - kuchunguza data, chips, majukwaa, miundombinu, na nguvu digital.",
+        "Kazi ya mwisho - kuchunguza mabadiliko ya kazi, ujuzi, uzalishaji, na mabadiliko ya haki ya binadamu."
+      ],
+      "takeaways": [
+        "5 mtazamo kushikamana badala ya moja nyembamba mtazamo wa AI.",
+        "Uelewa wa usawa zaidi ya Hype, hofu, na utabiri wa simplistic.",
+        "Uhusiano kati ya teknolojia, uchumi, jamii, maadili, na utawala.",
+        "Maswali na mifumo ya maamuzi ya kibinafsi, ya shirika, ya elimu, na ya umma."
+      ],
+      "package": [],
+      "title": "umri wa",
+      "subtitle": "Malipo ya COMPLETE",
+      "strapline": "Vitabu vitano muhimu. Safari moja iliyounganishwa kupitia umri wa akili bandia.",
+      "overview": "AI AGE huleta pamoja vitabu vitano vya ziada ili kuunda mtazamo mpana wa akili ya bandia na uchaguzi unaozunguka. Mkusanyiko huondoka kutoka kwa misingi na kazi za siri za AI kwa athari zake kwa maadili ya binadamu, miundombinu ya kimataifa ya nguvu za kiteknolojia, na baadaye ya kazi. Kila kiasi kinakaribia sehemu tofauti ya mabadiliko sawa; pamoja, huunganisha maendeleo ya kiufundi na maswali ya kiuchumi, kijamii, kimaadili, na taasisi. Hii ni safari ya kusoma kwa kila mtu ambaye anataka zaidi ya vichwa vya habari vya pekee au mtazamo mmoja juu ya AI.",
+      "audience": "Wanafunzi, wataalamu, entrepreneurs, wajasiriamali, viongozi wa biashara, watendaji wa teknolojia, watunga sera, na wasomaji wenye shauku wanaotafuta ufahamu mpana wa kibinadamu wa AI na matokeo yake.",
+      "format": "5 Kitabu cha Digital",
+      "structure": "5 Vitabu vya jumla",
+      "delivery": "Upatikanaji wa digital kwa majina ya tano ni pamoja na majina kupitia maktaba yako ya ununuzi wa Gumroad",
+      "cta": "Soma hadithi iliyounganishwa ya mifumo ya AI, nguvu, maana ya binadamu, na baadaye.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

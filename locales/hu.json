@@ -1136,9 +1136,228 @@
     "searchEbooks": "E-könyvek keresése...",
     "searchCourses": "Oktatási tanfolyamok keresése...",
     "ebookItems": "könyvek",
-    "courseItems": "tanfolyamok"
+    "courseItems": "tanfolyamok",
+    "landingLanguage": "Nyelv kiválasztása",
+    "landingBuy": "Vásárlás / letöltés",
+    "landingDelivery": "Azonnali digitális szállítás vásárlás után. A kijelentkezés előtt vizsgálja át a termék adatait.",
+    "landingStory": "A TÖRTÉNET",
+    "landingStoryHeading": "A történet a munka mögött",
+    "landingDetails": "A TERMÉK RÉSZLETEI",
+    "landingDetailsHeading": "Mit tartalmaz és mit kell tudni",
+    "landingRelated": "Bővebben",
+    "landingRelatedHeading": "Fedezzen fel többet a GREATNESS FALL",
+    "landingPurchase": "Make it Yours",
+    "landingPurchaseHeading": "Hozd ezt a munkát a világodba.",
+    "landingReadMore": "Olvassa el a teljes történetet",
+    "landingSecureCheckout": "Biztonságos kijelentkezés Gumroad-on keresztül",
+    "landingDigitalOnly": "Digitális termék csak · Fizikai termék nem szállítható",
+    "landingDetailProductType": "Terméktípus",
+    "landingDetailDelivery": "Digitális szállítás",
+    "landingDetailPhysical": "Fizikai tétel",
+    "landingDetailPrinting": "Nyomtatás",
+    "landingDetailUsage": "Felhasználás és engedély",
+    "landingDetailFiles": "Fájlok is",
+    "landingDetailCollection": "Gyűjtemény tartalma",
+    "landingMetaAuthor": "Szerző",
+    "landingMetaPublisher": "Kiadó",
+    "landingMetaLanguage": "Könyvnyelv",
+    "landingMetaStructure": "Struktúra",
+    "landingMetaFormat": "Formátum",
+    "landingMetaDelivery": "Szállítás",
+    "landingReaderValue": "BESZÁMOLÓ ÉRTÉKE",
+    "landingReaderValueHeading": "Mit nyersz az olvasással?",
+    "landingAudience": "SZÁMLÁK",
+    "landingAudienceHeading": "Ki ez a könyv?",
+    "landingEdition": "FELADAT ÉS FELDOLGOZÁS",
+    "landingEditionHeading": "Kiadás",
+    "landingPackage": "A DOWNLOAD",
+    "landingPackageHeading": "Mit tartalmaz",
+    "landingCollection": "A GYŰJTÉS",
+    "landingCollectionHeading": "Fedezze fel a teljes gyűjtemény",
+    "landingContinue": "AZ OLVASÁS FOLYTATÁSA",
+    "landingTrust": "Biztonságos kijelentkezés a Gumroad-on keresztül",
+    "landingDetailStructure": "Könyvszerkezet"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Az AIR-alapú gazdaság fellendülése és az örökbefogadást felgyorsító erők.",
+        "Hogyan működnek a modern MI rendszerek, tanulni, és termel kimenetek.",
+        "Az adatok, chipek, számítástechnikai kapacitás és infrastruktúra mögött AI.",
+        "A globális verseny és a technológiai befolyás változó egyensúlya.",
+        "Munka, készségek, üzlet és az emberi hozzájárulás tartós értéke.",
+        "Információk integritása, biztonság, bizalom, korlátozások, jogok és felelősségteljes használat."
+      ],
+      "takeaways": [
+        "Egy világos, hozzáférhető szókincs a mai MI átalakulás megértéséhez.",
+        "A mesterséges intelligencia munkahelyi, üzleti és társadalmi vonatkozásainak értékelésére szolgáló keret.",
+        "Jobb kérdések a megbízhatóság, a biztonság, az elszámoltathatóság és a felelősségteljes használat értékelésére.",
+        "Egy AI Readiness Playbook, amely a megértést gyakorlati következő lépésekké változtatja."
+      ],
+      "package": [
+        "THE _ AI _ POWER _ GAME.pdf - a digitális könyv PDF formátumban.",
+        "THE _ AI _ POWER _ GAME.epub - egy visszafordítható kiadás kompatibilis e-leolvasó és olvasó alkalmazásokhoz.",
+        "BUYER _ GUIDE.md - letöltési és használati útmutató.",
+        "Personal _ USE _ LICENSE.md - personal-use licencek és feltételek.",
+        "TERMÉK _ INFORMATION.md - kiadás és termékinformáció.",
+        "READING _ AND _ ACTION _ GUIDE.md - a társ útmutató a gondolkodás és alkalmazás.",
+        "AI _ READINESS _ CHECKLIST.md - gyakorlati készenléti ellenőrző lista.",
+        "Isten hozta és köszöni, a kiadó üzenete.",
+        "SHA256SUMS.txt - a fájl integritásának ellenőrzésére szolgáló ellenőrző összegek."
+      ],
+      "title": "AZ AI POWER JÁTÉKA",
+      "subtitle": "MEGÁLLAPODÁS • ADAPT • HÁROM",
+      "strapline": "Egy gyakorlati útmutató az új intelligencia korszak átalakításához.",
+      "overview": "A mesterséges intelligencia átalakítja a gazdaságok növekedését, a vállalkozások versenyképességét, az emberek munkáját, az információk áramlását és a nemzetek befolyását. A főcímek azonban ritkán magyarázzák meg az e változások alatti rendszereket. Ez a könyv összekapcsolja a MI alapjait - adatok, modellek, számítástechnika és infrastruktúra - a piacokra, karrierekre, intézményekre és társadalomra gyakorolt hatásukkal. Feltárja a bizalmat, biztonságot, felelősséget és emberi hozzájárulást övező lehetőségeket és nehéz kérdéseket. A cél a gyakorlati megértés: segít az olvasóknak felismerni, hogy mi változik, jobb kérdéseket tesz fel, és tájékozottabb döntéseket hoz.",
+      "audience": "Olvasók, diákok, szakemberek, vállalkozók, üzletvezetők, oktatók és döntéshozók, akik meg akarják érteni a MI hatását anélkül, hogy programozási háttérre lenne szükségük.",
+      "format": "PDF + EPUB",
+      "structure": "12 fejezet + AI Readiness Playbook",
+      "delivery": "Egy ZIP letöltés 9 ügyfélfájlból",
+      "cta": "Értsd meg az erőket. Hozzon megalapozott döntéseket. Készülj fel a következőre.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Átláthatóság és átláthatóság: amit a MI-rendszerek feltárnak, elrejtenek és megnehezítik a megismerést.",
+        "Modellek, képzési adatok, minta tanulás, és általánosítás.",
+        "Chips, számítástechnikai erőforrások, adatok, és az infrastruktúra mögött AI.",
+        "Referenciák, értékelés, megbízhatóság, valamint a teljesítményigények korlátai.",
+        "Kijelenthetőség és értelmezhetőség - és a magyarázatok nem tárhatók fel.",
+        "Biák, bizonytalanság, magabiztos hibák, MI ügynökök, engedélyek, azonnali befecskendezés és emberi felügyelet."
+      ],
+      "takeaways": [
+        "Világosabb szókincs az MI különböző opacitásaihoz.",
+        "Erősebb megértés arról, hogy a modellek hogyan tanulnak és termelnek kimenetet.",
+        "Kritikus eszközök a referenciaértékek, a teljesítményigények és a mesterséges intelligenciával kapcsolatos magyarázatok értékeléséhez.",
+        "Az elfogultság, a bizonytalanság, az ügynök-engedélyek és az elszámoltathatóság gyakorlati tudatosítása."
+      ],
+      "package": [],
+      "title": "AZ AI BLACK BOX",
+      "subtitle": "A mesterséges intelligencia mögötti rejtett rendszerek megértése",
+      "strapline": "Nézz túl a válaszon. Vizsgálja meg a rendszereket, bizonyítékokat és korlátokat az MI mögött.",
+      "overview": "Egy MI-rendszer bizonyosnak hangozhat, miközben kevés láthatóságot biztosít a válasz elkészítéséhez. Az AI BLACK BOX feltárja ezt a szakadékot a folyékony teljesítmény és a valódi megértés között. Megvizsgálja, hogyan képzik a modelleket, hogyan alakítják az adatok és a számítástechnikai infrastruktúra képességeiket, milyen referenciaértékeket és magyarázatokat tud és nem tud elmondani nekünk, és hol keletkeznek elfogultság, bizonytalanság és magabiztos hibák. Az EGSZB emellett újabb kihívásokat is figyelembe vesz a madárinfluenza-ügynökök bevonásával, az átruházott engedélyek, a gyors befecskendezés és az emberi felügyelet terén. Az olvasók fel vannak szerelve arra, hogy megkérdőjelezzék a teljesítményigényeket, és értékeljék, hogy indokolt-e a madárinfluenza-rendszer alkalmazása.",
+      "audience": "Diákok, oktatók, szakemberek, menedzserek, fejlesztők, politikaalkotók, és kíváncsi olvasók, akik meg akarják érteni és megkérdőjelezni AI anélkül, hogy a gép-tanulási szakemberek.",
+      "format": "Digitális ZIP csomag",
+      "structure": "12 fejezet",
+      "delivery": "Azonnali digitális letöltés a Gumroad-on keresztül",
+      "cta": "Menj túl azon, amit Al mond. Értse meg, hogy a rendszerei mit mutathatnak - és mit nem.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Emberi érték, méltóság, és a fejlődés értelme.",
+        "Személyazonosság, öntudat, memória és személyes narratívák.",
+        "Tudatosság, érzelem, empátia, és a külső bizonyítékok határai.",
+        "Szeretet, kapcsolatok, törődés, és összetartozás.",
+        "Adatvédelem, felügyelet, szabadság, autonómia és emberi ügynökség.",
+        "Az oktatás, a jövő generációi, a munka, az egyenlőtlenség, az emberi jogok és a szuperintelligencia által formált lehetséges jövő."
+      ],
+      "takeaways": [
+        "Keret a gép emberi értéktől való megkülönböztetésére.",
+        "Világosabb kép az egyre rátermettebb MI által felvetett etikai kérdésekről.",
+        "A magánélet, a szabadság, a méltóság és az ügynökség védelmének mélyebb megértése.",
+        "Emberi központú kérdések, amelyeket a technológiára, intézményekre és közpolitikára kell alkalmazni."
+      ],
+      "package": [],
+      "title": "AZ EMBERI VIZSGÁLAT",
+      "subtitle": "Maradhat az emberiség az emberekben a szuperintelligencia korában?",
+      "strapline": "A humán központú vizsgálat az értékek technológia nem szabad elmozdulni.",
+      "overview": "Mivel a mesterséges intelligencia egyre alkalmasabbá válik, a központi kérdés nem egyszerűen az, hogy a gépek mire lesznek képesek. Ez az, amit az embereknek meg kell őrizniük, ahogy a technológiai energia bővül. A HUMANITY VIZSGÁLAT azokat az értékeket vizsgálja, amelyek értelmes emberi életet formálnak: méltóság, identitás, tudat, érzelem, kapcsolatok, gondozás, magánélet, szabadság, és a választási képesség. Mérlegeli, hogy ezeket az értékeket hogyan kérdőjelezhetik meg az egyre inkább alkalmas rendszerek, és hogy az egyének, intézmények és társadalmak mit tehetnek annak érdekében, hogy az emberi jólét és az ügynökség a jövőre vonatkozó döntések középpontjában maradjon.",
+      "audience": "A madárinfluenza, az etika, a filozófia, az emberi jogok, az oktatás, a szociálpolitika és az emberi ügynökség jövője iránt érdeklődő olvasók, beleértve a diákokat, oktatókat, szakembereket és döntéshozókat.",
+      "format": "Digitális ZIP csomag",
+      "structure": "15 fejezet",
+      "delivery": "Azonnali digitális letöltés a Gumroad-on keresztül",
+      "cta": "Vizsgáljuk meg, hogy mit kell a fejlődésnek védenie - és mit kell mélyen emberinek maradnia.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Az algoritmikus energia és az adatok mint stratégiai erőforrás alapjai.",
+        "Félvezetők, számítástechnikai kapacitás, felhőinfrastruktúra, adatközpontok és energia.",
+        "Platformok, koncentrált befolyás, ajánlásrendszerek, és a nyilvánosság figyelmét.",
+        "Megfigyelés, automatizált döntések, számítógépes hatalom, biztonság és stratégiai sebezhetőség.",
+        "Globális verseny, technológiai függőség és digitális szuverenitás.",
+        "Irányítás, szabadság, elszámoltathatóság és a technológiai hatalom alakítására vonatkozó szabályok."
+      ],
+      "takeaways": [
+        "A modern MI-t támogató infrastruktúra térképe.",
+        "Az adatok, chipek, felhőkapacitás és platformok stratégiai jelentőségének megértése.",
+        "A technológiai függőség és a digitális szuverenitás vizsgálatának kerete.",
+        "Informált kérdések a kormányzásról, a kiberbiztonságról, a felügyeletről és az elszámoltathatóságról."
+      ],
+      "package": [],
+      "title": "AZ ALGORITHM EMPIRE",
+      "subtitle": "Ki irányítja a hírszerzést, ami a mi világunkat irányítja?",
+      "strapline": "Az algoritmikus energia mögött álló infrastruktúra és intézmények vizsgálata.",
+      "overview": "A mesterséges intelligencia a hatalom infrastruktúrája is. Befolyása az adatokon, a félvezetőkön, a számítástechnikai kapacitáson, a felhőplatformokon, az energián, a tőkén és a hozzáférésükre vonatkozó szabályokon múlik. Az ALGORITHM EMPIRE követi ezeket az alapokat, hogy vizsgálja ki tulajdonosa, ellenőrzése, és függ a rendszerek alkotó a digitális világ. A technológiai koncentrációt összekapcsolja a gazdasági versennyel, a nemzetbiztonsággal, a digitális szuverenitással, a felügyelettel és a nyilvános elszámoltathatósággal. Ahelyett, hogy az MI-t elszigetelt találmányként kezelné, a könyv azt kérdezi, hogy a mögöttes infrastruktúra feletti ellenőrzés hogyan érintheti az országokat, intézményeket, vállalkozásokat és a mindennapi életet.",
+      "audience": "Diákok, üzleti vezetők, oktatók, politikai döntéshozók, technológiai szakemberek, valamint az MI, a geopolitika, a technológiai politika, a kiberbiztonság, a közgazdaság és a nemzetközi verseny iránt érdeklődő olvasók.",
+      "format": "Digitális ZIP csomag",
+      "structure": "15 fejezet",
+      "delivery": "Azonnali digitális letöltés a Gumroad-on keresztül",
+      "cta": "Kövesd az infrastruktúrát. Értsd meg az erőt. A kérdés, ki határozza meg a szabályokat.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Miért több egy munkahely, mint egy lista a feladatokról - és miért nem jelenti azt, hogy a feladatoknak való kitettség a munkahelyek elvesztésének előrejelzése.",
+        "Az automatizálásról az együttműködésre való áttérés és a mögötte álló szervezeti döntések.",
+        "Átalakuló foglalkozások, termelékenység, készségek, újraölések és oktatás.",
+        "MI munkatársak, ügynökök, átruházott feladatok, és a folyamatos szerepe az emberi ítélet.",
+        "Kisvállalkozások, vállalkozói szellem, elfogadási akadályok és technológiai függőség.",
+        "Algoritmikus irányítás, munkahelyi monitoring, munkavállalói hang, magánélet, elszámoltathatóság és tisztességes foglalkoztatás."
+      ],
+      "takeaways": [
+        "Pontosabb módszer az automatizálásra és a foglalkoztatási előrejelzésekre.",
+        "A termelékenység értékelésére és annak megállapítására szolgáló keret, hogy kinek a hasznára válik.",
+        "Gyakorlati perspektívák a munkavállalók, a munkáltatók, az oktatók és a politikai döntéshozók számára.",
+        "A felelősségteljes örökbefogadás és a tisztességes munkahelyi védelem emberközpontú normája."
+      ],
+      "package": [],
+      "title": "AZ UTOLSÓ JOB",
+      "subtitle": "Hogyan MI fog átalakítani munka - és mit az embereknek kell csinálni a következő",
+      "strapline": "A munka, a munkások és a tisztességes átmenet mögött meghúzódó döntések egyértelmű vizsgálata.",
+      "overview": "Az MI megváltoztatja az emberek által végzett feladatokat, a munkáltatók által képviselt készségeket és a szervezetek felépítésének módját. De sem a tömeges munkahelyek elvesztése, sem az egyszerű jólét nem megbízható leírása annak, hogy mi következik. AZ UTOLSÓ JOB elkülöníti a feladat automatizálását a teljes foglalkozással kapcsolatos állításoktól, és megvizsgálja, hogy a technológia hogyan alakíthatja át a termelékenységet, a munkahelyek minőségét, a béreket, a lehetőséget és az egyenlőtlenséget. Figyelembe veszi a munkavállalók, a munkáltatók, az oktatók, a vállalkozások és a kormányok előtt álló döntéseket, valamint azokat a politikákat és gyakorlati válaszokat, amelyek támogathatják a tisztességes átmenetet, amelyben az emberek megőrzik méltóságukat, hangjukat és esélyeiket.",
+      "audience": "A munkavállalók, a diákok, az álláskeresők, az oktatók, a munkáltatók, a vezetők, a vállalkozók, a politikai döntéshozók és az olvasók aggódnak a foglalkoztatásért, a gazdasági változásért, a munkahelyi jogokért és az emberi hozzájárulás jövőjéért.",
+      "format": "Digitális ZIP csomag",
+      "structure": "15 fejezet",
+      "delivery": "Azonnali digitális letöltés a Gumroad-on keresztül",
+      "cta": "A munka jövője emberi döntés. Értse meg az erőket - és segítsen formálni az eredményt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "Az MI POWER játék - megérteni az alapjait és következményeit az új intelligencia korszak.",
+        "Az AI BLACK BOX - vizsgálja meg a rejtett rendszerek, értékelés, megmagyarázhatóság és felügyelet.",
+        "A HUMANITÁS VIZSGÁLAT - fontolja meg a méltóság, identitás, magánélet, szabadság és emberi ügynökség.",
+        "AZ ALGORITHM EMPIRE - vizsgálja meg az adatokat, chipeket, platformokat, infrastruktúrát és a digitális energiát.",
+        "AZ UTOLSÓ JOB - vizsgálja meg a változó munka, készségek, termelékenység, és a tisztességes emberi központú átmenet."
+      ],
+      "takeaways": [
+        "Öt összekapcsolt perspektíva, nem pedig egyetlen keskeny kép a MI-ről.",
+        "Egy kiegyensúlyozott megértés a hiúságon, félelmen és egyszerű jóslatokon túl.",
+        "Kapcsolatok a technológia, a gazdaság, a társadalom, az etika és a kormányzás között.",
+        "Kérdések és keretek a személyes, szervezeti, oktatási és állami politikai döntésekhez."
+      ],
+      "package": [],
+      "title": "AZ AI NAP",
+      "subtitle": "A TELJES FIVE-BOOK GYŰJTÉS",
+      "strapline": "Öt fontos könyv. Egyike a mesterséges intelligencia korának.",
+      "overview": "Az AI AGE öt kiegészítő könyvet gyűjt össze, hogy szélesebb képet adjon a mesterséges intelligenciáról és az azt körülvevő döntésekről. A gyűjtemény a MI alapjaitól és rejtett működésétől az emberi értékekre, a technológiai hatalom globális infrastruktúrájára és a munka jövőjére gyakorolt hatásaira mozog. Minden kötet ugyanannak az átalakulásnak egy másik részét közelíti meg; együtt összekapcsolják a technikai fejlődést a gazdasági, társadalmi, etikai és intézményi kérdésekkel. Ez egy strukturált olvasási út mindenkinek, aki többet akar, mint az elszigetelt főcímek vagy egyetlen perspektíva a AI.",
+      "audience": "Diákok, szakemberek, oktatók, vállalkozók, üzleti vezetők, technológiai szakemberek, politikai döntéshozók, és kíváncsi olvasók, akik széles körű, emberközpontú megértést keresnek a MI-ről és annak következményeiről.",
+      "format": "Ötös könyv digitális gyűjtemény",
+      "structure": "5 teljes könyv",
+      "delivery": "Digitális hozzáférés az öt mellékelt címekhez a Gumroad vásárlási könyvtárán keresztül",
+      "cta": "Olvassa el az MI rendszereinek, erejének, emberi jelentésének és jövőjének kapcsolódó történetét.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

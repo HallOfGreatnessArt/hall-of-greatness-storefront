@@ -1136,9 +1136,228 @@
     "searchEbooks": "E-Books durchsuchen...",
     "searchCourses": "Suche Bildungskurse...",
     "ebookItems": "Bücher",
-    "courseItems": "Kurse"
+    "courseItems": "Kurse",
+    "landingLanguage": "Sprache wählen",
+    "landingBuy": "Kaufen / herunterladen",
+    "landingDelivery": "Digitale Lieferung nach dem Kauf. Bitte prüfe die Produktdetails vor dem Bezahlen.",
+    "landingStory": "DIE GESCHICHTE",
+    "landingStoryHeading": "Die Geschichte hinter diesem Werk",
+    "landingDetails": "PRODUKTDETAILS",
+    "landingDetailsHeading": "Enthaltene Inhalte und wichtige Hinweise",
+    "landingRelated": "MEHR ENTDECKEN",
+    "landingRelatedHeading": "Entdecke weitere Werke von HALL OF GREATNESS",
+    "landingPurchase": "MACH ES ZU DEINEM",
+    "landingPurchaseHeading": "Bringe dieses Werk in deine Welt.",
+    "landingReadMore": "Die ganze Geschichte lesen",
+    "landingSecureCheckout": "Sicherer Checkout über Gumroad",
+    "landingDigitalOnly": "Nur digitales Produkt · Es wird kein physischer Artikel versandt",
+    "landingDetailProductType": "Produkttyp",
+    "landingDetailDelivery": "Digitale Lieferung",
+    "landingDetailPhysical": "Physischer Artikel",
+    "landingDetailPrinting": "Druck",
+    "landingDetailUsage": "Nutzung und Lizenz",
+    "landingDetailFiles": "Enthaltene Dateien",
+    "landingDetailCollection": "Inhalt der Kollektion",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Verlag",
+    "landingMetaLanguage": "Buchsprache",
+    "landingMetaStructure": "Struktur",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Lieferung",
+    "landingReaderValue": "MEHRWERT FÜR LESER",
+    "landingReaderValueHeading": "Was Sie aus der Lektüre mitnehmen",
+    "landingAudience": "ZIELGRUPPE",
+    "landingAudienceHeading": "Für wen ist dieses Buch gedacht?",
+    "landingEdition": "AUSGABE UND LIEFERUNG",
+    "landingEditionHeading": "Angaben zur Ausgabe",
+    "landingPackage": "IHR DOWNLOAD",
+    "landingPackageHeading": "Was enthalten ist",
+    "landingCollection": "DIE SAMMLUNG",
+    "landingCollectionHeading": "Entdecken Sie die vollständige Sammlung",
+    "landingContinue": "LESEN SIE WEITER",
+    "landingTrust": "Sicherer Checkout über Gumroad · Digitale Lieferung",
+    "landingDetailStructure": "Buchstruktur"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Der Aufstieg der KI-gesteuerten Wirtschaft und die Kräfte, die die Adoption beschleunigen.",
+        "Wie moderne KI-Systeme funktionieren, lernen und Outputs produzieren.",
+        "Die Daten, Chips, Rechenkapazität und Infrastruktur hinter AI.",
+        "Globaler Wettbewerb und das sich verändernde Gleichgewicht des technologischen Einflusses.",
+        "Arbeit, Fähigkeiten, Geschäft und der dauerhafte Wert des menschlichen Beitrags.",
+        "Informationsintegrität, Sicherheit, Vertrauen, Einschränkungen, Rechte und verantwortungsvoller Umgang."
+      ],
+      "takeaways": [
+        "Ein klares, zugängliches Vokabular zum Verständnis der heutigen KI-Transformation.",
+        "Ein Rahmen zur Bewertung der Auswirkungen von KI auf Arbeit, Wirtschaft und Gesellschaft.",
+        "Bessere Fragen zur Bewertung von Zuverlässigkeit, Sicherheit, Rechenschaftspflicht und verantwortungsvollem Umgang.",
+        "Ein AI Readiness Playbook, das Verständnis in praktische nächste Schritte verwandelt."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf — das digitale Buch im PDF-Format.",
+        "THE AI POWER GAME.epub — eine reflowfähige Edition für kompatible E-Reader und Lese-Apps.",
+        "BUYER GUIDE.md — Download- und Nutzungsanleitung.",
+        "PERSONAL USE LICENSE.md — Berechtigungen und Bedingungen zur persönlichen Nutzung.",
+        "PRODUCT INFORMATION.md — Ausgabe und Produktinformationen.",
+        "READING AND ACTION GUIDE.md — ein Begleitleitfaden für Reflexion und Anwendung.",
+        "AI READINESS CHECKLIST.md — eine praktische Bereitschaftscheckliste.",
+        "WELCOME AND THANK YOU.md — eine Nachricht vom Verlag.",
+        "SHA256SUMS.txt — Prüfsummen zur Überprüfung der Dateiintegrität."
+      ],
+      "title": "DAS KI-KRAFTSPIEL",
+      "subtitle": "VERSTÄNDIGUNG • ANPASSUNG • THRIVE",
+      "strapline": "Ein praktischer Leitfaden für die Kräfte, die das neue Intelligenzzeitalter umgestalten.",
+      "overview": "Künstliche Intelligenz verändert, wie Volkswirtschaften wachsen, Unternehmen konkurrieren, Menschen arbeiten, Informationen zirkulieren und Nationen Einfluss ausüben. Doch die Schlagzeilen erklären selten die Systeme unter diesen Veränderungen. Dieses Buch verbindet die Grundlagen der KI – Daten, Modelle, Computing und Infrastruktur – mit ihren Konsequenzen für Märkte, Karrieren, Institutionen und die Gesellschaft. Es untersucht sowohl die Chancen als auch die schwierigen Fragen rund um Vertrauen, Sicherheit, Verantwortung und menschlichen Beitrag. Das Ziel ist praktisches Verständnis: den Lesern zu helfen, zu erkennen, was sich verändert, bessere Fragen zu stellen und fundiertere Entscheidungen zu treffen.",
+      "audience": "Leser, Studenten, Fachleute, Unternehmer, Führungskräfte, Pädagogen und Entscheidungsträger, die die Auswirkungen von KI verstehen möchten, ohne einen Programmierhintergrund zu benötigen.",
+      "format": "PDF + EPUB",
+      "structure": "12 Kapitel + AI Readiness Playbook",
+      "delivery": "Ein ZIP-Download mit 9 Kundendateien",
+      "cta": "Verstehen Sie die Kräfte. Treffen Sie fundierte Entscheidungen. Bereite dich auf das vor, was als nächstes kommt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacity und Transparenz: Was KI-Systeme offenbaren, verbergen und schwer zu wissen machen.",
+        "Modelle, Trainingsdaten, Musterlernen und Generalisierung.",
+        "Chips, Rechenressourcen, Daten und die Infrastruktur hinter KI.",
+        "Benchmarks, Bewertung, Zuverlässigkeit und die Grenzen von Leistungsansprüchen.",
+        "Erklärbarkeit und Interpretierbarkeit - und welche Erklärungen nicht festgelegt werden können.",
+        "Vorurteile, Unsicherheit, zuversichtliche Fehler, KI-Agenten, Berechtigungen, sofortige Injektion und menschliche Aufsicht."
+      ],
+      "takeaways": [
+        "Ein klareres Vokabular für verschiedene Formen der KI-Opazität.",
+        "Ein besseres Verständnis dafür, wie Modelle lernen und Outputs generieren.",
+        "Kritische Werkzeuge zur Bewertung von Benchmarks, Leistungsansprüchen und KI-Erklärungen.",
+        "Praktisches Bewusstsein für Bias, Unsicherheit, Agentenberechtigungen und Rechenschaftspflicht."
+      ],
+      "package": [],
+      "title": "DIE AI BLACK BOX",
+      "subtitle": "Verstehen der versteckten Systeme hinter künstlicher Intelligenz",
+      "strapline": "Schauen Sie über die Antwort hinaus. Untersuchen Sie die Systeme, Beweise und Grenzen hinter AI.",
+      "overview": "Ein KI-System mag sicher klingen, während es wenig Transparenz darüber bietet, wie seine Antwort produziert wurde. THE AI BLACK BOX erforscht diese Lücke zwischen fließendem Output und echtem Verständnis. Es untersucht, wie Modelle trainiert werden, wie Daten und Computerinfrastruktur ihre Fähigkeiten gestalten, welche Benchmarks und Erklärungen uns sagen können und was nicht und wo Verzerrungen, Unsicherheiten und zuversichtliche Fehler auftreten. Es berücksichtigt auch neuere Herausforderungen mit KI-Agenten, delegierten Berechtigungen, sofortiger Injektion und menschlicher Aufsicht. Die Leser sind in der Lage, Leistungsansprüche zu hinterfragen und zu beurteilen, wann die Abhängigkeit von einem KI-System gerechtfertigt ist.",
+      "audience": "Studenten, Pädagogen, Fachleute, Manager, Entwickler, politische Entscheidungsträger und neugierige Leser, die KI verstehen und hinterfragen möchten, ohne Spezialisten für maschinelles Lernen sein zu müssen.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "12 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "cta": "Gehe über das hinaus, was AI sagt. Verstehen Sie, was seine Systeme zeigen können - und was nicht.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Menschlicher Wert, Würde und die Bedeutung des Fortschritts.",
+        "Identität, Selbstheit, Erinnerung und persönliche Erzählungen.",
+        "Bewusstsein, Emotion, Empathie und die Grenzen äußerer Beweise.",
+        "Liebe, Beziehungen, Fürsorge und Zugehörigkeit.",
+        "Privatsphäre, Überwachung, Freiheit, Autonomie und menschliche Handlungsfähigkeit.",
+        "Bildung, zukünftige Generationen, Arbeit, Ungleichheit, Menschenrechte und mögliche Zukunft, die von Superintelligenz geprägt ist."
+      ],
+      "takeaways": [
+        "Ein Rahmen zur Unterscheidung der Maschinenfähigkeit vom menschlichen Wert.",
+        "Eine klarere Sicht auf die ethischen Fragen, die durch zunehmend fähige KI aufgeworfen werden.",
+        "Ein tieferes Verständnis dafür, warum Privatsphäre, Freiheit, Würde und Agentur Schutz erfordern.",
+        "Mensch-zentrierte Fragen für Technologie, Institutionen und öffentliche Politik."
+      ],
+      "package": [],
+      "title": "DIE MENSCHLICHE PRÜFUNG",
+      "subtitle": "Kann die Menschheit im Zeitalter der Superintelligenz menschlich bleiben?",
+      "strapline": "Eine menschenzentrierte Untersuchung der Wertetechnologie darf nicht verdrängen.",
+      "overview": "Da künstliche Intelligenz leistungsfähiger wird, ist die zentrale Frage nicht nur, was Maschinen können. Es ist das, was die Menschen bewahren müssen, wenn sich die technologische Macht ausdehnt. THE HUMANITY TEST untersucht die Werte, die ein sinnvolles menschliches Leben prägen: Würde, Identität, Bewusstsein, Emotion, Beziehungen, Fürsorge, Privatsphäre, Freiheit und die Fähigkeit zu wählen. Es wird untersucht, wie diese Werte durch zunehmend leistungsfähige Systeme herausgefordert werden können und was Einzelpersonen, Institutionen und Gesellschaften tun können, um das menschliche Wohlergehen und die Handlungsfähigkeit im Mittelpunkt der Entscheidungen über die Zukunft zu halten.",
+      "audience": "Leser, die sich für KI, Ethik, Philosophie, Menschenrechte, Bildung, Sozialpolitik und die Zukunft menschlicher Handlungsfähigkeit interessieren - einschließlich Studenten, Pädagogen, Fachleuten und Entscheidungsträgern.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "15 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "cta": "Untersuchen Sie, was der Fortschritt schützen sollte - und was zutiefst menschlich bleiben muss.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Die Grundlagen der algorithmischen Macht und Daten als strategische Ressource.",
+        "Halbleiter, Rechenkapazität, Cloud-Infrastruktur, Rechenzentren und Energie.",
+        "Plattformen, konzentrierter Einfluss, Empfehlungssysteme und öffentliche Aufmerksamkeit.",
+        "Überwachung, automatisierte Entscheidungen, Cyber-Power, Sicherheit und strategische Schwachstellen.",
+        "Globaler Wettbewerb, technologische Abhängigkeit und digitale Souveränität.",
+        "Governance, Freiheit, Rechenschaftspflicht und die Regeln, die technologische Macht formen."
+      ],
+      "takeaways": [
+        "Eine Karte der Infrastruktur, die moderne KI unterstützt.",
+        "Ein Verständnis der strategischen Bedeutung von Daten, Chips, Cloud-Kapazität und Plattformen.",
+        "Ein Rahmen zur Untersuchung technologischer Abhängigkeit und digitaler Souveränität.",
+        "Informierte Fragen zu Governance, Cybersicherheit, Überwachung und Rechenschaftspflicht."
+      ],
+      "package": [],
+      "title": "DAS ALGORITH-BESCHÄFTIG",
+      "subtitle": "Wer kontrolliert die Intelligenz, die unsere Welt kontrolliert?",
+      "strapline": "Eine Untersuchung der Infrastruktur und Institutionen hinter algorithmischer Macht.",
+      "overview": "Künstliche Intelligenz ist auch eine Infrastruktur der Macht. Sein Einfluss beruht auf Daten, Halbleitern, Rechenkapazität, Cloud-Plattformen, Energie, Kapital und den Regeln, die den Zugang zu ihnen regeln. THE ALGORITHM EMPIRE verfolgt diese Grundlagen, um zu untersuchen, wer die Systeme besitzt, kontrolliert und abhängig ist, die die digitale Welt gestalten. Es verbindet technologische Konzentration mit wirtschaftlichem Wettbewerb, nationaler Sicherheit, digitaler Souveränität, Überwachung und öffentlicher Rechenschaftspflicht. Anstatt KI als isolierte Erfindung zu behandeln, fragt das Buch, wie die Kontrolle über die zugrunde liegende Infrastruktur Länder, Institutionen, Unternehmen und den Alltag beeinflussen kann.",
+      "audience": "Studenten, Wirtschaftsführer, Pädagogen, politische Entscheidungsträger, Technologieexperten und Leser, die sich für KI, Geopolitik, Technologiepolitik, Cybersicherheit, Wirtschaft und internationalen Wettbewerb interessieren.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "15 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "cta": "Folgen Sie der Infrastruktur. Verstehen Sie die Macht. Frage, wer die Regeln festlegt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Warum ein Job mehr als eine Liste von Aufgaben ist - und warum Aufgabenexposition keine Prognose für den Verlust von Arbeitsplätzen ist.",
+        "Der Wechsel von der Automatisierung zur Zusammenarbeit und die organisatorischen Entscheidungen dahinter.",
+        "Ändern von Berufen, Produktivität, Fähigkeiten, Umschulung und Bildung.",
+        "KI-Mitarbeiter, Agenten, delegierte Aufgaben und die anhaltende Rolle des menschlichen Urteils.",
+        "Kleine Unternehmen, Unternehmertum, Adoptionsbarrieren und technologische Abhängigkeit.",
+        "Algorithmisches Management, Arbeitsplatzüberwachung, Arbeitnehmerstimme, Privatsphäre, Rechenschaftspflicht und faire Beschäftigung."
+      ],
+      "takeaways": [
+        "Eine genauere Art, über Automatisierungs- und Beschäftigungsprognosen nachzudenken.",
+        "Ein Rahmen für die Bewertung der Produktivität und die Frage, wer davon profitiert.",
+        "Praktische Perspektiven für Arbeitnehmer, Arbeitgeber, Erzieher und politische Entscheidungsträger.",
+        "Ein menschenzentrierter Standard für verantwortungsvolle Adoption und faire Arbeitsplatzsicherung."
+      ],
+      "package": [],
+      "title": "DER LETZTE BESCHLUSS",
+      "subtitle": "Wie AI die Arbeit verändern wird - und was Menschen als nächstes tun müssen",
+      "strapline": "Eine klare Untersuchung der Arbeit, der Arbeiter und der Entscheidungen hinter einem fairen Übergang.",
+      "overview": "KI verändert die Aufgaben, die Menschen ausführen, die Fähigkeiten, die Arbeitgeber schätzen, und die Art und Weise, wie Organisationen strukturieren. Aber weder Massenarbeitsplatzverlust noch müheloser Wohlstand sind eine zuverlässige Beschreibung dessen, was als nächstes kommt. THE LAST JOB trennt Aufgabenautomatisierung von Behauptungen über ganze Berufe und untersucht, wie Technologie Produktivität, Arbeitsqualität, Löhne, Chancen und Ungleichheit umgestalten kann. Sie berücksichtigt die Entscheidungen, vor denen Arbeitnehmer, Arbeitgeber, Pädagogen, Unternehmen und Regierungen stehen - und die Richtlinien und praktischen Antworten, die einen fairen Übergang unterstützen können, in dem die Menschen Würde, Stimme und Chancen behalten.",
+      "audience": "Arbeitnehmer, Studenten, Arbeitssuchende, Pädagogen, Arbeitgeber, Manager, Unternehmer, politische Entscheidungsträger und Leser, die sich mit Beschäftigung, wirtschaftlichem Wandel, Arbeitnehmerrechten und der Zukunft des menschlichen Beitrags befassen.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "15 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "cta": "Die Zukunft der Arbeit ist eine menschliche Entscheidung. Verstehen Sie die Kräfte - und helfen Sie, das Ergebnis zu gestalten.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "THE AI POWER GAME – verstehen Sie die Grundlagen und Konsequenzen des neuen Intelligenzzeitalters.",
+        "Die AI BLACK BOX - untersuchen Sie versteckte Systeme, Bewertung, Erklärbarkeit und Aufsicht.",
+        "DIE MENSCHLICHE PRÜFUNG - Betrachten Sie Würde, Identität, Privatsphäre, Freiheit und menschliche Handlungsfähigkeit.",
+        "THE ALGORITHM EMPIRE - untersuchen Sie Daten, Chips, Plattformen, Infrastruktur und digitale Energie.",
+        "THE LAST JOB - Erkunden Sie wechselnde Arbeit, Fähigkeiten, Produktivität und einen fairen, auf den Menschen ausgerichteten Übergang."
+      ],
+      "takeaways": [
+        "Fünf verbundene Perspektiven statt einer einzigen engen Sicht auf KI.",
+        "Ein ausgewogenes Verständnis jenseits von Hype, Angst und vereinfachenden Vorhersagen.",
+        "Verbindungen zwischen Technologie, Wirtschaft, Gesellschaft, Ethik und Governance.",
+        "Fragen und Rahmenbedingungen für persönliche, organisatorische, pädagogische und politische Entscheidungen."
+      ],
+      "package": [],
+      "title": "DER AI-AGE",
+      "subtitle": "VOLLSTÄNDIGE FÜNFBÜCHERKOLLEKTION",
+      "strapline": "Fünf wichtige Bücher. Eine verbundene Reise durch das Zeitalter der künstlichen Intelligenz.",
+      "overview": "THE AI AGE vereint fünf ergänzende Bücher, um eine breitere Sicht auf künstliche Intelligenz und die damit verbundenen Entscheidungen zu schaffen. Die Sammlung bewegt sich von den Grundlagen und verborgenen Funktionsweisen der KI zu ihren Auswirkungen auf menschliche Werte, die globale Infrastruktur der technologischen Macht und die Zukunft der Arbeit. Jeder Band nähert sich einem anderen Teil derselben Transformation; zusammen verbinden sie technische Entwicklungen mit wirtschaftlichen, sozialen, ethischen und institutionellen Fragen. Dies ist eine strukturierte Lesereise für alle, die mehr als isolierte Schlagzeilen oder eine einzige Perspektive auf KI wollen.",
+      "audience": "Studenten, Fachleute, Pädagogen, Unternehmer, Führungskräfte, Technologieexperten, politische Entscheidungsträger und neugierige Leser, die ein breites, menschenzentriertes Verständnis von KI und ihren Konsequenzen suchen.",
+      "format": "Digitale Fünf-Buch-Sammlung",
+      "structure": "5 komplette Bücher",
+      "delivery": "Digitaler Zugang zu den fünf enthaltenen Titeln über Ihre Gumroad-Kaufbibliothek",
+      "cta": "Lesen Sie die vernetzte Geschichte der KI-Systeme, Macht, menschliche Bedeutung und Zukunft.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

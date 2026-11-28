@@ -1136,9 +1136,228 @@
     "searchEbooks": "Etsi e-kirjoja...",
     "searchCourses": "Etsi opetuskursseja...",
     "ebookItems": "kirjat",
-    "courseItems": "kurssit"
+    "courseItems": "kurssit",
+    "landingLanguage": "Valitse kieli",
+    "landingBuy": "Osta / lataa",
+    "landingDelivery": "Välitön digitaalinen toimitus oston jälkeen. Tarkista tuotetiedot ennen kassaa.",
+    "landingStory": "TARINA",
+    "landingStoryHeading": "Tarina tämän työn takana",
+    "landingDetails": "TUOTETIEDOT",
+    "landingDetailsHeading": "Mitä on mukana ja mitä tietää",
+    "landingRelated": "RÄJÄHDYS",
+    "landingRelatedHeading": "Löydä lisää hyvään aikaan.",
+    "landingPurchase": "Tee se itse",
+    "landingPurchaseHeading": "Tuo tämä työ maailmaasi.",
+    "landingReadMore": "Lue koko tarina",
+    "landingSecureCheckout": "Varmista kassa Gumroadin kautta",
+    "landingDigitalOnly": "Vain digitaalinen tuote · Fyysistä tuotetta ei lähetetä",
+    "landingDetailProductType": "Valmisteryhmä",
+    "landingDetailDelivery": "Digitaalinen toimitus",
+    "landingDetailPhysical": "Fyysinen erä",
+    "landingDetailPrinting": "Tulostus",
+    "landingDetailUsage": "Käyttö ja lisenssi",
+    "landingDetailFiles": "Sisältää tiedostot",
+    "landingDetailCollection": "Keräyksen sisältö",
+    "landingMetaAuthor": "Tekijä",
+    "landingMetaPublisher": "Julkaisija",
+    "landingMetaLanguage": "Kirjan kieli",
+    "landingMetaStructure": "Rakenne",
+    "landingMetaFormat": "Muoto",
+    "landingMetaDelivery": "Toimitus",
+    "landingReaderValue": "LUKIJA-ARVO",
+    "landingReaderValueHeading": "Mitä saat lukemisesta?",
+    "landingAudience": "ASIANTUNTIJAT",
+    "landingAudienceHeading": "Kenelle tämä kirja on?",
+    "landingEdition": "EDISTÄMINEN JA TOIMITTAMINEN",
+    "landingEditionHeading": "Painostiedot",
+    "landingPackage": "HAE",
+    "landingPackageHeading": "Mitä sisältyy",
+    "landingCollection": "KOKOELMA",
+    "landingCollectionHeading": "Tutki koko kokoelma",
+    "landingContinue": "Jatka lukemista",
+    "landingTrust": "Varmista kassa Gumroad · Digitaalinen toimitus",
+    "landingDetailStructure": "Kirjan rakenne"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Tekoälyyn perustuvan talouden nousu ja adoptiota nopeuttavat voimat.",
+        "Miten nykyaikaiset tekoälyjärjestelmät toimivat, oppivat ja tuottavat tuloksia.",
+        "Tieto, sirut, laskentakapasiteetti ja infrastruktuuri tekoälyn takana.",
+        "Maailmanlaajuinen kilpailu ja teknologisen vaikutuksen muuttuva tasapaino.",
+        "Työ, taidot, liiketoiminta ja inhimillisen panoksen kestävä arvo.",
+        "Tietojen eheys, turvallisuus, luottamus, rajoitukset, oikeudet ja vastuullinen käyttö."
+      ],
+      "takeaways": [
+        "Selkeä, helppokäyttöinen sanasto, jonka avulla voidaan ymmärtää nykypäivän tekoälyn muutosta.",
+        "Kehys arvioida tekoälyn vaikutuksia työhön, liiketoimintaan ja yhteiskuntaan.",
+        "Paremmat kysymykset luotettavuuden, turvallisuuden, vastuullisuuden ja vastuullisen käytön arvioimiseksi.",
+        "Al Ready Playbook, joka tekee ymmärryksestä käytännön seuraavia vaiheita."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf",
+        "THE AI POWER GAME.epub",
+        "OSTAJA GUIDE.md Lataa ja käyttöohjeita.",
+        "HENKILÖT USE LICENSE.md .md.",
+        "Tuote INFORMATION.md painos ja tuotetiedot.",
+        "LUENG AND ACTION GUIDE.md .",
+        "AI READINESS CHECKlist.md .",
+        "TERVETULOA AND AND TRATH YOU.md viesti kustantajalta.",
+        "SHA256SUMS.txt"
+      ],
+      "title": "Tekoälypeli",
+      "subtitle": "YHTEYDESSÄ",
+      "strapline": "Käytännön opas voimille muokkaamassa uutta älykkyysaikaa.",
+      "overview": "Tekoäly muokkaa sitä, miten taloudet kasvavat, yritykset kilpailevat, ihmiset työskentelevät, informaatio kiertää ja kansakunnat käyttävät vaikutusvaltaa. Silti otsikot harvoin selittävät järjestelmien alla muutoksia. Tämä kirja yhdistää AI.datan, mallien, tietojenkäsittelyn ja infrastruktuurin perustan ja niiden vaikutukset markkinoihin, uraan, instituutioihin ja yhteiskuntaan. Siinä tarkastellaan sekä mahdollisuuksia että vaikeita kysymyksiä, jotka liittyvät luottamukseen, turvallisuuteen, vastuuseen ja inhimilliseen panokseen. Tavoitteena on käytännön ymmärtäminen: auttaa lukijoita tunnistamaan, mikä muuttuu, esittää parempia kysymyksiä ja tehdä tietoon perustuvia valintoja.",
+      "audience": "Lukijoita, opiskelijoita, ammattilaisia, yrittäjiä, yritysjohtajia, kasvattajia ja päättäjiä, jotka haluavat ymmärtää AI",
+      "format": "PDF + PUB",
+      "structure": "12 lukua + AI Valmius Playbook",
+      "delivery": "Yksi ZIP-lataus, joka sisältää 9 asiakastiedostoa",
+      "cta": "Ymmärrä voimat. Tee tietoon perustuvia valintoja. Valmistaudu tulevaan.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opasiteetti ja avoimuus: mitä tekoälyjärjestelmät paljastavat, salaavat ja tekevät vaikeaksi tietää.",
+        "Mallit, koulutustiedot, kuvioiden oppiminen ja yleistyminen.",
+        "Sirut, laskentaresurssit, data ja infrastruktuuri tekoälyn takana.",
+        "Vertailuarvot, arviointi, luotettavuus ja suoritusvaatimusten rajat.",
+        "Selittävyys ja tulkittavuus.",
+        "Bias, epävarmuus, itsevarmat virheet, tekoälyagentit, luvat, nopeat ruiskeet ja ihmisen valvonta."
+      ],
+      "takeaways": [
+        "Selvempi sanasto erilaisille tekoälyn läpinäkyvyydelle.",
+        "Vahvempi ymmärrys siitä, miten mallit oppivat ja tuottavat tuloksia.",
+        "Kriittiset työkalut vertailuarvojen, tulosvaatimusten ja tekoälyselvitysten arvioimiseksi.",
+        "Käytännön tietoisuus ennakkoluuloista, epävarmuudesta, agenttien luvista ja vastuullisuudesta."
+      ],
+      "package": [],
+      "title": "Tekoälyn musta laatikko",
+      "subtitle": "Tekoälyn taustalla olevien piilotettujen järjestelmien ymmärtäminen",
+      "strapline": "Katso vastauksen taakse. Tutkikaa järjestelmät, todisteet ja rajat tekoälyn takana.",
+      "overview": "Tekoälyjärjestelmä voi kuulostaa varmalta, mutta sen vastaus ei juuri näy. AI BLACK BOX tutkii, että kuilu sujuvan tuotannon ja aidon ymmärryksen välillä. Se tutkii, miten malleja koulutetaan, miten data ja tietotekniikka infrastruktuuri muokkaavat valmiuksiaan, mitä vertailuarvoja ja selityksiä voi ja voi kertoa meille, ja missä harhaa, epävarmuutta ja luottavaisia virheitä syntyy. Siinä tarkastellaan myös uusia haasteita, jotka koskevat tekoälyn agentteja, delegoituja lupia, nopeaa injektointia ja ihmisten valvontaa. Lukijat voivat kyseenalaistaa suorituskykyä koskevat väitteet ja arvioida, milloin tekoälyyn turvautuminen on perusteltua.",
+      "audience": "Opiskelijat, kouluttajat, ammattilaiset, johtajat, kehittäjät, päättäjät ja utelias lukijat, jotka haluavat ymmärtää ja kyseenalaistaa tekoälyn ilman koneoppimiseen asiantuntijoita.",
+      "format": "Digitaalinen ZIP-paketti",
+      "structure": "12 lukua",
+      "delivery": "Instant digitaalinen lataus kautta Gumroad",
+      "cta": "Mene pidemmälle kuin tekoäly sanoo. Ymmärtää, mitä sen järjestelmät voivat ja voi näkyä.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Ihmisarvo, arvokkuus ja edistyksen merkitys.",
+        "Identiteetti, itsekkyys, muisti ja henkilökohtaiset tarinat.",
+        "Tietoisuus, tunteet, empatia ja ulkoisen todistusaineiston rajat.",
+        "Rakkaus, suhteet, hoito ja kuuluminen.",
+        "Yksityisyys, valvonta, vapaus, autonomia, ja ihmisten virasto.",
+        "Koulutus, tulevat sukupolvet, työ, epätasa-arvo, ihmisoikeudet ja superälyn muovaamat mahdolliset tulevaisuudennäkymät."
+      ],
+      "takeaways": [
+        "Kehys konekyvyn erottamiseksi ihmisen arvosta.",
+        "Selvempi näkemys yhä toimintakykyisempien tekoälyjen herättämistä eettisistä kysymyksistä.",
+        "Syvempi käsitys siitä, miksi yksityisyys, vapaus, arvokkuus ja virasto vaativat suojelua.",
+        "Ihmiskeskeisiä kysymyksiä sovelletaan teknologiaan, instituutioihin ja yleiseen järjestykseen."
+      ],
+      "package": [],
+      "title": "IHMISTESTI",
+      "subtitle": "Voiko ihmiskunta pysyä ihmisenä supertiedustelun aikana?",
+      "strapline": "Ihmiskeskeistä arvoteknologian tutkimusta ei saa syrjäyttää.",
+      "overview": "Koska tekoäly kasvaa kyvykkäämmäksi, keskeinen kysymys ei ole pelkästään mitä koneet voivat tehdä. Sitä ihmisten on säilytettävä teknologisen voimansa kasvaessa. IHMISYYDEN TESTI tutkii arvoja, jotka muokkaavat mielekästä ihmiselämää: ihmisarvoa, identiteettiä, tietoisuutta, tunteita, suhteita, hoitoa, yksityisyyttä, vapautta ja kykyä valita. Se pohtii, miten yhä paremmin toimivat järjestelmät voivat asettaa nämä arvot kyseenalaisiksi ja mitä yksilöt, instituutiot ja yhteiskunnat voivat tehdä pitääkseen ihmisten hyvinvoinnin ja vaikuttamisen keskeisessä asemassa tulevaisuutta koskevissa päätöksissä.",
+      "audience": "Tekoälystä, etiikasta, filosofiasta, ihmisoikeuksista, koulutuksesta, sosiaalipolitiikasta ja ihmisjärjestön tulevaisuudesta kiinnostuneet lukijat.",
+      "format": "Digitaalinen ZIP-paketti",
+      "structure": "15 lukua",
+      "delivery": "Instant digitaalinen lataus kautta Gumroad",
+      "cta": "Tutkia, mitä edistystä pitäisi suojella ja mitä on edelleen syvästi inhimillistä.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Algoritmivoiman ja datan perusteet strategisena resurssina.",
+        "Puolijohteet, laskentakapasiteetti, pilviinfrastruktuuri, datakeskukset ja energia.",
+        "Alustat, keskitetty vaikutus, suositusjärjestelmät ja yleinen huomio.",
+        "Valvonta, automaattiset päätökset, kybervoima, turvallisuus ja strategiset haavoittuvuudet.",
+        "Maailmanlaajuinen kilpailu, teknologinen riippuvuus ja digitaalinen itsemääräämisoikeus.",
+        "Hallinnointi, vapaus, vastuuvelvollisuus ja teknologiavaltaa muokkaavat säännöt."
+      ],
+      "takeaways": [
+        "Kartta modernia tekoälyä tukevasta infrastruktuurista.",
+        "Ymmärtäminen strategisen merkityksen datan, sirut, pilvi kapasiteetti, ja alustat.",
+        "Kehys, jolla tutkitaan teknologista riippuvuutta ja digitaalista itsemääräämisoikeutta.",
+        "Tietoisia kysymyksiä hallinnosta, kyberturvallisuudesta, valvonnasta ja vastuullisuudesta."
+      ],
+      "package": [],
+      "title": "ALGORITMIN TYÖPAIKAT",
+      "subtitle": "Kuka hallitsee maailmaamme hallitsevaa tiedustelua?",
+      "strapline": "Algoritmivallan takana olevien infrastruktuurien ja laitosten tutkinta.",
+      "overview": "Tekoäly on myös vallan infrastruktuuri. Sen vaikutus perustuu dataan, puolijohteisiin, laskentakapasiteettiin, pilvialustoihin, energiaan, pääomaan ja niihin pääsyä koskeviin sääntöihin. ALGORITHM EMPIRE seuraa näitä säätiöitä tutkiakseen, kuka omistaa, valvoo ja riippuu digitaalisen maailman järjestelmistä. Se yhdistää teknologisen keskittymisen taloudelliseen kilpailuun, kansalliseen turvallisuuteen, digitaaliseen itsemääräämisoikeuteen, valvontaan ja julkiseen vastuuseen. Sen sijaan, että kirja käsittelee tekoälyä erillisenä keksinnönä, se kysyy, miten sen infrastruktuurin hallinta voi vaikuttaa maihin, instituutioihin, yrityksiin ja jokapäiväiseen elämään.",
+      "audience": "Opiskelijat, yritysjohtajat, kasvattajat, päättäjät, teknologian ammattilaiset ja lukijat, jotka ovat kiinnostuneita tekoälystä, geopolitiikasta, teknologiapolitiikasta, kyberturvallisuudesta, taloustieteestä ja kansainvälisestä kilpailusta.",
+      "format": "Digitaalinen ZIP-paketti",
+      "structure": "15 lukua",
+      "delivery": "Instant digitaalinen lataus kautta Gumroad",
+      "cta": "Seuraa infrastruktuuria. Ymmärrä voimat. Kysymys siitä, kuka määrää säännöt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Miksi työpaikka on enemmän kuin luettelo tehtävistä. Ja miksi tehtävälle altistuminen ei ole ennuste työpaikkojen menetyksestä.",
+        "Siirtyminen automaatiosta yhteistyöhön ja sen taustalla oleviin organisaatiovalintoihin.",
+        "Muuttuvat ammatit, tuottavuus, taidot, uudelleenkoulutus ja koulutus.",
+        "Tekoälytyökaverit, agentit, siirretyt tehtävät ja jatkuvan inhimillisen arvostelukyvyn.",
+        "Pienyritykset, yrittäjyys, adoption esteet ja teknologinen riippuvuus.",
+        "Algoritminen johtaminen, työpaikan seuranta, työntekijöiden ääni, yksityisyys, vastuullisuus ja oikeudenmukainen työllisyys."
+      ],
+      "takeaways": [
+        "Tarkempi tapa ajatella automaatio- ja työllisyysennusteita.",
+        "Kehys tuottavuuden arviointiin ja siitä, kuka hyötyy.",
+        "Käytännön näkymät työntekijöille, työnantajille, opettajille ja poliittisille päättäjille.",
+        "Ihmiskeskeinen standardi vastuulliselle adoptiolle ja oikeudenmukaisille työpaikan suojatoimille."
+      ],
+      "package": [],
+      "title": "Viimeinen työ",
+      "subtitle": "Miten tekoälyn muuntaminen toimii ja mitä ihmisten täytyy tehdä seuraavaksi",
+      "strapline": "Työn, työntekijöiden ja oikeudenmukaisen muutoksen taustalla olevien valintojen selkeä tarkastelu.",
+      "overview": "Tekoäly muuttaa tehtäviä, joita ihmiset suorittavat, taitoja, joita työnantajat arvostavat, ja organisaatioiden rakennetta. Joukkotyöpaikkojen menetys tai vaivaton vauraus eivät kuitenkaan ole luotettava kuvaus tulevasta. Viimeinen työpaikka erottaa tehtäväautomaation kaikista ammateista ja tutkii, miten teknologia voi muokata tuottavuutta, työn laatua, palkkoja, mahdollisuuksia ja eriarvoisuutta. Siinä tarkastellaan työntekijöiden, työnantajien, opettajien, yritysten ja hallitusten valintoja sekä politiikkoja ja käytännön toimia, joilla voidaan tukea oikeudenmukaista siirtymää, jossa ihmiset säilyttävät ihmisarvonsa, äänensä ja mahdollisuutensa.",
+      "audience": "Työntekijät, opiskelijat, työnhakijat, kasvattajat, työnantajat, johtajat, yrittäjät, päätöksentekijät ja lukijat ovat huolissaan työllisyydestä, talouden muutoksista, työpaikan oikeuksista ja inhimillisen panoksen tulevaisuudesta.",
+      "format": "Digitaalinen ZIP-paketti",
+      "structure": "15 lukua",
+      "delivery": "Instant digitaalinen lataus kautta Gumroad",
+      "cta": "Työn tulevaisuus on inhimillinen valinta. Ymmärrä voimia ja auttaa muokkaamaan lopputulosta.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "The AI POWER Peli",
+        "AI BLACK BOX",
+        "IHMISYYDEN TESTIssä tarkastellaan ihmisarvoa, identiteettiä, yksityisyyttä, vapautta ja ihmisen toimintaa.",
+        "THE ALGORITHM EMPIRE",
+        "Viimeinen työpaikka ... tutkii muuttuvaa työtä, taitoja, tuottavuutta ja oikeudenmukaista ihmiskeskeistä muutosta."
+      ],
+      "takeaways": [
+        "Viisi toisiinsa liittyvää näkökulmaa eikä yksi kapea näkemys tekoälystä.",
+        "Tasapainoinen ymmärrys yli hypeen, pelon ja yksinkertaisten ennusteiden.",
+        "Teknologian, talouden, yhteiskunnan, etiikan ja hallinnon väliset yhteydet.",
+        "Kysymykset ja puitteet henkilökohtaisille, organisatorisille, opettavaisille ja julkisen politiikan päätöksille."
+      ],
+      "package": [],
+      "title": "AI-IKÄ",
+      "subtitle": "TÄYDELLINEN VIISI KIRJAN KOKOELMA",
+      "strapline": "Viisi olennaista kirjaa. Yksi yhdistetty matka tekoälyn aikana.",
+      "overview": "Tekoäly AGE kokoaa yhteen viisi täydentävää kirjaa luodakseen laajemman kuvan tekoälystä ja siihen liittyvistä valinnoista. Kokoelma siirtyy tekoälyn perustuksista ja piilotyöskentelystä sen vaikutuksiin ihmisarvoihin, maailmanlaajuiseen teknologisen vallan infrastruktuuriin ja työn tulevaisuuteen. Jokainen volyymi lähestyy eri osaa samasta muutoksesta; yhdessä ne yhdistävät teknisen kehityksen taloudellisiin, sosiaalisiin, eettisiin ja institutionaalisiin kysymyksiin. Tämä on jäsennelty lukumatka kaikille, jotka haluavat enemmän kuin yksittäisiä otsikoita tai yhden näkökulman tekoälystä.",
+      "audience": "Opiskelijat, ammattilaiset, kasvattajat, yrittäjät, yritysjohtajat, teknologian ammattilaiset, poliittiset päättäjät ja uteliaat lukijat etsivät laajaa ihmiskeskeistä ymmärrystä tekoälystä ja sen seurauksista.",
+      "format": "Viiden kirjan digitaalinen kokoelma",
+      "structure": "5 täydellistä kirjaa",
+      "delivery": "Digitaalinen pääsy viiden mukana otsikot kautta Gumroad ostokirjasto",
+      "cta": "Lue yhdistetty tarina AI... järjestelmistä, voimasta, inhimillisestä merkityksestä ja tulevaisuudesta.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

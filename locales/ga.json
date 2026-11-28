@@ -1136,9 +1136,228 @@
     "searchEbooks": "Cuardaigh ríomhleabhair...",
     "searchCourses": "Cuardaigh cúrsaí oideachais...",
     "ebookItems": "leabhair leabhar",
-    "courseItems": "cúrsaí spóirt"
+    "courseItems": "cúrsaí spóirt",
+    "landingLanguage": "Roghnaigh teanga",
+    "landingBuy": "Ceannaigh / íoslódáil",
+    "landingDelivery": "Seachadadh digiteach Meandaracha tar éis a cheannach. Athbhreithniú a dhéanamh ar na sonraí táirge roimh Seiceáil.",
+    "landingStory": "AN STAIR",
+    "landingStoryHeading": "An scéal taobh thiar den obair seo",
+    "landingDetails": "TÁIRGÍ",
+    "landingDetailsHeading": "Cad atá san áireamh agus cad atá ar eolas",
+    "landingRelated": "Deontais Ardoideachais (DAO)",
+    "landingRelatedHeading": "Faigh amach níos mó ó GACH GREATNESS",
+    "landingPurchase": "Déan Teagmháil Linn",
+    "landingPurchaseHeading": "Tabhair an obair seo isteach i do shaol.",
+    "landingReadMore": "Léigh an scéal iomlán",
+    "landingSecureCheckout": "Seiceáil slán trí Gumroad",
+    "landingDigitalOnly": "Táirge digiteach amháin · Ní dhéanfar aon mhír fhisiciúil a shipped",
+    "landingDetailProductType": "cineál táirge",
+    "landingDetailDelivery": "Seachadadh digiteach",
+    "landingDetailPhysical": "Mír Fisiciúil",
+    "landingDetailPrinting": "Priontáil",
+    "landingDetailUsage": "Úsáid agus ceadúnas",
+    "landingDetailFiles": "Comhaid san áireamh",
+    "landingDetailCollection": "Bailiúchán ábhar",
+    "landingMetaAuthor": "Údar Corparáideach:",
+    "landingMetaPublisher": "Amharc ar gach eolas",
+    "landingMetaLanguage": "Leabhar na Leabhar",
+    "landingMetaStructure": "Struchtúr na hEagraíochta",
+    "landingMetaFormat": "Amharc ar gach eolas",
+    "landingMetaDelivery": "Seachadadh",
+    "landingReaderValue": "Seirbhís do Chustaiméirí",
+    "landingReaderValueHeading": "Cad a gheobhaidh tú ón léitheoireacht",
+    "landingAudience": "IONTRÁLACHA TÍREOIRÍ",
+    "landingAudienceHeading": "Cé hé seo an leabhar le haghaidh?",
+    "landingEdition": "EISIÚINT AGUS RÉIGIÚN",
+    "landingEditionHeading": "Eolas faoin gComhlacht",
+    "landingPackage": "TÚ DO DHÉANAMH",
+    "landingPackageHeading": "Cad atá san áireamh",
+    "landingCollection": "AN BHAILIÚ",
+    "landingCollectionHeading": "Déan iniúchadh ar an mbailiúchán iomlán",
+    "landingContinue": "TEAGMHÁIL DO LÉIGH",
+    "landingTrust": "Seiceáil slán trí Gumroad · Seachadadh digiteach",
+    "landingDetailStructure": "Struchtúr na Leabharlainne"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "An t-ardú ar an ngeilleagar AI-tiomáinte agus na fórsaí dlús a ghlacadh.",
+        "Conas a oibríonn córais AI nua-aimseartha, foghlaim, agus aschur a tháirgeadh.",
+        "Na sonraí, sliseanna, cumas ríomhaireachta, agus bonneagar taobh thiar AI.",
+        "Comórtas domhanda agus an t-iarmhéid athrú tionchar teicneolaíochta.",
+        "Obair, scileanna, gnó, agus luach buaine ranníocaíocht an duine.",
+        "Ionracas faisnéise, slándáil, muinín, teorainneacha, cearta, agus úsáid freagrach."
+      ],
+      "takeaways": [
+        "Foclóir soiléir, inrochtana chun tuiscint a fháil ar chlaochlú AI an lae inniu.",
+        "Creat chun measúnú a dhéanamh ar impleachtaí AI don obair, don ghnó, agus don tsochaí.",
+        "Ceisteanna níos fearr chun meastóireacht a dhéanamh ar iontaofacht, slándáil, cuntasacht, agus úsáid freagrach.",
+        "An AI Readiness Playbook a casadh tuiscint i céimeanna praiticiúla seo chugainn."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf — an leabhar digiteach i bhformáid PDF.",
+        "AN AI POWER GAME.epub - eagrán insreabhadh do ríomhléitheoirí comhoiriúnacha agus apps léitheoireachta.",
+        "BUYER GUIDE.md — treoir a íoslódáil agus a úsáid.",
+        "DAOINE USE LICENSE.md - ceadanna agus téarmaí úsáide pearsanta.",
+        "TÁIRGE INFORMATION.md - eagrán agus faisnéis táirge.",
+        "READING AND ACTION GUIDE.md - treoir chompánach le haghaidh machnamh agus iarratas.",
+        "AI READINESS CHECKLIST.md - seicliosta ullmhachta praiticiúil.",
+        "WELCOME AND THANK YOU.md - teachtaireacht ón bhfoilsitheoir.",
+        "SHA256SUMS.txt - seiceálacha le sláine comhad a fhíorú."
+      ],
+      "title": "AN GAME CUMHACHTA AI",
+      "subtitle": "• ADAPT • THRIVE",
+      "strapline": "Treoir phraiticiúil do na fórsaí athbheochan an aois nua faisnéise.",
+      "overview": "Tá faisnéis saorga athbheochan conas a fhásann geilleagair, gnólachtaí san iomaíocht, daoine ag obair, faisnéis a scaipeadh, agus tionchar a imirt náisiúin. Ach is annamh a mhíníonn na ceannlínte na córais faoi bhun na n-athruithe seo. Nascann an leabhar seo bunús AI-sonraí, samhlacha, ríomhaireachta, agus bonneagar-a n-iarmhairtí do mhargaí, gairmeacha, institiúidí, agus an tsochaí. Déanann sé iniúchadh ar na deiseanna agus ar na ceisteanna deacra maidir le muinín, slándáil, freagracht, agus ranníocaíocht an duine. Is é an aidhm tuiscint phraiticiúil: cabhrú le léitheoirí a aithint cad atá ag athrú, ceisteanna níos fearr a iarraidh, agus roghanna níos eolasaí a dhéanamh.",
+      "audience": "Léitheoirí, mic léinn, gairmithe, fiontraithe, ceannairí gnó, oideachasóirí, agus cinnteoirí ar mian leo a thuiscint tionchar AI gan gá cúlra cláir.",
+      "format": "PDF + EPUB",
+      "structure": "12 caibidlí + AI Readiness Playbook",
+      "delivery": "One ZIP íoslódáil ina bhfuil 9 comhaid do chustaiméirí",
+      "cta": "A thuiscint na fórsaí. Déan roghanna eolasacha. A ullmhú le haghaidh cad a thagann chugainn.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacity agus trédhearcacht: cad a nochtann córais AI, cheilt, agus a dhéanamh deacair a fhios.",
+        "Múnlaí, sonraí oiliúna, foghlaim patrún, agus generalization.",
+        "Sceallóga, acmhainní ríomhaireachta, sonraí, agus an bonneagar taobh thiar de AI.",
+        "tagarmharcanna, meastóireacht, iontaofacht, agus na teorainneacha na n-éileamh feidhmíochta.",
+        "Mínitheacht agus léirmhínithe - agus cad iad na mínithe nach féidir a bhunú.",
+        "Bias, éiginnteacht, earráidí muiníneach, gníomhairí AI, ceadanna, instealladh pras, agus maoirseacht an duine."
+      ],
+      "takeaways": [
+        "Foclóir níos soiléire le haghaidh foirmeacha éagsúla de Opacity AI.",
+        "Tuiscint níos láidre ar conas a fhoghlaim samhlacha agus aschuir a ghiniúint.",
+        "Uirlisí criticiúla chun tagarmharcanna, éilimh feidhmíochta, agus mínithe AI a mheasúnú.",
+        "Feasacht phraiticiúil maidir le claonadh, éiginnteacht, ceadanna gníomhaire, agus cuntasacht."
+      ],
+      "package": [],
+      "title": "AN BOX AI BLACK",
+      "subtitle": "Tuiscint na Córais Hidden taobh thiar Faisnéise Saorga",
+      "strapline": "Féach níos faide ná an freagra. Scrúdú a dhéanamh ar na córais, fianaise, agus teorainneacha taobh thiar AI.",
+      "overview": "D'fhéadfadh córas AI fuaime áirithe agus a thairiscint infheictheacht beag i conas a táirgeadh a fhreagairt. Déanann an BLACK AI iniúchadh ar an mbearna idir aschur líofa agus tuiscint fíor. Scrúdaíonn sé an chaoi a bhfuil samhlacha oilte, conas a cruthaíonn sonraí agus bonneagar ríomhaireachta a gcumas, cén tagarmharcanna agus na mínithe is féidir-agus ní féidir leo-insint dúinn, agus nuair a thagann claonadh, éiginnteacht, agus earráidí muiníneach chun cinn. Measann sé freisin dúshláin níos nuaí a bhaineann le gníomhairí AI, ceadanna tarmligthe, instealladh pras, agus maoirseacht an duine. Tá léitheoirí feistithe chun éilimh feidhmíochta a cheistiú agus measúnú a dhéanamh nuair a bhíonn údar le brath ar chóras AI.",
+      "audience": "Mic léinn, oideachasóirí, gairmithe, bainisteoirí, forbróirí, lucht déanta beartas, agus léitheoirí aisteach ar mian leo AI a thuiscint agus a cheistiú gan gá a bheith speisialtóirí meaisín-fhoghlaim.",
+      "format": "pacáiste ZIP digiteach",
+      "structure": "12 caibidlí",
+      "delivery": "Íoslódáil digiteach Meandaracha trí Gumroad",
+      "cta": "Téigh thar an méid a deir AI. A thuiscint cad is féidir a chuid córas-agus ní féidir a thaispeáint-.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "fiú an duine, dínit, agus brí an dul chun cinn.",
+        "Féiniúlacht, féiniúlacht, cuimhne, agus scéalta pearsanta.",
+        "Chonaic, mothúchán, comhbhá, agus na teorainneacha fianaise amach.",
+        "Grá, caidrimh, cúram, agus a bhaineann.",
+        "Príobháideacht, faireachas, saoirse, neamhspleáchas, agus gníomhaireacht an duine.",
+        "Oideachas, glúnta amach anseo, obair, éagothroime, cearta an duine, agus todhchaíochtaí féideartha múnlaithe ag superintelligence."
+      ],
+      "takeaways": [
+        "Creat chun cumas meaisín a idirdhealú ó luach an duine.",
+        "Tá dearcadh níos soiléire ar na ceisteanna eiticiúla a ardaíodh ag éirí níos in ann AI.",
+        "Tá tuiscint níos doimhne ar cén fáth go dteastaíonn cosaint ó phríobháideacht, saoirse, dínit, agus gníomhaireacht.",
+        "Ceisteanna dírithe ar an duine maidir le teicneolaíocht, institiúidí, agus beartas poiblí."
+      ],
+      "package": [],
+      "title": "AN TEST HUMANITY",
+      "subtitle": "An féidir Humanity Fanacht Daoine sa Aois Superintelligence?",
+      "strapline": "Ní mór fiosrúchán dírithe ar an duine ar an teicneolaíocht luachanna díláithriú.",
+      "overview": "Mar a fhásann faisnéis shaorga níos mó in ann, níl an cheist lárnach ach cad a bheidh meaisíní in ann a dhéanamh. Is é an méid a chaithfidh daoine a chaomhnú mar a leathnaíonn cumhacht teicneolaíochta. Scrúdaíonn an TEST HUMANITY na luachanna a chruthaíonn saol an duine brí: dínit, féiniúlacht, Chonaic, mothúcháin, caidrimh, cúram, príobháideacht, saoirse, agus an cumas a roghnú. Measann sé conas is féidir na luachanna a dúshlán ag córais atá ag éirí níos cumasach, agus cad is féidir le daoine aonair, institiúidí, agus cumainn a dhéanamh chun dea-bhail agus gníomhaireacht an duine a choinneáil i lár na gcinntí maidir leis an todhchaí.",
+      "audience": "Léitheoirí suim acu i AI, eitic, fealsúnacht, cearta an duine, oideachas, beartas sóisialta, agus todhchaí na gníomhaireachta daonna-lena n-áirítear mic léinn, oideachasóirí, gairmithe, agus cinnteoirí.",
+      "format": "pacáiste ZIP digiteach",
+      "structure": "15 caibidil",
+      "delivery": "Íoslódáil digiteach Meandaracha trí Gumroad",
+      "cta": "Scrúdú a dhéanamh ar cad ba chóir dul chun cinn a chosaint-agus cad a chaithfidh fanacht as cuimse daonna.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "An bunús na cumhachta algartamach agus sonraí mar acmhainn straitéiseach.",
+        "Semiconductors, cumas ríomhaireachta, bonneagar scamall, ionaid sonraí, agus fuinneamh.",
+        "Ardáin, tionchar comhchruinnithe, córais moladh, agus aird an phobail.",
+        "Faireachais, cinntí uathoibrithe, cumhacht cíbear, slándáil, agus leochaileachtaí straitéiseacha.",
+        "Comórtas domhanda, spleáchas teicneolaíochta, agus ceannasacht digiteach.",
+        "Rialachas, saoirse, cuntasacht, agus na rialacha a mhúnlú cumhacht teicneolaíochta."
+      ],
+      "takeaways": [
+        "Léarscáil den bhonneagar a thacaíonn le AI nua-aimseartha.",
+        "Tuiscint ar an tábhacht straitéiseach na sonraí, sceallóga, cumas scamall, agus ardáin.",
+        "Creat chun spleáchas teicneolaíoch agus ceannasacht dhigiteach a scrúdú.",
+        "Ceisteanna eolasacha faoi rialachas, cibearshlándáil, faireachas, agus cuntasacht."
+      ],
+      "package": [],
+      "title": "AN ALGORITHM EMPIRE",
+      "subtitle": "Cé Rialuithe an Intleacht sin Rialuithe Ár Domhan?",
+      "strapline": "Imscrúdú ar an mbonneagar agus institiúidí taobh thiar de chumhacht halgartaim.",
+      "overview": "Tá faisnéis saorga freisin bonneagar cumhachta. Tá a tionchar ar shonraí, leathsheoltóirí, cumas ríomhaireachta, ardáin scamall, fuinneamh, caipitil, agus na rialacha a rialaíonn rochtain orthu. Leanann an EMPIRE ALGORITHM na fondúireachtaí a scrúdú a bhfuil úinéireacht, rialuithe, agus ag brath ar na córais mhúnlú an domhan digiteach. Nascann sé tiúchan teicneolaíochta le hiomaíocht eacnamaíoch, slándáil náisiúnta, ceannasacht dhigiteach, faireachas, agus cuntasacht phoiblí. Seachas a chóireáil AI mar aireagán iargúlta, iarrann an leabhar conas is féidir rialú ar a bhonneagar bunúsacha difear tíortha, institiúidí, gnólachtaí, agus saol laethúil.",
+      "audience": "Mic léinn, ceannairí gnó, oideachasóirí, lucht déanta beartas, gairmithe teicneolaíochta, agus léitheoirí suim acu i AI, geopolitics, beartas teicneolaíochta, cibearshlándáil, eacnamaíocht, agus iomaíocht idirnáisiúnta.",
+      "format": "pacáiste ZIP digiteach",
+      "structure": "15 caibidil",
+      "delivery": "Íoslódáil digiteach Meandaracha trí Gumroad",
+      "cta": "Lean an bonneagar. A thuiscint an chumhacht. Ceist a leagann na rialacha.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Cén fáth go bhfuil post níos mó ná liosta de na tascanna-agus cén fáth nach bhfuil nochtadh tasc réamhaisnéis caillteanas poist.",
+        "An t-athrú ó uathoibriú chun comhoibriú agus na roghanna eagrúcháin taobh thiar de.",
+        "Gairmeacha athrú, táirgiúlacht, scileanna, athoiliúint, agus oideachas.",
+        "Comhoibrithe AI, gníomhairí, cúraimí tarmligthe, agus ról leanúnach bhreithiúnas an duine.",
+        "Gnóthaí beaga, fiontraíocht, bacainní glactha, agus spleáchas teicneolaíochta.",
+        "Bainistíocht algartamach, monatóireacht a dhéanamh ar an láthair oibre, guth oibrí, príobháideacht, cuntasacht, agus fostaíocht chothrom."
+      ],
+      "takeaways": [
+        "Bealach níos cruinne chun smaoineamh ar uathoibriú agus réamhaisnéisí fostaíochta.",
+        "Creat chun meastóireacht a dhéanamh ar tháirgiúlacht agus ag iarraidh a sochair.",
+        "Peirspictíochtaí praiticiúla d'oibrithe, fostóirí, oideachasóirí, agus lucht déanta beartas.",
+        "Caighdeán dírithe ar an duine le haghaidh uchtú freagrach agus cosaintí cóir san ionad oibre."
+      ],
+      "package": [],
+      "title": "AN LAST JOB",
+      "subtitle": "Conas a bheidh AI Trasfhoirmigh Obair-agus Cad iad na Daonnanna Ní mór a dhéanamh Ar Aghaidh",
+      "strapline": "A scrúdú soiléir-eyed ar obair, oibrithe, agus na roghanna taobh thiar aistriú cothrom.",
+      "overview": "AI ag athrú na tascanna daoine a dhéanamh, na scileanna fostóirí luach, agus an mbealach eagraíochtaí obair struchtúr. Ach nach bhfuil caillteanas poist mais ná rathúnas effortless cur síos iontaofa ar cad a thagann chugainn. Déanann an LAST JOB uathoibriú tasc a dheighilt ó éilimh faoi ghairmeacha ar fad, agus scrúdaíonn sé conas is féidir le teicneolaíocht táirgiúlacht, cáilíocht poist, pá, deis, agus éagothroime a athchruthú. Measann sé na roghanna atá os comhair oibrithe, fostóirí, oideachasóirí, gnólachtaí, agus rialtais-agus na beartais agus na freagraí praiticiúla a d'fhéadfadh tacú le haistriú cothrom ina gcoinníonn daoine dínit, guth, agus deis.",
+      "audience": "Oibrithe, mic léinn, iarrthóirí poist, oideachasóirí, fostóirí, bainisteoirí, fiontraithe, lucht déanta beartas, agus léitheoirí lena mbaineann maidir le fostaíocht, athrú eacnamaíoch, cearta san ionad oibre, agus todhchaí ranníocaíocht an duine.",
+      "format": "pacáiste ZIP digiteach",
+      "structure": "15 caibidil",
+      "delivery": "Íoslódáil digiteach Meandaracha trí Gumroad",
+      "cta": "Is rogha an duine é todhchaí na hoibre. A thuiscint na fórsaí-agus cabhrú cruth an toradh.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AN GAME CUMHACHTA AI - tuiscint a fháil ar bhunsraitheanna agus iarmhairtí an aois nua faisnéise.",
+        "AN AI BLACK BOX - scrúdú a dhéanamh ar chórais i bhfolach, meastóireacht, inmhíniú, agus maoirseacht.",
+        "AN TEST HUMANITY — dínit, aitheantas, príobháideacht, saoirse, agus gníomhaireacht an duine a mheas.",
+        "AN ALGORITHM EMPIRE - imscrúdú sonraí, sceallóga, ardáin, bonneagar, agus cumhacht digiteach.",
+        "AN LAST JOB - iniúchadh a dhéanamh ar obair, scileanna, táirgiúlacht, agus aistriú cóir dírithe ar an duine."
+      ],
+      "takeaways": [
+        "Cúig pheirspictíochtaí ceangailte seachas dearcadh caol amháin de AI.",
+        "Tuiscint cothrom thar hype, eagla, agus tuar simplistic.",
+        "Naisc idir teicneolaíocht, eacnamaíocht, sochaí, eitic, agus rialachas.",
+        "Ceisteanna agus creataí le haghaidh cinntí pearsanta, eagrúcháin, oideachais, agus poiblí-polasaí."
+      ],
+      "package": [],
+      "title": "AN AI",
+      "subtitle": "AN BHAILIÚ UM FHORBAIRT",
+      "strapline": "Cúig leabhar riachtanach. Turas ceangailte amháin trí aois na hintleachta saorga.",
+      "overview": "Tugann an AI AGE le chéile cúig leabhar comhlántacha chun léargas níos leithne ar fhaisnéis shaorga agus na roghanna a bhaineann leis a chruthú. Gluaiseann an bailiúchán ó na fondúireachtaí agus obair fholaithe AI ar a impleachtaí do luachanna an duine, an bonneagar domhanda na cumhachta teicneolaíochta, agus todhchaí na hoibre. Cuireann gach toirt cuid éagsúla den chlaochlú céanna; le chéile, nascann siad forbairtí teicniúla le ceisteanna eacnamaíocha, sóisialta, eiticiúla, agus institiúideacha. Is é seo an turas léitheoireachta struchtúrtha do dhuine ar bith atá ag iarraidh níos mó ná ceannlínte iargúlta nó dearcadh amháin ar AI.",
+      "audience": "Mic léinn, gairmithe, oideachasóirí, fiontraithe, ceannairí gnó, cleachtóirí teicneolaíochta, lucht déanta beartas, agus léitheoirí aisteach ag lorg tuiscint leathan, dírithe ar an duine ar AI agus a iarmhairtí.",
+      "format": "Bailiúchán digiteach cúig leabhar",
+      "structure": "5 leabhar iomlán",
+      "delivery": "Rochtain dhigiteach ar na cúig theidil san áireamh trí do leabharlann cheannaigh Gumroad",
+      "cta": "Léigh an scéal ceangailte de chórais AI, cumhacht, brí an duine, agus sa todhchaí.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

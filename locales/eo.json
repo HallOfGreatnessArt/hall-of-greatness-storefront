@@ -1136,9 +1136,228 @@
     "searchEbooks": "Serĉu e-librojn...",
     "searchCourses": "Serĉante edukajn kursojn...",
     "ebookItems": "libroj",
-    "courseItems": "kursojn"
+    "courseItems": "kursojn",
+    "landingLanguage": "Elektu lingvon",
+    "landingBuy": "Aĉeti / elŝuti",
+    "landingDelivery": "Tuja cifereca transdono post aĉeto. Reviziu la produktajn detalojn antaŭ kontroli.",
+    "landingStory": "La STORY",
+    "landingStoryHeading": "La rakonto malantaŭ tiu laboro",
+    "landingDetails": "DETAILS",
+    "landingDetailsHeading": "Kio estas inkluzivita kaj kion scii",
+    "landingRelated": "→ Eventoj:",
+    "landingRelatedHeading": "Malkovru pli de HAL de GREATNESS",
+    "landingPurchase": "Ĉu vi estas via",
+    "landingPurchaseHeading": "Alportu tiun laboron en vian mondon.",
+    "landingReadMore": "Legu la plenan rakonton",
+    "landingSecureCheckout": "sekura kontrolo tra Gumroad",
+    "landingDigitalOnly": "Neniu fizika objekto estos ekspedita",
+    "landingDetailProductType": "Produkta tipo",
+    "landingDetailDelivery": "Cifereca liveraĵo",
+    "landingDetailPhysical": "Fizika objekto",
+    "landingDetailPrinting": "printado",
+    "landingDetailUsage": "Uzo kaj permesilo",
+    "landingDetailFiles": "Dosieroj inkludis",
+    "landingDetailCollection": "Kolekto enhavo",
+    "landingMetaAuthor": "Aŭtoro",
+    "landingMetaPublisher": "Publisher",
+    "landingMetaLanguage": "Librolingvo",
+    "landingMetaStructure": "Strukturo",
+    "landingMetaFormat": "Pormat",
+    "landingMetaDelivery": "La liberigo",
+    "landingReaderValue": "La VALUE",
+    "landingReaderValueHeading": "Kion vi gajnos de legado",
+    "landingAudience": "TENDED READOJ",
+    "landingAudienceHeading": "Kiu estas tiu libro?",
+    "landingEdition": "kaj ĉiu",
+    "landingEditionHeading": "Eldono informoj",
+    "landingPackage": "Via nomo estas",
+    "landingPackageHeading": "Kio estas inkluzivita",
+    "landingCollection": "La COLLEC",
+    "landingCollectionHeading": "Esploru la kompletan kolekton",
+    "landingContinue": "Kontentigu vian vivon",
+    "landingTrust": "Sekura ĉeko tra Gumroad",
+    "landingDetailStructure": "Librostrukturo"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "La pliiĝo de la AI-movita ekonomio kaj la fortoj akcelantaj adopton.",
+        "Kiel modernaj AI-sistemoj funkcias, lernas, kaj produktas produktaĵojn.",
+        "La datenoj, fritoj, komputikokapacito, kaj infrastrukturo malantaŭ AI.",
+        "Tutmonda konkurado kaj la varia ekvilibro de teknologia influo.",
+        "Laboro, kapabloj, komerco, kaj la eltenema valoro de homa kontribuo.",
+        "Informo integreco, sekureco, fido, limigoj, rajtoj, kaj respondeca uzo."
+      ],
+      "takeaways": [
+        "Klara, alirebla vortprovizo por komprenado hodiaŭ AI-transformo.",
+        "kadro por taksado de la implicoj de AI por laboro, komerco, kaj socio.",
+        "Pli bonaj demandoj por analizado de fidindeco, sekureco, respondigebleco, kaj respondeca uzo.",
+        "AI Readiness Playbook kiu iĝas komprenema en praktikajn venontajn ŝtupojn."
+      ],
+      "package": [
+        "The AI POWER GAME.pdf - la cifereca libro en PDF-formato.",
+        "The AI POWER GAME.epub - refluebla eldono por kongruaj e-legantoj kaj legadprogramoj.",
+        "BUYER GUIDE.md - elŝutas kaj uzokutimokonsiladon.",
+        "ROM.md - person-uzaj permesoj kaj esprimoj.",
+        "PRODUCT INFORMTO - eldono kaj produktoinformoj.",
+        "READING AND ACON GVARO.md - kunulgvidisto por reflektado kaj aplikiĝo.",
+        "AI READIN CHECKLIST.md - praktika preteckontrolisto.",
+        "WELCOME AND THANK YOU.md - mesaĝo de la eldonisto.",
+        "SHA256SUMS.txt - ĉekoj por konfirmado de dosierintegreco."
+      ],
+      "title": "La AI POWER GAME",
+      "subtitle": "UNDERSTAND - THRIVE",
+      "strapline": "Praa gvidisto al la fortoj refrakas la novan spionaĝon.",
+      "overview": "Artefarita inteligenteco transformas kiel ekonomioj kreskas, entreprenoj konkuras, homoj laboras, informojn cirkulas, kaj nacioj ekzercas influon. La fraptitoloj malofte klarigas la sistemojn sub tiuj ŝanĝoj. Tiu libro ligas la fundamentojn de AI - datenoj, modeloj, komputiko, kaj infrastrukturo - al iliaj sekvoj por merkatoj, karieroj, institucioj, kaj socio. Ĝi esploras kaj la ŝancojn kaj la malfacilajn demandojn ĉirkaŭ fido, sekureco, respondeco, kaj homa kontribuo. La celo estas praktika kompreno: helpanta al legantoj rekoni kio ŝanĝiĝas, demandas pli bonajn demandojn, kaj fari pli klerajn elektojn.",
+      "audience": "Legantoj, studentoj, profesiuloj, entreprenistoj, komercestroj, edukistoj, kaj decidantoj kiuj volas kompreni la efikon de AI sen bezonado de programa fono.",
+      "format": "PDF + EPUB",
+      "structure": "12 ĉapitroj + AI Readiness Playbook",
+      "delivery": "Unu ZIP elŝutas enhavanta 9 kliento dosierojn",
+      "cta": "Komprenu la fortojn. Bonvolu informi la elektojn. Preparu tion, kio estas venonta.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacity kaj travidebleco: kion AI-sistemoj rivelas, kaŝas, kaj faras malfacila scii.",
+        "Modeloj, trejnaddatenoj, padronlernado, kaj ĝeneraligo.",
+        "Chips, komputi resursojn, datenojn, kaj la infrastrukturon malantaŭ AI.",
+        "Benchmarks, taksado, fidindeco, kaj la limoj de spektakloasertoj.",
+        "Klarigebleco kaj interpretebleco - kaj kiuj klarigoj ne povas establi.",
+        "Bias, necerteco, memcertaj eraroj, AI-agentoj, permesoj, prompta injekto, kaj homa malatento-eraro."
+      ],
+      "takeaways": [
+        "Pli klara vortprovizo por malsamaj formoj de AI-efikeco.",
+        "Pli forta kompreno de kiel modeloj lernas kaj generas produktaĵojn.",
+        "Kritikaj iloj por taksado de komparnormoj, spektakloasertoj, kaj AI-klarigaĵoj.",
+        "Praktika konscio pri biaso, necerteco, agentpermesoj, kaj respondigebleco."
+      ],
+      "package": [],
+      "title": "La AI BLACK BOX",
+      "subtitle": "Komprenante la Hidden Systems Malantaŭ Artefarita Inteligenteco",
+      "strapline": "Rigardu la respondon. Examine la sistemoj, indico, kaj limoj malantaŭ AI.",
+      "overview": "AI-sistemo povas soni certan ofertante nur malmulte da videbleco en kiel ĝia respondo estis produktita. La AI BLACK BOX esploras tiun interspacon inter flua produktaĵo kaj originala kompreno. Ĝi ekzamenas kiel modeloj estas trejnitaj, kiel datenoj kaj komputadinfrastrukturo formas siajn kapablojn, kiuj komparnormoj kaj klarigoj povas - kaj ne povas - diris nin, kaj kie biaso, necerteco, kaj memcertaj eraroj ekestas. Ĝi ankaŭ pripensas pli novajn defiojn implikantaj AI-agentojn, delegitajn permesojn, promptan injekton, kaj homan malatento-eraron. Legantoj estas ekipitaj por pridubi spektakloasertojn kaj taksi kiam dependeco sur AI-sistemo estas pravigita.",
+      "audience": "Studentoj, edukistoj, profesiuloj, manaĝeroj, programistoj, politikestroj, kaj scivolemaj legantoj kiuj volas kompreni kaj pridubi AI sen devi esti maŝin-lernado specialistoj.",
+      "format": "Cifereca ZIP-pakaĵo",
+      "structure": "12 ĉapitroj",
+      "delivery": "Tuj cifereca elŝutas tra Gumroad",
+      "cta": "Iru, kion mi diras. Komprenu kion ĝiaj sistemoj povas - kaj ne povas - montras.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Homa valoro, digno, kaj la signifo de progreso.",
+        "Identeco, memeco, memoro, kaj personaj rakontoj.",
+        "Konscio, emocio, empatio, kaj la limoj de kontaktiĝema indico.",
+        "Amo, rilatoj, prizorgo, kaj apartenado.",
+        "Privateco, gvatado, libereco, aŭtonomio, kaj homa agentejo.",
+        "Eduko, estontaj generacioj, laboro, malegaleco, homaj rajtoj, kaj eblaj estontecoj formitaj per superspionado."
+      ],
+      "takeaways": [
+        "kadro por distingado de maŝinkapableco de homa valoro.",
+        "Pli klara vido de la etikaj demandoj levitaj per ĉiam pli kapabla AI.",
+        "Pli profunda kompreno de kial privateco, libereco, digno, kaj agentejo postulas protekton.",
+        "Homaj-centritaj demandoj por validi por teknologio, institucioj, kaj publika politiko."
+      ],
+      "package": [],
+      "title": "la [[maldekstro (politiko)|maldekstran mondbildon]].",
+      "subtitle": "Ĉu la homaro povas resti en la aĝo de superspionado?",
+      "strapline": "Homa-centrita enketo en la valorteknologion ne rajtas delokigi.",
+      "overview": "Ĉar artefarita inteligenteco kreskas pli kapabla, la centra demando ne estas simple kion maŝinoj povas fari. Ĝi estas kion homoj devas konservi kiam teknologia potenco disetendiĝas. La HUMANTEST ekzamenas la valorojn kiuj formas senchavan homan vivon: digno, identeco, konscio, emocio, rilatoj, prizorgo, privateco, libereco, kaj la kapablo elekti. Ĝi pripensas kiel tiuj valoroj povas esti defiitaj per ĉiam pli kapablaj sistemoj, kaj kion individuoj, institucioj, kaj socioj povas fari por konservi homan bonfarton kaj agentejon en la centro de decidoj pri la estonteco.",
+      "audience": "Legantoj interesitaj pri AI, etiko, filozofio, homaj rajtoj, eduko, socia politiko, kaj la estonteco de homa agentejo - inkluzive de studentoj, edukistoj, profesiuloj, kaj decidantoj.",
+      "format": "Cifereca ZIP-pakaĵo",
+      "structure": "15 ĉapitroj",
+      "delivery": "Tuj cifereca elŝutas tra Gumroad",
+      "cta": "Kio progreso devus protekti - kaj kio devas resti profunde homa.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "La fundamentoj de algoritma potenco kaj datenoj kiel strategia rimedo.",
+        "Semiconductors, komputiko kapacito, nubinfrastrukturo, datencentroj, kaj energio.",
+        "Platformoj, densa influo, rekomendsistemoj, kaj publikatento.",
+        "Surveillance, aŭtomatigitaj decidoj, ciberpotenco, sekureco, kaj strategiaj vundeblecoj.",
+        "Tutmonda konkurado, teknologia dependeco, kaj cifereca suvereneco.",
+        "Administrado, libereco, respondigebleco, kaj la reguloj formantaj teknologian potencon."
+      ],
+      "takeaways": [
+        "Mapo de la infrastrukturo apoganta modernan AI.",
+        "Kompreno de la strategia graveco de datenoj, fritoj, nubkapacito, kaj platformoj.",
+        "kadro por ekzamenado de teknologia dependeco kaj cifereca suvereneco.",
+        "Neformataj demandoj pri administrado, cibersekureco, gvatado, kaj respondigebleco."
+      ],
+      "package": [],
+      "title": "EMPIRE",
+      "subtitle": "Kiu kontrolas la Inteligentecon kiu kontrolas nian mondon?",
+      "strapline": "Enketo de la infrastrukturo kaj institucioj malantaŭ algoritma potenco.",
+      "overview": "Artefarita inteligenteco ankaŭ estas infrastrukturo de potenco. Ĝia influo ripozas sur datenoj, semikonduktaĵoj, komputiko kapacito, nubplatformoj, energio, kapitalo, kaj la reguloj kiuj regas aliron al ili. La ALGORITHM EMPIRE sekvas tiujn fundamentojn por ekzameni kiuj posedas, kontrolojn, kaj dependas de la sistemoj formantaj la ciferecan mondon. Ĝi ligas teknologian koncentriĝon kun ekonomia konkurado, nacia sekureco, cifereca suvereneco, gvatado, kaj publika respondigebleco. Prefere ol trakti AI kiel izolitan inventon, la libro demandas kiel kontrolo de sia subesta infrastrukturo povas influi landojn, instituciojn, entreprenojn, kaj ĉiutagecon.",
+      "audience": "Studentoj, komercgvidantoj, edukistoj, politikestroj, teknologioprofesiuloj, kaj legantoj interesitaj pri AI, geopolitiko, teknologipolitiko, cibersekureco, ekonomiko, kaj internacia konkurado.",
+      "format": "Cifereca ZIP-pakaĵo",
+      "structure": "15 ĉapitroj",
+      "delivery": "Tuj cifereca elŝutas tra Gumroad",
+      "cta": "Sekvu la infrastrukturon. Komprenu la potencon. Demando kiu metas la regulojn.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Kial tasko estas pli ol listo de taskoj - kaj kial taskomalkovro ne estas prognozo de laborperdo.",
+        "La ŝanĝo de aŭtomatigo ĝis kunlaboro kaj la organizaj elektoj malantaŭ ĝi.",
+        "Ŝanĝante okupojn, produktivecon, kapablojn, trankviligadon, kaj edukon.",
+        "Kunlaboristoj, agentoj, delegitaj taskoj, kaj la daŭra rolo de homa juĝo.",
+        "Malgrandaj entreprenoj, entreprenemo, adoptobarieroj, kaj teknologia dependeco.",
+        "Algorithmic-administrado, laborejmonitorado, laboristvoĉo, privateco, respondigebleco, kaj justa dungado."
+      ],
+      "takeaways": [
+        "Pli preciza maniero pensi pri aŭtomatigo kaj dungadprognozoj.",
+        "kadro por analizado de produktiveco kaj demandado kiu profitas.",
+        "Praktikaj perspektivoj por laboristoj, dungantoj, edukistoj, kaj politikestroj.",
+        "Hom-centrita normo por respondeca adopto kaj justaj laborejaj sekurigiloj."
+      ],
+      "package": [],
+      "title": "La LAST JOB",
+      "subtitle": "Kiel AI Transformo Laboro - Kaj Kio Homoj Devas Fari Sekva",
+      "strapline": "Klara ekzameno de laboro, laboristoj, kaj la elektoj malantaŭ justa transiro.",
+      "overview": "AI ŝanĝas la taskojn kiujn homoj rezultas, la kapabloj dungantoj aprezas, kaj la manieron organizoj strukturlaboro. Sed nek amasa laborperdo nek senlabora prospero estas fidinda priskribo de kio venas venonta. La LAST JOB apartigas tasko aŭtomatigon de asertoj ĉirkaŭ tutaj okupoj, kaj ekzamenas kiel teknologio povas refraki produktivecon, laborkvaliton, salajrojn, ŝancon, kaj malegalecon. Ĝi pripensas la elektojn alfrontantajn laboristojn, dungantojn, edukistojn, entreprenojn, kaj registarojn - kaj la politikojn kaj praktikajn respondojn kiuj povas apogi justan transiron en kiu homoj retenas dignon, voĉon, kaj ŝancon.",
+      "audience": "Laboristoj, studentoj, laborserĉantoj, edukistoj, dungantoj, manaĝeroj, entreprenistoj, politikofaristoj, kaj legantoj maltrankvilaj ĉirkaŭ dungado, ekonomia ŝanĝo, laborejaj rajtoj, kaj la estonteco de homa kontribuo.",
+      "format": "Cifereca ZIP-pakaĵo",
+      "structure": "15 ĉapitroj",
+      "delivery": "Tuj cifereca elŝutas tra Gumroad",
+      "cta": "La estonteco de laboro estas homa elekto. Komprenu la fortojn - kaj helpas formi la rezulton.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "La AI POWER GAME - komprenas la fundamentojn kaj sekvojn de la nova spionaĝo.",
+        "La AI BLACK BOX - ekzamenas kaŝajn sistemojn, taksadon, klareblecon, kaj malatento-eraron.",
+        "La HUMANO TEST - pripensas dignon, identecon, privatecon, liberecon, kaj homan agentejon.",
+        "La ALGORITHM EMPIRE - esploras datenojn, fritojn, platformojn, infrastrukturon, kaj ciferecan potencon.",
+        "La LAST JOB - esploras ŝanĝi laboron, kapablojn, produktivecon, kaj justan hom-centritan transiron."
+      ],
+      "takeaways": [
+        "Kvin ligitaj perspektivoj prefere ol ununura mallarĝa vido de AI.",
+        "Poluita kompreno preter hipe, timo, kaj simplismaj prognozoj.",
+        "Ligoj inter teknologio, ekonomiko, socio, etiko, kaj administrado.",
+        "Demandoj kaj kadroj por personaj, organizaj, instruaj, kaj publika-policaj decidoj."
+      ],
+      "package": [],
+      "title": "La AI AGE",
+      "subtitle": "La COMPITE FIVE-BOOK COLLEC",
+      "strapline": "Kvin esencaj libroj. Unu konektita vojaĝo tra la aĝo de artefarita inteligenteco.",
+      "overview": "La AI AGE alportas kune kvin komplementajn librojn por krei pli larĝan vidon de artefarita inteligenteco kaj la elektoj ĉirkaŭantaj ĝin. La kolekto moviĝas de la fundamentoj kaj kaŝaj laborado de AI al siaj implicoj por homaj valoroj, la tutmonda infrastrukturo de teknologia potenco, kaj la estonteco de laboro. Ĉiu volumeno aliras malsaman parton de la sama transformo; kune, ili ligas teknikajn evoluojn kun ekonomiaj, sociaj, etikaj, kaj instituciaj demandoj. Tio estas strukturita legadvojaĝo por iu ajn kiu deziras pli ol izolitajn fraptitolojn aŭ ununuran perspektivon sur AI.",
+      "audience": "Studentoj, profesiuloj, edukistoj, entreprenistoj, komercestroj, teknologioterapiistoj, politikestroj, kaj scivolemaj legantoj serĉantaj larĝan, hom-centritan komprenon de AI kaj ĝiaj sekvoj.",
+      "format": "Kvin-libra cifereca kolekto",
+      "structure": "5 kompletaj libroj",
+      "delivery": "Cifereca aliro al la kvin inkluditaj titoloj tra via Gumroad aĉeto biblioteko",
+      "cta": "Legu la ligitan rakonton de la sistemoj de AI, potenco, homa signifo, kaj estonteco.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

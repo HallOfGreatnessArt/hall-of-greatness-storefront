@@ -1136,9 +1136,228 @@
     "searchEbooks": "Maghanap ng e-books...",
     "searchCourses": "Hanapin ang mga kurso sa edukasyon...",
     "ebookItems": "aklat",
-    "courseItems": "mga kurso"
+    "courseItems": "mga kurso",
+    "landingLanguage": "Pumili ng wika",
+    "landingBuy": "Bumili / download",
+    "landingDelivery": "Kagyat na digital na paghahatid pagkatapos bumili. Repasuhin ang mga detalye ng produkto bago mag - checkout.",
+    "landingStory": "ANG KUWENTO",
+    "landingStoryHeading": "Ang kuwento sa likod ng akdang ito",
+    "landingDetails": "MGA PRODUKTAIL",
+    "landingDetailsHeading": "Kung ano ang kasali at kung ano ang dapat malaman",
+    "landingRelated": "MAG - EKPLORE",
+    "landingRelatedHeading": "Higit pa ang matuklasan mula sa PAGTULOG",
+    "landingPurchase": "IGAWA MO ITO",
+    "landingPurchaseHeading": "Dalhin ninyo ang gawaing ito sa inyong daigdig.",
+    "landingReadMore": "Basahin ang buong kuwento",
+    "landingSecureCheckout": "Matatag na Pagsusuri sa Gumroad",
+    "landingDigitalOnly": "Digital na produkto lamang · Walang pisikal na bagay ang ipadadala",
+    "landingDetailProductType": "Uri ng produkto",
+    "landingDetailDelivery": "Digital na paghahatid",
+    "landingDetailPhysical": "Pisikal na bagay",
+    "landingDetailPrinting": "Paglilimbag",
+    "landingDetailUsage": "Paggamit at Pamato",
+    "landingDetailFiles": "Kabilang ang mga talaksan",
+    "landingDetailCollection": "Pagkolekta ng mga nilalaman",
+    "landingMetaAuthor": "Awtor",
+    "landingMetaPublisher": "Tagapaglathala",
+    "landingMetaLanguage": "Wika ng aklat",
+    "landingMetaStructure": "Pag - iingat",
+    "landingMetaFormat": "Kamag - anak",
+    "landingMetaDelivery": "Pagpapalaya",
+    "landingReaderValue": "PAGBABASA SA BALUE",
+    "landingReaderValueHeading": "Kung ano ang matatamo mo sa pagbabasa",
+    "landingAudience": "MAHIRAP NA MGA TANONG",
+    "landingAudienceHeading": "Sino ang aklat na ito?",
+    "landingEdition": "PAG - AABULOY AT PAGTANGGAP",
+    "landingEditionHeading": "Talaan ng mga Nilalaman",
+    "landingPackage": "ANG IYONG PANGANGARAL",
+    "landingPackageHeading": "Kung ano ang kasali",
+    "landingCollection": "ANG KABUTIHAN",
+    "landingCollectionHeading": "Suriin ang kumpletong koleksiyon",
+    "landingContinue": "HABANG NAGBABASA KA",
+    "landingTrust": "Matatag na teleserye sa Gumroad · Digital na paghahatid",
+    "landingDetailStructure": "Ang kayarian ng aklat"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Ang pagtaas ng ekonomiya ng AI-fellown at ang mga pwersa ay nagpabilis ng pag-aampon.",
+        "Kung paano gumagana, natututo, at gumagawa ng mga output ang mga modernong sistema ng AI.",
+        "Ang data, chips, computing kapasidad, at imprastraktura sa likod ng AI.",
+        "Pangglobong kompetisyon at ang nagbabagong pagkakatimbang ng impluwensiya ng teknolohiya.",
+        "Trabaho, kasanayan, negosyo, at ang namamalaging halaga ng abuloy ng tao.",
+        "Katapatan sa impormasyon, katiwasayan, pagtitiwala, mga limitasyon, karapatan, at responsableng paggamit."
+      ],
+      "takeaways": [
+        "Isang maliwanag at madaling maunawaang bokabularyo para sa pag - unawa sa ngayon ay bumago ang AI.",
+        "Isang balangkas para sa pagsusuri ng mga implikasyon ng AIsuks para sa trabaho, negosyo, at lipunan.",
+        "Mas mabuting mga tanong sa pagsusuri ng pagkamaaasahan, katiwasayan, pananagutan, at responsableng gamit.",
+        "Isang AI Ready Playbook na nagpapangyaring maging praktikal na mga hakbang ang pagkaunawa."
+      ],
+      "package": [
+        "ANG AI POWER GAME.pdf — ang digital na aklat sa PDF format.",
+        "ANG AI POWER GAME.epub — isang edisyon na maaaring baguhin para sa magkakaugnay na mga e-basahin at basahin ang mga app.",
+        "BUYER GUIDE.md — download at magagamit na patnubay.",
+        "PERSONAL USE LICENSE.md — personal-use na mga pahintulot at kondisyon.",
+        "PRODUCT INFORMATION.md — edisyon at impormasyon tungkol sa produkto.",
+        "PAGBABASA AND ACTION GUIDE.md — isang kasamang giya para sa pagbubulay - bulay at pagkakapit.",
+        "AI READIDE CEKLIST.md — isang praktikal na talaan ng mga handang tumulong.",
+        "WELCOME AND THANK YOU.md — isang mensahe mula sa mamamahayag.",
+        "SHA256SUMS.txt — mga tseke para sa pagtiyak sa katapatan ng file."
+      ],
+      "title": "ANG AIRY GOME",
+      "subtitle": "• THRAVE",
+      "strapline": "Isang praktikal na giya sa mga puwersa na muling sumisira sa bagong panahon ng katalinuhan.",
+      "overview": "Binabago ng artipisyal na katalinuhan kung paano lumalago ang ekonomiya, ang mga negosyo ay nakikipagkompetensiya, ang mga tao ay nagtatrabaho, ang mga impormasyon ay lumalaganap, at ang mga bansa ay gumagamit ng impluwensiya. Gayunman bihirang ipaliwanag ng mga ulong - balita ang mga sistema sa ilalim ng mga pagbabagong ito. Pinag-uugnay ng aklat na ito ang mga pundasyon ng AI—data, mga modelo, komputasyon, at imprastrakturang pang-edukasyon sa kanilang mga kahihinatnan para sa mga pamilihan, karera, institusyon, at lipunan. Sinusuri nito kapuwa ang mga pagkakataon at mahihirap na tanong tungkol sa pagtitiwala, katiwasayan, pananagutan, at kontribusyon ng tao. Ang layunin ay praktikal na pagkaunawa: pagtulong sa mga mambabasa na makilala kung ano ang nagbabago, magtanong ng mas mabuting mga tanong, at gumawa ng mas may kabatirang mga pagpili.",
+      "audience": "Ang mga mambabasa, estudyante, propesyonal, negosyante, lider ng negosyo, edukador, at mga gumagawa ng desisyon na nagnanais maunawaan ang epekto ng AI’s nang hindi nangangailangan ng isang programming background.",
+      "format": "PDF + EPUB",
+      "structure": "12 kabanata + AI Ready Playbook",
+      "delivery": "Isang ZIP download na naglalaman ng 9 na talaksan ng parokyano",
+      "cta": "Unawain ang mga puwersa. Gumawa ng matatalinong pasiya. Maghanda para sa susunod.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacity at transparency: kung ano ang isinisiwalat, ikinukubli, at ginagawang mahirap na malaman ng mga sistema ng AI.",
+        "Mga modelo, pagsasanay ng datos, pag-aaral ng padron, at paglalahat.",
+        "Chips, computing forces, data, at imprastraktura sa likod ng AI.",
+        "Benchmarks, pagtatasa, pagkamaaasahan, at ang mga hangganan ng mga pag - aangkin sa paggawa.",
+        "Ang pagpapaliwanag at ang pagbibigay - kahulugan sa mga paliwanag ay hindi mapatunayan.",
+        "Bias, kawalang - katiyakan, may pagtitiwalang mga pagkakamali, mga ahente ng AI, pahintulot, mabilis na iniksiyon, at pangangasiwa ng tao."
+      ],
+      "takeaways": [
+        "Mas malinaw na bokabularyo para sa iba't ibang anyo ng AI opacity.",
+        "Ang mas malakas na pagkaunawa sa kung paano natututo at lumilikha ng mga output ang mga modelo.",
+        "Mapanganib na mga kasangkapan sa pagsusuri ng mga benkmark, pag - aangkin sa paggawa, at mga paliwanag ng AI.",
+        "Ang praktikal na kabatiran tungkol sa pagkiling, kawalang - katiyakan, pagpapahintulot ng ahente, at pananagutan."
+      ],
+      "package": [],
+      "title": "ANG AI BLACK BOX",
+      "subtitle": "Pag - unawa sa Natatagong mga Sistema sa Likod ng Praktikal na Katalinuhan",
+      "strapline": "Tumingin sa kabila pa roon ng sagot. Suriin ang mga sistema, katibayan, at limitasyon sa likod ng AI.",
+      "overview": "Ang isang sistema ng AI ay maaaring magtinging tiyak samantalang hindi gaanong nakikita kung paano ginawa ang sagot nito. ANG AI BLACK BOX ay sumusuri sa agwat sa pagitan ng matatas na output at ng tunay na pagkaunawa. Sinusuri nito kung paanong ang mga modelo ay sinasanay, kung paano hinuhubog ng impormasyon at ng komputing imprastraktura ang kanilang mga kakayahan, kung anong mga benkmark at mga paliwanag ang hindi makapagsasabi sa atin ng mga kondisyon, at kung saan bumabangon ang pagkiling, kawalang - katiyakan, at may pagtitiwalang mga pagkakamali. Isinasaalang - alang din nito ang mas bagong mga hamon na kinasasangkutan ng mga ahente ng AI, mga pahintulot na ipinagkaloob, mabilis na iniksiyon, at pangangasiwa ng tao. Ang mga mambabasa ay nasasangkapan upang pag - alinlanganan ang mga pag - aangkin sa paggawa at alamin kung ang pagtitiwala sa isang sistemang AI ay makatuwiran.",
+      "audience": "Ang mga mag-aaral, edukador, propesyonal, manedyer, tagapagpaunlad, tagagawa ng patakaran, at mga mausisang mambabasa na nagnanais maunawaan at tanungin ang AI nang hindi kinakailangang maging mga espesyalista sa pag-aaral ng makina.",
+      "format": "Digital ZIP pakete",
+      "structure": "12 kabanata",
+      "delivery": "Kagyat na digital download sa pamamagitan ng Gumroad",
+      "cta": "Higit pa sa sinasabi ni AI ang gawin mo. Unawain kung ano ang maaaring gawin ng mga sistema nito.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Ang halaga, dignidad, at ang kahulugan ng pagsulong ng tao.",
+        "Pagkakakilanlan, pagiging makasarili, memorya, at personal na mga salaysay.",
+        "Ang pagiging palaisip, emosyon, empatiya, at ang mga hangganan ng panlabas na ebidensiya.",
+        "Pag - ibig, mga kaugnayan, pag - iingat, at pag - aari.",
+        "Pribadong buhay, pagmamatyag, kalayaan, awtonomiya, at ahensiya ng tao.",
+        "Edukasyon, mga susunod na henerasyon, trabaho, hindi pagkakapantay-pantay, karapatang pantao, at mga posibleng hinaharap na hinubog ng superintelligence."
+      ],
+      "takeaways": [
+        "Isang balangkas para sa pagkakaiba ng kakayahan ng makina mula sa halaga ng tao.",
+        "Isang mas malinaw na pananaw sa etikal na mga tanong na ibinangon ng mas may kakayahang AI.",
+        "Ang mas malalim na pagkaunawa kung bakit ang pribadong buhay, kalayaan, dignidad, at ahensiya ay nangangailangan ng proteksiyon.",
+        "Mga tanong na human-centred upang kumapit sa teknolohiya, institusyon, at pampublikong patakaran."
+      ],
+      "package": [],
+      "title": "ANG KASAYSAYAN NG TAO",
+      "subtitle": "Mananatili Bang Tao ang Sangkatauhan sa Panahon ng Superintelligence?",
+      "strapline": "Ang isang human-centred na pagsisiyasat sa mga pamantayang teknolohiya ay hindi dapat mag-iba.",
+      "overview": "Habang ang artipisyal na katalinuhan ay nagiging mas may kakayahan, ang sentral na katanungan ay hindi lamang kung ano ang magagawa ng mga makina. Ito ang dapat ingatan ng mga tao habang lumalawak ang teknolohikal na kapangyarihan. ANG KARUNUNGAN SA TAO ay sumusuri sa mga pamantayan na humuhubog sa isang makabuluhang buhay ng tao: dignidad, pagkakakilanlan, kamalayan, emosyon, mga kaugnayan, pangangalaga, pribadong buhay, kalayaan, at ang kakayahang pumili. Isinasaalang - alang nito kung paanong ang mga pamantayang ito ay maaaring hamunin ng higit at higit na may kakayahang mga sistema, at kung ano ang magagawa ng mga indibiduwal, mga institusyon, at mga lipunan upang panatilihin ang kagalingan at ahensiya ng tao sa sentro ng mga pasiya tungkol sa hinaharap.",
+      "audience": "Ang mga mambabasang interesado sa AI, etika, pilosopiya, karapatang pantao, edukasyon, patakarang panlipunan, at ang kinabukasan ng ahensiyang pantao na Munichi ay kinabibilangan ng mga mag-aaral, edukador, propesyonal, at mga mambabatas ng desisyon.",
+      "format": "Digital ZIP pakete",
+      "structure": "15 kabanata",
+      "delivery": "Kagyat na digital download sa pamamagitan ng Gumroad",
+      "cta": "Suriin kung ano ang dapat na maging proteksiyon ng pag - unlad upang maingatan ang mga bagay na dapat manatiling lubhang makatao.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Ang mga pundasyon ng kapangyarihang algorithmiko at datos bilang isang stratehikong mapagkukunan.",
+        "Ang mga semiconductor, computing capital, cloud imprastraktura, data center, at enerhiya.",
+        "Mga platform, nakatutok na impluwensiya, sistemang rekomendasyon, at atensiyong pampubliko.",
+        "Ang kawalang - ingat, awtomatikong mga pasiya, kapangyarihan ng cyber, katiwasayan, at estratehikong mga kakayahan.",
+        "Pangglobong kompetisyon, pagdepende sa teknolohiya, at digital na soberanya.",
+        "Ang pamamahala, kalayaan, pananagutan, at ang mga alituntunin na humuhubog sa teknolohikal na kapangyarihan."
+      ],
+      "takeaways": [
+        "Isang mapa ng imprastraktura na sumusuporta sa modernong AI.",
+        "Ang pagkaunawa sa estratehikong kahalagahan ng impormasyon, chips, kapasidad ng ulap, at mga plataporma.",
+        "Isang balangkas para sa pagsusuri ng teknolohikal na pagdepende at digital na soberanya.",
+        "May kabatirang mga tanong tungkol sa pamamahala, cybersecurity, pagmamanman, at pananagutan."
+      ],
+      "package": [],
+      "title": "ANG ALGORITHM EMPIRE",
+      "subtitle": "Sino ang Kumokontrol sa Katalinuhan na Kumokontrol sa Ating Daigdig?",
+      "strapline": "Isang imbestigasyon ng imprastraktura at mga institusyon sa likod ng kapangyarihang algorithmiko.",
+      "overview": "Ang artipisyal na katalinuhan ay isa ring imprastraktura ng kapangyarihan. Ang impluwensiya nito ay nakasalalay sa data, semiconductors, computing capacity, ulap platform, enerhiya, kapital, at sa mga tuntunin na namamahala sa pagkuha nito. ANG ALGORITHM EMPIRE ay sumusunod sa mga pundasyong ito upang suriin kung sino ang nagmamay - ari, kumokontrol, at umaasa sa mga sistemang humuhubog sa daigdig ng digital. Iniuugnay nito ang teknolohikal na pagtutuon sa kompetisyon sa ekonomiya, pambansang seguridad, digital na soberanya, pagmamatyag, at pananagutan ng publiko. Sa halip na ituring ang AI bilang isang nabubukod na imbensiyon, itinatanong ng aklat kung paanong ang pagkontrol sa pangunahing imprastraktura nito ay maaaring makaapekto sa mga bansa, institusyon, negosyo, at pang - araw - araw na buhay.",
+      "audience": "Ang mga estudyante, lider ng negosyo, edukador, tagagawa ng patakaran, propesyonal sa teknolohiya, at mga mambabasa na interesado sa AI, geopolitika, patakaran sa teknolohiya, seguridad sa cyber, ekonomiya, at internasyonal na kompetisyon.",
+      "format": "Digital ZIP pakete",
+      "structure": "15 kabanata",
+      "delivery": "Kagyat na digital download sa pamamagitan ng Gumroad",
+      "cta": "Sundan ang imprastraktura. Unawain ang kapangyarihan. Tanungin kung sino ang nagtatakda ng mga tuntunin.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Kung bakit ang isang trabaho ay higit pa sa isang talaan ng mga atas at kung bakit ang pagkalantad sa trabaho ay hindi isang paghula ng kawalan ng trabaho.",
+        "Ang pagbabago mula sa awtomasyon tungo sa pakikipagtulungan at ang mga pagpili ng organisasyon sa likod nito.",
+        "Nagbabagong mga hanapbuhay, produksiyon, kasanayan, muling paggawa, at edukasyon.",
+        "Mga kamanggagawa, ahente, mga atas na iniatas sa akin, at ang patuloy na bahagi ng paghatol ng tao.",
+        "Maliliit na negosyo, negosyo, mga hadlang sa pag - aampon, at teknolohikal na pagdepende.",
+        "Algorithmic management, pagsubaybay sa dako ng trabaho, tinig ng manggagawa, pribadong buhay, pananagutan, at patas na trabaho."
+      ],
+      "takeaways": [
+        "Isang mas tiyak na paraan upang pag - isipan ang tungkol sa awtomasyon at mga hula tungkol sa trabaho.",
+        "Isang balangkas para sa pagsusuri sa produksiyon at pagtatanong kung sino ang nakikinabang.",
+        "Praktikal na mga pananaw para sa mga manggagawa, amo, edukador, at mga gumagawa ng patakaran.",
+        "Isang human-centred na pamantayan para sa responsableng pag-aampon at patas na lugar ng trabaho ay nag-iingat."
+      ],
+      "package": [],
+      "title": "ANG HULING JOB",
+      "subtitle": "Kung Paano Magbabagong - Anyo ang AI",
+      "strapline": "Isang malinaw-eyed na pagsusuri ng trabaho, mga manggagawa, at ang mga pagpipilian sa likod ng isang patas na transaksyon.",
+      "overview": "Binabago ng AI ang mga gawaing ginagampanan ng mga tao, ang mga kasanayang ginagampanan ng mga nagpapatrabaho, at ang paraan ng pag - oorganisa ng mga organisasyon. Subalit hindi ang lansakang pagkawala ng trabaho ni ang walang - kahirap - hirap na kasaganaan ang maaasahang paglalarawan sa susunod. ANG HULING JOB ay naghihiwalay sa mga pag - aangkin tungkol sa buong mga hanapbuhay, at sinusuri kung paano maaaring baguhin ng teknolohiya ang produksiyon, kalidad ng trabaho, sahod, pagkakataon, at pagkadi - pantay - pantay. Isinasaalang - alang nito ang mga pagpili na nakakaharap ng mga manggagawa, mga amo, mga edukador, mga negosyo, at mga pamahalaan na tumatanggap ng mga patakaran at praktikal na mga pagtugon na maaaring sumuporta sa isang patas na pagbabago kung saan pinananatili ng mga tao ang dignidad, tinig, at pagkakataon.",
+      "audience": "Ang mga manggagawa, estudyante, naghahanap ng trabaho, edukador, amo, manedyer, negosyante, tagagawa ng patakaran, at mga mambabasa ay nababahala tungkol sa trabaho, pagbabago ng ekonomiya, mga karapatan sa trabaho, at sa kinabukasan ng kontribusyon ng tao.",
+      "format": "Digital ZIP pakete",
+      "structure": "15 kabanata",
+      "delivery": "Kagyat na digital download sa pamamagitan ng Gumroad",
+      "cta": "Ang kinabukasan ng trabaho ay isang pagpili ng tao. Ang pag - unawa sa mga puwersa ng tren ay tumutulong upang hubugin ang kalalabasan.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "ANG AI GARME — unawain ang mga pundasyon at mga resulta ng bagong panahon ng katalinuhan.",
+        "ANG AI BLACK BOX — suriin ang natatagong mga sistema, pagtatasa, pagpapaliwanag, at pangangasiwa.",
+        "ANG KARAPATAN NG TAO — isaalang - alang ang dignidad, pagkakakilanlan, pribadong buhay, kalayaan, at ahensiya ng tao.",
+        "ANG ALGORITHM EMPIRE — imbestigahan ang impormasyon, chips, plataporma, imprastraktura, at digital power.",
+        "ANG HULING JOB — galugarin ang nagbabagong trabaho, kasanayan, produksiyon, at isang patas na human-centred transition."
+      ],
+      "takeaways": [
+        "Limang magkakaugnay na perspektibo sa halip na isang nag-iisang makitid na pananaw ng AI.",
+        "Isang timbang na pagkaunawa na hindi kayang unawain, katakutan, at simpleng mga hula.",
+        "Mga kaugnayan sa pagitan ng teknolohiya, ekonomiya, lipunan, etika, at pamamahala.",
+        "Mga tanong at balangkas para sa mga pagpapasiyang personal, pang-organisasyon, pang-edukasyon, at pang-agham."
+      ],
+      "package": [],
+      "title": "ANG AI WIKA",
+      "subtitle": "ANG COMPLETE FIVE-BOOKEKSIYON",
+      "strapline": "Limang mahahalagang aklat. Ang isang magkakaugnay na paglalakbay sa panahon ng artipisyal na katalinuhan.",
+      "overview": "ANG AIAGE ay nagsasama - sama ng limang magkakaugnay na aklat upang lumikha ng mas malawak na pangmalas sa artipisyal na katalinuhan at sa mga mapagpipiliang nakapaligid dito. Ang koleksiyon ay gumagalaw mula sa mga pundasyon at nakakubling mga gawa ng AI hanggang sa mga implikasyon nito para sa mga pagpapahalaga ng tao, ang pandaigdigang imprastraktura ng kapangyarihang teknolohikal, at ang kinabukasan ng paggawa. Ang bawat tomo ay lumalapit sa iba't ibang bahagi ng iisang pagbabago; kasama nito, pinag - uugnay nito ang teknikal na mga pagsulong sa mga tanong tungkol sa ekonomiya, lipunan, etika, at institusyon. Ito ay isang isinaayos na paglalakbay sa pagbabasa para sa sinuman na nagnanais ng higit pa sa nabubukod na mga ulong - balita o isang pangmalas sa AI.",
+      "audience": "Ang mga mag-aaral, propesyonal, edukador, negosyante, lider ng negosyo, nagsagawa ng teknolohiya, gumagawa ng patakaran, at mausisang mambabasa ay naghahanap ng isang malawak at makatao-gitnang pagkaunawa sa AI at sa mga kahihinatnan nito.",
+      "format": "Limang-aklat na koleksiyong digital",
+      "structure": "5 kumpletong aklat",
+      "delivery": "Kasama sa limang digital na magagamit ang mga titulo sa iyong aklatan para sa pagbili sa Gumroad",
+      "cta": "Basahin ang kaugnay na kuwento ng mga sistema ng AIixis, kapangyarihan, kahulugan ng tao, at kinabukasan.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

@@ -1136,9 +1136,228 @@
     "searchEbooks": "Hľadať e-knihy...",
     "searchCourses": "Hľadať vzdelávacie kurzy...",
     "ebookItems": "knihy",
-    "courseItems": "kurzy"
+    "courseItems": "kurzy",
+    "landingLanguage": "Vyberte jazyk",
+    "landingBuy": "Kúpiť / stiahnuť",
+    "landingDelivery": "Okamžité digitálne dodanie po nákupe. Pred pokladňou si prezrite detaily výrobku.",
+    "landingStory": "PRÍBEH",
+    "landingStoryHeading": "Príbeh za touto prácou",
+    "landingDetails": "ÚDAJE O VÝROBKU",
+    "landingDetailsHeading": "Čo je zahrnuté a čo vedieť",
+    "landingRelated": "VIAC",
+    "landingRelatedHeading": "Objavte viac z HLAVY VEĽKOSTI",
+    "landingPurchase": "Urob to ty.",
+    "landingPurchaseHeading": "Priveď túto prácu do svojho sveta.",
+    "landingReadMore": "Prečítajte si celý príbeh",
+    "landingSecureCheckout": "Bezpečná kontrola cez Gumroad",
+    "landingDigitalOnly": "Iba digitálny produkt · Nebude dodaná žiadna fyzická položka",
+    "landingDetailProductType": "Typ výrobku",
+    "landingDetailDelivery": "Digitálne doručovanie",
+    "landingDetailPhysical": "Fyzická položka",
+    "landingDetailPrinting": "Tlač",
+    "landingDetailUsage": "Použitie a licencia",
+    "landingDetailFiles": "Zahrnuté súbory",
+    "landingDetailCollection": "Obsah zberu",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Vydavateľ",
+    "landingMetaLanguage": "Jazyk knihy",
+    "landingMetaStructure": "Štruktúra",
+    "landingMetaFormat": "Formát",
+    "landingMetaDelivery": "Dodanie",
+    "landingReaderValue": "HODNOTA READERU",
+    "landingReaderValueHeading": "Čo získate z čítania",
+    "landingAudience": "PREDLOŽENÍ ČITATELIA",
+    "landingAudienceHeading": "Pre koho je táto kniha?",
+    "landingEdition": "VYDANIE A POSKYTOVANIE",
+    "landingEditionHeading": "Informácie o vydaní",
+    "landingPackage": "VAŠE SLONOVINY",
+    "landingPackageHeading": "Čo je zahrnuté",
+    "landingCollection": "ZBER",
+    "landingCollectionHeading": "Preskúmajte kompletnú kolekciu",
+    "landingContinue": "Pokračovať v čítaní",
+    "landingTrust": "Bezpečná kontrola cez Gumroad · Digitálne dodanie",
+    "landingDetailStructure": "Štruktúra knihy"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Vzostup hospodárstva založeného na umelej inteligencii a sily urýchľujúce prijatie.",
+        "Ako moderné systémy AI fungujú, učia sa a produkujú výstupy.",
+        "Údaje, čipy, výpočtová kapacita a infraštruktúra za AI.",
+        "Globálna hospodárska súťaž a meniaca sa rovnováha technologického vplyvu.",
+        "Práca, zručnosti, podnikanie a trvalá hodnota ľudského prínosu.",
+        "Bezúhonnosť informácií, bezpečnosť, dôvera, obmedzenia, práva a zodpovedné používanie."
+      ],
+      "takeaways": [
+        "Jasná, prístupná slovná zásoba pre pochopenie dnes je AI transformácie.",
+        "Rámec pre posudzovanie vplyvu AI a vplyvu na prácu, podnikanie a spoločnosť.",
+        "Lepšie otázky pre hodnotenie spoľahlivosti, bezpečnosti, zodpovednosti a zodpovedného využívania.",
+        "Učebnica Al Readiness, ktorá mení porozumenie na ďalšie praktické kroky."
+      ],
+      "package": [
+        "The AI POWER GAME.pdf",
+        "THE AI POWER GAME.Epub",
+        "BUYER GUIDE.md",
+        "Osobné USE LICENSE.md",
+        "PRODUCT INFORMATION.md",
+        "READING AND ACTION GUIDE.md",
+        "AI  READINESS CHECKLIST.md",
+        "WELCOME AND THANK YOU.md",
+        "SHA256SUMS.txt"
+      ],
+      "title": "Constellation name (optional)",
+      "subtitle": "DOHODA • PRÍSPEVOK • TRIVE",
+      "strapline": "Praktický sprievodca silami pretvárajúcimi nový vek inteligencie.",
+      "overview": "Umelá inteligencia pretvára rast ekonomík, konkurencieschopnosti podnikov, práce ľudí, obehu informácií a vplyvu štátov. No titulky len zriedka vysvetľujú systémy pod týmito zmenami. Táto kniha spája základy dát, modelov, výpočtovej techniky a infraštruktúry s ich dôsledkami na trhy, kariéru, inštitúcie a spoločnosť. Skúma príležitosti a zložité otázky týkajúce sa dôvery, bezpečnosti, zodpovednosti a ľudského prínosu. Cieľom je praktické porozumenie: pomôcť čitateľom rozpoznať, čo sa mení, klásť lepšie otázky a robiť informovanejšie rozhodnutia.",
+      "audience": "Čitatelia, študenti, profesionáli, podnikatelia, podnikateľskí lídri, pedagógovia, a rozhodovacie orgány, ktorí chcú pochopiť vplyv AI",
+      "format": "PDF + EPUB",
+      "structure": "12 kapitoly + AI čitateľnosť Učebnica",
+      "delivery": "Jeden ZIP download obsahujúci 9 zákazníckych súborov",
+      "cta": "Pochopte sily. Rozhodnite sa informovane. Pripravte sa na to, čo príde ďalej.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacita a transparentnosť: čo systémy AI odhaľujú, skrývajú a sťažujú ich poznanie.",
+        "Modely, tréningové údaje, vzor učenia a zovšeobecnenie.",
+        "Chips, výpočtové zdroje, dáta, a infraštruktúra za AI.",
+        "Referenčné hodnoty, hodnotenie, spoľahlivosť a limity nárokov na plnenie.",
+        "Vysvetliteľnosť a interpretovateľnosť a aké vysvetlenia nemožno stanoviť.",
+        "Bias, neistota, sebavedomé chyby, AI agenti, povolenia, rýchle injekcie, a ľudský dohľad."
+      ],
+      "takeaways": [
+        "Jasnejšia slovná zásoba pre rôzne formy opacity AI.",
+        "Silnejšie pochopenie toho, ako sa modely učia a vytvárajú výstupy.",
+        "Kritické nástroje na posudzovanie referenčných hodnôt, nárokov na výkonnosť a vysvetlenia MH.",
+        "Praktické povedomie o zaujatosti, neistote, povoleniach agentov a zodpovednosti."
+      ],
+      "package": [],
+      "title": "AI BLACK BOX",
+      "subtitle": "Pochopenie skrytých systémov za umelou inteligenciou",
+      "strapline": "Pozri sa za odpoveď. Preskúmajte systémy, dôkazy a limity za AI.",
+      "overview": "Systém AI môže znieť isto, zatiaľ čo ponúka malú viditeľnosť v tom, ako bola jeho odpoveď vytvorená. AI BLACK BOX skúma túto medzeru medzi plynulý výstup a skutočné pochopenie. Skúma, ako sú modely vyškolené, ako dáta a výpočtová infraštruktúra formujú svoje schopnosti, aké referenčné hodnoty a vysvetlenia môžu a nemôžu nám povedať, a kde vznikajú predsudky, neistota a sebavedomé chyby. Uvažuje tiež o novších výzvach týkajúcich sa agentov UI, delegovaných povolení, okamžitej injekcie a ľudského dohľadu. Čitatelia sú vybavení na to, aby spochybňovali tvrdenia o výkonnosti a posúdili, kedy je oprávnené spoliehať sa na systém AI.",
+      "audience": "Študenti, pedagógovia, profesionáli, manažéri, vývojári, tvorcovia politík a zvedaví čitatelia, ktorí chcú pochopiť UI a spochybňovať ju bez toho, aby museli byť špecialisti na strojové vzdelávanie.",
+      "format": "Digitálny balík ZIP",
+      "structure": "12 kapitol",
+      "delivery": "Okamžité digitálne sťahovanie cez Gumroad",
+      "cta": "Prekroč to, čo Al hovorí. Pochopiť, čo jeho systémy môžu a nemôže ukázať.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Ľudská hodnota, dôstojnosť a význam pokroku.",
+        "Identita, sebectvo, pamäť a osobné príbehy.",
+        "Vedomie, emócie, empatia a hranice vonkajších dôkazov.",
+        "Láska, vzťahy, starostlivosť a spolupatričnosť.",
+        "Súkromie, dohľad, sloboda, autonómia a ľudská agentúra.",
+        "Vzdelávanie, budúce generácie, práca, nerovnosť, ľudské práva a možné budúcnosti formované superinteligenciou."
+      ],
+      "takeaways": [
+        "Rámec na rozlíšenie strojovej spôsobilosti od ľudskej hodnoty.",
+        "Jasnejší pohľad na etické otázky vyvolané čoraz schopnejšou UI.",
+        "Hlbšie pochopenie toho, prečo súkromie, sloboda, dôstojnosť a agentúra vyžadujú ochranu.",
+        "Otázky zamerané na človeka sa majú vzťahovať na technológie, inštitúcie a verejnú politiku."
+      ],
+      "package": [],
+      "title": "SKÚŠKA ĽUDNOSTI",
+      "subtitle": "Môže ľudstvo zostať človekom vo veku superinteligencie?",
+      "strapline": "Výskum technológie hodnôt zameraný na človeka nesmie vymiznúť.",
+      "overview": "Keďže umelá inteligencia je čoraz schopnejšia, ústrednou otázkou nie je jednoducho to, čo budú stroje schopné urobiť. Je to to, čo ľudia musia zachovať, keď sa rozrastá technologická sila. TEST ĽUDSTVA skúma hodnoty, ktoré formujú zmysluplný ľudský život: dôstojnosť, identitu, vedomie, emócie, vzťahy, starostlivosť, súkromie, slobodu a schopnosť voľby. Uvažuje o tom, ako tieto hodnoty môžu byť spochybnené stále viac schopnými systémami a čo jednotlivci, inštitúcie a spoločnosti môžu urobiť, aby sa ľudské blaho a fungovanie udržali v centre rozhodnutí o budúcnosti.",
+      "audience": "Čitatelia sa zaujímajú o UI, etiku, filozofiu, ľudské práva, vzdelávanie, sociálnu politiku a budúcnosť ľudských agentúr, vrátane študentov, pedagógov, odborníkov a činiteľov s rozhodovacou právomocou.",
+      "format": "Digitálny balík ZIP",
+      "structure": "15 kapitol",
+      "delivery": "Okamžité digitálne sťahovanie cez Gumroad",
+      "cta": "Preskúmajte, aký pokrok by mal chrániť a čo musí zostať hlboko ľudské.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Základy algoritmickej sily a dát ako strategický zdroj.",
+        "Polovodiče, výpočtová kapacita, cloudová infraštruktúra, dátové centrá a energetika.",
+        "Platformy, koncentrovaný vplyv, odporúčané systémy a pozornosť verejnosti.",
+        "Dohľad, automatizované rozhodnutia, kybernetická moc, bezpečnosť a strategická zraniteľnosť.",
+        "Globálna hospodárska súťaž, technologická závislosť a digitálna suverenita.",
+        "Riadenie, sloboda, zodpovednosť a pravidlá formujúce technologickú silu."
+      ],
+      "takeaways": [
+        "Mapa infraštruktúry podporujúcej moderné AI.",
+        "Pochopenie strategického významu údajov, čipov, cloudových kapacít a platforiem.",
+        "Rámec na preskúmanie technologickej závislosti a digitálnej suverenity.",
+        "Informované otázky týkajúce sa riadenia, kybernetickej bezpečnosti, dohľadu a zodpovednosti."
+      ],
+      "package": [],
+      "title": "ALGORITHMICKÝ RÁMEC",
+      "subtitle": "Kto ovláda inteligenciu, ktorá ovláda náš svet?",
+      "strapline": "Vyšetrovanie infraštruktúry a inštitúcií za algoritmickou energiou.",
+      "overview": "Umelá inteligencia je tiež infraštruktúra moci. Jej vplyv spočíva na údajoch, polovodičoch, výpočtovej kapacite, cloudových platformách, energii, kapitále a pravidlách, ktorými sa riadi prístup k nim. ALGORITHM EMPIRE sleduje tieto základy, aby preskúmala, kto vlastní, kontroluje a závisí od systémov formujúcich digitálny svet. Spája technologickú koncentráciu s hospodárskou súťažou, národnou bezpečnosťou, digitálnou suverenitou, dohľadom a verejnou zodpovednosťou. Kniha sa nezaobchádza s UI ako s izolovaným vynálezom, ale pýta sa, ako môže kontrola jej základnej infraštruktúry ovplyvniť krajiny, inštitúcie, podniky a každodenný život.",
+      "audience": "Študenti, vedúci predstavitelia podnikov, pedagógovia, tvorcovia politík, odborníci na technológie a čitatelia, ktorí sa zaujímajú o UI, geopolitiku, technologickú politiku, kybernetickú bezpečnosť, ekonomiku a medzinárodnú hospodársku súťaž.",
+      "format": "Digitálny balík ZIP",
+      "structure": "15 kapitol",
+      "delivery": "Okamžité digitálne sťahovanie cez Gumroad",
+      "cta": "Sledujte infraštruktúru. Pochopiť moc. Otázka, kto určuje pravidlá.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Prečo zamestnanie je viac ako zoznam úloh a prečo vystavenie úloh nie je predpoveďou straty zamestnania.",
+        "Prechod od automatizácie k spolupráci a organizačné možnosti za ňou.",
+        "Zmena zamestnania, produktivity, zručností, rekvalifikácie a vzdelávania.",
+        "Spolupracovníci, agenti, delegované úlohy a pokračujúca úloha ľudského úsudku.",
+        "Malé podniky, podnikanie, adopčné prekážky a technologická závislosť.",
+        "Algoritmus riadenia, monitorovanie pracoviska, hlas pracovníkov, súkromie, zodpovednosť a spravodlivé zamestnanie."
+      ],
+      "takeaways": [
+        "Presnejší spôsob uvažovania o automatizácii a prognózach zamestnanosti.",
+        "Rámec pre hodnotenie produktivity a otázku, kto má z nej úžitok.",
+        "Praktické perspektívy pre pracovníkov, zamestnávateľov, pedagógov a tvorcov politík.",
+        "Štandardom zameraným na človeka pre zodpovedné prijatie a spravodlivé záruky na pracovisku."
+      ],
+      "package": [],
+      "title": "Posledná práca",
+      "subtitle": "Ako AI premení prácu a čo ľudia musia robiť ďalej",
+      "strapline": "Jasné skúmanie práce, pracovníkov a voľby za spravodlivý prechod.",
+      "overview": "UI mení úlohy, ktoré ľudia vykonávajú, zručnosti, ktoré zamestnávatelia hodnotia, a spôsob, akým organizácia štruktúru práce. Ale ani masová strata zamestnania, ani beznádejná prosperita nie je spoľahlivým opisom toho, čo príde ďalej. POSLEDNÝ JOB oddeľuje automatizáciu úloh od nárokov o celých zamestnaniach a skúma, ako môže technológia pretvárať produktivitu, kvalitu práce, mzdy, príležitosti a nerovnosť. Uvažuje o rozhodnutiach, ktorým čelia pracovníci, zamestnávatelia, pedagógovia, podniky a vlády a o politikách a praktických reakciách, ktoré môžu podporiť spravodlivú transformáciu, pri ktorej si ľudia zachovávajú dôstojnosť, hlas a príležitosti.",
+      "audience": "Pracovníci, študenti, uchádzači o zamestnanie, pedagógovia, zamestnávatelia, manažéri, podnikatelia, tvorcovia politík a čitatelia sa zaujímajú o zamestnanosť, hospodárske zmeny, práva na pracovisku a budúcnosť ľudského príspevku.",
+      "format": "Digitálny balík ZIP",
+      "structure": "15 kapitol",
+      "delivery": "Okamžité digitálne sťahovanie cez Gumroad",
+      "cta": "Budúcnosť práce je ľudská voľba. Pochopiť sily a pomôcť formovať výsledok.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "HRU UI POWER",
+        "AI BLACK BOX",
+        "SKÚŠKA ĽUDSKEJ SÚŤAŽE Uvažujte o dôstojnosti, identite, súkromí, slobode a ľudskej agentúre.",
+        "ALGORITHM EMPIRE",
+        "POSLEDNÝ JOB skúma meniacu sa prácu, zručnosti, produktivitu a spravodlivý ľudský prechod."
+      ],
+      "takeaways": [
+        "Päť prepojených perspektív namiesto jediného úzkeho pohľadu na UI.",
+        "Vyrovnané porozumenie nad rámec humbuk, strachu a zjednodušených predpovedí.",
+        "Prepojenie technológií, ekonomiky, spoločnosti, etiky a riadenia.",
+        "Otázky a rámce pre osobné, organizačné, vzdelávacie a verejné politické rozhodnutia."
+      ],
+      "package": [],
+      "title": "VEK",
+      "subtitle": "DOKONČENÝ ZBER PIATA KNIHA",
+      "strapline": "Päť základných kníh. Jedna spojená cesta vo veku umelej inteligencie.",
+      "overview": "AI AGE združuje päť doplnkových kníh, aby sa vytvoril širší pohľad na umelú inteligenciu a možnosti okolo nej. Zbierka sa pohybuje od základov a skryté fungovanie UI k jej dôsledkom pre ľudské hodnoty, globálnu infraštruktúru technologickej energie a budúcnosť práce. Každý objem sa približuje k inej časti tej istej transformácie; spolu spájajú technický vývoj s hospodárskymi, sociálnymi, etickými a inštitucionálnymi otázkami. Je to štruktúrovaná cesta čítania pre každého, kto chce viac než len izolované titulky alebo jeden pohľad na UI.",
+      "audience": "Študenti, odborníci, pedagógovia, podnikatelia, lídri v oblasti podnikania, odborníci na technológie, tvorcovia politík a zvedaví čitatelia hľadajúci široké, ľudské chápanie UI a jej dôsledkov.",
+      "format": "Digitálny zber piatich kníh",
+      "structure": "5 kompletných kníh",
+      "delivery": "Digitálny prístup k piatim zahrnutým titulom prostredníctvom vašej knižnice Gumroad nákup",
+      "cta": "Prečítajte si pripojený príbeh AI a systémy, moc, ľudský význam a budúcnosť.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

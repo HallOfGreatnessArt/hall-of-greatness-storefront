@@ -1136,9 +1136,228 @@
     "searchEbooks": "E-boeken doorzoeken...",
     "searchCourses": "Onderwijscursussen doorzoeken...",
     "ebookItems": "boeken",
-    "courseItems": "cursussen"
+    "courseItems": "cursussen",
+    "landingLanguage": "Taal kiezen",
+    "landingBuy": "Kopen / downloaden",
+    "landingDelivery": "Direct digitale levering na aankoop. Bekijk de productdetails voor het uitchecken.",
+    "landingStory": "HET VERHAAL",
+    "landingStoryHeading": "Het verhaal achter dit werk",
+    "landingDetails": "PRODUCTINFORMATIE",
+    "landingDetailsHeading": "Wat is inbegrepen en wat te weten",
+    "landingRelated": "EXPLOREER MEER",
+    "landingRelatedHeading": "Ontdek meer uit HALL OF GREATNESS",
+    "landingPurchase": "Maak het van jou.",
+    "landingPurchaseHeading": "Breng dit werk in jullie wereld.",
+    "landingReadMore": "Lees het volledige verhaal",
+    "landingSecureCheckout": "Veilig uitchecken via Gumroad",
+    "landingDigitalOnly": "Alleen digitaal product · Geen fysiek item wordt verzonden",
+    "landingDetailProductType": "Productsoort",
+    "landingDetailDelivery": "Digitale levering",
+    "landingDetailPhysical": "Fysiek item",
+    "landingDetailPrinting": "Afdrukken",
+    "landingDetailUsage": "Gebruik en licentie",
+    "landingDetailFiles": "Inclusief bestanden",
+    "landingDetailCollection": "Inhoud",
+    "landingMetaAuthor": "Auteur",
+    "landingMetaPublisher": "Uitgever",
+    "landingMetaLanguage": "Boektaal",
+    "landingMetaStructure": "Structuur",
+    "landingMetaFormat": "Formaat",
+    "landingMetaDelivery": "Levering",
+    "landingReaderValue": "LEZERWAARDE",
+    "landingReaderValueHeading": "Wat u zult winnen door te lezen",
+    "landingAudience": "LEZERS",
+    "landingAudienceHeading": "Voor wie is dit boek?",
+    "landingEdition": "UITGAVE EN LEVERING",
+    "landingEditionHeading": "Editie-informatie",
+    "landingPackage": "UW DOWNLOAD",
+    "landingPackageHeading": "Wat is inbegrepen",
+    "landingCollection": "DE VERZAMELING",
+    "landingCollectionHeading": "Ontdek de complete collectie",
+    "landingContinue": "Blijven lezen",
+    "landingTrust": "Veilig uitchecken via Gumroad · Digitale levering",
+    "landingDetailStructure": "Boekstructuur"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "De opkomst van de AI-gedreven economie en de krachten versnellen de adoptie.",
+        "Hoe moderne AI-systemen werken, leren en outputs produceren.",
+        "De gegevens, chips, rekencapaciteit en infrastructuur achter AI.",
+        "Wereldwijde concurrentie en het veranderende evenwicht tussen technologische invloed.",
+        "Werk, vaardigheden, zaken en de blijvende waarde van menselijke bijdrage.",
+        "Informatie-integriteit, beveiliging, vertrouwen, beperkingen, rechten en verantwoord gebruik."
+      ],
+      "takeaways": [
+        "Een duidelijke, toegankelijke woordenschat voor het begrijpen van de huidige transformatie van AI.",
+        "Een kader voor de beoordeling van de gevolgen van AI voor werk, bedrijfsleven en samenleving.",
+        "Betere vragen voor het evalueren van betrouwbaarheid, veiligheid, verantwoordingsplicht en verantwoord gebruik.",
+        "Een AI Readyness Playbook dat begrip verandert in praktische volgende stappen."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf Het digitale boek in PDF-formaat.",
+        "THE AI POWER GAME.epub Een hersluitbare editie voor compatibele e-lezers en leesapps.",
+        "BUYER GUIDE.md",
+        "PERSOONLIJKE USE LICENSE.md",
+        "PRODUCT INFORMATIE.md",
+        "LEES AND ACTION GUIDE.md Een gids voor reflectie en toepassing.",
+        "AI READINESS CHECKLIST.md een praktische voorbereiding checklist.",
+        "WELCOME AND THANK YOU.md een bericht van de uitgever.",
+        "SHA256SUMS.txt"
+      ],
+      "title": "HET AI POWER SPEL",
+      "subtitle": "ONDERSTAND • ADAPT • THRIVE",
+      "strapline": "Een praktische gids voor de krachten die het nieuwe intelligentietijdperk hervormen.",
+      "overview": "Kunstmatige intelligentie verandert hoe economieën groeien, bedrijven concurreren, mensen werken, informatie circuleert en landen oefenen invloed uit. Toch verklaren de krantenkoppen zelden de systemen onder deze veranderingen. Dit boek verbindt de fundamenten van AI Het onderzoekt zowel de kansen als de moeilijke vragen rond vertrouwen, veiligheid, verantwoordelijkheid en menselijke bijdrage. Het doel is praktisch begrip: lezers helpen te herkennen wat er verandert, betere vragen stellen en meer geïnformeerde keuzes maken.",
+      "audience": "Lezers, studenten, professionals, ondernemers, business leaders, docenten en besluitvormers die de impact van AI willen begrijpen zonder een programmeerachtergrond nodig te hebben.",
+      "format": "PDF + EPUB",
+      "structure": "12 hoofdstukken + AI Readiness Playbook",
+      "delivery": "Eén ZIP-download met 9 klantbestanden",
+      "cta": "Begrijp de troepen. Maak weloverwogen keuzes. Bereid je voor op het volgende.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Doorzichtigheid en transparantie: wat AI-systemen onthullen, verbergen en moeilijk te kennen maken.",
+        "Modellen, trainingsgegevens, patroonleren en generalisatie.",
+        "Chips, computing resources, data, en de infrastructuur achter AI.",
+        "Benchmarks, evaluatie, betrouwbaarheid en de grenzen van prestatieclaims.",
+        "Verklaarbaarheid en interpreteerbaarheid en welke uitleg niet kan worden gegeven.",
+        "Bias, onzekerheid, zelfverzekerde fouten, AI agenten, machtigingen, snelle injectie, en menselijk toezicht."
+      ],
+      "takeaways": [
+        "Een duidelijkere woordenschat voor verschillende vormen van AI-opaciteit.",
+        "Een beter begrip van hoe modellen outputs leren en genereren.",
+        "Kritische instrumenten voor het beoordelen van benchmarks, prestatieclaims en verklaringen van AI.",
+        "Praktisch bewustzijn van vooringenomenheid, onzekerheid, toestemmingen en verantwoordingsplicht."
+      ],
+      "package": [],
+      "title": "DE AI BLACK DOOS",
+      "subtitle": "Het begrijpen van verborgen systemen achter kunstmatige intelligentie",
+      "strapline": "Kijk verder dan het antwoord. Onderzoek de systemen, bewijzen en grenzen achter AI.",
+      "overview": "Een AI systeem kan zeker klinken terwijl het biedt weinig zichtbaarheid in hoe het antwoord werd geproduceerd. DE AI BLACK BOX verkent die kloof tussen vloeiende output en echt begrip. Het onderzoekt hoe modellen worden getraind, hoe data- en computerinfrastructuur hun capaciteiten vormgeven, welke benchmarks en verklaringen ons niet kunnen vertellen, en waar vooroordelen, onzekerheid en vertrouwensfouten ontstaan. Het behandelt ook nieuwere uitdagingen met betrekking tot AI-agenten, gedelegeerde machtigingen, snelle injectie, en menselijk toezicht. Lezers zijn uitgerust om prestatieclaims in twijfel te trekken en te beoordelen wanneer vertrouwen op een AI-systeem gerechtvaardigd is.",
+      "audience": "Studenten, opvoeders, professionals, managers, ontwikkelaars, beleidsmakers en nieuwsgierige lezers die AI willen begrijpen en ondervragen zonder machine-learning specialisten.",
+      "format": "Digital ZIP-pakket",
+      "structure": "12 hoofdstukken",
+      "delivery": "Direct digitaal downloaden via Gumroad",
+      "cta": "Ga verder dan wat AI zegt. Begrijp wat de systemen kunnen en niet kunnen laten zien.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Menselijke waarde, waardigheid en de betekenis van vooruitgang.",
+        "Identiteit, zelfzucht, geheugen en persoonlijke verhalen.",
+        "Bewustzijn, emotie, empathie en de grenzen van uiterlijk bewijs.",
+        "Liefde, relaties, zorg, en erbij horen.",
+        "Privacy, surveillance, vrijheid, autonomie en menselijk agentschap.",
+        "Onderwijs, toekomstige generaties, werk, ongelijkheid, mensenrechten en mogelijke toekomsten gevormd door superintelligentie."
+      ],
+      "takeaways": [
+        "Een kader om machinecapaciteit te onderscheiden van menselijke waarde.",
+        "Een duidelijker beeld van de ethische vragen die door steeds meer capabele AI worden gesteld.",
+        "Een dieper begrip van waarom privacy, vrijheid, waardigheid en agentschap bescherming nodig hebben.",
+        "Menselijke vraagstukken die van toepassing zijn op technologie, instellingen en overheidsbeleid."
+      ],
+      "package": [],
+      "title": "DE MENSITEITSTEST",
+      "subtitle": "Kan de mensheid mens blijven in het tijdperk van superintelligentie?",
+      "strapline": "Een mensgericht onderzoek naar de waarden van technologie mag niet worden verplaatst.",
+      "overview": "Naarmate kunstmatige intelligentie meer in staat wordt, is de centrale vraag niet alleen wat machines zullen kunnen doen. Dat is wat mensen moeten behouden als de technologische macht toeneemt. DE MENSITEITSTEST onderzoekt de waarden die een zinvol menselijk leven vormen: waardigheid, identiteit, bewustzijn, emotie, relaties, zorg, privacy, vrijheid en het vermogen om te kiezen. Zij onderzoekt hoe deze waarden kunnen worden uitgedaagd door steeds beter in staat zijnde systemen, en wat individuen, instellingen en samenlevingen kunnen doen om het menselijk welzijn en het menselijk agentschap centraal te houden bij beslissingen over de toekomst.",
+      "audience": "Lezers die geïnteresseerd zijn in AI, ethiek, filosofie, mensenrechten, onderwijs, sociaal beleid en de toekomst van het menselijk agentschap inclusief studenten, docenten, professionals en besluitvormers.",
+      "format": "Digital ZIP-pakket",
+      "structure": "15 hoofdstukken",
+      "delivery": "Direct digitaal downloaden via Gumroad",
+      "cta": "Onderzoek welke vooruitgang moet worden beschermd en wat diep menselijk moet blijven.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "De fundamenten van algoritmische macht en data als strategische hulpbron.",
+        "Semiconductoren, rekencapaciteit, cloud-infrastructuur, datacenters en energie.",
+        "Platforms, geconcentreerde invloed, aanbevelingssystemen en publieke aandacht.",
+        "Bewaking, geautomatiseerde beslissingen, cybermacht, beveiliging en strategische kwetsbaarheden.",
+        "Wereldwijde concurrentie, technologische afhankelijkheid en digitale soevereiniteit.",
+        "Governance, vrijheid, verantwoordingsplicht en de regels die technologische macht vormen."
+      ],
+      "takeaways": [
+        "Een kaart van de infrastructuur ter ondersteuning van moderne AI.",
+        "Een begrip van het strategische belang van data, chips, cloudcapaciteit en platforms.",
+        "Een kader voor onderzoek naar technologische afhankelijkheid en digitale soevereiniteit.",
+        "Geïnformeerde vragen over governance, cybersecurity, surveillance en verantwoordingsplicht."
+      ],
+      "package": [],
+      "title": "DE ALGORITHME EMPIRE",
+      "subtitle": "Wie controleert de informatie die onze wereld beheerst?",
+      "strapline": "Een onderzoek naar de infrastructuur en instellingen achter algoritmische macht.",
+      "overview": "Kunstmatige intelligentie is ook een infrastructuur van macht. De invloed ervan berust op data, halfgeleiders, rekencapaciteit, cloudplatforms, energie, kapitaal en de regels die de toegang tot hen regelen. Het ALGORITHM EMPIRE volgt deze stichtingen om te onderzoeken wie eigenaar is, controleert en afhankelijk is van de systemen die de digitale wereld vormen. Het verbindt technologische concentratie met economische concurrentie, nationale veiligheid, digitale soevereiniteit, toezicht en publieke verantwoording. In plaats van AI te behandelen als een geïsoleerde uitvinding, vraagt het boek hoe controle over de onderliggende infrastructuur invloed kan hebben op landen, instellingen, bedrijven en het dagelijks leven.",
+      "audience": "Studenten, business leaders, opvoeders, beleidsmakers, technologie professionals, en lezers geïnteresseerd in AI, geopolitiek, technologiebeleid, cybersecurity, economie, en internationale concurrentie.",
+      "format": "Digital ZIP-pakket",
+      "structure": "15 hoofdstukken",
+      "delivery": "Direct digitaal downloaden via Gumroad",
+      "cta": "Volg de infrastructuur. Begrijp de kracht. Vraag wie de regels bepaalt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Waarom een baan meer is dan een lijst van taken en waarom de blootstelling aan taken geen prognose is van het verlies van banen.",
+        "De verschuiving van automatisering naar samenwerking en de organisatorische keuzes erachter.",
+        "Verandering van beroep, productiviteit, vaardigheden, herkilling en onderwijs.",
+        "AI medewerkers, agenten, gedelegeerde taken, en de voortdurende rol van menselijk oordeel.",
+        "Kleine ondernemingen, ondernemerschap, adoptiebarrières en technologische afhankelijkheid.",
+        "Algoritmisch management, monitoring op de werkplek, werknemersstem, privacy, verantwoordingsplicht en eerlijke werkgelegenheid."
+      ],
+      "takeaways": [
+        "Een preciezere manier om na te denken over automatisering en werkgelegenheidsprognoses.",
+        "Een kader voor het evalueren van productiviteit en het vragen wie er baat bij heeft.",
+        "Praktische perspectieven voor werknemers, werkgevers, opvoeders en beleidsmakers.",
+        "Een op de mens gerichte norm voor verantwoorde adoptie en eerlijke veiligheidsmaatregelen op de werkplek."
+      ],
+      "package": [],
+      "title": "Het laatste werk.",
+      "subtitle": "Hoe zal AI werk transformeren en wat mensen moeten doen volgende",
+      "strapline": "Een duidelijk onderzoek van werk, werknemers en de keuzes achter een eerlijke overgang.",
+      "overview": "AI is het veranderen van de taken die mensen uitvoeren, de vaardigheden werkgevers waarde, en de manier waarop organisaties structuur werken. Maar noch massale banenverlies, noch moeiteloze welvaart is een betrouwbare beschrijving van wat er nu komt. HET LAATSTE JOB scheidt taakautomatisering van claims over hele beroepen, en onderzoekt hoe technologie de productiviteit, de kwaliteit van werk, lonen, kansen en ongelijkheid kan veranderen. Er wordt gekeken naar de keuzes voor werknemers, werkgevers, opvoeders, bedrijven en overheden en naar het beleid en de praktische antwoorden die een eerlijke overgang kunnen ondersteunen waarin mensen waardigheid, stem en kansen behouden.",
+      "audience": "Werknemers, studenten, werkzoekenden, opvoeders, werkgevers, managers, ondernemers, beleidsmakers en lezers die zich zorgen maken over werkgelegenheid, economische veranderingen, rechten op de werkplek en de toekomst van de menselijke bijdrage.",
+      "format": "Digital ZIP-pakket",
+      "structure": "15 hoofdstukken",
+      "delivery": "Direct digitaal downloaden via Gumroad",
+      "cta": "De toekomst van werk is een menselijke keuze. Begrijp de krachten en help het resultaat vorm te geven.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "DE AI POWER GAME",
+        "DE AI BLACK BOX onderzoeken verborgen systemen, evaluatie, uitlegbaarheid, en toezicht.",
+        "DE PERSOONLIJKHEID TEST",
+        "DE ALGORITHM EMPIRE onderzoek gegevens, chips, platforms, infrastructuur en digitale macht.",
+        "DE LAATSTE JOB verkennen veranderende werk, vaardigheden, productiviteit, en een eerlijke mensgerichte overgang."
+      ],
+      "takeaways": [
+        "Vijf met elkaar verbonden perspectieven in plaats van één smalle blik op AI.",
+        "Een evenwichtig begrip voorbij hype, angst en simplistische voorspellingen.",
+        "Verbindingen tussen technologie, economie, samenleving, ethiek en bestuur.",
+        "Vragen en kaders voor persoonlijke, organisatorische, educatieve en publieke beleidsbeslissingen."
+      ],
+      "package": [],
+      "title": "DE AI AGE",
+      "subtitle": "DE VIJF BOEKVERZAMELING",
+      "strapline": "Vijf essentiële boeken. Een verbonden reis door het tijdperk van kunstmatige intelligentie.",
+      "overview": "DE AI AGE brengt vijf complementaire boeken samen om een bredere kijk op kunstmatige intelligentie en de keuzes eromheen te creëren. De collectie gaat van de funderingen en verborgen werkingen van AI naar de implicaties ervan voor menselijke waarden, de wereldwijde infrastructuur van technologische macht en de toekomst van werk. Elk volume benadert een ander deel van dezelfde transformatie; ze verbinden technische ontwikkelingen met economische, sociale, ethische en institutionele vragen. Dit is een gestructureerde leesreis voor iedereen die meer wil dan geïsoleerde krantenkoppen of een enkel perspectief op AI.",
+      "audience": "Studenten, professionals, opvoeders, ondernemers, business leaders, technologie beoefenaars, beleidsmakers, en nieuwsgierige lezers op zoek naar een breed, menselijk gericht begrip van AI en de gevolgen ervan.",
+      "format": "Vijf boeken digitale collectie",
+      "structure": "5 complete boeken",
+      "delivery": "Digitale toegang tot de vijf opgenomen titels via uw Gumroad aankoopbibliotheek",
+      "cta": "Lees het verbonden verhaal van AI... systemen, macht, menselijke betekenis en toekomst.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

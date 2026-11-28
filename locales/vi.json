@@ -1136,9 +1136,228 @@
     "searchEbooks": "Tìm kiếm e-book...",
     "searchCourses": "Tìm kiếm các khóa học giáo dục...",
     "ebookItems": "sách",
-    "courseItems": "khóa học"
+    "courseItems": "khóa học",
+    "landingLanguage": "Chọn ngôn ngữ",
+    "landingBuy": "Mua / tải về",
+    "landingDelivery": "Giao hàng số ngay sau khi mua xong. Xem lại chi tiết sản phẩm trước khi trả phòng.",
+    "landingStory": "KINH NGHIỆM",
+    "landingStoryHeading": "Câu chuyện đằng sau tác phẩm này",
+    "landingDetails": "BÀI HỌC",
+    "landingDetailsHeading": "Những gì là bao gồm và những gì cần biết",
+    "landingRelated": "GIẢI TÂM",
+    "landingRelatedHeading": "Khám phá thêm từ HALL CỦA CÔNG VIỆC",
+    "landingPurchase": "Hãy làm cho nó là của bạn",
+    "landingPurchaseHeading": "Mang công việc này vào thế giới của anh.",
+    "landingReadMore": "Đọc toàn bộ câu chuyện",
+    "landingSecureCheckout": "Kiểm tra kỹ qua Gumroad",
+    "landingDigitalOnly": "Số sản phẩm chỉ # Không có mục vật chất nào được vận chuyển",
+    "landingDetailProductType": "Kiểu sản phẩm",
+    "landingDetailDelivery": "Name",
+    "landingDetailPhysical": "Mục vật lý",
+    "landingDetailPrinting": "In ấn",
+    "landingDetailUsage": "Giấy phép và sử dụng",
+    "landingDetailFiles": "Tập tin bao gồm",
+    "landingDetailCollection": "Tập hợp nội dung",
+    "landingMetaAuthor": "Tác giả",
+    "landingMetaPublisher": "Người xuất bản",
+    "landingMetaLanguage": "Ngôn ngữ sách",
+    "landingMetaStructure": "Cấu trúc",
+    "landingMetaFormat": "Định dạng",
+    "landingMetaDelivery": "Giao hàng",
+    "landingReaderValue": "ĐỌC VA GỢI Ý",
+    "landingReaderValueHeading": "Bạn sẽ được gì khi đọc",
+    "landingAudience": "MỘT người đọc Kinh - thánh",
+    "landingAudienceHeading": "Cuốn sách này dành cho ai?",
+    "landingEdition": "NHỮNG SỰ SỐNG VÀ SỰ SỐNG",
+    "landingEditionHeading": "Thông tin bản in",
+    "landingPackage": "CÂU HỎI CỦA BẠN",
+    "landingPackageHeading": "Bao gồm",
+    "landingCollection": "NHỮNG SỰ SỐNG",
+    "landingCollectionHeading": "Khám phá bộ sưu tập hoàn chỉnh",
+    "landingContinue": "HÃY KỂ LẠI khi bạn đọc",
+    "landingTrust": "Kiểm tra kỹ thuật số qua Grandmroad",
+    "landingDetailStructure": "Cấu trúc sách"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Sự gia tăng của nền kinh tế AI và các thế lực đẩy nhanh việc nhận nuôi.",
+        "Hệ thống AI hiện đại hoạt động, học và sản xuất sản phẩm như thế nào.",
+        "Dữ liệu, chip, khả năng tính toán, và cơ sở hạ tầng phía sau AI.",
+        "Cuộc thi toàn cầu và sự cân bằng ảnh hưởng công nghệ.",
+        "Công việc, kỹ năng, kinh doanh và giá trị lâu dài của sự đóng góp của con người.",
+        "Thông tin toàn vẹn, an ninh, tin cậy, giới hạn, quyền lợi và sử dụng có trách nhiệm."
+      ],
+      "takeaways": [
+        "Một từ vựng rõ ràng, dễ truy cập để hiểu sự biến đổi AI ngày nay.",
+        "Một khuôn khổ để đánh giá ý nghĩa của AI đối với công việc, kinh doanh và xã hội.",
+        "Những câu hỏi tốt hơn để đánh giá sự đáng tin cậy, an ninh, trách nhiệm và có trách nhiệm.",
+        "Một cuốn sách điện tử (AI Readiness Playbook) biến sự hiểu biết thành những bước thực tiễn tiếp theo."
+      ],
+      "package": [
+        "AI POWER GAME.pdf — sách kỹ thuật số có định dạng PDF.",
+        "AI POWER GAME.epb — một phiên bản có thể tải lại được cho những người đọc và đọc các ứng dụng tương thích.",
+        "BUYER GUIDE.md — tải về và sử dụng hướng dẫn.",
+        "Cá nhân  CN LICENSE.md — quyền sử dụng cá nhân và các điều khoản.",
+        "ProDUCT  SERFOR.md — xuất bản và thông tin sản phẩm.",
+        "ĐỌC AND AD GUIDE.md — một hướng dẫn giao tiếp để phản ánh và ứng dụng.",
+        "AI DADIVEY CHCKLST.md — một danh sách sẵn sàng thực tế.",
+        "WLCOME And thanK You.md — một tin nhắn từ nhà xuất bản.",
+        "SMMS.txt — hệ thống kiểm tra để xác nhận sự toàn vẹn của tập tin."
+      ],
+      "title": "NGƯỜI CÔNG VIỆC CÔNG VIỆC",
+      "subtitle": "TRONG VÀI HỌC",
+      "strapline": "Một hướng dẫn thực tiễn cho các lực lượng tái chiếm lại thời đại tình báo mới.",
+      "overview": "Trí thông minh nhân tạo đang thay đổi cách kinh tế phát triển, các doanh nghiệp cạnh tranh, người làm việc, lưu thông thông tin và các quốc gia gây ảnh hưởng. Tuy nhiên, các tiêu đề không giải thích được các hệ thống bên dưới những thay đổi này. Cuốn sách này liên kết các nền tảng của AI-data, mô hình, tính toán, và cơ sở hạ tầng với hậu quả của chúng đối với thị trường, sự nghiệp, các tổ chức, và xã hội. Nó khám phá cả những cơ hội lẫn những câu hỏi khó về lòng tin, an ninh, trách nhiệm và sự đóng góp của con người. Mục tiêu là sự hiểu biết thực tiễn: giúp độc giả nhận ra điều gì đang thay đổi, đặt câu hỏi tốt hơn và có những lựa chọn sáng suốt hơn.",
+      "audience": "Độc giả, sinh viên, chuyên gia, doanh nhân, nhà lãnh đạo kinh doanh, nhà giáo dục, và người ra quyết định những người muốn hiểu ảnh hưởng của AI mà không cần một nền tảng lập trình.",
+      "format": "PDF + EPUB",
+      "structure": "12 chương + Al Readiness Playbook",
+      "delivery": "Một ZIP tải về chứa 9 tập tin khách hàng",
+      "cta": "Hãy hiểu rõ lực lượng. Hãy đưa ra những lựa chọn sáng suốt. Chuẩn bị cho những gì sắp tới.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Độ trong suốt và minh bạch: những gì hệ thống AI tiết lộ, che giấu, và làm cho khó biết.",
+        "Mô hình, dữ liệu đào tạo, học mô hình, và tổng quát hóa.",
+        "Chips, tài nguyên điện toán, dữ liệu, và cơ sở hạ tầng đằng sau AI.",
+        "Benchmarks, đánh giá, đáng tin cậy, và giới hạn của việc xác nhận hiệu suất.",
+        "Khả năng giải thích và khả năng giải thích và những gì không thể thiết lập.",
+        "Bias, sự không chắc chắn, những sai lầm tự tin, các đặc vụ AI, giấy phép, tiêm thuốc nhanh và giám sát con người."
+      ],
+      "takeaways": [
+        "Một từ vựng rõ ràng hơn cho các dạng khác nhau của AI mơ hồ.",
+        "Một sự hiểu biết mạnh mẽ hơn về cách mô hình học tập và tạo ra kết quả.",
+        "Những công cụ quan trọng để đánh giá điểm chuẩn, tuyên bố hiệu suất và giải thích AI.",
+        "Nhận thức thực tế về thành kiến, tính không chắc chắn, quyền đặc vụ, và trách nhiệm."
+      ],
+      "package": [],
+      "title": "(Tiếng Tây Ban Nha)",
+      "subtitle": "Hiểu được những hệ thống bí mật nằm sau trí thông minh nhân tạo",
+      "strapline": "Hãy nhìn xa hơn câu trả lời. Kiểm tra hệ thống, bằng chứng và giới hạn phía sau Al.",
+      "overview": "Một hệ thống AI có thể nghe có vẻ chắc chắn trong khi không cho biết câu trả lời được tạo ra như thế nào. AI BLACK BLX khám phá khoảng cách giữa đầu ra trôi chảy và sự hiểu biết chân thật. Nó xem xét làm thế nào các mô hình được đào tạo, cách dữ liệu và cơ sở hạ tầng máy tính định hình khả năng của chúng, những điểm chuẩn và giải thích có thể - và không thể cho chúng ta biết, và nơi mà thành kiến, sự không chắc chắn và những lỗi tự tin xuất hiện. Nó cũng xem xét những thách thức mới hơn liên quan đến các đặc vụ AI, ủy quyền, tiêm thuốc nhanh và giám sát con người. Độc giả được trang bị để đặt câu hỏi về những lời tuyên bố và đánh giá khi dựa vào hệ thống AI là chính đáng.",
+      "audience": "Sinh viên, nhà giáo dục, chuyên gia, quản lý, nhà phát triển, nhà hoạch định chính sách, và độc giả tò mò những người muốn hiểu và đặt câu hỏi AI mà không cần phải là những chuyên gia học máy.",
+      "format": "Gói ZIP số",
+      "structure": "12 chương",
+      "delivery": "Name",
+      "cta": "Vượt xa những gì Al nói. Hãy hiểu những gì hệ thống của nó có thể và không thể hiện.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Giá trị, phẩm giá và ý nghĩa của sự tiến bộ.",
+        "Nhân dạng, bản ngã, ký ức, và những câu chuyện cá nhân.",
+        "Ý thức, cảm xúc, đồng cảm, và giới hạn của bằng chứng bên ngoài.",
+        "Tình yêu, mối quan hệ, sự quan tâm và sự gắn bó.",
+        "Sự riêng tư, giám sát, tự do, tự do và cơ quan con người.",
+        "Giáo dục, thế hệ tương lai, công việc, bất bình đẳng, nhân quyền và tương lai có thể được định hình bởi trí thông minh siêu việt."
+      ],
+      "takeaways": [
+        "Một cơ sở để phân biệt khả năng máy móc và giá trị con người.",
+        "Một cái nhìn rõ ràng hơn về những câu hỏi đạo đức được nêu lên bởi trí tuệ nhân tạo ngày càng tăng.",
+        "Một sự hiểu biết sâu sắc hơn về lý do tại sao sự riêng tư, tự do, phẩm giá và cơ quan đòi hỏi sự che chở.",
+        "Những câu hỏi được đặt ra bởi con người để áp dụng cho công nghệ, các tổ chức và chính sách công cộng."
+      ],
+      "package": [],
+      "title": "CON NGƯỜI TRONG VIỆC",
+      "subtitle": "Nhân loại có thể tiếp tục sống trong thời đại siêu thông minh không?",
+      "strapline": "Một cuộc điều tra về giá trị của công nghệ không được thay thế.",
+      "overview": "Khi trí tuệ nhân tạo phát triển khả năng hơn, câu hỏi trung tâm không đơn giản là những gì máy móc có thể làm. Đó là những gì con người phải bảo tồn khi sức mạnh công nghệ mở rộng. CON NGƯỜI xem xét những giá trị ảnh hưởng đến đời sống con người: phẩm giá, nhân cách, ý thức, cảm xúc, mối quan hệ, sự quan tâm, sự riêng tư, tự do và khả năng lựa chọn. Nó xem xét làm thế nào những giá trị này có thể được thách thức bởi những hệ thống ngày càng có khả năng, và những cá nhân, thể chế, và xã hội có thể làm gì để giữ hạnh phúc và cơ quan ở trung tâm của các quyết định về tương lai.",
+      "audience": "Độc giả quan tâm đến AI, đạo đức, triết lý, nhân quyền, giáo dục, chính sách xã hội, và tương lai của cơ quan con người bao gồm sinh viên, giáo viên, chuyên gia và người ra quyết định.",
+      "format": "Gói ZIP số",
+      "structure": "15 chương",
+      "delivery": "Name",
+      "cta": "Kiểm tra những gì tiến bộ sẽ bảo vệ và những gì phải được duy trì sâu sắc con người.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Nền tảng của năng lượng thuật toán và dữ liệu như một nguồn tài nguyên chiến lược.",
+        "Bán dẫn, khả năng tính toán, cơ sở hạ tầng mây, trung tâm dữ liệu, và năng lượng.",
+        "Nền tảng, ảnh hưởng tập trung, hệ thống giới thiệu và sự chú ý của công chúng.",
+        "Giám sát, tự động quyết định, quyền lực công nghệ, an ninh và điểm yếu chiến lược.",
+        "Cuộc cạnh tranh toàn cầu, sự phụ thuộc vào công nghệ, và chủ quyền kỹ thuật số.",
+        "Chính phủ, tự do, trách nhiệm và các quy tắc tạo nên sức mạnh công nghệ."
+      ],
+      "takeaways": [
+        "Bản đồ cơ sở hạ tầng hỗ trợ AI hiện đại.",
+        "Hiểu biết về tầm quan trọng chiến lược của dữ liệu, chip, khả năng đám mây và nền tảng.",
+        "Một khuôn khổ để kiểm tra sự phụ thuộc kỹ thuật và chủ quyền số.",
+        "Những câu hỏi về quản lý, an ninh mạng, giám sát và trách nhiệm."
+      ],
+      "package": [],
+      "title": "Điện từ trực tiếp",
+      "subtitle": "Ai kiểm soát tình báo kiểm soát thế giới chúng ta?",
+      "strapline": "Một cuộc điều tra về cơ sở hạ tầng và các tổ chức nằm sau năng lượng thuật toán.",
+      "overview": "Trí thông minh nhân tạo cũng là cơ sở hạ tầng của năng lượng. Ảnh hưởng của nó dựa trên dữ liệu, những người bán dẫn, khả năng tính toán, nền tảng mây, năng lượng, vốn, và những quy tắc chi phối việc tiếp cận chúng. MỘT hệ thống định hình thế giới số. Nó liên kết sự tập trung công nghệ với sự cạnh tranh về kinh tế, an ninh quốc gia, chủ quyền kỹ thuật số, giám sát và trách nhiệm cộng đồng. Thay vì đối xử với AI như một phát minh độc lập, sách này hỏi làm thế nào việc kiểm soát cơ sở hạ tầng tiềm tàng của nó có thể ảnh hưởng đến các nước, các tổ chức, doanh nghiệp và đời sống hàng ngày.",
+      "audience": "Sinh viên, nhà lãnh đạo kinh doanh, nhà giáo dục, nhà hoạch định chính sách, chuyên gia công nghệ và độc giả quan tâm đến AI, địa chính trị, chính sách công nghệ, an ninh mạng, kinh tế, và cạnh tranh quốc tế.",
+      "format": "Gói ZIP số",
+      "structure": "15 chương",
+      "delivery": "Name",
+      "cta": "Theo dõi cơ sở hạ tầng. Hãy hiểu sức mạnh. Câu hỏi ai đặt ra luật.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Tại sao công việc không chỉ là một danh sách công việc mà còn tại sao tiếp xúc với nhiệm vụ không phải là dự báo mất việc.",
+        "Sự chuyển từ tự động hóa sang hợp tác và các lựa chọn tổ chức đằng sau nó.",
+        "Thay đổi nghề nghiệp, năng suất, kỹ năng, giết lại và giáo dục.",
+        "Các đồng nghiệp, đặc vụ, giao phó nhiệm vụ và vai trò tiếp tục phán xét của con người.",
+        "Những doanh nghiệp nhỏ, doanh nghiệp, rào cản nhận con nuôi, và sự phụ thuộc vào công nghệ.",
+        "Quản lý thuật toán, giám sát nơi làm việc, tiếng nói công nhân, sự riêng tư, trách nhiệm và việc làm công bằng."
+      ],
+      "takeaways": [
+        "Một cách chính xác hơn để nghĩ về việc tự động hóa và dự báo việc làm.",
+        "Một khuôn khổ để đánh giá năng suất và hỏi lợi ích của ai.",
+        "Quan điểm thực tế cho công nhân, chủ nhân, nhà giáo dục và nhà hoạch định chính sách.",
+        "Một tiêu chuẩn con người trung tâm cho việc nhận nuôi có trách nhiệm và bảo vệ công bằng nơi làm việc."
+      ],
+      "package": [],
+      "title": "Nhiệm vụ cuối cùng",
+      "subtitle": "Làm thế nào Al sẽ biến đổi công việc và những gì con người phải làm tiếp theo",
+      "strapline": "Một cuộc khám mắt sáng suốt, công nhân, và những lựa chọn đằng sau một sự chuyển đổi công bằng.",
+      "overview": "AI đang thay đổi các công việc mà mọi người thực hiện, các kỹ năng mà người chủ đánh giá, và cách mà các tổ chức làm việc. Nhưng không phải sự mất việc hàng loạt hay sự thịnh vượng không có nỗ lực nào là một sự miêu tả đáng tin cậy về điều sẽ xảy ra tiếp theo. Công việc mới đây tách biệt công việc tự động với việc tuyên bố toàn bộ công việc, và xem xét kỹ thuật có thể phục hồi năng suất, chất lượng công việc, lương, cơ hội và sự bất bình đẳng như thế nào. Nó cân nhắc sự lựa chọn mà công nhân, chủ nhân, nhà giáo dục, doanh nghiệp và chính phủ và các chính sách và các phản ứng thực tiễn có thể hỗ trợ sự chuyển tiếp công bằng trong đó con người giữ được phẩm giá, tiếng nói và cơ hội.",
+      "audience": "Người lao động, sinh viên, người tìm việc làm, nhà giáo dục, chủ nhân, nhà kinh doanh, nhà hoạch định chính sách và độc giả quan tâm đến việc làm, thay đổi kinh tế, quyền làm việc, và tương lai của sự đóng góp của con người.",
+      "format": "Gói ZIP số",
+      "structure": "15 chương",
+      "delivery": "Name",
+      "cta": "Tương lai của công việc là sự lựa chọn của con người. Hãy hiểu rõ lực lượng và giúp định hình kết quả.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "NGƯỜI ÁP - ĐÃ GAME — hiểu nền tảng và hậu quả của thời đại trí tuệ mới.",
+        "AI BLACK BLX — xem xét các hệ thống bí mật, đánh giá, giải thích được và giám sát.",
+        "NGƯỜI TA xem phẩm giá, phẩm cách, sự riêng tư, tự do và cơ quan của con người.",
+        "Hệ thống điện từ ALGORITHM — nghiên cứu dữ liệu, chip, nền tảng, cơ sở hạ tầng và điện số.",
+        "Nhiệm vụ cuối cùng: khám phá công việc thay đổi, kỹ năng, năng suất, và sự chuyển đổi cân bằng của con người."
+      ],
+      "takeaways": [
+        "5 quan điểm được kết nối chứ không phải 1 cái nhìn hẹp về AI.",
+        "Một sự hiểu biết thăng bằng không chỉ có sự thôi thúc, sợ hãi và tiên đoán đơn giản.",
+        "Kết nối giữa công nghệ, kinh tế, xã hội, đạo đức, và quản trị.",
+        "Những câu hỏi và khuôn khổ cho quyết định cá nhân, tổ chức, giáo dục và chính trị cộng đồng."
+      ],
+      "package": [],
+      "title": "AI TUỔI",
+      "subtitle": "Sự kết hợp hoàn hảo của phép tính",
+      "strapline": "Năm cuốn sách quan trọng. Một cuộc hành trình kết nối qua thời đại trí tuệ nhân tạo.",
+      "overview": "AI Áp - ra - ham gom lại năm cuốn sách bổ túc để tạo ra cái nhìn bao quát hơn về trí thông minh nhân tạo và những sự lựa chọn xung quanh. Bộ sưu tập chuyển từ nền tảng và hoạt động ngầm của AI sang những ý nghĩa của nó đối với giá trị con người, cơ sở hạ tầng toàn cầu của sức mạnh công nghệ, và tương lai của công việc. Mỗi tập thể tiến đến một phần khác nhau của cùng một sự biến đổi; cùng với nhau, chúng liên kết những tiến bộ kỹ thuật với những câu hỏi về kinh tế, xã hội, đạo đức và thể chế. Đây là một hành trình đọc có cấu trúc đối với bất cứ ai muốn nhiều hơn là những tiêu đề độc lập hoặc một quan điểm duy nhất về AI.",
+      "audience": "Sinh viên, chuyên gia, nhà giáo dục, doanh nhân, các nhà lãnh đạo kinh doanh, các nhà thực tập công nghệ, các nhà hoạch định chính sách, và độc giả tò mò tìm kiếm một sự hiểu biết rộng, trung tâm về AI và hậu quả của nó.",
+      "format": "Bộ sưu tập kỹ thuật số năm cuốn",
+      "structure": "5 Sách hoàn tất",
+      "delivery": "Name",
+      "cta": "Hãy đọc câu chuyện liên quan đến hệ thống, sức mạnh, ý nghĩa con người và tương lai của AI.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

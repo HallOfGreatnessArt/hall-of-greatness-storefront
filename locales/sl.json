@@ -1136,9 +1136,228 @@
     "searchEbooks": "Iskanje e-knjig...",
     "searchCourses": "Iskanje izobraževalnih tečajev...",
     "ebookItems": "knjige",
-    "courseItems": "tečaji"
+    "courseItems": "tečaji",
+    "landingLanguage": "Izberite jezik",
+    "landingBuy": "Kupi/prenesi",
+    "landingDelivery": "Hitro digitalno dostavo po nakupu. Pregledajte podrobnosti izdelka pred odjavo.",
+    "landingStory": "ZGODBA",
+    "landingStoryHeading": "Zgodba za tem delom",
+    "landingDetails": "PODROBNOSTI IZDELEK",
+    "landingDetailsHeading": "Kaj je vključeno in kaj vedeti",
+    "landingRelated": "Več informacij",
+    "landingRelatedHeading": "Odkrijte več od UČINEK",
+    "landingPurchase": "Naj bo tvoja.",
+    "landingPurchaseHeading": "Prinesi to delo v svoj svet.",
+    "landingReadMore": "Preberite celotno zgodbo",
+    "landingSecureCheckout": "Varna odjava skozi Gumroad",
+    "landingDigitalOnly": "Samo digitalni izdelek · Noben fizični element ne bo odposlan",
+    "landingDetailProductType": "Vrsta izdelkov",
+    "landingDetailDelivery": "Digitalna dostava",
+    "landingDetailPhysical": "Fizični predmet",
+    "landingDetailPrinting": "Tiskanje",
+    "landingDetailUsage": "Uporaba in licenca",
+    "landingDetailFiles": "Vključene datoteke",
+    "landingDetailCollection": "Vsebina zbirke",
+    "landingMetaAuthor": "Avtor",
+    "landingMetaPublisher": "Izdajatelj",
+    "landingMetaLanguage": "Knjižni jezik",
+    "landingMetaStructure": "Struktura",
+    "landingMetaFormat": "Oblika",
+    "landingMetaDelivery": "Dostava",
+    "landingReaderValue": "VREDNOST PREBERANJA",
+    "landingReaderValueHeading": "Kaj boste pridobili z branjem",
+    "landingAudience": "NAMENJENI BRALCI",
+    "landingAudienceHeading": "Za koga je ta knjiga?",
+    "landingEdition": "IZDAJA IN DODELITEV",
+    "landingEditionHeading": "Podatki o izdaji",
+    "landingPackage": "NAGRADA",
+    "landingPackageHeading": "Kaj je vključeno",
+    "landingCollection": "ZBIRANJE",
+    "landingCollectionHeading": "Raziščite celotno zbirko",
+    "landingContinue": "NADALJUJEJTE Z branjem",
+    "landingTrust": "Varna odjava skozi Gumroad · Digitalna dostava",
+    "landingDetailStructure": "Struktura knjige"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Vzpon gospodarstva, ki ga poganja AI, in vse hitrejše sprejetje sil.",
+        "Kako sodobni AI sistemi delujejo, se učijo in proizvajajo rezultate.",
+        "Podatki, čipi, računalniške zmogljivosti in infrastruktura za AI.",
+        "Svetovna konkurenca in spreminjajoče se ravnovesje tehnološkega vpliva.",
+        "Delo, spretnosti, posel in trajna vrednost človeškega prispevka.",
+        "Informacijska integriteta, varnost, zaupanje, omejitve, pravice in odgovorna uporaba."
+      ],
+      "takeaways": [
+        "Jasen, dostopen besednjak za razumevanje današnje AI transformacije.",
+        "Okvir za ocenjevanje posledic AI za delo, gospodarstvo in družbo.",
+        "Boljša vprašanja za ocenjevanje zanesljivosti, varnosti, odgovornosti in odgovorne uporabe.",
+        "AI Readiness Playbook, ki spremeni razumevanje v praktične naslednje korake."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf – digitalna knjiga v formatu PDF.",
+        "THE AI POWER GAME.epub – povratna izdaja za združljive aplikacije za e-bralnike in branje.",
+        "BUYER GUIDE.md – navodila za prenos in uporabo.",
+        "OSEBNA USE LICENSE.md — dovoljenja in pogoji za osebno uporabo.",
+        "PROIZVOD INFORMACIJA.md – izdaja in informacije o izdelku.",
+        "PREBERI AND ACTION GUIDE.md – spremljevalec vodnik za razmislek in uporabo.",
+        "AI READINESS CHECKLIST.md – praktični kontrolni seznam pripravljenosti.",
+        "DOBRODOŠLI AND THANK YOU.md – sporočilo založnika.",
+        "SHA256SUMS.txt – kontrolne vsote za preverjanje celovitosti datoteke."
+      ],
+      "title": "IGRA AI",
+      "subtitle": "RAZUMEM • ADAPT • TRDIVE",
+      "strapline": "Praktični vodnik silam, ki preoblikujejo novo obveščevalno dobo.",
+      "overview": "Umetna inteligenca preoblikuje rast gospodarstev, konkurenčnost podjetij, delo ljudi, pretok informacij in vpliv narodov. Vendar naslovnice le redko pojasnjujejo sisteme pod temi spremembami. Ta knjiga povezuje temelje AI-podatkov, modelov, računalništva in infrastrukture z njihovimi posledicami za trge, kariere, institucije in družbo. Raziskuje priložnosti in težka vprašanja v zvezi z zaupanjem, varnostjo, odgovornostjo in človeškim prispevkom. Cilj je praktično razumevanje: pomagati bralcem prepoznati, kaj se spreminja, postavljati boljša vprašanja in sprejemati bolj informirane odločitve.",
+      "audience": "Bralci, študenti, strokovnjaki, podjetniki, poslovni voditelji, pedagogi in nosilci odločanja, ki želijo razumeti vpliv AI, ne da bi potrebovali programsko ozadje.",
+      "format": "PDF + EPUB",
+      "structure": "12 poglavij + AI Readiness Playbook",
+      "delivery": "En prenos ZIP, ki vsebuje 9 datotek strank",
+      "cta": "Razumeti sile. Odločite se. Pripravite se na naslednje.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Motnost in preglednost: kaj AI sistemi razkrivajo, prikrivajo in otežujejo poznavanje.",
+        "Modeli, podatki o usposabljanju, učenje vzorcev in posploševanje.",
+        "Čipi, računalniški viri, podatki in infrastruktura za AI.",
+        "Referenčna merila, ocenjevanje, zanesljivost in omejitve zahtevkov za uspešnost.",
+        "Razlaga in razlaga – in katere razlage ne morejo ugotoviti.",
+        "Bias, negotovost, samozavestne napake, agenti za umetno inteligenco, dovoljenja, takojšnje injiciranje in človeški nadzor."
+      ],
+      "takeaways": [
+        "Bolj jasen besednjak za različne oblike AI motnosti.",
+        "Večje razumevanje, kako se modeli učijo in ustvarjajo rezultate.",
+        "Kritična orodja za ocenjevanje meril uspešnosti, zahtevkov za uspešnost in pojasnil AI.",
+        "Praktično zavedanje pristranskosti, negotovosti, dovoljenj zastopnikov in odgovornosti."
+      ],
+      "package": [],
+      "title": "AI črna ŠKATLA",
+      "subtitle": "Razumevanje skritih sistemov za umetno inteligenco",
+      "strapline": "Poglej onkraj odgovora. Preiščite sisteme, dokaze in omejitve.",
+      "overview": "AI sistem morda zveni zanesljivo, medtem ko ponuja malo prepoznavnosti v tem, kako je bil njegov odgovor izdelan. AI BLACK BOX raziskuje vrzel med tekoče proizvodnje in pristnim razumevanjem. Preučuje, kako se modeli usposabljajo, kako podatkovna in računalniška infrastruktura oblikuje njihove zmogljivosti, katera merila in pojasnila nam lahko – in jih ne – povedo in kje se pojavljajo pristranskost, negotovost in samozavestne napake. Obravnava tudi novejše izzive, ki vključujejo agente za umetno inteligenco, prenesena dovoljenja, takojšnje vbrizgavanje in človeški nadzor. Bralci so opremljeni, da dvomijo v trditve o uspešnosti in ocenijo, kdaj je zanašanje na sistem AI upravičeno.",
+      "audience": "Študenti, pedagogi, strokovnjaki, menedžerji, razvijalci, oblikovalci politik, in radovedni bralci, ki želijo razumeti in vprašanje AI, ne da bi morali biti strokovnjaki strojno učenje.",
+      "format": "Digitalni paket ZIP",
+      "structure": "12 poglavij",
+      "delivery": "Takojšen digitalni prenos prek Gumroada",
+      "cta": "Pojdi preko tega, kar pravi Al. Razumeti, kaj njegovi sistemi lahko in ne morejo pokazati.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Človeška vrednost, dostojanstvo in pomen napredka.",
+        "Identiteta, sebičnost, spomin in osebne pripovedi.",
+        "Zavest, čustva, empatija in meje zunanjih dokazov.",
+        "Ljubezen, razmerja, skrb in pripadnost.",
+        "Zasebnost, nadzor, svoboda, avtonomija in človeška agencija.",
+        "Izobraževanje, prihodnje generacije, delo, neenakost, človekove pravice in možne prihodnosti, ki jih oblikuje superobveščevalna."
+      ],
+      "takeaways": [
+        "Okvir za razlikovanje strojne zmogljivosti od človeške vrednosti.",
+        "Bolj jasen pogled na etična vprašanja, ki jih postavlja vse bolj sposobna AI.",
+        "Globlje razumevanje, zakaj zasebnost, svoboda, dostojanstvo in agencija zahtevajo zaščito.",
+        "Vprašanja, osredotočena na ljudi, ki se nanašajo na tehnologijo, institucije in javno politiko."
+      ],
+      "package": [],
+      "title": "PRESKUS LJUDSTVA",
+      "subtitle": "Ali lahko človeštvo ostane človek v dobi superobveščevalnosti?",
+      "strapline": "Človeško osredotočena preiskava tehnologije vrednot ne sme izpodriniti.",
+      "overview": "Ker umetna inteligenca postaja sposobnejša, osrednje vprašanje ni samo, kaj bodo stroji lahko naredili. To morajo ljudje ohraniti, ko se tehnološka moč širi. TEST LJUDSTVA preučuje vrednote, ki oblikujejo smiselno človeško življenje: dostojanstvo, identiteto, zavest, čustva, odnose, skrb, zasebnost, svobodo in sposobnost izbire. Preučuje, kako lahko te vrednote izpodbijajo vse bolj sposobni sistemi in kaj lahko posamezniki, institucije in družbe naredijo, da bi človekova blaginja in agencija ostala v središču odločitev o prihodnosti.",
+      "audience": "Bralci, ki jih zanima AI, etika, filozofija, človekove pravice, izobraževanje, socialna politika in prihodnost človeških agencij – vključno s študenti, vzgojitelji, strokovnjaki in nosilci odločanja.",
+      "format": "Digitalni paket ZIP",
+      "structure": "15 poglavij",
+      "delivery": "Takojšen digitalni prenos prek Gumroada",
+      "cta": "Preučite, kaj bi moral napredek zaščititi, in kaj mora ostati globoko človeško.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Temelji algoritemske moči in podatkov kot strateškega vira.",
+        "Polprevodniki, računalniške zmogljivosti, infrastruktura v oblaku, podatkovni centri in energija.",
+        "Platforme, koncentriran vpliv, sistemi priporočil in pozornost javnosti.",
+        "Nadzor, avtomatizirane odločitve, kibernetska energija, varnost in strateške ranljivosti.",
+        "Svetovna konkurenca, tehnološka odvisnost in digitalna suverenost.",
+        "Upravljanje, svoboda, odgovornost in pravila, ki oblikujejo tehnološko moč."
+      ],
+      "takeaways": [
+        "Zemljevid infrastrukture, ki podpira sodobno AI.",
+        "Razumevanje strateškega pomena podatkov, čipov, zmogljivosti oblakov in platform.",
+        "Okvir za preučevanje tehnološke odvisnosti in digitalne suverenosti.",
+        "Informirana vprašanja o upravljanju, kibernetski varnosti, nadzoru in odgovornosti."
+      ],
+      "package": [],
+      "title": "ALGORITEMSKO POMOČ",
+      "subtitle": "Kdo nadzoruje inteligenco, ki nadzoruje naš svet?",
+      "strapline": "Preiskava infrastrukture in institucij za algoritemsko močjo.",
+      "overview": "Umetna inteligenca je tudi infrastruktura moči. Njegov vpliv temelji na podatkih, polprevodnikih, računalniški zmogljivosti, platformah v oblaku, energiji, kapitalu in pravilih, ki urejajo dostop do njih. ALGORITHEM EMPIR sledi tem temeljem, da preuči, kdo je lastnik, nadzor in je odvisen od sistemov, ki oblikujejo digitalni svet. Tehnološko koncentracijo povezuje z gospodarsko konkurenco, nacionalno varnostjo, digitalno suverenostjo, nadzorom in odgovornostjo javnosti. Knjiga ne obravnava AI kot osamljen izum, temveč sprašuje, kako lahko nadzor nad njeno osnovno infrastrukturo vpliva na države, institucije, podjetja in vsakdanje življenje.",
+      "audience": "Študenti, poslovni voditelji, pedagogi, oblikovalci politik, strokovnjaki za tehnologijo in bralci, ki se zanimajo za AI, geopolitiko, tehnološko politiko, kibernetsko varnost, ekonomijo in mednarodno konkurenco.",
+      "format": "Digitalni paket ZIP",
+      "structure": "15 poglavij",
+      "delivery": "Takojšen digitalni prenos prek Gumroada",
+      "cta": "Sledite infrastrukturi. Razumeti moč. Vprašanje, kdo postavlja pravila.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Zakaj je delo več kot seznam nalog – in zakaj izpostavljenost nalog ni napoved izgube delovnih mest.",
+        "Premik od avtomatizacije k sodelovanju in organizacijske izbire za njo.",
+        "Spreminjanje poklicev, produktivnosti, spretnosti, prekvalificiranja in izobraževanja.",
+        "AI sodelavci, agenti, prenesene naloge in stalna vloga človeške presoje.",
+        "Mala podjetja, podjetništvo, ovire pri sprejemanju in tehnološka odvisnost.",
+        "Algoritmično upravljanje, spremljanje delovnega mesta, glas delavca, zasebnost, odgovornost in pošteno zaposlovanje."
+      ],
+      "takeaways": [
+        "Bolj natančen način razmišljanja o avtomatizaciji in napovedih zaposlovanja.",
+        "Okvir za ocenjevanje produktivnosti in vprašanje, kdo ima koristi.",
+        "Praktične perspektive za delavce, delodajalce, vzgojitelje in oblikovalce politik.",
+        "Standard, usmerjen v človeka, za odgovorno posvojitev in poštene zaščitne ukrepe na delovnem mestu."
+      ],
+      "package": [],
+      "title": "ZADNJE DELO",
+      "subtitle": "Kako bo AI preoblikoval delo in kaj morajo ljudje storiti naprej",
+      "strapline": "Pregled dela, delavcev in odločitev za pravičen prehod.",
+      "overview": "AI spreminja naloge, ki jih ljudje opravljajo, spretnosti, ki jih delodajalci cenijo, in način delovanja organizacij. Toda niti množična izguba delovnih mest niti neutrudna blaginja nista zanesljiv opis tega, kar sledi. V ZADNJEM DELOVANJU se avtomatizacija nalog loči od trditev o celotnih poklicih in preučuje, kako lahko tehnologija preoblikuje produktivnost, kakovost delovnih mest, plače, priložnosti in neenakost. Obravnava odločitve, s katerimi se soočajo delavci, delodajalci, vzgojitelji, podjetja in vlade – ter politike in praktične odzive, ki lahko podprejo pravičen prehod, v katerem ljudje ohranijo dostojanstvo, glas in priložnost.",
+      "audience": "Delavci, študenti, iskalci zaposlitve, vzgojitelji, delodajalci, menedžerji, podjetniki, oblikovalci politik in bralci so zaskrbljeni zaradi zaposlovanja, gospodarskih sprememb, pravic na delovnem mestu in prihodnosti človeškega prispevka.",
+      "format": "Digitalni paket ZIP",
+      "structure": "15 poglavij",
+      "delivery": "Takojšen digitalni prenos prek Gumroada",
+      "cta": "Prihodnost dela je človeška izbira. Razumeti sile in pomagati oblikovati izid.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER GAME – razumeti temelje in posledice nove inteligenčne dobe.",
+        "AI BLACK BOX – preuči skrite sisteme, ocenjevanje, pojasnitev in nadzor.",
+        "TEST ČLOVEŠTVO – razmislite o dostojanstvu, identiteti, zasebnosti, svobodi in človeški agenciji.",
+        "ALGORITEMSKO POMOČ – raziščite podatke, čipe, platforme, infrastrukturo in digitalno energijo.",
+        "ZADNJI DEL – raziskujte spreminjajoče se delo, spretnosti, produktivnost in pošten prehod, ki je osredotočen na ljudi."
+      ],
+      "takeaways": [
+        "Pet povezanih perspektiv namesto enega samega ozkega pogleda na AI.",
+        "Uravnovešeno razumevanje, ki presega hype, strah in poenostavljene napovedi.",
+        "Povezave med tehnologijo, ekonomijo, družbo, etiko in upravljanjem.",
+        "Vprašanja in okviri za osebne, organizacijske, izobraževalne in javno-politične odločitve."
+      ],
+      "package": [],
+      "title": "AI STAROST",
+      "subtitle": "ZBIRANJE POPOLNIH PET KNJIGOV",
+      "strapline": "Pet osnovnih knjig. Eno povezano potovanje skozi dobo umetne inteligence.",
+      "overview": "AI AGE združuje pet dopolnilnih knjig, da bi ustvarili širši pogled na umetno inteligenco in izbire, ki jo obdajajo. Zbirka se premika od temeljev in skritih del AI do njenih posledic za človeške vrednote, globalno infrastrukturo tehnološke moči in prihodnost dela. Vsak obseg se približuje drugačnemu delu iste preobrazbe; skupaj povezujeta tehnični razvoj z gospodarskimi, socialnimi, etičnimi in institucionalnimi vprašanji. To je strukturirano branje za vsakogar, ki želi več kot izolirane naslovnice ali eno perspektivo na AI.",
+      "audience": "Študenti, strokovnjaki, pedagogi, podjetniki, poslovni voditelji, tehnološki strokovnjaki, oblikovalci politik in radovedni bralci iščejo široko, človeško usmerjeno razumevanje AI in njegovih posledic.",
+      "format": "Petknjižna digitalna zbirka",
+      "structure": "5 celotnih knjig",
+      "delivery": "Digitalni dostop do petih vključenih naslovov prek vaše nakupniške knjižnice Gumroad",
+      "cta": "Preberite si povezano zgodbo o sistemih, moči, človeškem pomenu in prihodnosti.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

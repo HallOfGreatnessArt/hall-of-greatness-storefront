@@ -1136,9 +1136,228 @@
     "searchEbooks": "Sök e-böcker...",
     "searchCourses": "Sök utbildningskurser...",
     "ebookItems": "böcker böcker",
-    "courseItems": "Kurser"
+    "courseItems": "Kurser",
+    "landingLanguage": "Välj språk",
+    "landingBuy": "Köp / ladda ner",
+    "landingDelivery": "omedelbar digital leverans efter köp. Granska produktinformationen innan kassan.",
+    "landingStory": "Storey",
+    "landingStoryHeading": "Historien bakom detta arbete",
+    "landingDetails": "Producentdetaljer",
+    "landingDetailsHeading": "Vad ingår och vad man ska veta",
+    "landingRelated": "Utforska mer",
+    "landingRelatedHeading": "Upptäck mer från HALL OF GREATNESS",
+    "landingPurchase": "Gör det dina",
+    "landingPurchaseHeading": "Ta med detta arbete till din värld.",
+    "landingReadMore": "Läs hela historien",
+    "landingSecureCheckout": "Säker utcheckning via Gumroad",
+    "landingDigitalOnly": "Digital produkt endast · Ingen fysisk post kommer att skickas",
+    "landingDetailProductType": "Produkttyp",
+    "landingDetailDelivery": "Digital leverans",
+    "landingDetailPhysical": "Fysisk artikel",
+    "landingDetailPrinting": "Printing",
+    "landingDetailUsage": "Användning och licens",
+    "landingDetailFiles": "Filer som ingår",
+    "landingDetailCollection": "Insamlingsinnehåll",
+    "landingMetaAuthor": "Författare",
+    "landingMetaPublisher": "Förlag",
+    "landingMetaLanguage": "Bokspråk",
+    "landingMetaStructure": "Struktur",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Leverans",
+    "landingReaderValue": "READER VALUE",
+    "landingReaderValueHeading": "Vad du kommer att få från att läsa",
+    "landingAudience": "INTENDED READERS",
+    "landingAudienceHeading": "Vem är denna bok för?",
+    "landingEdition": "EDITION och leverans",
+    "landingEditionHeading": "Utgåva information",
+    "landingPackage": "Din dröm",
+    "landingPackageHeading": "Vad ingår",
+    "landingCollection": "Samverkan",
+    "landingCollectionHeading": "Utforska hela samlingen",
+    "landingContinue": "Din läsning",
+    "landingTrust": "Säker utcheckning via Gumroad · Digital leverans",
+    "landingDetailStructure": "Bokstruktur"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Ökningen av den AI-drivna ekonomin och krafterna accelererar adoptionen.",
+        "Hur moderna AI-system fungerar, lär sig och producerar utgångar.",
+        "Data, chips, datakapacitet och infrastruktur bakom AI.",
+        "Global konkurrens och den förändrade balansen av tekniskt inflytande.",
+        "Arbete, färdigheter, affärer och det bestående värdet av mänskligt bidrag.",
+        "Informationsintegritet, säkerhet, förtroende, begränsningar, rättigheter och ansvarsfull användning."
+      ],
+      "takeaways": [
+        "Ett tydligt, tillgängligt ordförråd för att förstå dagens AI-omvandling.",
+        "Ett ramverk för att bedöma AI:s konsekvenser för arbete, näringsliv och samhälle.",
+        "Bättre frågor för att utvärdera tillförlitlighet, säkerhet, ansvarsskyldighet och ansvarsfull användning.",
+        "En AI Readiness Playbook som förvandlar förståelse till praktiska nästa steg."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf – den digitala boken i PDF-format.",
+        "THE AI POWER GAME.epub – en uppblåsbar utgåva för kompatibla e-läsare och läsprogram.",
+        "BUYER GUIDE.md - nedladdning och användningsvägledning.",
+        "PERSONAL USE LICENSE.md – personliga tillstånd och villkor.",
+        "PRODUCT INFORMATION.md – utgåva och produktinformation.",
+        "READING AND ACTION GUIDE.md – en följeslagare för reflektion och tillämpning.",
+        "AI READINESS CHECKLIST.md – en praktisk beredskapskontrolllista.",
+        "WELCOME AND THANK YOU.md – ett meddelande från förlaget.",
+        "SHA256SUMS.txt – kontrollsummor för verifiering av filintegritet."
+      ],
+      "title": "AI POWER GAME",
+      "subtitle": "UNDERSTAND • ADAPT • TRO",
+      "strapline": "En praktisk guide till krafterna som omformar den nya underrättelseåldern.",
+      "overview": "Artificiell intelligens omformar hur ekonomier växer, företag konkurrerar, människor arbetar, information cirkulerar och nationer utöva inflytande. Ändå förklarar rubrikerna sällan systemen under dessa förändringar. Denna bok förbinder grunden för AI-data, modeller, datorer och infrastruktur - till deras konsekvenser för marknader, karriärer, institutioner och samhälle. Det utforskar både möjligheter och de svåra frågorna kring förtroende, säkerhet, ansvar och mänskligt bidrag. Syftet är praktisk förståelse: att hjälpa läsare att känna igen vad som förändras, ställa bättre frågor och göra mer välgrundade val.",
+      "audience": "Läsare, studenter, yrkesverksamma, entreprenörer, företagsledare, lärare och beslutsfattare som vill förstå AI: s påverkan utan att behöva en programmeringsbakgrund.",
+      "format": "PDF + EPUB",
+      "structure": "12 kapitel + AI Readiness Playbook",
+      "delivery": "En ZIP-nedladdning som innehåller 9 kundfiler",
+      "cta": "Förstå krafterna. Gör informerade val. Förbered dig för vad som kommer nästa.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacitet och öppenhet: vad AI-system avslöjar, döljer och gör svårt att veta.",
+        "Modeller, utbildningsdata, mönsterinlärning och generalisering.",
+        "Chips, dataresurser, data och infrastrukturen bakom AI.",
+        "Benchmarks, utvärdering, tillförlitlighet och gränserna för prestandakrav.",
+        "Förklarlighet och tolkbarhet – och vilka förklaringar som inte kan fastställas.",
+        "Bias, osäkerhet, självsäkra fel, AI-agenter, behörigheter, snabb injektion och mänsklig tillsyn."
+      ],
+      "takeaways": [
+        "Ett tydligare ordförråd för olika former av AI-opacitet.",
+        "En starkare förståelse för hur modeller lär sig och genererar utgångar.",
+        "Kritiska verktyg för att bedöma referensvärden, prestationskrav och AI-förklaringar.",
+        "Praktisk medvetenhet om fördomar, osäkerhet, agentbehörigheter och ansvarsskyldighet."
+      ],
+      "package": [],
+      "title": "AI Black Box",
+      "subtitle": "Förstå de dolda systemen bakom artificiell intelligens",
+      "strapline": "Titta bortom svaret. Undersök system, bevis och gränser bakom AI.",
+      "overview": "Ett AI-system kan låta säkert samtidigt som det ger lite synlighet i hur dess svar producerades. AI BLACK BOX utforskar det gapet mellan flytande produktion och äkta förståelse. Det undersöker hur modeller utbildas, hur data och datainfrastruktur formar deras kapacitet, vilka riktmärken och förklaringar kan - och kan inte - berätta för oss och var partisk, osäkerhet och självsäkra fel uppstår. Det anser också nyare utmaningar som involverar AI-agenter, delegerade behörigheter, snabb injektion och mänsklig tillsyn. Läsare är utrustade för att ifrågasätta prestandakrav och bedöma när beroendet av ett AI-system är motiverat.",
+      "audience": "Studenter, lärare, yrkesverksamma, chefer, utvecklare, beslutsfattare och nyfikna läsare som vill förstå och ifrågasätta AI utan att behöva vara maskinlärande specialister.",
+      "format": "Digitalt ZIP-paket",
+      "structure": "12 kapitel",
+      "delivery": "Snabb digital nedladdning via Gumroad",
+      "cta": "Gå bortom vad AI säger. Förstå vad dess system kan och inte kan visa.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Mänskligt värde, värdighet och betydelsen av framsteg.",
+        "Identitet, självdom, minne och personliga berättelser.",
+        "Medvetenhet, känslor, empati och gränserna för yttre bevis.",
+        "Kärlek, relationer, omsorg och tillhörighet.",
+        "Sekretess, övervakning, frihet, autonomi och mänsklig byrå.",
+        "Utbildning, framtida generationer, arbete, ojämlikhet, mänskliga rättigheter och möjliga framtider som formas av överintelligens."
+      ],
+      "takeaways": [
+        "Ett ramverk för att skilja maskinkapacitet från mänskligt värde.",
+        "En tydligare bild av de etiska frågor som väckts av alltmer kapabel AI.",
+        "En djupare förståelse för varför integritet, frihet, värdighet och byrå kräver skydd.",
+        "Mänskligt centrerade frågor att tillämpa på teknik, institutioner och offentlig politik."
+      ],
+      "package": [],
+      "title": "Humanity TEST",
+      "subtitle": "Kan mänskligheten förbli människa i överintelligensens tidsålder?",
+      "strapline": "En mänskligt centrerad undersökning av värdetekniken får inte förskjuta.",
+      "overview": "När artificiell intelligens blir mer kapabel är den centrala frågan inte bara vad maskinerna kommer att kunna göra. Det är vad folk måste bevara när den tekniska kraften expanderar. HUMANITY TEST undersöker de värden som formar ett meningsfullt mänskligt liv: värdighet, identitet, medvetande, känslor, relationer, omsorg, integritet, frihet och förmågan att välja. Det anser att dessa värden kan utmanas av alltmer kapabla system, och vad individer, institutioner och samhällen kan göra för att hålla människors välbefinnande och byrå i centrum av beslut om framtiden.",
+      "audience": "Läsare intresserade av AI, etik, filosofi, mänskliga rättigheter, utbildning, socialpolitik och framtiden för mänsklig byrå - inklusive studenter, lärare, yrkesverksamma och beslutsfattare.",
+      "format": "Digitalt ZIP-paket",
+      "structure": "15 kapitel",
+      "delivery": "Snabb digital nedladdning via Gumroad",
+      "cta": "Undersök vilka framsteg som ska skyddas – och vad som måste förbli djupt mänskligt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Grunden för algoritmisk kraft och data som en strategisk resurs.",
+        "halvledare, datorkapacitet, molninfrastruktur, datacenter och energi.",
+        "Plattformar, koncentrerat inflytande, rekommendationssystem och allmän uppmärksamhet.",
+        "Övervakning, automatiserade beslut, cyberkraft, säkerhet och strategiska sårbarheter.",
+        "Global konkurrens, tekniskt beroende och digital suveränitet.",
+        "Styrning, frihet, ansvarsskyldighet och regler som formar teknisk makt."
+      ],
+      "takeaways": [
+        "En karta över infrastrukturen som stöder modern AI.",
+        "En förståelse för den strategiska betydelsen av data, chips, molnkapacitet och plattformar.",
+        "Ett ramverk för att undersöka tekniskt beroende och digital suveränitet.",
+        "Informerade frågor om styrning, cybersäkerhet, övervakning och ansvarighet."
+      ],
+      "package": [],
+      "title": "Algoritmens imperium",
+      "subtitle": "Vem kontrollerar intelligensen som styr vår värld?",
+      "strapline": "En undersökning av infrastrukturen och institutionerna bakom algoritmisk makt.",
+      "overview": "Artificiell intelligens är också en maktinfrastruktur. Dess inflytande vilar på data, halvledare, datorkapacitet, molnplattformar, energi, kapital och de regler som styr tillgången till dem. ALGORITHM EMPIRE följer dessa grundvalar för att undersöka vem som äger, kontrollerar och beror på de system som formar den digitala världen. Den förbinder teknisk koncentration med ekonomisk konkurrens, nationell säkerhet, digital suveränitet, övervakning och offentlig ansvarsskyldighet. Istället för att behandla AI som en isolerad uppfinning frågar boken hur kontrollen över dess underliggande infrastruktur kan påverka länder, institutioner, företag och vardag.",
+      "audience": "Studenter, företagsledare, lärare, politiker, teknikproffs och läsare som är intresserade av AI, geopolitik, teknikpolitik, cybersäkerhet, ekonomi och internationell konkurrens.",
+      "format": "Digitalt ZIP-paket",
+      "structure": "15 kapitel",
+      "delivery": "Snabb digital nedladdning via Gumroad",
+      "cta": "Följ infrastrukturen. Förstå kraften. Fråga vem som sätter reglerna.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Varför ett jobb är mer än en lista över uppgifter - och varför aktivitetsexponering inte är en prognos för arbetsförlust.",
+        "Skiftet från automation till samarbete och organisatoriska val bakom det.",
+        "Ändra yrken, produktivitet, färdigheter, reskilling och utbildning.",
+        "AI-kamrater, agenter, delegerade uppgifter och den fortsatta rollen som mänsklig dom.",
+        "Småföretag, entreprenörskap, adoptionsbarriärer och tekniskt beroende.",
+        "Algoritmisk förvaltning, övervakning på arbetsplatsen, arbetstagarröst, integritet, ansvarsskyldighet och rättvis anställning."
+      ],
+      "takeaways": [
+        "Ett mer exakt sätt att tänka på automatisering och sysselsättningsprognoser.",
+        "Ett ramverk för att utvärdera produktiviteten och fråga vilka fördelar.",
+        "Praktiska perspektiv för arbetare, arbetsgivare, lärare och beslutsfattare.",
+        "En mänskligt centrerad standard för ansvarsfull adoption och rättvisa arbetsplatsskydd."
+      ],
+      "package": [],
+      "title": "Den sista Jobb",
+      "subtitle": "Hur AI kommer att omvandla arbete - och vad människor måste göra nästa",
+      "strapline": "En klarsynt undersökning av arbete, arbetare och valen bakom en rättvis övergång.",
+      "overview": "AI förändrar de uppgifter som människor utför, kompetens arbetsgivare värde och hur organisationer strukturerar arbete. Men varken massjobbförlust eller oansenligt välstånd är en tillförlitlig beskrivning av vad som kommer härnäst. LAST JOB separerar uppgiftsautomation från påståenden om hela yrken och undersöker hur tekniken kan omforma produktivitet, arbetskvalitet, löner, möjligheter och ojämlikhet. Det anser de val som arbetare, arbetsgivare, utbildare, företag och regeringar står inför - och de politik och praktiska svar som kan stödja en rättvis övergång där människor behåller värdighet, röst och möjligheter.",
+      "audience": "Arbetare, studenter, arbetssökande, lärare, arbetsgivare, chefer, entreprenörer, beslutsfattare och läsare som är oroade över sysselsättning, ekonomisk förändring, arbetsplatsrättigheter och framtiden för mänskligt bidrag.",
+      "format": "Digitalt ZIP-paket",
+      "structure": "15 kapitel",
+      "delivery": "Snabb digital nedladdning via Gumroad",
+      "cta": "Framtiden för arbetet är ett mänskligt val. Förstå krafterna och hjälpa till att forma resultatet.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER GAME - förstå grunderna och konsekvenserna av den nya underrättelseåldern.",
+        "AI BLACK BOX - undersöka dolda system, utvärdering, förklarande och tillsyn.",
+        "HUMANITY TEST - anser värdighet, identitet, integritet, frihet och mänsklig byrå.",
+        "ALGORITHM EMPIRE - undersöka data, chips, plattformar, infrastruktur och digital kraft.",
+        "LAST JOB - utforska förändrat arbete, färdigheter, produktivitet och en rättvis mänskligt centrerad övergång."
+      ],
+      "takeaways": [
+        "Fem uppkopplade perspektiv snarare än en enda smal bild av AI.",
+        "En balanserad förståelse utöver hype, rädsla och enkla förutsägelser.",
+        "Anslutningar mellan teknik, ekonomi, samhälle, etik och styrning.",
+        "Frågor och ramar för personliga, organisatoriska, utbildningsmässiga och offentliga politiska beslut."
+      ],
+      "package": [],
+      "title": "AI AGE",
+      "subtitle": "KOMPLETA FIVE-BOKSAMHET",
+      "strapline": "Fem viktiga böcker. En uppkopplad resa genom artificiell intelligens.",
+      "overview": "AI AGE samlar fem kompletterande böcker för att skapa en bredare bild av artificiell intelligens och de val som omger den. Samlingen flyttar från grunden och dolda arbeten av AI till dess konsekvenser för mänskliga värden, den globala infrastrukturen av teknisk makt och framtiden för arbetet. Varje volym närmar sig en annan del av samma omvandling; tillsammans förbinder de teknisk utveckling med ekonomiska, sociala, etiska och institutionella frågor. Detta är en strukturerad läsresa för alla som vill ha mer än isolerade rubriker eller ett enda perspektiv på AI.",
+      "audience": "Studenter, yrkesverksamma, utbildare, entreprenörer, företagsledare, teknikutövare, beslutsfattare och nyfikna läsare som söker en bred, mänskligt centrerad förståelse för AI och dess konsekvenser.",
+      "format": "Five-book digital samling",
+      "structure": "5 kompletta böcker",
+      "delivery": "Digital tillgång till de fem inkluderade titlarna genom ditt Gumroad-köpbibliotek",
+      "cta": "Läs den anslutna historien om AI:s system, kraft, mänsklig mening och framtid.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

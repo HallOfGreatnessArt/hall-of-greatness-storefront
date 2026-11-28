@@ -1136,9 +1136,228 @@
     "searchEbooks": "Cerca llibres electrònics...",
     "searchCourses": "Cerca cursos educatius...",
     "ebookItems": "Llibres",
-    "courseItems": "Per descomptats"
+    "courseItems": "Per descomptats",
+    "landingLanguage": "Escolliu l' idioma",
+    "landingBuy": "Compra / descarrega",
+    "landingDelivery": "Entrega digital instantània després de la compra. Revisa els detalls del producte abans de recuperar- los.",
+    "landingStory": "L' HISTANT",
+    "landingStoryHeading": "La història darrere d'aquest treball",
+    "landingDetails": "PRODUCT DETANTConstellation name (optional)",
+    "landingDetailsHeading": "Què està inclòs i què saber",
+    "landingRelated": "EXPLORE més",
+    "landingRelatedHeading": "Es pot saber més de l'empresa gran",
+    "landingPurchase": "Fes-li ressò",
+    "landingPurchaseHeading": "Porta aquesta feina al teu món.",
+    "landingReadMore": "Llegeix la història completa",
+    "landingSecureCheckout": "Assegurar-se a través de la carretera Gum",
+    "landingDigitalOnly": "Només s' enviarà un producte digital",
+    "landingDetailProductType": "Tipus de producte",
+    "landingDetailDelivery": "Entrega digital",
+    "landingDetailPhysical": "Element físic",
+    "landingDetailPrinting": "Impressió",
+    "landingDetailUsage": "Ús i llicència",
+    "landingDetailFiles": "Fitxers inclosos",
+    "landingDetailCollection": "Contingut de la col· lecció",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Editor",
+    "landingMetaLanguage": "Idioma del llibre",
+    "landingMetaStructure": "Estructura",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Lliurament",
+    "landingReaderValue": "RERAVALUEConstellation name (optional)",
+    "landingReaderValueHeading": "El que guanyareu de llegir",
+    "landingAudience": "INTENATS RADERS",
+    "landingAudienceHeading": "Per qui és aquest llibre?",
+    "landingEdition": "EDICÍRIA I REIONAConstellation name (optional)",
+    "landingEditionHeading": "Informació d' edició",
+    "landingPackage": "LA TOGAConstellation name (optional)",
+    "landingPackageHeading": "El que està inclòs",
+    "landingCollection": "L'ACCIÓ",
+    "landingCollectionHeading": "Exploreu la col· lecció completa",
+    "landingContinue": "CONTINES LA TOConstellation name (optional)",
+    "landingTrust": "Assegurar-se a través de Gumroway Un lliurament digital",
+    "landingDetailStructure": "Estructura del llibre"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "L'augment de l'economia I l'adopció de les forces.",
+        "Com funcionen els sistemes de l'AI modern, aprendre i produir sortides.",
+        "Les dades, les fitxes, la capacitat de informàtica i la infraestructura darrere de l'AI.",
+        "La competència global i el balanç de la influència tecnològica.",
+        "Feina, habilitats, negocis, i el valor dur de la contribució humana.",
+        "La integritat de la informació, la seguretat, la confiança, les limitacions, els drets i l'ús responsable."
+      ],
+      "takeaways": [
+        "Un vocabulari clar, accessible per entendre la transformació de l'AI d'avui.",
+        "Un marc per avaluar les implicacions de l'AI89 per a la feina, el negoci i la societat.",
+        "Més preguntes per avaluar la fiabilitat, seguretat, responsabilitat i ús responsable.",
+        "Un llibre de Jugades artificial que converteix en la comprensió de les passes pràctiques següents."
+      ],
+      "package": [
+        "L'A I POWER GAME.pdf bidon, el llibre digital en format PDF.",
+        "L' entorn  A  IWER GAME. epub RT una edició reprogramable per als lectors compatibles i la lectura d' aplicacions.",
+        "AdjectER GUIDE. md  download i orientació d' ús.",
+        "Personal  US  LICENSE. mdrwulis personals i termes.",
+        "PRODUCT  FORMACIÓ.md edició i informació de producte.",
+        "READE AND  ALAFCIÓ GUIDE. mduler un company guia per reflexió i aplicació.",
+        "IA  REUDS  FEMIST. mdvic una llista pràctica de lectura.",
+        "WECOME AND  THANK You. mdKDEDIR un missatge de l' editor.",
+        "SHA256SUMS.txt ses de verificació per verificar la integritat del fitxer."
+      ],
+      "title": "El joc de la bateria de la IA",
+      "subtitle": "• TADAPT • THIVE",
+      "strapline": "Una guia pràctica per a les forces rebutjant la nova edat d'intel·ligència.",
+      "overview": "La intel·ligència artificial es torna a veure com creixen les economies, les empreses com creixen, la gent treballa, la informació circula i les nacions exerceixen influència. No obstant això, els titulars rarament expliquen als sistemes sota aquests canvis. Aquest llibre connecta els fonaments de l'AI86data, models, ordinadors i infraestructures a les seves conseqüències pels mercats, les carreres, les institucions i la societat. Explora tant les oportunitats com les qüestions difícils al voltant de la confiança, la seguretat, la responsabilitat i la contribució humana. L'objectiu és una comprensió pràctica: ajudar els lectors a reconèixer què està canviant, fer millors preguntes, i prendre més opcions informates.",
+      "audience": "Lectors, estudiants, professionals, emprenedors, líders empresarials, educadors, i responsables de les decisions que volen entendre l'impacte de l'ANECció sense necessitat de fons de programació.",
+      "format": "PDF + SPUB",
+      "structure": "12 capítols + Jugades de lectura IA",
+      "delivery": "Una descàrrega ZIP que conté 9 fitxers de clientsName",
+      "cta": "Entenc les forces. prendre decisions informats. Prepareu-vos pel que ve després.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacitat i transparència: el que revelen els sistemes de l'AI, oculta, i dificulta el coneixement.",
+        "Models, dades d'entrenament, aprenent de patró i generalització.",
+        "Xips, recursos informàtics, dades i infraestructures darrere de IA.",
+        "Benchmarks, avaluació, fiabilitat i els límits de les afirmacions de rendiment.",
+        "Explicabilitat i interpretació d'optimització i quines explicacions no poden establir.",
+        "Bias, incertesa, errors fiables, agents de la IA, permisos, injecció, i supervisió humana."
+      ],
+      "takeaways": [
+        "Un vocabulari més clar per a diferents formes d' opacitat de l'AI.",
+        "Un enteniment més fort de com aprenen els models i generen sortides.",
+        "Eines crítiques per avaluar punts de referència, declaracions de rendiment i explicacions de l'AI.",
+        "La consciència dels biaixs, la incertesa, els permisos dels agents, i la responsabilitat."
+      ],
+      "package": [],
+      "title": "EL BACK BOX",
+      "subtitle": "Entendre els sistemes ocults darrera d'Intel·ligència artificial",
+      "strapline": "Mira més enllà de la resposta. Examini els sistemes, proves i límits darrere de l'AI.",
+      "overview": "Un sistema IA pot sonar segur mentre ofereix una petita visibilitat en com es va produir la seva resposta. L'AI BACK BOX explora aquest forat entre la sortida i la comprensió genuïna. Activa com els models estan entrenats, com les dades i les infraestructures de computació formen les seves capacitats, quines de punts de referència i explicacions poden 255 i no ens poden explicar, i on la ponderació, la incertesa, i els errors fiables apareixen. També considera reptes nous que inclouen agents de IA, permisos delegats, injecció d' indicatiu i supervisió humana. Els lectors s'han equipat per qüestionar les declaracions de rendiment i avaluar quan es justifica la reviure en un sistema de IA.",
+      "audience": "Estudiants, educadors, professionals, gerents, desenvolupadors, legisladors i lectors curiosos que volen entendre i qüestionar l'AI sense necessitat de ser especialistas en màquines.",
+      "format": "Paquet ZIP digitalName",
+      "structure": "12 capítols",
+      "delivery": "Baixada digital instantània a través de la carretera Gum",
+      "cta": "Vés més enllà del que diu la IA. Entenc quin és el seu sistema pot Pitàgores i no potshow.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "La dignitat humana, la dignitat, i el significat del progrés.",
+        "Identitat, autodesat, memòria i narratives personals.",
+        "Conciositat, emoció, empatia i límits de proves exterior.",
+        "Amor, relacions, atenció i pertenència.",
+        "Privadesa, vigilància, llibertat, autonomia i agència humana.",
+        "L'educació, les futures generacions, el treball, la desigualtat, els drets humans, i el futur és possible amb superintel·ligència."
+      ],
+      "takeaways": [
+        "Un marc per a distingir la capacitat de màquines des del valor humà.",
+        "Una visió més clara de les preguntes ètiques recaptades cada cop més capaces d'AI.",
+        "Un enteniment més profund del per què la privacitat, la llibertat, la dignitat i l'agència requereixen protecció.",
+        "Preguntes humanes que s'han d'aplicar a la tecnologia, institucions i política pública."
+      ],
+      "package": [],
+      "title": "L'EST DE L'ITAT",
+      "subtitle": "La humanitat continua sent humà a l'edat de superintel·ligència?",
+      "strapline": "Una investigació humana en la tecnologia de valors no ha de desemplaçar.",
+      "overview": "Com que la intel·ligència artificial creix més capaç, la pregunta central no és simplement el que poden fer les màquines. És el que la gent ha de preservar com a expansió d'energia tecnològica. L'alternança demostra els valors que formen una vida humana significativa: dignitat, identitat, consciència, emoció, relació, atenció, privacitat, llibertat i capacitat per triar. Considero com aquests valors poden ser qüestionats cada cop més capaços per sistemes, i el que individus, institucions i societats poden fer per mantenir el benestar humà i l'agència al centre de decisions sobre el futur.",
+      "audience": "Els lectors interessats en l'AI, l'ètica, la filosofia, els drets humans, l'educació, la política social, i el futur de l'agència humana includeen estudiants, educadors, professionals i els responsables de les decisions.",
+      "format": "Paquet ZIP digitalName",
+      "structure": "15 capítols",
+      "delivery": "Baixada digital instantània a través de la carretera Gum",
+      "cta": "Examineu quin progrés hauria de protegir la llevadora i el que ha de romandre profundament humà.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Els fonaments d'un poder algorítmic i de dades com a recurs estratègic.",
+        "Semiconductors, capacitat de computació, infraestructura de núvol, centres de dades i energia.",
+        "Plates, influència concentrada, sistemes de recomanació i atenció pública.",
+        "vigilància, decisions automatitzades, el cibernús, la seguretat, i les vulneritats estratègicament.",
+        "competència global, dependència tecnològica i sobirania digital.",
+        "La seguretat, la llibertat, la responsabilitat, i les normes formen el poder tecnològic."
+      ],
+      "takeaways": [
+        "Un mapa de la infraestructura que permet l'AI moderna.",
+        "Una comprensió de la importància estratègica de les dades, xips, capacitat de núvol, i plataformes.",
+        "Un marc per examinar la dependència tecnològica i la sobirania digital.",
+        "Informava de preguntes sobre el govern, la ciberseguretat, la vigilància i la responsabilitat."
+      ],
+      "package": [],
+      "title": "LA LEGORTIH ES BMPIRE",
+      "subtitle": "Qui controla la Intel·ligència que controla el nostre món?",
+      "strapline": "Una investigació de la infraestructura i les institucions darrere d'un poder algorítmic.",
+      "overview": "La intel·ligència artificial també és una infraestructura de poder. La seva influència descansa en dades, semiconductors, capacitat de informàtica, plataformes en núvol, energia, capital, i regles que governen l'accés a ells. L'AGORTIHM EMPIRE segueix aquestes bases per examinar els que posseeixen, els controls, i depèn dels sistemes donant forma al món digital. Connecta concentració tecnològica amb competència econòmica, seguretat nacional, sobirania digital, vigilància i responsabilitat pública. En lloc de tractar l'AI com a invent aïllat, el llibre pregunta com el control sobre les infraestructures subjacent pot afectar els països, les institucions, els negocis i la vida quotidiana.",
+      "audience": "Estudiants, líders empresarials, educadors, responsables de política, professionals tecnològics i lectors interessats en IA, geopolitics, política tecnològic, ciberseguretat, economia i competència internacional.",
+      "format": "Paquet ZIP digitalName",
+      "structure": "15 capítols",
+      "delivery": "Baixada digital instantània a través de la carretera Gum",
+      "cta": "Segueix la infraestructura. Entenc el poder. Pregunta que estableix les normes.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Per què una feina és més que una llista de tasques de Porquenten i per què l'exposició de tasques no és una projecció de pèrdua de treball.",
+        "El torn de l'automatació a la col·laboració i les opcions d'organització al darrere.",
+        "Canviant les ocupacions, productivitat, habilitats, rematar i educació.",
+        "companys de feina de la IA, agents, delegats de tasques, i el paper continu del judici humà.",
+        "Petits negocis, emprenedoria, barreres d'adopció i dependència tecnològica.",
+        "Gestió algorítmica, monitorament de treball, veu treballadora, privacitat, responsabilitats, i un treball just."
+      ],
+      "takeaways": [
+        "Una manera més precisa de pensar en l'automatació i les projeccions d'ocupació.",
+        "Un marc per avaluar la productivitat i demanar qui beneficia.",
+        "Una perspectiva tàctica per als treballadors, empresaris, educadors i legisladors.",
+        "Un estàndard provocat pels responsables d'adopció i de salvaguardes de treball just."
+      ],
+      "package": [],
+      "title": "L'última feina",
+      "subtitle": "Com farà la transformació de la IA, el que els humans han de fer Següent",
+      "strapline": "Un examen d'ulls clars de treball, treballadors, i les opcions darrere d'una transició justa.",
+      "overview": "L'AI està canviant les tasques que fa la gent, el valor dels empresaris, i la manera com funcionen les organitzacions. Però cap pèrdua de treball en massa ni la prosperitat sense esforç és una descripció fiable del que ve després. L'última feina es divideix l'automatització de les declaracions sobre les ocupacions, i examina com la tecnologia pot tornar a formar productivitat, qualitat laboral, salari, oportunitat i desigualtat. Considera les decisions que s'enfronten als treballadors, empresaris, educadors, empreses, governs i les polítiques i respostes pràctiques que poden donar suport a una transició justa en què la gent té dignitat, veu i oportunitat.",
+      "audience": "Treballadors, estudiants, demandadors de feina, educadors, empresaris, emprenedors, legisladors, i lectors preocupats per la feina, canvis econòmics, drets de treball i el futur de la contribució humana.",
+      "format": "Paquet ZIP digitalName",
+      "structure": "15 capítols",
+      "delivery": "Baixada digital instantània a través de la carretera Gum",
+      "cta": "El futur del treball és una elecció humana. Enteneu les forces d'Ajuda i ajudeu a forma del resultat.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "El joc de POWER AMBUGUN entén les bases i les conseqüències de la nova edat d'intel·ligència.",
+        "L'IA BACK BOX examineu sistemes ocults, avaluació, explicació i supervisió.",
+        "L'ESTITAT considera dignitat, identitat, privacitat, llibertat i agència humana.",
+        "L'AGORTIHM EMPRE nglov dades, patates, plataformes, infraestructures i poder digital.",
+        "L'últim treball de l'últim treball explorarà explorar el treball, les habilitats, la productivitat i una transició justa humana."
+      ],
+      "takeaways": [
+        "Cinc perspectives connectades en lloc d'una única visió de la IA.",
+        "Un enteniment equilibrat més enllà del hippe, la por i les prediccions simpliques.",
+        "Connexions entre la tecnologia, l'economia, la societat, l'ètica i la governança.",
+        "Preguntes i projectes per a decisions personals, educatives, educatives i polítiques públiques."
+      ],
+      "package": [],
+      "title": "L' AIGE",
+      "subtitle": "LA COMEPE-OMBOCCIÓ",
+      "strapline": "Cinc llibres essencials. Un viatge connectat a través de l'edat de la intel·ligència artificial.",
+      "overview": "L'AI AG reuneix cinc llibres complementaris per crear una visió més àmplia de la intel·ligència artificial i les opcions que envolta. La col·lecció es mou des de les fundacions i oculta els treballs de l'AI a les seves implicacions pels valors humans, la infraestructura global del poder tecnològic, i el futur del treball. Cada volum s'acosta a una part diferent de la mateixa transformació; junts connecten els desenvolupaments tècnics amb problemes econòmics, socials, ètica i qüestions institucionals. Aquest és un viatge de lectura estructurat per a qualsevol que vulgui més que titulars aïllats o una sola perspectiva de l'AI.",
+      "audience": "Estudiants, professionals, educadors, emprenedors, líders empresarials, professionals tecnològics, responsables polítics i lectors curiosos que busquen una àmplia i humana comprensió de l'AI i les seves conseqüències.",
+      "format": "Col· lecció digital de cinc llibres",
+      "structure": "5 llibres sencers",
+      "delivery": "Accés digital als cinc títols inclosos a través de la biblioteca de compra de Gumroad",
+      "cta": "Llegeix la història connectada dels sistemes AIvans, potència, significat humà i futur.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

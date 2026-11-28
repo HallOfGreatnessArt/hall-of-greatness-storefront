@@ -1136,9 +1136,228 @@
     "searchEbooks": "Bilatu liburu elektronikoak...",
     "searchCourses": "Bilatu hezkuntza ikastaroak...",
     "ebookItems": "liburuak",
-    "courseItems": "ikastaroak"
+    "courseItems": "ikastaroak",
+    "landingLanguage": "Aukeratu hizkuntza",
+    "landingBuy": "Erosi / deskargatu",
+    "landingDelivery": "Berehalako entrega digitala erosi ondoren. Berrikusi produktuaren xehetasunak egiaztatu aurretik.",
+    "landingStory": "Historia",
+    "landingStoryHeading": "Lan honen historia",
+    "landingDetails": "DETAILS PRODUKTUA",
+    "landingDetailsHeading": "Zer dagoen barruan eta zer jakin",
+    "landingRelated": "Gehiago irakurri",
+    "landingRelatedHeading": "Ezagutu gehiago handitasunaren gainetik",
+    "landingPurchase": "Egin ezazu zeurea",
+    "landingPurchaseHeading": "Ekarri lan hau zure mundura.",
+    "landingReadMore": "Irakurri istorio osoa",
+    "landingSecureCheckout": "Kontrol segurua Gumroad-en",
+    "landingDigitalOnly": "Produktu digitala soilik · Ez da elementu fisikorik bidaliko",
+    "landingDetailProductType": "Produktu mota",
+    "landingDetailDelivery": "Banaketa digitala",
+    "landingDetailPhysical": "Elementu fisikoa",
+    "landingDetailPrinting": "Inprimatzea",
+    "landingDetailUsage": "Erabilera eta lizentzia",
+    "landingDetailFiles": "Fitxategiak barne",
+    "landingDetailCollection": "Bildumaren edukia",
+    "landingMetaAuthor": "Egilea",
+    "landingMetaPublisher": "Argitaratzailea",
+    "landingMetaLanguage": "Liburuaren hizkuntza",
+    "landingMetaStructure": "Egitura",
+    "landingMetaFormat": "Formatua",
+    "landingMetaDelivery": "Bidalketa",
+    "landingReaderValue": "READER VALUE",
+    "landingReaderValueHeading": "Irakurketatik irabaziko duzuna",
+    "landingAudience": "INTELEKTUAK",
+    "landingAudienceHeading": "Norentzat da liburu hau?",
+    "landingEdition": "Edizioa eta askapena",
+    "landingEditionHeading": "Edizioaren informazioa",
+    "landingPackage": "Zure DOWNLOAD",
+    "landingPackageHeading": "Zer sartzen da",
+    "landingCollection": "COLLECTION",
+    "landingCollectionHeading": "Arakatu bilduma osoa",
+    "landingContinue": "Jarraitu irakurtzen",
+    "landingTrust": "Checkout segurua Gumroad bidez · Banaketa digitala",
+    "landingDetailStructure": "Liburuaren egitura"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "AAk bultzatutako ekonomia eta indarrak azkartzen ari dira adopzioan.",
+        "AA sistema modernoek nola funtzionatzen duten, nola ikasten duten eta emaitzak sortzen dituzten.",
+        "Datuak, txipak, informatika-ahalmena eta azpiegitura AAren atzean.",
+        "Lehia orokorra eta eragin teknologikoaren oreka aldakorra.",
+        "Lana, trebetasunak, negozioa eta giza ekarpenaren balio iraunkorra.",
+        "Informazioaren osotasuna, segurtasuna, fidagarritasuna, mugak, eskubideak eta erabilera arduratsua."
+      ],
+      "takeaways": [
+        "Gaurko AAren eraldaketa ulertzeko hiztegi argi eta erabilerraza.",
+        "Lan, negozio eta gizarterako AAren inplikazioak ebaluatzeko esparrua.",
+        "Fidagarritasuna, segurtasuna, erantzukizuna eta erabilera arduratsua ebaluatzeko galdera hobeak.",
+        "Adimena hurrengo urrats praktiko bihurtzen duen AA Readiness Playbook bat."
+      ],
+      "package": [
+        "The AI POWER GAME.pdf - PDF formatuko liburu digitala.",
+        "The AI POWER GAME.epub edizio errepikagarria irakurgailu elektroniko bateragarrientzat eta irakurtzeko aplikazioentzat.",
+        "BUYER GUIDE.md - deskargatu eta erabiltzeko gida.",
+        "Erabilera pertsonalerako baimenak eta baldintzak.",
+        "PRODUCT INFORMATION.md - edizioa eta produktuaren informazioa.",
+        "READING AND ACTION GUIDE.md - Hausnarketarako eta aplikaziorako gida laguntzaile bat.",
+        "AI READINESS CHECKLIST.md, prest dagoen kontrol-zerrenda praktikoa.",
+        "WELCOME AND THANK YOU.md - argitaratzailearen mezua.",
+        "SHA256SUMS.txt - fitxategiaren osotasuna egiaztatzeko kontrol-baturak."
+      ],
+      "title": "AIPOWER GAME",
+      "subtitle": "-Hirurgarrena",
+      "strapline": "Adimenaren aro berria birmoldatzen duten indarren gida praktikoa.",
+      "overview": "Adimen artifiziala ekonomiak nola hazten diren, negozioak nola lehiatzen diren, jendea lanean, informazioa zirkulazioan eta nazioek nola eragiten duten moldatzen ari da. Hala ere, titularrak gutxitan azaltzen ditu aldaketa horien azpiko sistemak. Liburu honek AAren oinarriak lotzen ditu: datuak, ereduak, informatika eta azpiegiturak, merkatu, karrera, erakunde eta gizartearen ondorioetarako. Konfiantza, segurtasuna, erantzukizuna eta giza ekarpena aztertzen ditu. Helburua ulermen praktikoa da: irakurleei aldaketa antzematen laguntzea, galdera hobeak egitea eta erabaki informatuagoak hartzea.",
+      "audience": "Irakurleak, ikasleak, profesionalak, ekintzaileak, negozio-liderrak, hezitzaileak eta erabaki-arduradunak, AAren eragina ulertu nahi dutenak, programazio-aurrekaririk gabe.",
+      "format": "PDF + EPUB",
+      "structure": "12 kapitulu + AA Readiness Playbook",
+      "delivery": "ZIP deskarga bat 9 bezero-fitxategirekin",
+      "cta": "Indarrak ulertzen. Erabaki informatuak hartu. Prestatu hurrengorako.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opakutasuna eta gardentasuna: AAko sistemek agerian, ezkutatzen eta zailtzen dutena.",
+        "Ereduak, prestakuntza-datuak, eredu-ikaskuntza eta orokortzea.",
+        "Txipak, baliabide informatikoak, datuak eta AAren atzeko azpiegitura.",
+        "Probak, ebaluazioa, fidagarritasuna eta errendimenduaren eskakizunen mugak.",
+        "Azaldugarritasuna eta interpretagarritasuna, eta zer azalpenek ezin dute ezarri.",
+        "Bias, ziurgabetasuna, errore fidagarriak, AAko agenteak, baimenak, injekzio bizkorra eta giza gainbegiratzea."
+      ],
+      "takeaways": [
+        "Hiztegia argiagoa AAren opakutasunaren forma desberdinetarako.",
+        "Ereduek irteerak nola ikasten eta sortzen dituzten hobeto ulertzea.",
+        "Erreferentzien, errendimendu-errekurtsoen eta AAren azalpenak ebaluatzeko tresna kritikoak.",
+        "Prestazioaren, ziurgabetasunaren, agenteen baimenen eta erantzukizunaren kontzientzia praktikoa."
+      ],
+      "package": [],
+      "title": "AAko kutxa beltza",
+      "subtitle": "Adimen artifizialaren atzean ezkutuko sistemak ulertzea",
+      "strapline": "Begiratu erantzunaren gainetik. Aztertu AAren atzeko sistemak, frogak eta mugak.",
+      "overview": "AA sistema ziur egon daiteke erantzuna nola sortu zen ikusteko aukera gutxi eskainiz. AI BLACK BOXek irteera fluentaren eta benetako adimenaren arteko tartea aztertzen du. Ereduak nola prestatzen diren aztertzen du, datu-azpiegiturak eta azpiegitura informatikoak nola moldatzen diren beren gaitasunak, zein erreferentzia eta azalpen izan ditzakeen eta ezin dizkigu kontatu, eta non sortzen diren aurreiritziak, ziurgabetasunak eta errore fidagarriak. AAko agenteak, baimenak, injekzio bizkorra eta giza gainbegiratzea dituzten erronka berriak ere hartzen ditu kontuan. Irakurleak prest daude errendimenduaren eskakizunak zalantzan jartzeko eta AAren sistema bat justifikatzen denean ebaluatzeko.",
+      "audience": "Ikasleek, hezitzaileek, profesionalek, kudeatzaileek, garatzaileek, arduradun politikoek eta irakurle bitxiek AI ulertu eta zalantzan jarri nahi dute, makina-ikaskuntzako espezialisten beharrik gabe.",
+      "format": "ZIP pakete digitala",
+      "structure": "12 kapitulu",
+      "delivery": "Berehalako deskarga digitala Gumroad-en",
+      "cta": "AIk dioenaz harago joan. Bere sistemek zer erakutsi dezaketen eta zer ez.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Giza balioa, duintasuna eta aurrerabidearen esanahia.",
+        "Identitatea, norberatasuna, memoria eta narrazio pertsonalak.",
+        "Kontzientzia, emozioa, enpatia eta kanpoko ebidentziaren mugak.",
+        "Maitasuna, harremanak, zaintza eta pertenentzia.",
+        "Pribatutasuna, zaintza, askatasuna, autonomia eta giza agentzia.",
+        "Hezkuntza, etorkizuneko belaunaldiak, lana, desberdintasuna, giza eskubideak eta superinteligentziak moldatutako etorkizun posibleak."
+      ],
+      "takeaways": [
+        "Makinaren gaitasuna giza baliotik bereizteko markoa.",
+        "Gero eta gaiago diren AAk planteatutako galdera etikoen ikuspegi argiagoa.",
+        "Pribatutasunak, askatasunak, duintasunak eta agentziak zergatik behar duten babesa.",
+        "Gizagaixoen galderak teknologiari, erakundeei eta politika publikoari aplikatzeko."
+      ],
+      "package": [],
+      "title": "HUMANITY TEST",
+      "subtitle": "Gizateria superinteligentziaren aroan gera daiteke?",
+      "strapline": "Balioen teknologiari buruzko giza-zentratutako ikerketa batek ezin du desplazatu.",
+      "overview": "Adimen artifiziala gai den heinean, galdera nagusia ez da makinek zer egin dezaketen bakarrik. Hori da jendeak gorde behar duena botere teknologikoa zabaldu ahala. Giza bizitza esanguratsua osatzen duten balioak aztertzen ditu: duintasuna, identitatea, kontzientzia, emozioa, harremanak, zaintza, pribatutasuna, askatasuna eta aukeratzeko gaitasuna. Balio horiek sistema gero eta gaiagoek nola desafia ditzaketen pentsatzen du, eta gizabanakoek, erakundeek eta gizarteek zer egin dezaketen giza ongizatea eta agentzia etorkizuneko erabakien erdigunean mantentzeko.",
+      "audience": "AA, etika, filosofia, giza eskubideak, hezkuntza, gizarte-politika eta giza agentziaren etorkizuna interesatzen zaizkion irakurleak, ikasleak, hezitzaileak, profesionalak eta erabakitzaileak barne.",
+      "format": "ZIP pakete digitala",
+      "structure": "15 kapitulu",
+      "delivery": "Berehalako deskarga digitala Gumroad-en",
+      "cta": "Aztertu zer aurrerapen babestu behar den, eta zer geratu behar den gizatasun sakonean.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Botere eta datu algoritmikoen oinarriak baliabide estrategiko gisa.",
+        "Erdieroale, konputazio-ahalmena, hodei-azpiegitura, datu-zentroak eta energia.",
+        "Plataformak, eragin kontzentratua, gomendio-sistemak eta arreta publikoa.",
+        "Zaintza, erabaki automatizatuak, ziberboterea, segurtasuna eta ahulezia estrategikoak.",
+        "Lehia orokorra, menpekotasun teknologikoa eta subiranotasun digitala.",
+        "Gobernantza, askatasuna, erantzukizuna eta botere teknologikoaren arauak."
+      ],
+      "takeaways": [
+        "AA modernoari eusten dion azpiegituraren mapa.",
+        "Datuen, txipen, hodeiaren ahalmenaren eta plataformen garrantzi estrategikoa ulertzea.",
+        "Mendekotasun teknologikoa eta subiranotasun digitala aztertzeko esparrua.",
+        "Gobernantzari, zibersegurtasunari, zaintzari eta erantzukizunari buruzko galderak."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMPIRE",
+      "subtitle": "Nork kontrolatzen du gure mundua kontrolatzen duen adimena?",
+      "strapline": "Botere algoritmikoaren atzean dauden azpiegituren eta erakundeen ikerketa.",
+      "overview": "Adimen artifiziala ere boterearen azpiegitura da. Bere eragina datuetan, erdieroaleetan, gaitasun informatikoan, hodeiko plataformetan, energian, kapitalean eta haietan sartzeko arauetan oinarritzen da. ALGORITHM enperatrizak oinarri hauek jarraitzen ditu mundu digitala osatzen duten sistemen jabe, kontrol eta mende dauden aztertzeko. Kontzentrazio teknologikoa lehia ekonomikoarekin, segurtasun nazionalarekin, subiranotasun digitalarekin, zaintzarekin eta erantzukizun publikoarekin lotzen du. AA asmakizun isolatu gisa tratatu beharrean, liburuak galdetzen du nola kontrola dezakeen azpiko azpiegiturek herrialde, erakunde, negozio eta eguneroko bizitzan.",
+      "audience": "Ikasleek, enpresa-buruek, hezitzaileek, arduradun politikoek, teknologia-profesionalek eta irakurleek AA, geopolitika, teknologia-politika, zibersegurtasuna, ekonomia eta nazioarteko lehiarako interesa dute.",
+      "format": "ZIP pakete digitala",
+      "structure": "15 kapitulu",
+      "delivery": "Berehalako deskarga digitala Gumroad-en",
+      "cta": "Jarraitu azpiegiturari. Ulertu boterea. Arauak nork ezartzen dituen.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Zergatik lan bat zereginen zerrenda bat baino gehiago da, eta zergatik ez da lan galeraren iragarpena?",
+        "Automatizaziotik lankidetzara eta horren atzean dauden antolaketa-aukerak.",
+        "Lanbideak, produktibitatea, trebetasunak, berpiztea eta hezkuntza aldatzea.",
+        "AAko kolaboratzaileak, agenteak, zeregin delegatuak eta giza judizioaren etengabeko eginkizuna.",
+        "Enpresa txikiak, ekintzailetza, adopzio-hesiak eta menpekotasun teknologikoa.",
+        "Kudeaketa algoritmoa, lan-jarraipena, langileen ahotsa, pribatutasuna, erantzukizuna eta bidezko enplegua."
+      ],
+      "takeaways": [
+        "Automatizazio eta enplegu-iragarpenei buruz pentsatzeko modu zehatzagoa.",
+        "Produktibitatearen ebaluazioa egiteko eta nori mesede egiten dion galdetzeko esparrua.",
+        "Ikuspegi praktikoak langileentzat, enplegatzaileentzat, hezitzaileentzat eta arduradun politikoentzat.",
+        "Adopzio arduratsurako eta laneko babes egokirako giza-zentratua."
+      ],
+      "package": [],
+      "title": "Azken lana",
+      "subtitle": "AAk nola eraldatuko duen lana eta zer egin behar duen gizakiak",
+      "strapline": "Lan, langile eta aukerak bidezko trantsizio baten atzean.",
+      "overview": "AAk egiten dituen zereginak aldatzen ari da, enpresaburuen balioa eta erakundeek egitura nola funtzionatzen duten. Baina ez da lan-galerarik ez eta oparotasunik ere ez datorrenaren deskribapen fidagarri bat. LAST JOBek zereginen automatizazioa lanbide osoetatik bereizten du, eta aztertzen du teknologiak produktibitatea, lan-kalitatea, soldatak, aukera eta desberdintasuna nola alda ditzakeen. Langileen, enplegatzaileen, hezitzaileen, negozioen eta gobernuen aurrean erabakiak hartzen ditu, eta bidezko trantsizioa onar dezaketen politikak eta erantzun praktikoak, zeinetan pertsonek duintasuna, ahotsa eta aukera gordetzen dituzten.",
+      "audience": "Langileak, ikasleak, lan-bilaketak, hezitzaileak, enplegatzaileak, kudeatzaileak, ekintzaileak, politika-egileak eta irakurleak enplegu, aldaketa ekonomiko, lan-eskubideak eta giza ekarpenaren etorkizunaz arduratzen dira.",
+      "format": "ZIP pakete digitala",
+      "structure": "15 kapitulu",
+      "delivery": "Berehalako deskarga digitala Gumroad-en",
+      "cta": "Lanaren etorkizuna giza aukera bat da. Indarrak ulertu eta emaitza osatzen lagundu.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER GAME - adimen aro berriaren oinarriak eta ondorioak ulertzen ditu.",
+        "AA BLACK BOX - ezkutuko sistemak, ebaluazioa, azalpena eta gainbegiratzea aztertzen ditu.",
+        "HUMANITY TEST: duintasuna, identitatea, pribatutasuna, askatasuna eta giza agentzia kontuan hartu.",
+        "ALGORITHM EMPIRE - ikertu datuak, txipak, plataformak, azpiegiturak eta energia digitala.",
+        "Azken lana, trebetasunak, produktibitatea eta gizabidezko trantsizioa aztertzen ditu."
+      ],
+      "takeaways": [
+        "Bost perspektiba konektatu AAren ikuspegi estu bakar bat baino.",
+        "Adimen orekatu bat, izuaz eta iragarpen sinplistez gain.",
+        "Teknologia, ekonomia, gizartea, etika eta gobernantzaren arteko loturak.",
+        "Erabaki pertsonal, antolaketa, hezkuntza eta politika publikoen esparruak."
+      ],
+      "package": [],
+      "title": "AI AIAGE",
+      "subtitle": "Bost BOOK COLLECTION",
+      "strapline": "Bost liburu esentzial. Adimen artifizialaren aroan zehar konektatutako bidaia bat.",
+      "overview": "AI AGEk bost liburu osagarri biltzen ditu adimen artifizialaren ikuspegi zabalagoa eta inguruko aukerak sortzeko. Bilduma AAren oinarrietatik eta ezkutuko lanetatik giza balioetarako, ahalmen teknologikoaren azpiegitura globalerako eta lanaren etorkizunerako mugitzen da. Bolumen bakoitza eraldaketa beraren beste atal batera hurbiltzen da; elkarrekin garapen teknikoak gai ekonomiko, sozial, etiko eta instituzionalekin lotzen dituzte. Irakurketa-bidaia egituratua da titulu isolatuak baino gehiago nahi duen edonorentzat edo AAri buruzko ikuspegi bakar bat.",
+      "audience": "Ikasleak, profesionalak, hezitzaileak, ekintzaileak, negozio-liderrak, teknologia-medikuak, politika-egileak eta irakurle jakin-minatzaileak, adimen zabal eta giza-zentralaren bila AAren eta horren ondorioak.",
+      "format": "Bost liburuko bilduma digitala",
+      "structure": "5 liburu",
+      "delivery": "Bost tituluetarako sarbide digitala zure Gumroad erosketa-liburutegiaren bidez.",
+      "cta": "Irakurri AAren sistema, boterea, giza esanahia eta etorkizunaren historia konektatuta.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

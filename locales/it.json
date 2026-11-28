@@ -1136,9 +1136,228 @@
     "searchEbooks": "Cerca e-books...",
     "searchCourses": "Cerca corsi di formazione...",
     "ebookItems": "libri",
-    "courseItems": "corsi"
+    "courseItems": "corsi",
+    "landingLanguage": "Scegli la lingua",
+    "landingBuy": "Acquista / scarica",
+    "landingDelivery": "Consegna digitale dopo l'acquisto. Consulta i dettagli del prodotto prima del pagamento.",
+    "landingStory": "LA STORIA",
+    "landingStoryHeading": "La storia dietro quest'opera",
+    "landingDetails": "DETTAGLI DEL PRODOTTO",
+    "landingDetailsHeading": "Contenuti inclusi e informazioni importanti",
+    "landingRelated": "SCOPRI ALTRO",
+    "landingRelatedHeading": "Scopri altre opere di HALL OF GREATNESS",
+    "landingPurchase": "FALLA TUA",
+    "landingPurchaseHeading": "Porta quest'opera nel tuo mondo.",
+    "landingReadMore": "Leggi la storia completa",
+    "landingSecureCheckout": "Pagamento sicuro tramite Gumroad",
+    "landingDigitalOnly": "Solo prodotto digitale · Non verrà spedito alcun articolo fisico",
+    "landingDetailProductType": "Tipo di prodotto",
+    "landingDetailDelivery": "Consegna digitale",
+    "landingDetailPhysical": "Articolo fisico",
+    "landingDetailPrinting": "Stampa",
+    "landingDetailUsage": "Uso e licenza",
+    "landingDetailFiles": "File inclusi",
+    "landingDetailCollection": "Contenuto della collezione",
+    "landingMetaAuthor": "Autore",
+    "landingMetaPublisher": "Editore",
+    "landingMetaLanguage": "Lingua del libro",
+    "landingMetaStructure": "Struttura",
+    "landingMetaFormat": "Formato",
+    "landingMetaDelivery": "Consegna",
+    "landingReaderValue": "VALORE PER IL LETTORE",
+    "landingReaderValueHeading": "Cosa otterrai dalla lettura",
+    "landingAudience": "LETTORI A CUI SI RIVOLGE",
+    "landingAudienceHeading": "A chi è destinato questo libro?",
+    "landingEdition": "EDIZIONE E CONSEGNA",
+    "landingEditionHeading": "Informazioni sull'edizione",
+    "landingPackage": "IL TUO DOWNLOAD",
+    "landingPackageHeading": "Cosa è incluso",
+    "landingCollection": "LA COLLEZIONE",
+    "landingCollectionHeading": "Scopri la collezione completa",
+    "landingContinue": "CONTINUA A LEGGERE",
+    "landingTrust": "Pagamento sicuro tramite Gumroad · Consegna digitale",
+    "landingDetailStructure": "Struttura del libro"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "L'aumento dell'economia basata sull'intelligenza artificiale e le forze che accelerano l'adozione.",
+        "Come i moderni sistemi AI funzionano, imparano e producono output.",
+        "I dati, chip, capacità di calcolo e infrastrutture dietro l'IA.",
+        "La concorrenza globale e il mutevole equilibrio dell'influenza tecnologica.",
+        "Lavoro, competenze, affari e il valore duraturo del contributo umano.",
+        "integrità dell'informazione, sicurezza, fiducia, limitazioni, diritti e uso responsabile."
+      ],
+      "takeaways": [
+        "Un vocabolario chiaro e accessibile per comprendere la trasformazione AI di oggi.",
+        "Un quadro per valutare le implicazioni dell’IA per il lavoro, il business e la società.",
+        "Domande migliori per valutare affidabilità, sicurezza, responsabilità e utilizzo responsabile.",
+        "Un AI Readiness Playbook che trasforma la comprensione in pratici passi successivi."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf — il libro digitale in formato PDF.",
+        "THE AI POWER GAME.epub — un'edizione ripiena per e-reader e app di lettura compatibili.",
+        "BUYER GUIDE.md — Guida al download e all'utilizzo.",
+        "PERSONAL USE LICENSE.md — autorizzazioni e termini di uso personale.",
+        "PRODUCT INFORMATION.md — edizione e informazioni sui prodotti.",
+        "READING AND ACTION GUIDE.md — una guida compagna per la riflessione e l'applicazione.",
+        "AI READINESS CHECKLIST.md — una lista di controllo pratica della disponibilità.",
+        "WELCOME AND THANK YOU.md — un messaggio dell'editore.",
+        "SHA256SUMS.txt — checksum per verificare l'integrità del file."
+      ],
+      "title": "IL GIOCO DELL'AI",
+      "subtitle": "UNDERSTANO • ADAPT • THRIVE",
+      "strapline": "Una guida pratica alle forze che rimodellano la nuova era dell'intelligenza.",
+      "overview": "L'intelligenza artificiale sta ridisegnando come le economie crescono, le imprese competono, le persone lavorano, le informazioni circolano e le nazioni esercitano l'influenza. Eppure i titoli raramente spiegano i sistemi sotto questi cambiamenti. Questo libro collega i fondamenti dell'AI—dati, modelli, elaborazione e infrastruttura—alle loro conseguenze per i mercati, le carriere, le istituzioni e la società. Esplora sia le opportunità che le difficili domande sulla fiducia, la sicurezza, la responsabilità e il contributo umano. Lo scopo è la comprensione pratica: aiutare i lettori a riconoscere ciò che sta cambiando, porre domande migliori, e fare scelte più informate.",
+      "audience": "Lettori, studenti, professionisti, imprenditori, leader di business, educatori e decisori che vogliono comprendere l’impatto dell’IA senza bisogno di un background di programmazione.",
+      "format": "PDF + EPUBBLICA",
+      "structure": "12 capitoli + AI Readiness Playbook",
+      "delivery": "Un download ZIP contenente 9 file del cliente",
+      "cta": "Capisci le forze. Fai scelte informate. Preparati per quello che arriva dopo.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacità e trasparenza: ciò che i sistemi AI rivelano, nascondono e rendono difficile da sapere.",
+        "Modelli, dati di formazione, apprendimento dei modelli e generalizzazione.",
+        "Chips, risorse di calcolo, dati e l'infrastruttura dietro AI.",
+        "Benchmarks, valutazione, affidabilità e i limiti delle richieste di prestazioni.",
+        "Spiegabilità e interpretabilità—e quali spiegazioni non possono stabilire.",
+        "Bias, incertezza, errori sicuri, agenti dell'AI, autorizzazioni, iniezione rapida e supervisione umana."
+      ],
+      "takeaways": [
+        "Un vocabolario più chiaro per diverse forme di opacità AI.",
+        "Una comprensione più forte di come i modelli imparano e generano output.",
+        "Strumenti critici per la valutazione di benchmark, richieste di prestazioni e spiegazioni AI.",
+        "Consapevolezza pratica di pregiudizi, incertezza, autorizzazioni dell'agente e responsabilità."
+      ],
+      "package": [],
+      "title": "L'AI BLACK Box",
+      "subtitle": "Capire i sistemi nascosti dietro l'intelligenza artificiale",
+      "strapline": "Guarda oltre la risposta. Esaminare i sistemi, le prove e i limiti dietro l'IA.",
+      "overview": "Un sistema AI può sembrare certo offrendo poca visibilità su come è stata prodotta la sua risposta. L'AI BLACK BOX esplora quel divario tra output fluente e comprensione autentica. Esamina come i modelli sono formati, come i dati e l'infrastruttura di calcolo modellano le loro capacità, quali benchmark e spiegazioni possono – e non possono – dirci, e dove si presentano errori bias, incertezza e fiducioso. Esso considera anche nuove sfide che coinvolgono agenti dell'AI, autorizzazioni delegate, iniezione rapida e supervisione umana. I lettori sono attrezzati per mettere in discussione le richieste di prestazioni e valutare quando l'affidamento su un sistema AI è giustificato.",
+      "audience": "Studenti, educatori, professionisti, manager, sviluppatori, politici e lettori curiosi che vogliono capire e mettere in discussione l'IA senza dover essere specialisti dell'apprendimento automatico.",
+      "format": "Pacchetto ZIP digitale",
+      "structure": "12 capitoli",
+      "delivery": "Download digitale istantaneo tramite Gumroad",
+      "cta": "Vai oltre quello che dice l'IA. Capire cosa i suoi sistemi possono e non possono mostrare.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Valore umano, dignità e senso del progresso.",
+        "Identità, autostima, memoria e narrazioni personali.",
+        "Coscienza, emozione, empatia e limiti delle prove esteriori.",
+        "Amore, relazioni, cura e appartenenza.",
+        "Privacy, sorveglianza, libertà, autonomia e agenzia umana.",
+        "Istruzione, generazioni future, lavoro, disuguaglianza, diritti umani e possibili futures plasmati da superintelligence."
+      ],
+      "takeaways": [
+        "Un quadro per distinguere la capacità della macchina dal valore umano.",
+        "Una visione più chiara delle questioni etiche sollevate da AI sempre più capaci.",
+        "Una più profonda comprensione del perché la privacy, la libertà, la dignità e l'agenzia richiedono protezione.",
+        "Questioni centrate sull'uomo da applicare alla tecnologia, alle istituzioni e alla politica pubblica."
+      ],
+      "package": [],
+      "title": "IL TEST DELL'UMANITÀ",
+      "subtitle": "L'umanità può rimanere umana nell'età della superintelligenza?",
+      "strapline": "Un'indagine concentrata sull'uomo sulla tecnologia dei valori non deve sfociare.",
+      "overview": "Poiché l'intelligenza artificiale cresce più capace, la domanda centrale non è semplicemente ciò che le macchine saranno in grado di fare. È ciò che la gente deve conservare come il potere tecnologico si espande. Il TEST di UMANITÀ esamina i valori che plasmano una vita umana significativa: dignità, identità, coscienza, emozione, relazioni, cura, privacy, libertà e la capacità di scegliere. Esso considera come questi valori possono essere sfidati da sistemi sempre più capaci, e ciò che individui, istituzioni e società possono fare per mantenere il benessere umano e l'agenzia al centro delle decisioni sul futuro.",
+      "audience": "Lettori interessati all'AI, all'etica, alla filosofia, ai diritti umani, all'istruzione, alla politica sociale e al futuro dell'agenzia umana, compresi studenti, educatori, professionisti e decisori.",
+      "format": "Pacchetto ZIP digitale",
+      "structure": "15 capitoli",
+      "delivery": "Download digitale istantaneo tramite Gumroad",
+      "cta": "Esaminare quale progresso dovrebbe proteggere e cosa deve rimanere profondamente umano.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Le basi di potenza algoritmica e dati come risorsa strategica.",
+        "Semiconduttori, capacità di calcolo, infrastrutture cloud, data center e energia.",
+        "Piattaforme, influenza concentrata, sistemi di raccomandazione e attenzione pubblica.",
+        "Sorveglianza, decisioni automatizzate, potere informatico, sicurezza e vulnerabilità strategiche.",
+        "Concorrenza globale, dipendenza tecnologica e sovranità digitale.",
+        "Governance, libertà, responsabilità e regole che definiscono il potere tecnologico."
+      ],
+      "takeaways": [
+        "Una mappa dell'infrastruttura che supporta l'IA moderna.",
+        "Una comprensione dell'importanza strategica dei dati, chip, capacità cloud e piattaforme.",
+        "Un quadro per l'esame della dipendenza tecnologica e della sovranità digitale.",
+        "Domande informate su governance, sicurezza informatica, sorveglianza e responsabilità."
+      ],
+      "package": [],
+      "title": "L'OGORITHM EMPIRE",
+      "subtitle": "Chi controlla l'intelligenza che controlla il nostro mondo?",
+      "strapline": "Un'indagine sulle infrastrutture e le istituzioni dietro il potere algoritmico.",
+      "overview": "L'intelligenza artificiale è anche un'infrastruttura di potere. La sua influenza poggia su dati, semiconduttori, capacità di calcolo, piattaforme cloud, energia, capitale e le regole che regolano l'accesso a loro. L'EMPIRE ALGORITHM segue queste basi per esaminare chi possiede, controlla e dipende dai sistemi che modellano il mondo digitale. Collega la concentrazione tecnologica con la concorrenza economica, la sicurezza nazionale, la sovranità digitale, la sorveglianza e la responsabilità pubblica. Piuttosto che trattare l'IA come un'invenzione isolata, il libro chiede come il controllo sulla sua infrastruttura sottostante può influenzare i paesi, le istituzioni, le imprese e la vita quotidiana.",
+      "audience": "Studenti, leader di business, educatori, politici, professionisti della tecnologia e lettori interessati a AI, geopolitica, politica tecnologica, sicurezza informatica, economia e concorrenza internazionale.",
+      "format": "Pacchetto ZIP digitale",
+      "structure": "15 capitoli",
+      "delivery": "Download digitale istantaneo tramite Gumroad",
+      "cta": "Seguire l'infrastruttura. Capisci il potere. Domanda che stabilisce le regole.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Perché un lavoro è più di un elenco di compiti, e perché l'esposizione al compito non è una previsione di perdita di lavoro.",
+        "Il passaggio dall'automazione alla collaborazione e le scelte organizzative dietro di essa.",
+        "Cambiare occupazioni, produttività, competenze, reskilling e istruzione.",
+        "Collaboratori, agenti, compiti delegati e il ruolo continuo del giudizio umano.",
+        "Piccole imprese, imprenditorialità, barriere di adozione e dipendenza tecnologica.",
+        "Gestione algoritmica, monitoraggio del posto di lavoro, voce del lavoratore, privacy, responsabilità e lavoro equo."
+      ],
+      "takeaways": [
+        "Un modo più preciso per pensare alle previsioni di automazione e occupazione.",
+        "Un quadro per valutare la produttività e chiedere a chi benefici.",
+        "Prospettive pratiche per lavoratori, datori di lavoro, educatori e politici.",
+        "Uno standard incentrato sull'uomo per l'adozione responsabile e la salvaguardia del posto di lavoro."
+      ],
+      "package": [],
+      "title": "L'ultimo lavoro",
+      "subtitle": "Come l'intelligenza artificiale trasformerà il lavoro e ciò che gli esseri umani devono fare",
+      "strapline": "Un esame chiaro e mirato del lavoro, dei lavoratori e delle scelte dietro una giusta transizione.",
+      "overview": "L'intelligenza artificiale sta cambiando i compiti che le persone svolgono, il valore delle competenze dei datori di lavoro e il modo in cui le organizzazioni funzionano. Ma né la perdita di lavoro di massa né la prosperità senza sforzo è una descrizione affidabile di ciò che viene dopo. L'AST JOB separa l'automazione delle attività da rivendicazioni su intere professioni, e esamina come la tecnologia può rimodellare la produttività, la qualità del lavoro, i salari, l'opportunità e la disuguaglianza. Esso considera le scelte di lavoratori, datori di lavoro, educatori, imprese e governi, e le politiche e le risposte pratiche che possono sostenere una transizione equa in cui le persone conservano dignità, voce e opportunità.",
+      "audience": "Lavoratori, studenti, cercatori di lavoro, educatori, datori di lavoro, manager, imprenditori, responsabili politici e lettori interessati a occupazione, cambiamento economico, diritti sul posto di lavoro, e il futuro del contributo umano.",
+      "format": "Pacchetto ZIP digitale",
+      "structure": "15 capitoli",
+      "delivery": "Download digitale istantaneo tramite Gumroad",
+      "cta": "Il futuro del lavoro è una scelta umana. Comprendere le forze e contribuire a modellare il risultato.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "L'AI POWER GAME — comprendere le fondamenta e le conseguenze della nuova età dell'intelligenza.",
+        "L'AI BLACK BOX — esamina i sistemi nascosti, la valutazione, la spiegabilità e la supervisione.",
+        "IL TEST UMANITÀ — consideri dignità, identità, privacy, libertà e agenzia umana.",
+        "THE ALGORITHM EMPIRE — indagare dati, chip, piattaforme, infrastrutture e potenza digitale.",
+        "L'AST JOB — esplora il cambiamento di lavoro, le competenze, la produttività e una transizione giusta centro-uomo."
+      ],
+      "takeaways": [
+        "Cinque prospettive collegate piuttosto che un'unica visione stretta dell'IA.",
+        "Una comprensione equilibrata oltre ipe, paura e previsioni semplicistiche.",
+        "Collegamenti tra tecnologia, economia, società, etica e governance.",
+        "Questioni e quadri per decisioni personali, organizzative, educative e politiche pubbliche."
+      ],
+      "package": [],
+      "title": "L'intelligenza artificiale",
+      "subtitle": "LA COLLETTIVA DI FIVE-BOOK COMPLETA",
+      "strapline": "Cinque libri essenziali. Un viaggio collegato attraverso l'età dell'intelligenza artificiale.",
+      "overview": "L'AI AGE riunisce cinque libri complementari per creare una visione più ampia dell'intelligenza artificiale e delle scelte che lo circondano. La collezione si muove dalle fondamenta e dai lavori nascosti dell'AI alle sue implicazioni per i valori umani, l'infrastruttura globale del potere tecnologico e il futuro del lavoro. Ogni volume si avvicina a una parte diversa della stessa trasformazione; insieme, collegano gli sviluppi tecnici con questioni economiche, sociali, etiche e istituzionali. Questo è un viaggio di lettura strutturato per chiunque voglia più che titoli isolati o una prospettiva unica sull'AI.",
+      "audience": "Studenti, professionisti, educatori, imprenditori, leader di business, professionisti della tecnologia, politici e lettori curiosi alla ricerca di una comprensione ampia e concentrata sull'uomo dell'AI e delle sue conseguenze.",
+      "format": "Raccolta digitale a cinque libri",
+      "structure": "5 libri completi",
+      "delivery": "Accesso digitale ai cinque titoli inclusi attraverso la libreria di acquisto Gumroad",
+      "cta": "Leggi la storia collegata di sistemi, potere, significato umano e futuro dell'AI.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

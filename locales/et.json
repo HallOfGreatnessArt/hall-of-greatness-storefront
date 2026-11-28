@@ -1136,9 +1136,228 @@
     "searchEbooks": "Otsi e-raamatuid...",
     "searchCourses": "Otsige koolituskursusi...",
     "ebookItems": "raamatuid",
-    "courseItems": "kursused"
+    "courseItems": "kursused",
+    "landingLanguage": "Vali keel",
+    "landingBuy": "Osta / alla laadida",
+    "landingDelivery": "Kiire digitaalne kättetoimetamine pärast ostmist. Kontrollige toote üksikasju enne väljaregistreerimist.",
+    "landingStory": "lugu",
+    "landingStoryHeading": "Lugu selle töö taga",
+    "landingDetails": "TOOTE ANDMED",
+    "landingDetailsHeading": "Mis on lisatud ja mida teada",
+    "landingRelated": "SELGITA",
+    "landingRelatedHeading": "Avasta rohkem HALL GREATNESS",
+    "landingPurchase": "Tee see enda omaks",
+    "landingPurchaseHeading": "Too see töö oma maailma.",
+    "landingReadMore": "Loe kogu lugu",
+    "landingSecureCheckout": "Turvaline väljaregistreerimine läbi Gumroadi",
+    "landingDigitalOnly": "Ainult digitaalne toode · Füüsilist eset ei tarnita",
+    "landingDetailProductType": "Toote liik",
+    "landingDetailDelivery": "Digitaalne kättetoimetamine",
+    "landingDetailPhysical": "Füüsiline ese",
+    "landingDetailPrinting": "Trükkimine",
+    "landingDetailUsage": "Kasutamine ja litsents",
+    "landingDetailFiles": "Kaasatud failid",
+    "landingDetailCollection": "Kogu sisu",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Kirjastaja",
+    "landingMetaLanguage": "Raamatukeel",
+    "landingMetaStructure": "Struktuur",
+    "landingMetaFormat": "Formaat",
+    "landingMetaDelivery": "Saadetis",
+    "landingReaderValue": "LUGEJA VÄÄRTUS",
+    "landingReaderValueHeading": "Mida võidad lugemisest",
+    "landingAudience": "KAVANDATUD LUGEJAD",
+    "landingAudienceHeading": "Kellele see raamat on?",
+    "landingEdition": "Söötmine ja üleandmine",
+    "landingEditionHeading": "Teave väljaande kohta",
+    "landingPackage": "OMA DOWNLOAD",
+    "landingPackageHeading": "Mida see sisaldab",
+    "landingCollection": "Kogumine",
+    "landingCollectionHeading": "Kogu kollektsiooni uurimine",
+    "landingContinue": "Jätka lugemist",
+    "landingTrust": "Turvaline kassa läbi Gumroadi · Digitaalne kättetoimetamine",
+    "landingDetailStructure": "Raamatu struktuur"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "AI-põhise majanduse tõus ja jõud, mis kiirendavad vastuvõtmist.",
+        "Kuidas kaasaegsed AI-süsteemid töötavad, õpivad ja toodavad väljundeid.",
+        "AI taga olevad andmed, kiibid, arvutusvõimsus ja infrastruktuur.",
+        "Ülemaailmne konkurents ja tehnoloogilise mõju muutuv tasakaal.",
+        "Töö, oskused, äri ja inimese panuse kestev väärtus.",
+        "Teabe terviklikkus, turvalisus, usaldus, piirangud, õigused ja vastutustundlik kasutamine."
+      ],
+      "takeaways": [
+        "Selge ja ligipääsetav sõnavara tänapäeva tehisintellekti ümberkujundamise mõistmiseks.",
+        "Raamistik tehisintellekti mõju hindamiseks tööle, ettevõtlusele ja ühiskonnale.",
+        "Paremad küsimused usaldusväärsuse, turvalisuse, vastutuse ja vastutustundliku kasutamise hindamiseks.",
+        "AI-valmiduse mänguraamat, mis muudab arusaamise praktilisteks järgmisteks sammudeks."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf – digitaalne raamat PDF-vormingus.",
+        "THE AI POWER GAME.epub – taaskasutatav väljaanne ühilduvatele e-lugejatele ja lugemisrakendustele.",
+        "BUYER GUIDE.md – allalaadimise ja kasutamise juhised.",
+        "PERSONAL USE LICENSE.md – isikliku kasutamise õigused ja tingimused.",
+        "PRODUCT INFORMATION.md – edition and product information.",
+        "READING AND ACTION GUIDE.md – kaaslane juhend järelemõtlemiseks ja rakendamiseks.",
+        "AI READINESS CHECKLIST.md – praktilise valmisoleku kontrollnimekiri.",
+        "Tervitus AND THANK YOU.md - kirjastaja sõnum.",
+        "SHA256SUMS.txt – kontrollsummad faili terviklikkuse kontrollimiseks."
+      ],
+      "title": "AI-jõu mäng",
+      "subtitle": "MÕISTE • KOHANDA • KOLM",
+      "strapline": "Praktiline teejuht jõududele, kes kujundavad ümber uut luureajastut.",
+      "overview": "Tehisintellekt kujundab ümber seda, kuidas majandused kasvavad, ettevõtted konkureerivad, inimesed töötavad, teave ringleb ja riigid avaldavad mõju. Kuid pealkirjad selgitavad harva nende muutuste taga olevaid süsteeme. See raamat ühendab tehisintellekti alused - andmed, mudelid, andmetöötlus ja infrastruktuur - nende tagajärgedega turgudele, karjäärile, institutsioonidele ja ühiskonnale. See uurib nii võimalusi kui ka keerulisi küsimusi usalduse, turvalisuse, vastutuse ja inimeste panuse kohta. Eesmärk on praktiline mõistmine: aidata lugejatel mõista, mis muutub, esitada paremaid küsimusi ja teha teadlikumaid valikuid.",
+      "audience": "Lugejad, üliõpilased, spetsialistid, ettevõtjad, ärijuhid, haridustöötajad ja otsustajad, kes soovivad mõista AI mõju ilma programmeerimiseta.",
+      "format": "PDF + EPUB",
+      "structure": "12 peatükki + AI valmiduse mänguraamat",
+      "delivery": "Üks ZIP allalaadimine 9 kliendifaili",
+      "cta": "Mõista jõude. Teha teadlikke valikuid. Valmistuge järgmiseks.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Hägusus ja läbipaistvus: mida AI-süsteemid paljastavad, varjavad ja raskendavad.",
+        "Mudelid, koolitusandmed, mustriõpe ja üldistus.",
+        "Kiibid, arvutusressursid, andmed ja tehisintellekti taga olev infrastruktuur.",
+        "Võrdlusalused, hindamine, usaldusväärsus ja tulemuslikkuse väidete piirid.",
+        "Selgitus ja tõlgendatavus – ja milliseid seletusi ei saa kindlaks teha.",
+        "Bias, ebakindlus, enesekindlad vead, AI agendid, load, kiire süstimine ja inimese järelevalve."
+      ],
+      "takeaways": [
+        "Selgem sõnavara AI läbipaistmatuse erinevate vormide kohta.",
+        "Parem arusaam sellest, kuidas mudelid õpivad ja toodavad väljundeid.",
+        "Kriitilised vahendid võrdlusaluste, tulemuslikkuse väidete ja tehisintellekti selgituste hindamiseks.",
+        "Praktiline teadlikkus eelarvamustest, ebakindlusest, agentide lubadest ja vastutusest."
+      ],
+      "package": [],
+      "title": "AI Black BOX",
+      "subtitle": "Tehisintellekti taga peituvate varjatud süsteemide mõistmine",
+      "strapline": "Vaata vastusest kaugemale. Uurige AI taga olevaid süsteeme, tõendeid ja piiranguid.",
+      "overview": "AI-süsteem võib tunduda kindel, pakkudes samal ajal vähe nähtavust selle kohta, kuidas selle vastus valmistati. AI Black BOX uurib seda lõhet ladusa väljundi ja tõelise mõistmise vahel. Selles uuritakse, kuidas mudeleid koolitatakse, kuidas andmed ja andmetöötluse infrastruktuur kujundavad nende võimeid, milliseid võrdlusaluseid ja selgitusi saab ja ei saa meile öelda ning kus tekivad eelarvamused, ebakindlus ja kindlad vead. Samuti käsitletakse uuemaid väljakutseid, mis hõlmavad AI agente, delegeeritud lubasid, kiiret süstimist ja inimeste järelevalvet. Lugejad on varustatud tulemuslikkuse väidete kahtluse alla seadmiseks ja hindamiseks, millal AI-süsteemile tuginemine on õigustatud.",
+      "audience": "Õpilased, haridustöötajad, spetsialistid, juhid, arendajad, poliitikakujundajad ja uudishimulikud lugejad, kes soovivad AI-d mõista ja küsitleda, ilma et oleks vaja olla masinõppe spetsialistid.",
+      "format": "Digitaalne ZIP-pakett",
+      "structure": "12 peatükki",
+      "delivery": "Kiire digitaalne allalaadimine Gumroadi kaudu",
+      "cta": "Mine kaugemale sellest, mida tehisintellekt ütleb. Mõista, mida tema süsteemid suudavad - ja ei saa - näidata.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Inimlik väärtus, väärikus ja progressi tähendus.",
+        "Identiteet, isekus, mälu ja isiklikud narratiivid.",
+        "Teadvus, emotsioon, empaatia ja väliste tõendite piirid.",
+        "Armastus, suhted, hoolimine ja kuulumine.",
+        "Privaatsus, järelevalve, vabadus, autonoomia ja inimlik autoriteet.",
+        "Haridus, tulevased põlvkonnad, töö, ebavõrdsus, inimõigused ja superintelligentsi poolt kujundatud võimalikud tulevikud."
+      ],
+      "takeaways": [
+        "Raamistik masina võimekuse eristamiseks inimväärtusest.",
+        "Selgem ülevaade üha võimekama AI tõstatatud eetilistest küsimustest.",
+        "Sügavam arusaam sellest, miks privaatsus, vabadus, väärikus ja amet vajavad kaitset.",
+        "Inimkesksed küsimused kehtivad tehnoloogia, institutsioonide ja avaliku korra kohta."
+      ],
+      "package": [],
+      "title": "INIMESTUSE KATSE",
+      "subtitle": "Kas inimkond jääb superintelligentsi ajastul inimeseks?",
+      "strapline": "Inimkeskne uurimus väärtuste tehnoloogiast ei tohi kõrvale kalduda.",
+      "overview": "Kuna tehisintellekt muutub võimekamaks, ei ole keskne küsimus lihtsalt see, mida masinad suudavad teha. See on see, mida inimesed peavad säilitama, kui tehnoloogiline jõud laieneb. Inimsuse test uurib väärtusi, mis kujundavad tähenduslikku inimelu: väärikust, identiteeti, teadvust, emotsioone, suhteid, hoolt, privaatsust, vabadust ja valikuvõimet. Ta kaalub, kuidas neid väärtusi võib vaidlustada üha võimekamad süsteemid, ja mida üksikisikud, institutsioonid ja ühiskonnad saavad teha, et hoida inimeste heaolu ja agentuuri keskmes otsuseid tulevikku.",
+      "audience": "Lugejad, kes on huvitatud AI-st, eetikast, filosoofiast, inimõigustest, haridusest, sotsiaalpoliitikast ja inimagentuuri tulevikust - sealhulgas üliõpilased, haridustöötajad, spetsialistid ja otsustajad.",
+      "format": "Digitaalne ZIP-pakett",
+      "structure": "15 peatükki",
+      "delivery": "Kiire digitaalne allalaadimine Gumroadi kaudu",
+      "cta": "Uurige, mida progress peaks kaitsma ja mis peab jääma sügavalt inimlikuks.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Algoritmilise jõu ja andmete kui strateegilise ressursi alused.",
+        "Pooljuhid, arvutusvõimsus, pilvetaristu, andmekeskused ja energia.",
+        "Platvormid, kontsentreeritud mõju, soovitussüsteemid ja avalikkuse tähelepanu.",
+        "Jälgimine, automatiseeritud otsused, küberjõud, turvalisus ja strateegilised haavatavused.",
+        "Globaalne konkurents, tehnoloogiline sõltuvus ja digitaalne suveräänsus.",
+        "Valitsemine, vabadus, aruandekohustus ja tehnoloogilist võimu kujundavad reeglid."
+      ],
+      "takeaways": [
+        "Nüüdisaegset tehisintellekti toetava infrastruktuuri kaart.",
+        "Arusaamine andmete, kiipide, pilvevõimsuse ja platvormide strateegilisest tähtsusest.",
+        "Raamistik tehnoloogilise sõltuvuse ja digitaalse suveräänsuse uurimiseks.",
+        "Informeeritud küsimused juhtimise, küberjulgeoleku, järelevalve ja vastutuse kohta."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMPIRE",
+      "subtitle": "Kes kontrollib intelligentsust, mis kontrollib meie maailma?",
+      "strapline": "Algoritmilise jõu taga oleva infrastruktuuri ja institutsioonide uurimine.",
+      "overview": "Tehisintellekt on ka võimu infrastruktuur. Selle mõju sõltub andmetest, pooljuhtidest, arvutusvõimsusest, pilveplatvormidest, energiast, kapitalist ja neile juurdepääsu reguleerivatest eeskirjadest. ALGORITHM EMPIRE järgib neid sihtasutusi, et uurida, kes omab, kontrollib ja sõltub digitaalmaailma kujundavatest süsteemidest. See ühendab tehnoloogilise koondumise majandusliku konkurentsi, riikliku julgeoleku, digitaalse suveräänsuse, järelevalve ja avaliku vastutusega. Selle asemel, et käsitleda tehisintellekti isoleeritud leiutisena, küsib raamat, kuidas kontroll selle aluseks oleva infrastruktuuri üle võib mõjutada riike, institutsioone, ettevõtteid ja igapäevaelu.",
+      "audience": "Õpilased, ärijuhid, haridustöötajad, poliitikakujundajad, tehnoloogiaspetsialistid ja lugejad, kes on huvitatud AI-st, geopoliitikast, tehnoloogiapoliitikast, küberjulgeolekust, majandusest ja rahvusvahelisest konkurentsist.",
+      "format": "Digitaalne ZIP-pakett",
+      "structure": "15 peatükki",
+      "delivery": "Kiire digitaalne allalaadimine Gumroadi kaudu",
+      "cta": "Jälgi infrastruktuuri. Mõista võimu. Küsimus, kes kehtestab reeglid.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Miks töö on midagi enamat kui ülesannete loetelu ja miks ülesannete kokkupuude ei ole töökohtade kaotuse prognoos.",
+        "Üleminek automatiseerimisest koostööle ja selle taga olevad organisatsioonilised valikud.",
+        "Muutuvad ametid, tootlikkus, oskused, ümberõpe ja haridus.",
+        "AI töökaaslased, agendid, delegeeritud ülesanded ja inimliku otsustuse jätkuv roll.",
+        "Väikeettevõtted, ettevõtlus, lapsendamise tõkked ja tehnoloogiline sõltuvus.",
+        "Algoritmiline juhtimine, töökoha jälgimine, töötajate hääl, privaatsus, vastutus ja õiglane tööhõive."
+      ],
+      "takeaways": [
+        "Täpsem viis mõelda automatiseerimisele ja tööhõiveprognoosidele.",
+        "Raamistik tootlikkuse hindamiseks ja küsimiseks, kes kasu saab.",
+        "Praktilised väljavaated töötajatele, tööandjatele, haridustöötajatele ja poliitikakujundajatele.",
+        "Inimkeskne standard vastutustundliku lapsendamise ja õiglaste töökoha kaitsemeetmete jaoks."
+      ],
+      "package": [],
+      "title": "Viimane töö",
+      "subtitle": "Kuidas AI töö muutub - ja mida inimesed peavad tegema järgmisena",
+      "strapline": "Selge silmaga töö, töötajate ja õiglase ülemineku taga olevate valikute uurimine.",
+      "overview": "AI muudab ülesandeid, mida inimesed täidavad, oskusi, mida tööandjad hindavad, ja seda, kuidas organisatsioonid struktureerivad tööd. Kuid ei massiline töökohtade kaotus ega pingutusteta jõukus ei ole usaldusväärne kirjeldus sellest, mis saab edasi. Viimane töö eraldab ülesannete automatiseerimise väidetest tervete ametite kohta ja uurib, kuidas tehnoloogia võib muuta tootlikkust, töökohtade kvaliteeti, palka, võimalusi ja ebavõrdsust. Selles käsitletakse töötajate, tööandjate, haridustöötajate, ettevõtete ja valitsuste ees seisvaid valikuid ning poliitikaid ja praktilisi vastuseid, mis võivad toetada õiglast üleminekut, kus inimesed säilitavad väärikuse, hääle ja võimalused.",
+      "audience": "Töötajad, üliõpilased, tööotsijad, haridustöötajad, tööandjad, juhid, ettevõtjad, poliitikakujundajad ja lugejad, kes on mures tööhõive, majanduslike muutuste, töökoha õiguste ja inimpanuse tuleviku pärast.",
+      "format": "Digitaalne ZIP-pakett",
+      "structure": "15 peatükki",
+      "delivery": "Kiire digitaalne allalaadimine Gumroadi kaudu",
+      "cta": "Töö tulevik on inimlik valik. Mõista jõude ja aidata kujundada tulemust.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI-jõu mäng - mõista uue luureajastu aluseid ja tagajärgi.",
+        "AI BLACK BOX - uurida varjatud süsteeme, hindamist, selgitatavust ja järelevalvet.",
+        "INIMESTUSE TEST – arvesta väärikuse, identiteedi, privaatsuse, vabaduse ja inimliku valikuga.",
+        "ALGORITHM EMPIRE - uurida andmeid, kiipe, platvorme, infrastruktuuri ja digitaalset energiat.",
+        "Viimane töö - uurida muutuvat tööd, oskusi, tootlikkust ja õiglast inimkeskset üleminekut."
+      ],
+      "takeaways": [
+        "Viis ühendatud perspektiivi, mitte üks kitsas vaade AI-le.",
+        "Tasakaalustatud arusaam kaugemale hype, hirm ja lihtsustatud ennustused.",
+        "Sidemed tehnoloogia, majanduse, ühiskonna, eetika ja valitsemise vahel.",
+        "Küsimused ja raamistikud isiklike, organisatsiooniliste, hariduslike ja avaliku poliitika otsuste jaoks."
+      ],
+      "package": [],
+      "title": "AI-vanune",
+      "subtitle": "TÄIELIK VIIE RAAMATUPIDAMISKOGUMINE",
+      "strapline": "Viis olulist raamatut. Üks ühendatud teekond läbi tehisintellekti ajastu.",
+      "overview": "AI AGE koondab viis täiendavat raamatut, et luua laiem ülevaade tehisintellektist ja seda ümbritsevatest valikutest. Kollektsioon liigub tehisintellekti alustest ja varjatud töödest selle mõjuni inimväärtustele, tehnoloogilise võimsuse ülemaailmsele infrastruktuurile ja töö tulevikule. Iga köide läheneb sama ümberkujundamise erinevale osale; koos ühendavad need tehnilised arengud majanduslike, sotsiaalsete, eetiliste ja institutsionaalsete küsimustega. See on struktureeritud lugemisreis kõigile, kes soovivad rohkem kui isoleeritud pealkirju või AI ühtset perspektiivi.",
+      "audience": "Õpilased, spetsialistid, haridustöötajad, ettevõtjad, ärijuhid, tehnoloogia praktikud, poliitikakujundajad ja uudishimulikud lugejad, kes otsivad laialdast ja inimkeskset arusaamist AI-st ja selle tagajärgedest.",
+      "format": "Viie raamatu digitaalne kogu",
+      "structure": "5 tervikraamatut",
+      "delivery": "Digitaalne juurdepääs viiele sisaldas pealkirju teie Gumroadi osturaamatukogu kaudu",
+      "cta": "Loe ühendatud lugu AI süsteemidest, võimust, inimese tähendusest ja tulevikust.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

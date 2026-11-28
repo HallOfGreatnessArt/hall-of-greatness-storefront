@@ -1136,9 +1136,228 @@
     "searchEbooks": "Caută cărți electronice...",
     "searchCourses": "Caută cursuri educaţionale...",
     "ebookItems": "cărți",
-    "courseItems": "cursuri"
+    "courseItems": "cursuri",
+    "landingLanguage": "Alege limba",
+    "landingBuy": "Cumpără / descarcă",
+    "landingDelivery": "Livrare digitală instantanee după cumpărare. Revizuiți detaliile produsului înainte de checkout.",
+    "landingStory": "POVESTEA",
+    "landingStoryHeading": "Povestea din spatele acestei lucrări",
+    "landingDetails": "DETALII PRIVIND PRODUSUL",
+    "landingDetailsHeading": "Ce este inclus și ce să știți",
+    "landingRelated": "EXPLORĂ MAI MULT",
+    "landingRelatedHeading": "Descoperiţi mai multe de la HALL OF GRESHNESS",
+    "landingPurchase": "Fă-o a ta.",
+    "landingPurchaseHeading": "Adu această lucrare în lumea ta.",
+    "landingReadMore": "Citeşte întreaga poveste.",
+    "landingSecureCheckout": "Verificare securizată prin Gumroad",
+    "landingDigitalOnly": "Numai produs digital · Niciun element fizic nu va fi expediat",
+    "landingDetailProductType": "Tipul de produs",
+    "landingDetailDelivery": "Livrarea digitală",
+    "landingDetailPhysical": "Produs fizic",
+    "landingDetailPrinting": "Imprimare",
+    "landingDetailUsage": "Utilizare și licență",
+    "landingDetailFiles": "Fișiere incluse",
+    "landingDetailCollection": "Conţinutul colecţiei",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Editor",
+    "landingMetaLanguage": "Limba de carte",
+    "landingMetaStructure": "Structura",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Livrare",
+    "landingReaderValue": "VALORA READERULUI",
+    "landingReaderValueHeading": "Ce vei câştiga dacă vei citi",
+    "landingAudience": "Cititori destinaţi",
+    "landingAudienceHeading": "Pentru cine e cartea asta?",
+    "landingEdition": "EDIȚIE ȘI LIVRARE",
+    "landingEditionHeading": "Informații ediție",
+    "landingPackage": "ÎNCHIDEREA TA",
+    "landingPackageHeading": "Ce este inclus",
+    "landingCollection": "COLECTAREA",
+    "landingCollectionHeading": "Explorați colecția completă",
+    "landingContinue": "Continuaţi să citiţi",
+    "landingTrust": "Checkout securizat prin Gumroad · Livrare digitală",
+    "landingDetailStructure": "Structura cărții"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Creșterea economiei bazate pe AI și a forțelor care accelerează adoptarea.",
+        "Cum funcționează sistemele moderne AI, să învețe și să producă rezultate.",
+        "Datele, cipurile, capacitatea de calcul şi infrastructura din spatele AI.",
+        "Concurența globală și echilibrul în schimbare al influenței tehnologice.",
+        "Muncă, abilităţi, afaceri şi valoarea durabilă a contribuţiei umane.",
+        "Integritatea informațiilor, securitatea, încrederea, limitările, drepturile și utilizarea responsabilă."
+      ],
+      "takeaways": [
+        "Un vocabular clar şi accesibil pentru înţelegerea transformării AI de astăzi.",
+        "Un cadru de evaluare a implicațiilor AI asupra muncii, afacerilor și societății.",
+        "Întrebări mai bune pentru evaluarea fiabilității, securității, responsabilității și utilizării responsabile.",
+        "Un AI Readiness Playbook care transformă înțelegerea în pașii următori practici."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf Cartea digitală în format PDF.",
+        "THE AI POWER GAME.epub",
+        "BUIER GUIDE.md",
+        "Personal USE LICENSE.md",
+        "Informații despre produs INFORMATION.md",
+        "READING AND ACTION GUIDE.md",
+        "AI READIness CHECKLIST.md",
+        "Bine aţi venit şi mulţumesc.",
+        "SHA256SUMS.txt"
+      ],
+      "title": "Jocul de putere AI",
+      "subtitle": "Înţelegeţi • Adaptaţi • THRIVE",
+      "strapline": "Un ghid practic pentru forţele care remodelează noua eră a inteligenţei.",
+      "overview": "Inteligenţa artificială remodelează modul în care economiile cresc, întreprinderile concurează, oamenii lucrează, informaţiile circulă şi naţiunile îşi exercită influenţa. Cu toate acestea, titlurile de ziar rareori explică sistemele de sub aceste schimbări. Această carte conectează bazele datelor AI, modelelor, calculatoarelor și infrastructurii la consecințele acestora pentru piețe, cariere, instituții și societate. Ea analizează atât oportunităţile, cât şi problemele dificile legate de încredere, securitate, responsabilitate şi contribuţia umană. Scopul este înțelegerea practică: ajutarea cititorilor să recunoască ce se schimbă, să pună întrebări mai bune și să facă alegeri mai informate.",
+      "audience": "Cititori, studenți, profesioniști, antreprenori, lideri de afaceri, educatori și factori de decizie care doresc să înțeleagă impactul AI",
+      "format": "PDF + EPUB",
+      "structure": "12 capitole + AI Readiness Playbook",
+      "delivery": "O descărcare ZIP care conține 9 fișiere pentru clienți",
+      "cta": "Înţelegeţi forţele. Fă alegeri în cunoştinţă de cauză. Pregătiţi-vă pentru ce urmează.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacitate şi transparenţă: ceea ce sistemele AI dezvăluie, ascund şi îngreunează cunoaşterea.",
+        "Modele, date de formare, învățare model, și generalizare.",
+        "Chipsuri, resurse de calcul, date şi infrastructura din spatele AI.",
+        "Valorile de referință, evaluarea, fiabilitatea și limitele cererilor de executare.",
+        "Explicabilitatea și interpretabilitatea și explicațiile care nu pot fi stabilite.",
+        "Bias, incertitudine, erori de încredere, agenți AI, permisiuni, injecție promptă și supraveghere umană."
+      ],
+      "takeaways": [
+        "Un vocabular mai clar pentru diferite forme de opacitate AI.",
+        "O mai bună înțelegere a modului în care modelele învață și generează rezultate.",
+        "Instrumente critice pentru evaluarea indicilor de referință, a cererilor de performanță și a explicațiilor AI.",
+        "Conştientizarea practică a prejudecăţilor, incertitudinii, permisiunilor agenţilor şi responsabilităţii."
+      ],
+      "package": [],
+      "title": "CUTIE AI BLACK",
+      "subtitle": "Înţelegerea sistemelor ascunse din spatele inteligenţei artificiale",
+      "strapline": "Uită-te dincolo de răspuns. Examinaţi sistemele, dovezile şi limitele din spatele AI.",
+      "overview": "Un sistem AI poate părea sigur în timp ce oferă vizibilitate redusă în modul în care răspunsul său a fost produs. BOXA AI BLACK explorează acest decalaj între producția fluentă și înțelegerea autentică. Acesta examinează modul în care modelele sunt instruite, modul în care infrastructura de date și de calcul își modelează capacitățile, ce criterii de referință și explicații pot să ne spună și unde apar prejudecăți, incertitudini și erori de încredere. De asemenea, aceasta consideră noi provocări care implică agenți AI, permisiuni delegate, injectare rapidă și supraveghere umană. Cititorii sunt echipați să pună la îndoială cererile de performanță și să evalueze atunci când se justifică dependența de un sistem AI.",
+      "audience": "Studenți, educatori, profesioniști, manageri, dezvoltatori, factori de decizie politică, și cititori curioși care doresc să înțeleagă și să pună întrebări AI fără a trebui să fie specialiști în învățarea de mașini.",
+      "format": "Pachetul digital ZIP",
+      "structure": "12 capitole",
+      "delivery": "Descărcare digitală instantanee prin Gumroad",
+      "cta": "Du-te dincolo de ceea ce spune AI. Înțelege ce sistemele sale pot și nu pot arăta.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Valoarea umană, demnitatea şi semnificaţia progresului.",
+        "Identitate, selfhood, memorie, și narative personale.",
+        "Conştiinţa, emoţia, empatia şi limitele dovezilor exterioare.",
+        "Dragoste, relaţii, îngrijire şi apartenenţă.",
+        "Confidenţialitate, supraveghere, libertate, autonomie şi agenţie umană.",
+        "Educaţia, generaţiile viitoare, munca, inegalitatea, drepturile omului şi posibilele viitoruri modelate de superinteligenţă."
+      ],
+      "takeaways": [
+        "Un cadru pentru a distinge capacitatea maşinilor de valoarea umană.",
+        "O viziune mai clară a problemelor etice ridicate de IA din ce în ce mai capabilă.",
+        "Pentru a înţelege mai bine de ce viaţa privată, libertatea, demnitatea şi agenţia necesită protecţie.",
+        "Întrebări centrate pe om care se aplică tehnologiei, instituțiilor și politicii publice."
+      ],
+      "package": [],
+      "title": "ÎNCERCAREA UMANITĂŢII",
+      "subtitle": "Poate umanitatea să rămână umană în epoca superinteligenţei?",
+      "strapline": "O anchetă centrată pe om asupra valorilor nu trebuie să se mute.",
+      "overview": "Pe măsură ce inteligenţa artificială devine mai capabilă, întrebarea centrală nu este ce vor putea face maşinile. Este ceea ce oamenii trebuie să păstreze pe măsură ce puterea tehnologică se extinde. TESTUL UMANITĂŢII examinează valorile care modelează o viaţă umană semnificativă: demnitate, identitate, conştiinţă, emoţie, relaţii, îngrijire, intimitate, libertate şi capacitatea de a alege. Acesta analizează modul în care aceste valori pot fi contestate de sisteme din ce în ce mai capabile şi ce pot face indivizii, instituţiile şi societăţile pentru a menţine bunăstarea umană şi agenţia în centrul deciziilor privind viitorul.",
+      "audience": "Cititori interesaţi de AI, etică, filozofie, drepturile omului, educaţie, politică socială şi viitorul agenţiei umane.",
+      "format": "Pachetul digital ZIP",
+      "structure": "15 capitole",
+      "delivery": "Descărcare digitală instantanee prin Gumroad",
+      "cta": "Examinați ceea ce progresul ar trebui să protejeze și ceea ce trebuie să rămână profund uman.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Fundamentele puterii algoritmice și datele ca resursă strategică.",
+        "Semiconductori, capacitate de calcul, infrastructură în cloud, centre de date și energie.",
+        "Platforme, influență concentrată, sisteme de recomandare și atenție publică.",
+        "Supraveghere, decizii automatizate, putere cibernetică, securitate şi vulnerabilităţi strategice.",
+        "Concurența globală, dependența tehnologică și suveranitatea digitală.",
+        "Guvernanța, libertatea, responsabilitatea și normele care definesc puterea tehnologică."
+      ],
+      "takeaways": [
+        "O hartă a infrastructurii care sprijină AI-ul modern.",
+        "O înțelegere a importanței strategice a datelor, a cipurilor, a capacității de cloud și a platformelor.",
+        "Un cadru pentru examinarea dependenței tehnologice și a suveranității digitale.",
+        "Întrebări în cunoștință de cauză privind guvernanța, securitatea cibernetică, supravegherea și responsabilitatea."
+      ],
+      "package": [],
+      "title": "EMPIRUL ALGORIST",
+      "subtitle": "Cine controlează inteligenţa care ne controlează lumea?",
+      "strapline": "O anchetă a infrastructurii și a instituțiilor din spatele puterii algoritmice.",
+      "overview": "Inteligenţa artificială este, de asemenea, o infrastructură a puterii. Influența sa se bazează pe date, semiconductori, capacitate de calcul, platforme cloud, energie, capital și normele care reglementează accesul la acestea. EMPIRUL ALGORITHM urmează aceste fundații pentru a examina cine deține, controlează și depinde de sistemele care modelează lumea digitală. Acesta conectează concentrarea tehnologică cu concurența economică, securitatea națională, suveranitatea digitală, supravegherea și responsabilitatea publică. În loc să trateze AI ca pe o invenţie izolată, cartea se întreabă cum controlul asupra infrastructurii sale poate afecta ţările, instituţiile, întreprinderile şi viaţa de zi cu zi.",
+      "audience": "Studenți, lideri de afaceri, educatori, responsabili politici, profesioniști tehnologici și cititori interesați de AI, geopolitică, politică tehnologică, securitate cibernetică, economie și concurență internațională.",
+      "format": "Pachetul digital ZIP",
+      "structure": "15 capitole",
+      "delivery": "Descărcare digitală instantanee prin Gumroad",
+      "cta": "Urmează infrastructura. Înţelege puterea. Întrebare cine stabileşte regulile.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "De ce un loc de muncă este mai mult decât o listă de sarcini?",
+        "Trecerea de la automatizare la colaborare și alegerile organizaționale din spatele acesteia.",
+        "Schimbarea ocupaţiilor, productivităţii, abilităţilor, recalificării şi educaţiei.",
+        "Colegii AI, agenții, sarcinile delegate și rolul continuu al judecăţii umane.",
+        "Întreprinderile mici, antreprenoriatul, barierele în calea adopţiilor şi dependenţa tehnologică.",
+        "Managementul algoritmic, monitorizarea locului de muncă, vocea lucrătorilor, intimitatea, responsabilitatea și ocuparea unui loc de muncă echitabil."
+      ],
+      "takeaways": [
+        "O modalitate mai precisă de a ne gândi la automatizare și la previziunile privind ocuparea forței de muncă.",
+        "Un cadru pentru evaluarea productivității și pentru a întreba cine beneficiază.",
+        "Perspective practice pentru lucrători, angajatori, educatori și responsabili politici.",
+        "Un standard centrat pe om pentru adoptarea responsabilă și garanții echitabile la locul de muncă."
+      ],
+      "package": [],
+      "title": "Ultima slujbă.",
+      "subtitle": "Cum AI se va transforma de lucru și ceea ce oamenii trebuie să facă în continuare",
+      "strapline": "O examinare clară a muncii, a lucrătorilor şi a alegerilor din spatele unei tranziţii corecte.",
+      "overview": "AI schimbă sarcinile pe care oamenii le îndeplinesc, abilităţile pe care angajatorii le apreciază şi modul în care funcţionează structura organizaţiilor. Dar nici pierderea în masă a locurilor de muncă, nici prosperitatea fără efort nu reprezintă o descriere fiabilă a ceea ce urmează. Ultimul loc de muncă separă automatizarea sarcinilor de cererile privind ocupaţiile întregi şi examinează modul în care tehnologia poate remodela productivitatea, calitatea locurilor de muncă, salariile, oportunităţile şi inegalitatea. Acesta ia în considerare alegerile cu care se confruntă lucrătorii, angajatorii, educatorii, întreprinderile și guvernele și politicile și răspunsurile practice care pot sprijini o tranziție echitabilă în care oamenii își păstrează demnitatea, vocea și oportunitatea.",
+      "audience": "Lucrătorii, studenții, solicitanții de locuri de muncă, educatorii, angajatorii, managerii, antreprenorii, factorii de decizie politică și cititorii interesați de ocuparea forței de muncă, schimbarea economică, drepturile la locul de muncă și viitorul contribuției umane.",
+      "format": "Pachetul digital ZIP",
+      "structure": "15 capitole",
+      "delivery": "Descărcare digitală instantanee prin Gumroad",
+      "cta": "Viitorul muncii este o alegere umană. Înţelegeţi forţele şi ajutaţi la modelarea rezultatului.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "Jocul AI POWER",
+        "AI BLACK BOX",
+        "PROBABILITATEA UMANITĂŢII ia în considerare demnitatea, identitatea, intimitatea, libertatea şi agenţia umană.",
+        "EMPIRE ALGORITHM investighează date, cipuri, platforme, infrastructură și putere digitală.",
+        "ULTIMA LOC DE MUNCĂ"
+      ],
+      "takeaways": [
+        "Cinci perspective conectate mai degrabă decât o singură vedere îngustă a AI.",
+        "O înţelegere echilibrată dincolo de hype, frică şi predicţii simpliste.",
+        "Conexiuni între tehnologie, economie, societate, etică și guvernanță.",
+        "Întrebări și cadre pentru decizii personale, organizatorice, educaționale și de politică publică."
+      ],
+      "package": [],
+      "title": "VÂRSTUL AI",
+      "subtitle": "COLECTAREA COMPLETĂ A CINCI BUNE",
+      "strapline": "Cinci cărţi esenţiale. O călătorie conectată prin epoca inteligenţei artificiale.",
+      "overview": "Age AI reuneşte cinci cărţi complementare pentru a crea o imagine mai largă a inteligenţei artificiale şi a opţiunilor care o înconjoară. Colecţia trece de la fundaţii şi lucrări ascunse ale AI la implicaţiile sale pentru valorile umane, infrastructura globală a puterii tehnologice şi viitorul muncii. Fiecare volum abordează o parte diferită a aceleiași transformări; împreună, acestea conectează evoluțiile tehnice cu întrebări economice, sociale, etice și instituționale. Aceasta este o călătorie de lectură structurată pentru oricine care vrea mai mult decât titluri izolate sau o singură perspectivă pe AI.",
+      "audience": "Studenţi, profesionişti, educatori, antreprenori, lideri de afaceri, practicieni tehnologici, factori de decizie politică şi cititori curioşi care caută o înţelegere largă, centrată pe oameni a AI şi consecinţele acesteia.",
+      "format": "Colectarea digitală a cinci cărți",
+      "structure": "5 cărți complete",
+      "delivery": "Acces digital la cele cinci titluri incluse prin biblioteca dvs. de cumpărare Gumroad",
+      "cta": "Citiți povestea conectată a sistemelor AI, putere, sens uman și viitor.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

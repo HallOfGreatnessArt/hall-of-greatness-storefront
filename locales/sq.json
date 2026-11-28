@@ -1136,9 +1136,228 @@
     "searchEbooks": "Kërko e-librat...",
     "searchCourses": "Kërko kurse arsimimi...",
     "ebookItems": "Libra",
-    "courseItems": "kurse"
+    "courseItems": "kurse",
+    "landingLanguage": "Zgjidh gjuhën",
+    "landingBuy": "Bli / shkarko",
+    "landingDelivery": "Dorëzimi i menjëhershëm dixhital pas blerjes. Rishiko hollësitë e produktit para kontrollit.",
+    "landingStory": "HISTORIA",
+    "landingStoryHeading": "Historia pas kësaj pune",
+    "landingDetails": "PRODUCT DETAILS",
+    "landingDetailsHeading": "Çfarë përfshihet dhe çfarë të dish?",
+    "landingRelated": "MË SHUMË MË SHUMË",
+    "landingRelatedHeading": "Zbulo më shumë nga UDHA E MADHE",
+    "landingPurchase": "THUAJ",
+    "landingPurchaseHeading": "Sille këtë punë në botën tënde.",
+    "landingReadMore": "Lexo historinë e plotë",
+    "landingSecureCheckout": "Kontroll i sigurt nëpër Gumstraid",
+    "landingDigitalOnly": "Vetëm produkti dixhital",
+    "landingDetailProductType": "Lloji i produktit",
+    "landingDetailDelivery": "Digjital",
+    "landingDetailPhysical": "element fizik",
+    "landingDetailPrinting": "Printo",
+    "landingDetailUsage": "Përdorimi dhe liçensa",
+    "landingDetailFiles": "Files",
+    "landingDetailCollection": "Koleksioni",
+    "landingMetaAuthor": "Autori",
+    "landingMetaPublisher": "Tabela e Publikuesit",
+    "landingMetaLanguage": "Gjuha e rubrikës",
+    "landingMetaStructure": "Struktura",
+    "landingMetaFormat": "Formati",
+    "landingMetaDelivery": "Dërgimi",
+    "landingReaderValue": "LEXUES VA E DHËNË",
+    "landingReaderValueHeading": "Çfarë do të fitoni nga leximi",
+    "landingAudience": "LEXUESIT E INTERESUAR",
+    "landingAudienceHeading": "Për kë është ky libër?",
+    "landingEdition": "BOTIMI DHE DELËSIA",
+    "landingEditionHeading": "Informacione mbi botimin",
+    "landingPackage": "SHKRUAJTI",
+    "landingPackageHeading": "Çfarë përfshihet",
+    "landingCollection": "KUNDËRSHTIMI",
+    "landingCollectionHeading": "Eksploro koleksionin e plotë",
+    "landingContinue": "VAZHDONI LEXIMIN",
+    "landingTrust": "Kontroll i sigurt përmes Guamad",
+    "landingDetailStructure": "Struktura e rubrikës"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Rritja e ekonomisë së udhëhequr nga AI dhe forcat që përshpejtojnë miratimin.",
+        "Si funksionojnë sistemet moderne të AI-së, mësojnë dhe prodhojnë prodhime.",
+        "Të dhënat, copëzat, kapaciteti kompjuterik dhe infrastruktura pas AI.",
+        "Konkurrenca globale dhe ekuilibri në ndryshim i ndikimit teknologjik.",
+        "Puna, aftësitë, biznesi dhe vlera e qëndrueshme e kontributit njerëzor.",
+        "Integriteti i informacionit, siguria, besimi, kufizimet, të drejtat dhe përdorimi i përgjegjshëm."
+      ],
+      "takeaways": [
+        "Një fjalor i qartë, i arritshëm për të kuptuar sot ish transformimin e AI.",
+        "Një kuadër për vlerësimin e pasojave të AI-it për punën, biznesin dhe shoqërinë.",
+        "Pyetje më të mira për vlerësimin e besueshmërisë, sigurisë, përgjegjësisë dhe përdorimit të përgjegjshëm.",
+        "Një libër që e kthen kuptueshmërinë në hapa praktikë."
+      ],
+      "package": [
+        "A I POWER GAME.pdf ♫ libri dixhital në formatin PDF.",
+        "T AI POWER GAME.Epub ♫ një edicion i ripërshtatshëm për e-lexues dhe aplikacione leximi.",
+        "BUYER GUIDE.md ⇩ shkarkuar dhe përdorur udhëzues.",
+        "PERSONAL USE LICENSE.md ⇩ të drejtat dhe termat e përdorimit personal.",
+        "PRODUCT INFORMONA.md edicionin dhe informacionin e produktit.",
+        "LEXURING AND ACIONON GUIDE.md ♫ një shoqërues udhëzues për reflektim dhe aplikim.",
+        "AI ADUMITET ÇEKLIST.md ♫ një listë praktike gatishmërie.",
+        "WELCOME AND THANK YU.md ♫ një mesazh nga botuesi.",
+        "SHA256SUMS.txt ⇩ checkums për verifikimin e integritetit të skedarëve."
+      ],
+      "title": "GAJA E ARI",
+      "subtitle": "PUSHTËRI • ADAPT • TRIVI",
+      "strapline": "Një udhëzues praktik për forcat që riformojnë epokën e re të inteligjencës.",
+      "overview": "Inteligjenca artificiale po riformon se si rriten ekonomitë, konkurrojnë bizneset, punojnë njerëzit, qarkullojnë informacione dhe kombet ushtrojnë ndikim. Megjithatë, titujt rrallë i shpjegojnë sistemet nën këto ndryshime. Ky libër lidh themelet e AI-Datas, modeleve, kompjuterëve dhe infrastrukturës me pasojat e tyre për tregjet, karrierat, institucionet dhe shoqërinë. Ai shqyrton si mundësitë, ashtu edhe pyetjet e vështira rreth besimit, sigurisë, përgjegjësisë dhe kontributit njerëzor. Qëllimi është të kuptojmë në mënyrë praktike: t'i ndihmojmë lexuesit të kuptojnë se çfarë po ndryshon, të bëjnë pyetje më të mira dhe të marrin vendime më të informuara.",
+      "audience": "Lexuesit, studentët, profesionistët, sipërmarrësit, udhëheqësit e biznesit, mësuesit dhe vendim-marrësit që duan të kuptojnë ndikimin e AI-it pa pasur nevojë për një sfond programimi.",
+      "format": "PDF",
+      "structure": "12 kapituj + AI Releadingbook",
+      "delivery": "Një shkarkim ZIP që përmban 9 skedarë klienti",
+      "cta": "Kupto forcat. Bëj zgjedhje të informuara. Përgatituni për atë që vjen më pas.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacity and transparence: atë që sistemi i AI-it zbulon, fsheh dhe e bën të vështirë ta dish.",
+        "Modelet, stërvitja e të dhënave, mësimi i modelit dhe përgjithësizimi.",
+        "Çipat, burimet kompjuterike, të dhënat dhe infrastruktura pas AI.",
+        "Markat, vlerësimi, besueshmëria dhe kufijtë e pretendimeve të performancës.",
+        "Shpjegueshmëria dhe interpretimi dhe shpjegimet që nuk mund të përcaktojnë.",
+        "Bias, pasiguri, gabime të besueshme, agjentë të AI, të drejta, injeksion të shpejtë dhe mbikëqyrje njerëzore."
+      ],
+      "takeaways": [
+        "Një fjalor më i qartë për forma të ndryshme të IA.",
+        "Një kuptim më i fortë se si modelet mësojnë dhe prodhojnë prodhime.",
+        "Mjete kritike për vlerësimin e provave, pretendimet e performancës dhe shpjegimet e AI.",
+        "Ndërgjegjësim praktik i paragjykimit, pasigurisë, të drejtave të agjentit dhe përgjegjësisë."
+      ],
+      "package": [],
+      "title": "LI BOX",
+      "subtitle": "Të kuptojmë sistemet e fshehura pas inteligjencës artificiale",
+      "strapline": "Shiko përtej përgjigjes. Shqyrto sistemet, provat dhe kufizimet që fshihen pas AI.",
+      "overview": "Një sistem i Al - it mund të tingëllojë i sigurt, ndërsa ofron pak vështrim në mënyrën se si u dha përgjigjja e tij. LI BOX - i ZAKON gjërat që kanë të bëjnë me prodhimin e gojës dhe me kuptueshmërinë e vërtetë. Ai shqyrton se si janë trajnuar modelet, se si të dhënat dhe infrastruktura kompjuterike i japin formë aftësive të tyre, cilat prova dhe shpjegime mund të na tregojnë dhe ku lindin anësia, pasiguria dhe gabimet e sigurta. Ai konsideron gjithashtu sfida më të reja që përfshijnë agjentët e AI, delegimin e të drejtave, injeksionin e shpejtë dhe mbikqyrjen njerëzore. Lexuesit janë të pajisur për të vënë në dyshim pretendimet e performancës dhe për të vlerësuar kur është e justifikuar mbështetja në një sistem të IA-së.",
+      "audience": "Studentët, mësuesit, profesionistët, menazherët, zhvilluesit, politikëbërësit dhe lexuesit kureshtarë që duan të kuptojnë dhe të pyesin AI pa nevojë të jenë specialistë që mësojnë makineri.",
+      "format": "Digjitale",
+      "structure": "12 kapituj",
+      "delivery": "Shkarkimi dixhital i menjëhershëm nëpër Gumstraude",
+      "cta": "Shko përtej asaj që thotë AI. Kupto se ç'mund të tregojnë sistemet e saj dhe s'mund të shfaqen.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Vlera, dinjiteti dhe domethënia e përparimit.",
+        "Identiteti, vetvetja, kujtesa dhe tregimet personale.",
+        "Vetëdija, ndjenjat, empatia dhe kufijtë e dëshmive të jashtme.",
+        "Dashuri, marrëdhënie, kujdes dhe përkatësi.",
+        "Privacy, mbikëqyrje, liri, autonomi dhe agjenci njerëzore.",
+        "Arsimi, brezat e ardhshëm, puna, pabarazia, të drejtat e njeriut dhe të ardhmen e mundshme të formuar nga superinteligjenca."
+      ],
+      "takeaways": [
+        "Një kuadër për të dalluar aftësitë e makinave nga vlera njerëzore.",
+        "Një pikëpamje më e qartë e pyetjeve etike të ngritura nga AI gjithnjë e më e aftë.",
+        "Një kuptueshmëri më e thellë se përse jeta private, liria, dinjiteti dhe agjencia kërkojnë mbrojtje.",
+        "Pyetje me qendër njerëzore për t'u aplikuar për teknologjinë, institucionet dhe politikën publike."
+      ],
+      "package": [],
+      "title": "NJERËZIT E TJERËS",
+      "subtitle": "A mund të mbetet njerëzimi njeri në epokën e superinteligjencës?",
+      "strapline": "Një hetim me qendër njerëzore në vlerat që teknologjia nuk duhet të zhvendoset.",
+      "overview": "Ndërsa intelegjenca artificiale bëhet më e aftë, pyetja qendrore nuk është se çfarë makinerish do të jenë në gjendje të bëjnë. Kjo është ajo që njerëzit duhet të ruajnë ndërsa energjia teknologjike zgjerohet. NJERËZIT shqyrtojnë vlerat që modelojnë një jetë njerëzore domethënëse: dinjitetin, identitetin, vetëdijen, emocionet, marrëdhëniet, kujdesin, jetën private, lirinë dhe aftësinë për të zgjedhur. Ai konsideron se si këto vlera mund të sfidohen nga sisteme gjithnjë e më të afta dhe çfarë individë, institucione dhe shoqëri mund të bëjnë për të mbajtur mirëqenien dhe agjensinë njerëzore në qendër të vendimeve rreth së ardhmes.",
+      "audience": "Lexuesit e interesuar për AI, etikën, filozofinë, të drejtat e njeriut, arsimin, politikën sociale dhe të ardhmen e agjencisë njerëzore, përfshirë studentët, mësuesit, profesionistët dhe vendim-marrësit.",
+      "format": "Digjitale",
+      "structure": "15 kapituj",
+      "delivery": "Shkarkimi dixhital i menjëhershëm nëpër Gumstraude",
+      "cta": "Shqyrto se çfarë përparimi duhet të mbrojë dhe çfarë duhet të mbetet thellësisht njerëzore.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Themelet e fuqisë algoritmike dhe të dhënave si një burim strategjik.",
+        "Semiprocesorë, kapacitet kompjuterik, infrastrukturë resh, qendra të dhënash dhe energji.",
+        "Platforma, ndikim i përqendruar, sisteme rekomandimi dhe vëmendje publike.",
+        "Mbikqyrje, vendime automatike, fuqi kompjuterike, siguri dhe dobësi strategjike.",
+        "Konkurrenca globale, varësia teknologjike dhe sovraniteti dixhital.",
+        "Qeverisja, liria, përgjegjshmëria dhe rregullat që ndikojnë në fuqinë teknologjike."
+      ],
+      "takeaways": [
+        "Një hartë e infrastrukturës që mbështet AI modern.",
+        "Kuptueshmëria e rëndësisë strategjike të të dhënave, copëzave, kapacitetit të reve dhe platformave.",
+        "Një kuadër për shqyrtimin e varësisë teknologjike dhe sovranitetit dixhital.",
+        "Pyetje të njohura për qeverisjen, sigurinë në internet, mbikqyrjen dhe përgjegjësinë."
+      ],
+      "package": [],
+      "title": "IMRIA E ALGORITË",
+      "subtitle": "Kush e kontrollon inteligjencën që kontrollon botën tonë?",
+      "strapline": "Një hetim i infrastrukturës dhe institucioneve pas fuqisë algoritmike.",
+      "overview": "Inteligjenca artificiale është gjithashtu një infrastrukturë pushteti. Ndikimi i saj bazohet në të dhëna, gjysmëkonstruktorë, kapacitet kompjuterik, platforma resh, energji, kapital dhe rregulla që drejtojnë hyrjen në to. ALGORIMI ndjek këto themele për të shqyrtuar se kush zotëron, kontrollon dhe varet nga sistemet që formojnë botën dixhitale. Ajo lidh përqëndrimin teknologjik me konkurrencën ekonomike, sigurinë kombëtare, sovranitetin dixhital, mbikqyrjen dhe përgjegjshmërinë publike. Në vend që ta trajtojë AI si një shpikje të izoluar, libri pyet se si kontrolli mbi infrastrukturën e tij themelore mund të ndikojë në vendet, institucionet, bizneset dhe jetën e përditshme.",
+      "audience": "Studentët, udhëheqësit e biznesit, mësuesit, politikëbërësit, profesionistët e teknologjisë dhe lexuesit e interesuar për AI, gjeopolitikën, politikën teknologjike, sigurinë në internet, ekonominë dhe konkurrencën ndërkombëtare.",
+      "format": "Digjitale",
+      "structure": "15 kapituj",
+      "delivery": "Shkarkimi dixhital i menjëhershëm nëpër Gumstraude",
+      "cta": "Ndiq infrastrukturën. Kuptoje fuqinë. Pyetje kush vendos rregullat.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Pse një punë është më shumë se një listë detyrash dhe pse ekspozimi në punë nuk është një parashikim për humbjen e punës?",
+        "Kalimi nga automatizimi në bashkëpunim dhe zgjedhjet organizative pas tij.",
+        "Ndërrimi i profesioneve, rendimenti, aftësitë, rivritja dhe arsimimi.",
+        "Bashkëpunëtorë, agjentë, detyra të deleguara dhe rolin e vazhdueshëm të gjykimit njerëzor.",
+        "Biznese të vogla, sipërmarrje, pengesa birësimi dhe varësi teknologjike.",
+        "Menaxhimi i algoritmit, monitorimi i vendeve të punës, zëri i punëtorëve, privatësia, përgjegjshmëria dhe punësimi i ndershëm."
+      ],
+      "takeaways": [
+        "Një mënyrë më e saktë për të menduar për automatizimin dhe parashikimet e punësimit.",
+        "Një kuadër për vlerësimin e produktivitetit dhe pyetur se kush përfiton.",
+        "Perspektiva praktike për punëtorët, punëdhënësit, mësuesit dhe politikëbërësit.",
+        "Një standard i mesit njerëzor për adoptim të përgjegjshëm dhe mbrojtje të ndershme në vendin e punës."
+      ],
+      "package": [],
+      "title": "GJOB-ja e fundit",
+      "subtitle": "Si do ta transformojë shërbimin dhe çfarë duhet të bëjnë njerëzit më pas?",
+      "strapline": "Një shqyrtim i qartë i punës, punëtorëve dhe zgjedhjeve pas një tranzicioni të drejtë.",
+      "overview": "AI po i ndryshon detyrat që kryejnë njerëzit, aftësitë që vlerësojnë punëdhënësit dhe mënyrën se si funksionojnë organizatat. Por as humbja masive e punës, as begatia pa përpjekje nuk është një përshkrim i besueshëm i asaj që vjen më pas. GJOB - ja e ndan automatizimin e detyrave nga pretendimet për të gjitha punët dhe shqyrton se si teknologjia mund të riformojë produktivitetin, cilësinë e punës, pagat, mundësitë dhe pabarazinë. Ai i konsideron zgjedhjet me të cilat përballen punëtorët, punëdhënësit, mësuesit, bizneset dhe qeveritë, si dhe politikat dhe përgjigjet praktike që mund të mbështesin një tranzicion të drejtë në të cilin njerëzit mbajnë dinjitetin, zërin dhe mundësinë.",
+      "audience": "Punëtorët, studentët, kërkuesit e punës, mësuesit, punëdhënësit, menazherët, sipërmarrësit, politikëbërësit dhe lexuesit e shqetësuar rreth punësimit, ndryshimit ekonomik, të drejtave të punës dhe të ardhmes së kontributit njerëzor.",
+      "format": "Digjitale",
+      "structure": "15 kapituj",
+      "delivery": "Shkarkimi dixhital i menjëhershëm nëpër Gumstraude",
+      "cta": "E ardhmja e punës është një zgjedhje njerëzore. Kupto forcat dhe ndihmo për të formuar rezultatin.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "ARI GAME GËZIM I MADHI i kupton themelet dhe pasojat e epokës së re të inteligjencës.",
+        "ALI BOX BOX-I, shqyrto sistemet e fshehura, vlerësimin, shpjegimin dhe mbikëqyrjen.",
+        "NJERËZIT E TJERËZIT shqyrtojnë dinjitetin, identitetin, jetën private, lirinë dhe aftësinë njerëzore.",
+        "ALGORIM EMRIORIRE E BASHKUARA",
+        "LAST JOB E KONTROLLOHET për ndryshimin e punës, aftësive, rendimentit dhe një tranzicioni të drejtë në mes të njeriut."
+      ],
+      "takeaways": [
+        "Pesë perspektiva të lidhura në vend se një pamje e vetme e ngushtë e AI.",
+        "Një kuptueshmëri e ekuilibruar përtej pamjes së jashtme, frikës dhe parashikimeve të thjeshta.",
+        "Lidhjet midis teknologjisë, ekonomisë, shoqërisë, etikës dhe qeverisjes.",
+        "Pyetje dhe kuadëre për vendime personale, organizative, arsimore dhe publike-politike."
+      ],
+      "package": [],
+      "title": "MOSHA",
+      "subtitle": "KONMPLETË FIVE-BOOK KLLEKION",
+      "strapline": "Pesë libra thelbësorë. Një udhëtim i lidhur në epokën e inteligjencës artificiale.",
+      "overview": "AGA krijon së bashku pesë libra plotësues për të krijuar një pikëpamje më të gjerë për inteligjencën artificiale dhe për zgjedhjet që e rrethojnë. Koleksioni lëviz nga fondacionet dhe puna e fshehur e AI në implikimet e tij për vlerat njerëzore, infrastrukturën globale të fuqisë teknologjike dhe të ardhmen e punës. Çdo vëllim i afrohet një pjese të ndryshme të të njëjtit transformim; së bashku, ato lidhin zhvillimet teknike me çështjet ekonomike, sociale, etike dhe institucionale. Ky është një udhëtim i strukturuar leximi për këdo që dëshiron më shumë se tituj të izoluar apo një perspektivë të vetme për AI.",
+      "audience": "Studentët, profesionistët, mësuesit, sipërmarrësit, udhëheqësit e biznesit, praktikuesit e teknologjisë, politikëbërësit dhe lexuesit kureshtarë që kërkojnë një kuptim të gjerë, me qendër njerëzore të AI dhe pasojat e tij.",
+      "format": "Koleksion dixhital me pesë libra",
+      "structure": "5 libra të plotë",
+      "delivery": "Hyrje dixhitale në të pesë titujt përfshinte nëpërmjet bibliotekës suaj të blerjes së Gumauad",
+      "cta": "Lexoni historinë e lidhur të sistemeve, fuqisë, kuptimit njerëzor dhe të së ardhmes.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

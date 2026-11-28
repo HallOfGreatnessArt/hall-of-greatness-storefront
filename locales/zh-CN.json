@@ -1136,9 +1136,228 @@
     "searchEbooks": "搜索电子书...",
     "searchCourses": "搜索教育课程...",
     "ebookItems": "书籍",
-    "courseItems": "课程"
+    "courseItems": "课程",
+    "landingLanguage": "选择语言",
+    "landingBuy": "购买/ 下载",
+    "landingDelivery": "购买后即时数字投递. 退货前审查产品细节.",
+    "landingStory": "故事",
+    "landingStoryHeading": "这部作品背后的故事",
+    "landingDetails": "产品标签",
+    "landingDetailsHeading": "包括什么和需要知道什么",
+    "landingRelated": "进一步探讨",
+    "landingRelatedHeading": "从伟大的家园中发现更多",
+    "landingPurchase": "让它你",
+    "landingPurchaseHeading": "把这工作带进你的世界",
+    "landingReadMore": "读完整的故事",
+    "landingSecureCheckout": "通过 Gumroad 安全检查",
+    "landingDigitalOnly": "· 不运送实物",
+    "landingDetailProductType": "产品类型",
+    "landingDetailDelivery": "数字传送",
+    "landingDetailPhysical": "物理项目",
+    "landingDetailPrinting": "打印",
+    "landingDetailUsage": "使用和许可证",
+    "landingDetailFiles": "包含的文件",
+    "landingDetailCollection": "收藏内容",
+    "landingMetaAuthor": "作者",
+    "landingMetaPublisher": "出版商",
+    "landingMetaLanguage": "书本语言",
+    "landingMetaStructure": "结构",
+    "landingMetaFormat": "格式",
+    "landingMetaDelivery": "交付",
+    "landingReaderValue": "估计值",
+    "landingReaderValueHeading": "你从阅读中得到什么",
+    "landingAudience": "审校",
+    "landingAudienceHeading": "这本书是给谁用的?",
+    "landingEdition": "编辑和交付",
+    "landingEditionHeading": "编辑信息",
+    "landingPackage": "你的下楼",
+    "landingPackageHeading": "包含的内容",
+    "landingCollection": "战斗",
+    "landingCollectionHeading": "探索完整的收藏",
+    "landingContinue": "继续你的阅读",
+    "landingTrust": "· 通过Gumroad进行安全检查",
+    "landingDetailStructure": "书本结构"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "AI驱动经济的兴起和加速收养的力量.",
+        "现代AI系统如何工作、学习和产出。",
+        "AI背后的数据,芯片,计算能力,和基础设施.",
+        "全球竞争与不断变化的技术影响平衡。",
+        "工作、技能、商业和人类贡献的持久价值。",
+        "信息完整性,安全性,信任性,限制性,权利性,责任性使用."
+      ],
+      "takeaways": [
+        "一个清晰、易懂的词汇,",
+        "评估大赦国际对工作、商业和社会的影响的框架。",
+        "评价可靠性、安全性、问责制和负责任使用方面的更好问题。",
+        "AI准备游戏本,将理解转化为下一步的实用步骤."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf——PDF格式的数字书.",
+        "THE AI POWER GAME.epub – 兼容的电子阅读器和读取应用的可重排版本.",
+        "BUYER GUIDE.md——下载和使用指导.",
+        "个人 USE LICENSE.md——个人使用权限和条件.",
+        "PRODUCT INFORMATION.md——版本和产品信息.",
+        "READING AND ACTION GUIDE.md——反思与应用的配套指南.",
+        "(原始内容存档于2017-09-26). AI READINESS CHECLIST.md——实用准备状态核对表.",
+        "欢迎 AND THANK YOU.MD——出版社的贺词.",
+        "SHA256SUMS.txt——核查文件完整性的校验和."
+      ],
+      "title": "艾波尔游戏",
+      "subtitle": "• 旅游",
+      "strapline": "重新塑造新情报时代的力量实用指南.",
+      "overview": "人工智能正在重新塑造经济增长、企业竞争、人们工作、信息流通以及国家施加影响的方式。 但头条新闻很少能解释这些变化背后的系统。 这本书将人工智能数据、模型、计算和基础设施的基础与它们对市场、职业、机构和社会的影响联系起来。 它探讨围绕信任、安全、责任和人类贡献的机会和困难问题。 目的是实际理解:帮助读者认识到正在发生的变化,提出更好的问题,作出更明智的选择。",
+      "audience": "读者、学生、专业人士、企业家、商界领袖、教育家和决策者,",
+      "format": "PDF + EPUB",
+      "structure": "12章 + AI 准备游戏本",
+      "delivery": "包含9个客户文件的 ZIP 下载",
+      "cta": "了解势力. 做出明智的选择。 准备下一步行动",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "不透明度和透明度:AI系统揭示、隐藏和难以知道的内容。",
+        "模型,培训数据,模式学习,和概括.",
+        "芯片,计算资源,数据,以及AI背后的基础设施.",
+        "基准、评价、可靠性和履约索赔的限度。",
+        "可解释性和可解释性,以及哪些解释不能证实。",
+        "偏见,不确定性,自信错误,AI代理,权限,即时注射,以及人类监督."
+      ],
+      "takeaways": [
+        "不同形式的AI不透明词汇更清晰.",
+        "更深入地了解模型如何学习和产生产出。",
+        "评估基准、业绩索赔和大赦国际解释的关键工具。",
+        "对偏见、不确定性、代理许可和问责制的实际认识。"
+      ],
+      "package": [],
+      "title": "艾尔布莱克盒",
+      "subtitle": "了解人工智能背后的隐藏系统",
+      "strapline": "超越答案视之. 审查大赦国际背后的制度、证据和限制。",
+      "overview": "人工智能系统可能听起来很确定,但对如何生成答案却视而不见。 AI BLACK BOX探索了流利输出与真正理解之间的这一差距. 它研究了模型如何得到训练,数据和计算基础设施如何塑造其能力,哪些基准和解释能够——而且不能——告诉我们,哪里会出现偏见、不确定性和自信的错误。 它还审议了涉及人工智能代理、授权、迅速注射和人员监督的更新挑战。 读者在有理由依赖人工智能系统时,可以质疑业绩索赔并进行评估。",
+      "audience": "学生,教育者,专业人士,管理者,开发者,决策者,以及好奇的读者,想要理解和质疑AI而不需要成为机器学习专家.",
+      "format": "数字 ZIP 软件包",
+      "structure": "12个章节",
+      "delivery": "通过 Gumroad 即时数字下载",
+      "cta": "超越AI说。 了解其系统能够、也不能显示什么。",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "人类的价值、尊严和进步的意义。",
+        "身份、自我、记忆和个人叙事",
+        "意识、情感、同情心 以及外向证据的极限",
+        "爱情、关系、关爱和归属",
+        "隐私、监视、自由、自主和人机",
+        "教育,后代,工作,不平等,人权,以及由超级智能塑造的可能的未来."
+      ],
+      "takeaways": [
+        "区分机器能力和人的价值的框架。",
+        "更清楚地了解日益有能力的大赦国际提出的道德问题。",
+        "更深入地了解隐私、自由、尊严和机构为何需要保护。",
+        "以人为本的问题适用于技术、机构和公共政策。"
+      ],
+      "package": [],
+      "title": "人性测试",
+      "subtitle": "人类能否在超级智能时代仍为人类?.",
+      "strapline": "以人为中心的对价值观的调查不能取代技术。",
+      "overview": "随着人工智能能力增强,中心问题不仅仅是机器能做什么. 随着技术力量的扩大,人们必须维护这一点。 人性测试研究了塑造有意义的人类生活的价值观:尊严、身份、意识、情感、关系、关爱、隐私、自由以及选择能力。 它考虑了这些价值观如何因能力日益增强的系统而受到挑战,以及个人、机构和社会可以做些什么,使人类福祉和作用成为决定未来的核心。",
+      "audience": "关心AI、伦理、哲学、人权、教育、社会政策以及人类机构未来的读者,包括学生、教育工作者、专业人员和决策者。",
+      "format": "数字 ZIP 软件包",
+      "structure": "15个章节",
+      "delivery": "通过 Gumroad 即时数字下载",
+      "cta": "审视应该保护哪些进展,哪些进展必须仍然是深刻的人性。",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "作为战略资源的算法动力和数据的基础.",
+        "半导体、计算能力、云基础设施、数据中心和能源。",
+        "平台,集中影响,推荐制度,公众关注.",
+        "监督、自动决定、网络力量、安全和战略弱点。",
+        "全球竞争、技术依赖和数字主权。",
+        "治理、自由、问责制和塑造技术力量的规则。"
+      ],
+      "takeaways": [
+        "支持现代AI的基础设施地图.",
+        "了解数据,芯片,云容量,平台的战略重要性.",
+        "审查技术依赖和数字主权的框架。",
+        "关于治理、网络安全、监测和问责制的知情问题。"
+      ],
+      "package": [],
+      "title": "阿尔戈丽姆·埃姆斯",
+      "subtitle": "谁控制着我们的世界?",
+      "strapline": "调查算法动力背后的基础设施和机构.",
+      "overview": "人工智能也是权力的基础设施. 其影响在于数据,半导体,计算能力,云平台,能量,资本,以及管理获取这些数据的规则. ALGORITHM EMPIRE遵循这些基础来审查谁拥有,控制,并依赖于塑造数字世界的系统. 它把技术集中与经济竞争、国家安全、数字主权、监视和公共问责制联系起来。 该书不把AI视为孤立的发明,而是询问对其基础基础设施的控制会如何影响国家、机构、企业和日常生活。",
+      "audience": "学生、商界领袖、教育工作者、决策者、技术专业人员和对AI、地缘政治、技术政策、网络安全、经济学和国际竞争感兴趣的读者。",
+      "format": "数字 ZIP 软件包",
+      "structure": "15个章节",
+      "delivery": "通过 Gumroad 即时数字下载",
+      "cta": "跟着基础设施走 悟其威势. 问如何是定法.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "为什么一个工作不仅仅是一个任务清单——为什么任务暴露不是对失业的预测.",
+        "从自动化向协作的转变及其背后的组织选择。",
+        "改变职业、生产力、技能、恢复技能和教育。",
+        "AI 同事、代理人、委托的任务以及人类判断的持续作用。",
+        "小企业、创业、收养障碍和技术依赖。",
+        "计算管理、工作场所监测、工人的发言权、隐私、问责制和公平就业。"
+      ],
+      "takeaways": [
+        "一个更精确的思考自动化和就业预测的方法.",
+        "评估生产力和询问谁受益的框架。",
+        "工人、雇主、教育工作者和决策者的实际观点。",
+        "以人为中心的负责任收养和公平工作场所保障标准。"
+      ],
+      "package": [],
+      "title": "最后一个工作",
+      "subtitle": "AI将如何转变工作-人类必须做什么",
+      "strapline": "对工作、工人和公平过渡背后的选择进行明目张胆的审查。",
+      "overview": "大赦国际正在改变人们所执行的任务、雇主对技能的重视和组织的结构。 但是,无论是大规模失业还是无劳的繁荣,都不能可靠地描述接下来会发生什么。 最后一份工作将任务自动化与关于整个职业的主张分开,并研究技术如何重塑生产力、工作质量、工资、机会和不平等。 它考虑了工人、雇主、教育工作者、企业和政府面临的选择,以及能够支持公平过渡的政策和实际对策,使人们保持尊严、发言权和机会。",
+      "audience": "工人、学生、求职者、教育工作者、雇主、管理人员、企业家、决策者和读者关注就业、经济变革、工作场所权利以及人类贡献的未来。",
+      "format": "数字 ZIP 软件包",
+      "structure": "15个章节",
+      "delivery": "通过 Gumroad 即时数字下载",
+      "cta": "工作的未来是人类的选择。 了解力量,帮助决定结果。",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI Power Game——了解新情报时代的基础和后果.",
+        "AI BLACK BOX——审查隐藏系统,评价,可解释性,以及监督.",
+        "人性测试——考虑尊严、身份、隐私、自由和人性。",
+        "ALGORITHM EMPIRE——调查数据,芯片,平台,基础设施和数字动力.",
+        "最后的工作——探索改变工作、技能、生产力和以人为中心的公平过渡。"
+      ],
+      "takeaways": [
+        "5种相关的观点,而不是AI的单一狭义观点.",
+        "超越杂音,恐惧和简单化的预测的平衡理解.",
+        "技术、经济学、社会、道德和治理之间的联系。",
+        "个人、组织、教育和公共政策决定的问题和框架。"
+      ],
+      "package": [],
+      "title": "AI时代",
+      "subtitle": "完整的五波堆积",
+      "strapline": "五根本经. 一个连接在人工智能时代的旅程.",
+      "overview": "AI AGE汇集了五本互补的书籍,对人工智能和围绕人工智能的选择形成更广泛的视角. 该集从AI的基金会和隐藏工作转向它对人类价值观、全球技术力量基础设施和工作未来的影响。 每卷都接近同一转变的不同部分;它们共同将技术发展与经济、社会、道德和体制问题联系起来。 对于任何想要的不只是孤立的头条新闻,",
+      "audience": "学生、专业人员、教育工作者、企业家、商界领袖、技术从业者、决策者和好奇读者寻求对AI及其后果的广泛、以人为本的理解。",
+      "format": "五书数字收藏",
+      "structure": "5本完整书籍",
+      "delivery": "通过您的 Gumroad 购买库, 数字化地访问这五个标题",
+      "cta": "阅读AI的系统,权力,人的意义,以及未来的相关故事.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

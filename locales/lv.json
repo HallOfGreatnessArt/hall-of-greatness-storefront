@@ -1136,9 +1136,228 @@
     "searchEbooks": "Meklēt e-grāmatas...",
     "searchCourses": "Meklēt mācību kursus...",
     "ebookItems": "grāmatas",
-    "courseItems": "kursi"
+    "courseItems": "kursi",
+    "landingLanguage": "Izvēlieties valodu",
+    "landingBuy": "Pirkt / lejupielādēt",
+    "landingDelivery": "Tūlītēja digitālā piegāde pēc iegādes. Pārskatiet produkta informāciju pirms izrakstīšanās.",
+    "landingStory": "STĀSTS",
+    "landingStoryHeading": "Šī darba pamatā esošais stāsts",
+    "landingDetails": "INFORMĀCIJA PAR PRODUKTU",
+    "landingDetailsHeading": "Kas ir iekļauts un kas jāzina",
+    "landingRelated": "IZVEIDOT VAIRĀK",
+    "landingRelatedHeading": "Atklājiet vairāk no LOMA",
+    "landingPurchase": "PALĪDZIET TEV",
+    "landingPurchaseHeading": "Ieved šo darbu savā pasaulē.",
+    "landingReadMore": "Lasīt visu stāstu",
+    "landingSecureCheckout": "Droša izrakstīšanās caur Gumroad",
+    "landingDigitalOnly": "Tikai digitālais produkts · Fiziska prece netiks nosūtīta",
+    "landingDetailProductType": "Produkta veids",
+    "landingDetailDelivery": "Digitālā piegāde",
+    "landingDetailPhysical": "Fiziska vienība",
+    "landingDetailPrinting": "Drukāšana",
+    "landingDetailUsage": "Lietošana un licences",
+    "landingDetailFiles": "Iekļautie faili",
+    "landingDetailCollection": "Savākšanas saturs",
+    "landingMetaAuthor": "Autors",
+    "landingMetaPublisher": "Izdevējs",
+    "landingMetaLanguage": "Grāmatas valoda",
+    "landingMetaStructure": "Struktūra",
+    "landingMetaFormat": "Formāts",
+    "landingMetaDelivery": "Piegāde",
+    "landingReaderValue": "LASĪTĀJA VĒRTĪBA",
+    "landingReaderValueHeading": "Ko jūs iegūsiet no lasīšanas",
+    "landingAudience": "PAREDZĒTIE LASĪTĀJI",
+    "landingAudienceHeading": "Kam domāta šī grāmata?",
+    "landingEdition": "EDITORIJA UN PIEGĀDE",
+    "landingEditionHeading": "Izdevuma informācija",
+    "landingPackage": "JŪSU LŪGŠANA",
+    "landingPackageHeading": "Kas ir iekļauts",
+    "landingCollection": "VĀKŠANA",
+    "landingCollectionHeading": "Izpētīt visu kolekciju",
+    "landingContinue": "TURĒJIES LASĪT",
+    "landingTrust": "Droša izrakstīšanās caur Gumroad · Digitālā piegāde",
+    "landingDetailStructure": "Grāmatu struktūra"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "Uz AI balstītas ekonomikas pieaugums un spēki, kas paātrina pieņemšanu.",
+        "Cik modernas AI sistēmas darbojas, mācās un ražo rezultātus.",
+        "Dati, mikroshēmas, skaitļošanas jauda un infrastruktūra aiz MI.",
+        "Globālā konkurence un tehnoloģiju ietekmes mainīgais līdzsvars.",
+        "Darbs, prasmes, bizness, un noturīga vērtība cilvēku ieguldījumu.",
+        "Informācijas integritāte, drošība, uzticēšanās, ierobežojumi, tiesības un atbildīga izmantošana."
+      ],
+      "takeaways": [
+        "Skaidra, pieejama vārdnīca mūsdienu MI transformācijas izpratnei.",
+        "AI ietekmes uz darbu, uzņēmējdarbību un sabiedrību novērtēšanas sistēma.",
+        "Labāki jautājumi, lai novērtētu uzticamību, drošību, atbildību, un atbildīgu izmantošanu.",
+        "AI gatavības Playbook, kas pārvērš izpratni par praktiskiem nākamajiem soļiem."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf — digitālā grāmata PDF formātā.",
+        "THE AI POWER GAME.epub — pārplūstošs izdevums savietojamiem e-lasītājiem un lasīšanas lietotnēm.",
+        "BUYER GUIDE.md – lejupielādes un lietošanas vadlīnijas.",
+        "PERSONAS USE LICENSE.md – personīgās lietošanas atļaujas un noteikumi.",
+        "PRODUKTA INFORMĀCIJA.md — izdevuma un produkta informācija.",
+        "LASĪJUMS AND ACION GUIDE.md — pavadonis ceļvedis pārdomām un piemērošanai.",
+        "AI READINESS CHECKLIST.md – praktiskas gatavības kontrolsaraksts.",
+        "WELCOME AND THANK YOU.md — ziņa no izdevēja.",
+        "SHA256.SUMS.txt – kontrolsummas failu integritātes pārbaudei."
+      ],
+      "title": "AI SPĒKS",
+      "subtitle": "VIENOŠANĀS • PIELĀGOŠANĀS • TRĪVA",
+      "strapline": "Praktisks ceļvedis spēkiem pārveidot jauno izlūkošanas laikmetu.",
+      "overview": "Mākslīgais intelekts pārveido ekonomikas izaugsmi, uzņēmumu konkurenci, cilvēku darbu, informācijas apriti un valstu ietekmi. Tomēr virsraksti reti izskaidro sistēmas zem šīm izmaiņām. Šī grāmata savieno AI-datu, modeļu, skaitļošanas un infrastruktūras pamatus ar to ietekmi uz tirgiem, karjeru, institūcijām un sabiedrību. Tajā apskatītas gan iespējas, gan sarežģītie jautājumi par uzticēšanos, drošību, atbildību un cilvēku ieguldījumu. Mērķis ir praktiska izpratne: palīdzēt lasītājiem saprast, kas mainās, uzdot labākus jautājumus un izdarīt pārdomātāku izvēli.",
+      "audience": "Lasītāji, studenti, profesionāļi, uzņēmēji, biznesa līderi, pedagogi un lēmumu pieņēmēji, kas vēlas saprast MI ietekmi bez programmēšanas fona.",
+      "format": "PDF + EPUB",
+      "structure": "12 nodaļas + AI Gatavība Playbook",
+      "delivery": "Viena ZIP lejupielāde, kas satur 9 klientu failus",
+      "cta": "Saprast spēkus. Veikt apzinātu izvēli. Sagatavojieties tam, kas nāks tālāk.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Necaurspīdība un pārredzamība: ko AI sistēmas atklāj, slēpj un padara grūti zināt.",
+        "Modeļi, apmācības dati, modeļu mācīšanās, un vispārināšana.",
+        "Skices, skaitļošanas resursi, dati un infrastruktūra aiz MI.",
+        "Kritēriji, novērtēšana, uzticamība un veiktspējas prasību ierobežojumi.",
+        "Skaidrojamība un interpretējamība, un kādus paskaidrojumus nevar noteikt.",
+        "Bias, nenoteiktība, pārliecināti kļūdas, MI aģenti, atļaujas, tūlītēja injekcija, un cilvēku uzraudzība."
+      ],
+      "takeaways": [
+        "Skaidrāks vārdkopa dažādām AI necaurredzamības formām.",
+        "Labāka izpratne par to, kā modeļi mācās un rada rezultātus.",
+        "Kritiski instrumenti etalonu, izpildes prasību un AI paskaidrojumu novērtēšanai.",
+        "Praktiska izpratne par aizspriedumiem, nenoteiktību, aģentu atļaujām un atbildību."
+      ],
+      "package": [],
+      "title": "AI MELNĀ KĀRBA",
+      "subtitle": "Mākslīgā intelekta slēpto sistēmu izpratne",
+      "strapline": "Skatieties tālāk par atbildi. Pārbaudīt sistēmas, pierādījumi, un robežas aiz MI.",
+      "overview": "AI sistēma var izklausīties droša, vienlaikus nepiedāvājot redzamību, kā tika radīta atbilde. AI BLACK BOX pēta šo atšķirību starp tekošu produkciju un patiesu izpratni. Tajā pētīts, kā modeļi tiek apmācīti, kā datu un skaitļošanas infrastruktūra veido to spējas, kādus etalonus un skaidrojumus var un nevar pateikt, un kur rodas neobjektivitāte, nenoteiktība un pārliecības kļūdas. Tā arī apsver jaunas problēmas, kas saistītas ar MI aģentiem, deleģētām atļaujām, tūlītēju injicēšanu un cilvēku uzraudzību. Lasītāji ir aprīkoti, lai apšaubītu veiktspējas prasības un novērtētu, vai paļaušanās uz MI sistēmu ir pamatota.",
+      "audience": "Studenti, pedagogi, profesionāļi, vadītāji, izstrādātāji, politikas veidotāji un zinātkāri lasītāji, kas vēlas saprast un apšaubīt MI bez nepieciešamības būt mašīnmācīšanās speciālistiem.",
+      "format": "Digitālā ZIP pakete",
+      "structure": "12 nodaļas",
+      "delivery": "Tūlītēja digitālā lejupielāde caur Gumroad",
+      "cta": "Iet tālāk par to, ko MI saka. Saprast, ko tās sistēmas var-un nevar-rādīt.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Cilvēka vērtība, cieņa un progresa nozīme.",
+        "Identitāte, pašapziņa, atmiņa un personiskie stāstījumi.",
+        "Apziņa, emocijas, iejūtība un ārējo pierādījumu robežas.",
+        "Mīlestība, attiecības, rūpes un piederība.",
+        "Privātums, uzraudzība, brīvība, autonomija un cilvēku aģentūra.",
+        "Izglītība, nākamās paaudzes, darbs, nevienlīdzība, cilvēktiesības un iespējamā nākotne, ko veido superizlūkošana."
+      ],
+      "takeaways": [
+        "ietvars mašīnas spēju atšķiršanai no cilvēka vērtības.",
+        "Skaidrāks priekšstats par ētiskajiem jautājumiem, ko rada arvien vairāk spējīgas AI.",
+        "Dziļāka izpratne par to, kāpēc privātumam, brīvībai, cieņai un aģentūrai ir nepieciešama aizsardzība.",
+        "Uz cilvēkiem vērsti jautājumi, kas attiecas uz tehnoloģiju, iestādēm un sabiedrisko kārtību."
+      ],
+      "package": [],
+      "title": "CILVĒKA TESTS",
+      "subtitle": "Vai cilvēks var palikt cilvēks pārlūkošanas laikmetā?",
+      "strapline": "Uz cilvēku vērsta vērtību izpēte nedrīkst tikt pārcelta.",
+      "overview": "Tā kā mākslīgais intelekts kļūst spējīgāks, galvenais jautājums nav par to, ko mašīnas varēs darīt. Cilvēkiem tas ir jāsaglabā, paplašinoties tehnoloģiskajai varai. CILVĒKA TESTS pēta vērtības, kas veido jēgpilnu cilvēka dzīvi: cieņu, identitāti, apziņu, emocijas, attiecības, aprūpi, privātumu, brīvību un spēju izvēlēties. Tajā aplūkots, kā šīs vērtības var apstrīdēt arvien spējīgākas sistēmas un ko indivīdi, iestādes un sabiedrības var darīt, lai saglabātu cilvēku labklājību un aģentūru kā centrālo vietu lēmumu pieņemšanā par nākotni.",
+      "audience": "Lasītājus interesē MI, ētika, filozofija, cilvēktiesības, izglītība, sociālā politika un cilvēku aģentūras nākotne, tostarp studenti, pedagogi, profesionāļi un lēmumu pieņēmēji.",
+      "format": "Digitālā ZIP pakete",
+      "structure": "15 nodaļas",
+      "delivery": "Tūlītēja digitālā lejupielāde caur Gumroad",
+      "cta": "Pārbaudīt, kas progress būtu jāaizsargā, un kas ir jāpaliek dziļi cilvēku.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "Algoritmiskās jaudas un datu kā stratēģiska resursa pamati.",
+        "Pusvadītāji, skaitļošanas jauda, mākoņa infrastruktūra, datu centri un enerģētika.",
+        "Platformas, koncentrēta ietekme, ieteikumu sistēmas un sabiedrības uzmanība.",
+        "Uzraudzība, automatizēti lēmumi, kiberenerģija, drošība un stratēģiskas neaizsargātības.",
+        "Globālā konkurence, tehnoloģiskā atkarība un digitālā suverenitāte.",
+        "Pārvaldība, brīvība, atbildība un noteikumi, kas veido tehnoloģisko varu."
+      ],
+      "takeaways": [
+        "Modernās AI atbalsta infrastruktūras karte.",
+        "Izpratne par datu, mikroshēmu, mākoņa jaudas un platformu stratēģisko nozīmi.",
+        "Pamats tehnoloģiskās atkarības un digitālās suverenitātes pārbaudei.",
+        "Informēti jautājumi par pārvaldību, kiberdrošību, uzraudzību un atbildību."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMSRE",
+      "subtitle": "Kas kontrolē mūsu pasauli?",
+      "strapline": "algoritmiskās varas infrastruktūras un institūciju izpēte.",
+      "overview": "Mākslīgais intelekts ir arī varas infrastruktūra. Tās ietekme balstās uz datiem, pusvadītājiem, skaitļošanas jaudu, mākoņplatformām, enerģiju, kapitālu un noteikumiem, kas reglamentē piekļuvi tiem. ALGORITHM EMSIR seko šiem pamatiem, lai pārbaudītu, kam pieder, kontrolē, un ir atkarīgs no sistēmām, kas veido digitālo pasauli. Tas savieno tehnoloģiju koncentrāciju ar ekonomisko konkurenci, valsts drošību, digitālo suverenitāti, uzraudzību un sabiedrības atbildību. Tā vietā, lai uztvertu MI kā izolētu izgudrojumu, grāmatā tiek jautāts, kā kontrole pār tā pamatā esošo infrastruktūru var ietekmēt valstis, iestādes, uzņēmumus un ikdienas dzīvi.",
+      "audience": "Studenti, biznesa līderi, pedagogi, politikas veidotāji, tehnoloģiju profesionāļi, lasītāji interesējas par MI, ģeopolitiku, tehnoloģiju politiku, kiberdrošību, ekonomiku un starptautisko konkurenci.",
+      "format": "Digitālā ZIP pakete",
+      "structure": "15 nodaļas",
+      "delivery": "Tūlītēja digitālā lejupielāde caur Gumroad",
+      "cta": "Sekojiet infrastruktūrai. Saprast spēku. Jautājums, kas nosaka noteikumus.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Kāpēc darbs ir vairāk nekā uzdevumu saraksts, un kāpēc uzdevuma ekspozīcija nav darba zaudēšanas prognoze.",
+        "Pāreja no automatizācijas uz sadarbību un tās organizatoriskās izvēles.",
+        "Nodarbošanās, produktivitāte, prasmes, pārkvalificēšanās un izglītība.",
+        "AI līdzstrādnieki, aģenti, deleģētie uzdevumi, un pastāvīgā loma cilvēka sprieduma.",
+        "Mazie uzņēmumi, uzņēmējdarbība, adopcijas šķēršļi un tehnoloģiskā atkarība.",
+        "Algoritmiskā vadība, darba vietu uzraudzība, darba ņēmēju balss, privātums, atbildība un taisnīga nodarbinātība."
+      ],
+      "takeaways": [
+        "Precīzāks veids, kā domāt par automatizāciju un nodarbinātības prognozēm.",
+        "Ražīguma novērtēšanas sistēma un jautājums, kurš gūst labumu.",
+        "Praktiskās perspektīvas darba ņēmējiem, darba devējiem, pedagogiem un politikas veidotājiem.",
+        "Uz cilvēku vērsts standarts atbildīgai adopcijai un taisnīgiem darba drošības pasākumiem."
+      ],
+      "package": [],
+      "title": "PĒDĒJAIS DARBS",
+      "subtitle": "Kā AI pārveidos darbu un kas cilvēkiem jādara tālāk",
+      "strapline": "Skaidra darba, darba ņēmēju un godīgas pārejas izvēles pārbaude.",
+      "overview": "AI maina uzdevumus cilvēki veic, prasmes darba devēji vērtību, un veids, kā organizācijas strukturē darbu. Bet ne masveida darba zaudēšana, ne bezcerīga labklājība nav uzticams apraksts tam, kas nāks tālāk. PĒDĒJAIS DARBS nošķir uzdevumu automatizāciju no apgalvojumiem par visām profesijām un pēta, kā tehnoloģijas var pārveidot produktivitāti, darba kvalitāti, algas, iespējas un nevienlīdzību. Tajā aplūkotas darba ņēmēju, darba devēju, pedagogu, uzņēmumu un valdību izvēles, kā arī politikas un praktiski risinājumi, kas var atbalstīt taisnīgu pāreju, kurā cilvēki saglabā cieņu, viedokli un iespējas.",
+      "audience": "Strādnieki, studenti, darba meklētāji, pedagogi, darba devēji, vadītāji, uzņēmēji, politikas veidotāji un lasītāji uztraucās par nodarbinātību, ekonomiskajām pārmaiņām, darba tiesībām un cilvēku ieguldījuma nākotni.",
+      "format": "Digitālā ZIP pakete",
+      "structure": "15 nodaļas",
+      "delivery": "Tūlītēja digitālā lejupielāde caur Gumroad",
+      "cta": "Darba nākotne ir cilvēka izvēle. Saprast spēki-un palīdzēt veidot rezultātu.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER GAME — izprot jaunā inteliģences laikmeta pamatus un sekas.",
+        "AI BLACK BOX — pārbaudīt slēptās sistēmas, novērtējumu, izskaidrojamību un uzraudzību.",
+        "CILVĒKA TESTS.",
+        "ALGORITHM EMPIRE — pētīt datus, mikroshēmas, platformas, infrastruktūru un digitālo jaudu.",
+        "THE LAST JOB — izpētīt mainīgo darbu, prasmes, produktivitāti, un taisnīgu cilvēku orientētu pāreju."
+      ],
+      "takeaways": [
+        "Piecas savstarpēji saistītas perspektīvas, nevis viens šaurs MI skats.",
+        "Līdzsvarota sapratne, kas sniedzas tālāk par hipiju, bailēm un vienkāršotām prognozēm.",
+        "Saikne starp tehnoloģijām, ekonomiku, sabiedrību, ētiku un pārvaldību.",
+        "Jautājumi un ietvari personīgiem, organizatoriskā, izglītības un sabiedriskās politikas lēmumiem."
+      ],
+      "package": [],
+      "title": "AI VECUMS",
+      "subtitle": "PIEKTĀS PIEKTĀS GRĀMATAS VĀKŠANA",
+      "strapline": "Piecas būtiskas grāmatas. Viens savienots ceļojums cauri mākslīgā intelekta vecumam.",
+      "overview": "AI AGE apvieno piecas papildu grāmatas, lai radītu plašāku priekšstatu par mākslīgo intelektu un ar to saistītajiem lēmumiem. Kolekcija virzās no MI pamatiem un slēptajiem darbiem uz tā ietekmi uz cilvēciskajām vērtībām, tehnoloģisko spēku globālo infrastruktūru un darba nākotni. Katrs apjoms tuvojas citai vienas transformācijas daļai; kopā tie savieno tehnisko attīstību ar ekonomiskiem, sociāliem, ētiskiem un institucionāliem jautājumiem. Tas ir strukturēts lasīšanas ceļojums ikvienam, kurš vēlas vairāk nekā izolētus virsrakstus vai vienu perspektīvu MI.",
+      "audience": "Studenti, profesionāļi, pedagogi, uzņēmēji, biznesa līderi, tehnoloģiju speciālisti, politikas veidotāji un zinātkāri lasītāji meklē plašu, uz cilvēku vērstu izpratni par MI un tā sekām.",
+      "format": "Piecu grāmatu digitālā kolekcija",
+      "structure": "5 pilnas grāmatas",
+      "delivery": "Digitālā piekļuve pieciem iekļautajiem nosaukumiem, izmantojot savu Gumroad pirkuma bibliotēku",
+      "cta": "Lasiet saistītu stāstu par MI sistēmām, spēku, cilvēcisko nozīmi un nākotni.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

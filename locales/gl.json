@@ -1136,9 +1136,228 @@
     "searchEbooks": "Buscando libros electrónicos...",
     "searchCourses": "Buscando cursos educativos...",
     "ebookItems": "Libros",
-    "courseItems": "Cursos"
+    "courseItems": "Cursos",
+    "landingLanguage": "Escoller idioma",
+    "landingBuy": "Compra / descarga",
+    "landingDelivery": "Entrega instantánea despois da compra. Revisar os detalles do produto antes da comprobación.",
+    "landingStory": "A historia",
+    "landingStoryHeading": "A historia detrás deste traballo",
+    "landingDetails": "Productos Detallos",
+    "landingDetailsHeading": "Que inclúe e que saber",
+    "landingRelated": "Exportar máis",
+    "landingRelatedHeading": "Descubre máis sobre a grandeza",
+    "landingPurchase": "Facelo seu",
+    "landingPurchaseHeading": "Trae este traballo ao teu mundo.",
+    "landingReadMore": "Ler a historia completa",
+    "landingSecureCheckout": "Checkout por Gumroad",
+    "landingDigitalOnly": "Produto dixital só · Ningún elemento físico será enviado",
+    "landingDetailProductType": "Tipo de produto",
+    "landingDetailDelivery": "Entrega digital",
+    "landingDetailPhysical": "Punto físico",
+    "landingDetailPrinting": "Impresión",
+    "landingDetailUsage": "Uso e licenza",
+    "landingDetailFiles": "Ficheiros incluídos",
+    "landingDetailCollection": "Colección de contidos",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Editor",
+    "landingMetaLanguage": "Lingua de libro",
+    "landingMetaStructure": "Estrutura",
+    "landingMetaFormat": "Formato",
+    "landingMetaDelivery": "Entrega",
+    "landingReaderValue": "READER VALUE",
+    "landingReaderValueHeading": "O que gañas coa lectura",
+    "landingAudience": "lectores independentes",
+    "landingAudienceHeading": "Para quen é este libro?",
+    "landingEdition": "Edición e devoción",
+    "landingEditionHeading": "Edición información",
+    "landingPackage": "A túa doazón",
+    "landingPackageHeading": "O que está incluído",
+    "landingCollection": "A colección",
+    "landingCollectionHeading": "Descubre a colección completa",
+    "landingContinue": "Continúe a túa lectura",
+    "landingTrust": "Checkout seguro a través de Gumroad · Entrega dixital",
+    "landingDetailStructure": "Estrutura do libro"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "O aumento da economía impulsada pola intelixencia artificial e as forzas que aceleran a adopción.",
+        "Como funcionan os sistemas IA modernos, aprenden e producen resultados.",
+        "Os datos, chips, capacidade de computación e infraestrutura detrás de AI.",
+        "A competencia global e o equilibrio de influencia tecnolóxica.",
+        "Traballo, habilidades, negocios e o valor duradeiro da contribución humana.",
+        "Integridade da información, seguridade, confianza, limitacións, dereitos e uso responsable."
+      ],
+      "takeaways": [
+        "Vocabulario claro e accesible para entender a transformación actual.",
+        "Un marco para avaliar as implicacións da IA no traballo, as empresas e a sociedade.",
+        "Mellores cuestións para avaliar a fiabilidade, seguridade, responsabilidade e uso responsable.",
+        "Un Playbook que converte a comprensión en pasos prácticos."
+      ],
+      "package": [
+        "THE AI POWER GAME.pdf - O libro dixital en formato PDF.",
+        "THE AI POWER GAME.epub é unha edición refluxosa para lectores electrónicos compatibles e aplicacións de lectura.",
+        "BUYER GUIDE.md - Guía de descarga e uso.",
+        "PERSONAL USE LICENSE.md: permisos e termos de uso persoal.",
+        "PRODUCT INFORMATION.md - Información de edición e produto.",
+        "READING AND ACTION GUIDE.md: guía de reflexión e aplicación.",
+        "AI READINESS CHECKLIST.md - unha lista de comprobación práctica.",
+        "WELCOME AND THANK YOU.md: unha mensaxe do editor.",
+        "SHA256SUMS.txt - Comprobar a integridade do arquivo."
+      ],
+      "title": "O poder do xogo",
+      "subtitle": "ADAPT • THRIVE",
+      "strapline": "Unha guía práctica para que as forzas recuperen a nova era da intelixencia.",
+      "overview": "A intelixencia artificial está remodelando como as economías crecen, as empresas compiten, as persoas traballan, circulan a información e as nacións exercen influencia. Porén, os titulares raramente explican estes cambios. Este libro conecta as bases da IA -datos, modelos, computación e infraestrutura- ás súas consecuencias para os mercados, carreiras, institucións e sociedade. Explora tanto as oportunidades como as cuestións difíciles en torno á confianza, seguridade, responsabilidade e contribución humana. O obxectivo é a comprensión práctica: axudar aos lectores a recoñecer o que está a cambiar, facer mellores preguntas e tomar decisións máis informadas.",
+      "audience": "Lectores, estudantes, profesionais, empresarios, líderes empresariais, educadores e responsables de decisións que queren entender o impacto da IA sen necesidade de antecedentes de programación.",
+      "format": "PDF + EPUB",
+      "structure": "12 capítulos + AI Readiness Playbook",
+      "delivery": "Unha descarga ZIP contén 9 ficheiros de clientes",
+      "cta": "Coñecer as forzas. Tomar decisións informadas. Prepare-se para o que vén despois.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Opacidade e transparencia: o que os sistemas AI revelan, ocultan e dificultan o coñecemento.",
+        "Modelos, datos de formación, aprendizaxe de patróns e xeneralización.",
+        "Chips, recursos de computación, datos e a infraestrutura detrás de AI.",
+        "Benchmarks, avaliación, fiabilidade e os límites das reclamacións de rendemento.",
+        "Explicabilidade e interpretabilidade, e as explicacións non poden establecer.",
+        "Bias, incerteza, erros seguros, axentes de intelixencia artificial, permisos, inxección rápida e supervisión humana."
+      ],
+      "takeaways": [
+        "Vocabulario máis claro para diferentes formas de opacidade.",
+        "Unha mellor comprensión de como os modelos aprenden e xeran resultados.",
+        "Ferramentas críticas para avaliar puntos de referencia, afirmacións de rendemento e explicacións de AI.",
+        "Conciencia práctica do nesgo, a incerteza, os permisos dos axentes e a responsabilidade."
+      ],
+      "package": [],
+      "title": "El Hombre Negro",
+      "subtitle": "Os sistemas ocultos detrás da intelixencia artificial",
+      "strapline": "Mira máis alá da resposta. Examinar os sistemas, probas e límites de AI.",
+      "overview": "Un sistema de intelixencia artificial pode soar seguro ao ofrecer pouca visibilidade en como se produciu a súa resposta. The AI BLACK BOX explora esa brecha entre a saída fluída e o entendemento xenuíno. Examina como os modelos son adestrados, como os datos e a infraestrutura informática moldean as súas capacidades, que parámetros e explicacións poden e non poden ensinarnos, e onde xorden erros nesgo, incerteza e confianza. Tamén considera novos desafíos que implican axentes de intelixencia artificial, permisos delegados, inxección rápida e supervisión humana. Os lectores están equipados para cuestionar as reclamacións de rendemento e avaliar cando a dependencia dun sistema de intelixencia artificial está xustificada.",
+      "audience": "Estudantes, educadores, profesionais, xestores, desenvolvedores, responsables políticos e lectores curiosos que queren entender e cuestionar a intelixencia artificial sen necesidade de ser especialistas en aprendizaxe automática.",
+      "format": "Paquete ZIP Digital",
+      "structure": "12 capítulos",
+      "delivery": "Descarga dixital instantánea a través de Gumroad",
+      "cta": "Vai máis alá do que di. Comprender o que os seus sistemas poden e non poden mostrar.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Valor humano, dignidade e sentido do progreso.",
+        "Identidade, autonomía, memoria e narrativas persoais.",
+        "Conciencia, emoción, empatía e os límites da evidencia exterior.",
+        "Amor, relacións, coidado e pertenza.",
+        "Privacidade, vixilancia, liberdade, autonomía e axencia humana.",
+        "A educación, as xeracións futuras, o traballo, a desigualdade, os dereitos humanos e os posibles futuros conformados pola superintelixencia."
+      ],
+      "takeaways": [
+        "Un marco para distinguir a capacidade das máquinas do valor humano.",
+        "Unha visión máis clara das cuestións éticas formuladas por AI cada vez máis capaz.",
+        "Unha comprensión máis profunda de por que a privacidade, a liberdade, a dignidade e a axencia requiren protección.",
+        "Preguntas centradas no ser humano para aplicar a tecnoloxía, as institucións e a política pública."
+      ],
+      "package": [],
+      "title": "A proba da humanidade",
+      "subtitle": "Pode a humanidade manterse na era da superintelixencia?",
+      "strapline": "Unha investigación centrada no home sobre os valores que a tecnoloxía non debe desprazar.",
+      "overview": "A medida que a intelixencia artificial aumenta, a cuestión central non é simplemente o que as máquinas poden facer. É o que hai que preservar a medida que se expande o poder tecnolóxico. O TEST HUMANIDADE examina os valores que conforman unha vida humana significativa: dignidade, identidade, conciencia, emoción, relacións, coidado, intimidade, liberdade e capacidade de elección. Considera como estes valores poden ser desafiados por sistemas cada vez máis capaces e que individuos, institucións e sociedades poden facer para manter o benestar humano e a axencia no centro de decisións sobre o futuro.",
+      "audience": "Os lectores interesados en IA, ética, filosofía, dereitos humanos, educación, política social e futuro da axencia humana, incluíndo estudantes, educadores, profesionais e responsables da decisión.",
+      "format": "Paquete ZIP Digital",
+      "structure": "15 capítulos",
+      "delivery": "Descarga dixital instantánea a través de Gumroad",
+      "cta": "Examinemos que progreso debe protexer e que debe permanecer profundamente humano.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "As bases do poder algorítmico e os datos como recurso estratéxico.",
+        "Semiconductores, capacidade de computación, infraestrutura de nube, centros de datos e enerxía.",
+        "Plataformas, influencia concentrada, sistemas de recomendación e atención pública.",
+        "Vixilancia, decisións automatizadas, ciberpotencia, seguridade e vulnerabilidades estratéxicas.",
+        "Competencia global, dependencia tecnolóxica e soberanía dixital.",
+        "Gobernanza, liberdade, responsabilidade e as normas que conforman o poder tecnolóxico."
+      ],
+      "takeaways": [
+        "Mapa das infraestruturas que soportan a IA.",
+        "Comprensión da importancia estratéxica dos datos, chips, capacidade de nube e plataformas.",
+        "Un marco para o estudo da dependencia tecnolóxica e a soberanía dixital.",
+        "Preguntas informadas sobre gobernanza, ciberseguridade, vixilancia e responsabilidade."
+      ],
+      "package": [],
+      "title": "O imperio eterno",
+      "subtitle": "Quen controla a intelixencia que controla o mundo?",
+      "strapline": "Investigación das infraestruturas e institucións detrás do poder algorítmico.",
+      "overview": "A intelixencia artificial é unha infraestrutura de enerxía. A súa influencia baséase en datos, semicondutores, capacidade de computación, plataformas en nube, enerxía, capital e as regras que rexen o acceso a eles. O Proxecto Manhattan segue estas bases para examinar quen posúe, controla e depende dos sistemas que conforman o mundo dixital. Conecta a concentración tecnolóxica coa competencia económica, a seguridade nacional, a soberanía dixital, a vixilancia e a responsabilidade pública. No canto de tratar a intelixencia artificial como unha invención illada, o libro pregunta como o control sobre a súa infraestrutura subxacente pode afectar a países, institucións, empresas e a vida cotiá.",
+      "audience": "Estudantes, líderes empresariais, educadores, responsables políticos, profesionais da tecnoloxía e lectores interesados en AI, xeopolítica, política tecnolóxica, ciberseguridade, economía e competencia internacional.",
+      "format": "Paquete ZIP Digital",
+      "structure": "15 capítulos",
+      "delivery": "Descarga dixital instantánea a través de Gumroad",
+      "cta": "Segue as infraestruturas. Entender o poder. Pregunta quen establece as regras.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Por que un traballo é máis que unha lista de tarefas e por que a exposición a tarefas non é unha previsión de perda de emprego.",
+        "O cambio da automatización á colaboración e as opcións organizativas que hai detrás.",
+        "Cambio de ocupacións, produtividade, habilidades, reciclaxe e educación.",
+        "Traballadores, axentes, tarefas delegadas e o papel continuado do xuízo humano.",
+        "Pequenas empresas, emprendemento, barreiras de adopción e dependencia tecnolóxica.",
+        "Xestión algorítmica, monitorización do lugar de traballo, voz do traballador, privacidade, responsabilidade e emprego xusto."
+      ],
+      "takeaways": [
+        "Unha forma máis precisa de pensar nas previsións de emprego e automatización.",
+        "Un marco para avaliar a produtividade e preguntar a quen beneficia.",
+        "Perspectivas prácticas para os traballadores, empresarios, educadores e responsables políticos.",
+        "Un estándar centrado no ser humano para a adopción responsable e as garantías laborais xustas."
+      ],
+      "package": [],
+      "title": "O último traballo",
+      "subtitle": "Como transformar o traballo e o que os seres humanos deben facer a continuación",
+      "strapline": "Un exame claro do traballo, os traballadores e as opcións detrás dunha transición xusta.",
+      "overview": "A IA está cambiando as tarefas que as persoas realizan, o valor das habilidades dos empresarios e a forma en que as organizacións traballan. Pero nin a perda de emprego en masa nin a prosperidade sen esforzo é unha descrición fiable do que vén a continuación. O último traballo separa a automatización de tarefas de reclamacións sobre ocupacións completas e examina como a tecnoloxía pode remodelar a produtividade, calidade de traballo, salarios, oportunidades e desigualdade. Considera as opcións ás que se enfrontan os traballadores, os empresarios, os educadores, as empresas e os gobernos, e as políticas e respostas prácticas que poidan apoiar unha transición xusta na que as persoas conserven a dignidade, a voz e a oportunidade.",
+      "audience": "Traballadores, estudantes, solicitantes de emprego, educadores, empresarios, xestores, empresarios, responsables políticos e lectores preocupados polo emprego, o cambio económico, os dereitos laborais e o futuro da contribución humana.",
+      "format": "Paquete ZIP Digital",
+      "structure": "15 capítulos",
+      "delivery": "Descarga dixital instantánea a través de Gumroad",
+      "cta": "O futuro do traballo é unha elección humana. Comprender as forzas e axudar a modelar o resultado.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "The AI POWER GAME - Comprender os fundamentos e consecuencias da nova era da intelixencia.",
+        "O BOX NEGRA: examina os sistemas ocultos, a avaliación, a explicación e a supervisión.",
+        "Considerar a dignidade, a identidade, a privacidade, a liberdade e a axencia humana.",
+        "THE ALGORITHM EMPIRE: investigar datos, chips, plataformas, infraestrutura e poder dixital.",
+        "O último traballo: explorar o cambio de traballo, as habilidades, a produtividade e unha transición centrada no home."
+      ],
+      "takeaways": [
+        "Cinco perspectivas en lugar dunha única visión estreita da intelixencia artificial.",
+        "Un entendemento equilibrado máis aló das predicións simplistas, do medo e do hype.",
+        "Conexións entre tecnoloxía, economía, sociedade, ética e gobernanza.",
+        "Preguntas e marcos para as decisións persoais, organizativas, educativas e públicas."
+      ],
+      "package": [],
+      "title": "A idade",
+      "subtitle": "A combinación de cinco libros",
+      "strapline": "Cinco libros imprescindibles. Unha viaxe pola era da intelixencia artificial.",
+      "overview": "A AGE reúne cinco libros complementarios para crear unha visión máis ampla da intelixencia artificial e as opcións que a rodean. A colección trasládase desde os fundamentos e o funcionamento oculto da intelixencia artificial ás súas implicacións nos valores humanos, a infraestrutura global do poder tecnolóxico e o futuro do traballo. Cada volume aborda unha parte diferente da mesma transformación; en conxunto, conectan os desenvolvementos técnicos coas cuestións económicas, sociais, éticas e institucionais. Esta é unha viaxe de lectura estruturada para quen queira máis que titulares illados ou unha única perspectiva sobre AI.",
+      "audience": "Estudantes, profesionais, educadores, empresarios, líderes empresariais, profesionais da tecnoloxía, responsables políticos e lectores curiosos que buscan unha comprensión ampla e centrada no ser humano da IA e as súas consecuencias.",
+      "format": "Colección 5 libros digitales",
+      "structure": "5 Libros completos",
+      "delivery": "Acceso dixital aos cinco títulos incluídos a través da biblioteca de compra Gumroad",
+      "cta": "Ler a historia relacionada cos sistemas de intelixencia artificial, o poder, o significado humano e o futuro.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }

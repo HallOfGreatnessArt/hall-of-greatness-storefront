@@ -1136,9 +1136,228 @@
     "searchEbooks": "Ieškoti e. knygų...",
     "searchCourses": "Paieškos mokymo kursai...",
     "ebookItems": "knygos",
-    "courseItems": "kursai"
+    "courseItems": "kursai",
+    "landingLanguage": "Pasirinkite kalbą",
+    "landingBuy": "Pirkti / parsisiųsti",
+    "landingDelivery": "Momentinis skaitmeninis pristatymas po pirkimo. Peržiūrėkite produkto duomenis prieš patikrinimą.",
+    "landingStory": "STORIJA",
+    "landingStoryHeading": "Šio darbo istorija",
+    "landingDetails": "PRODUKTO DUOMENYS",
+    "landingDetailsHeading": "Kas yra įtraukta ir ką žinoti",
+    "landingRelated": "PASKELBTI DAUGIAU",
+    "landingRelatedHeading": "Atraskite daugiau iš DIDŽIAUSIAS DIDŽIAUSIAS",
+    "landingPurchase": "MAKE IT YOURS",
+    "landingPurchaseHeading": "Atnešk šį darbą į savo pasaulį.",
+    "landingReadMore": "Visą straipsnį skaitykite",
+    "landingSecureCheckout": "Saugus išvykimas per \"Gumway\"",
+    "landingDigitalOnly": "Tik skaitmeninis produktas · Fizinis elementas nebus siunčiami",
+    "landingDetailProductType": "Produkto tipas",
+    "landingDetailDelivery": "Skaitmeninis pristatymas",
+    "landingDetailPhysical": "Fizinis objektas",
+    "landingDetailPrinting": "Spausdinimas",
+    "landingDetailUsage": "Naudojimas ir licencija",
+    "landingDetailFiles": "Įtraukti failai",
+    "landingDetailCollection": "Surinkimo turinys",
+    "landingMetaAuthor": "Autorius",
+    "landingMetaPublisher": "Leidėjas",
+    "landingMetaLanguage": "Knygos kalba",
+    "landingMetaStructure": "Struktūra",
+    "landingMetaFormat": "Formatas",
+    "landingMetaDelivery": "Pristatymas",
+    "landingReaderValue": "READER VERTĖ",
+    "landingReaderValueHeading": "Ką gausite iš skaitymo",
+    "landingAudience": "SKIRTI READORIAI",
+    "landingAudienceHeading": "Kam ši knyga?",
+    "landingEdition": "SVARSTYMAS IR SVARSTYMAS",
+    "landingEditionHeading": "Informacija apie leidimą",
+    "landingPackage": "JŪSŲ GYNYBOS",
+    "landingPackageHeading": "Kas yra įtraukta",
+    "landingCollection": "RINKIMAS",
+    "landingCollectionHeading": "Ištirti visą kolekciją",
+    "landingContinue": "TĘSTINI SAVO SVARSTYMAS",
+    "landingTrust": "Saugus kasos per Gumroad · Skaitmeninis pristatymas",
+    "landingDetailStructure": "Knygos struktūra"
   },
   "_ui_source_hash": "9946acfa5a414653a7d08d2f6c8a74f1e5ca94a6635f4914433b3b64152d13aa",
   "_ui_translation_status": "machine-generated-unreviewed",
-  "_ui_fallback_keys": []
+  "_ui_fallback_keys": [],
+  "ebooks": {
+    "isbsay": {
+      "explore": [
+        "AIE vadovaujamos ekonomikos augimas ir pagreitintas įsivaikinimas.",
+        "Kaip modernios PG sistemos veikia, mokosi ir duoda rezultatų.",
+        "Duomenys, lustai, skaičiavimo pajėgumai ir infrastruktūra už PG.",
+        "Pasaulinė konkurencija ir kintanti technologinės įtakos pusiausvyra.",
+        "Darbas, įgūdžiai, verslas ir ilgalaikė žmogaus indėlio vertė.",
+        "Informacijos vientisumas, saugumas, pasitikėjimas, apribojimai, teisės ir atsakingas naudojimas."
+      ],
+      "takeaways": [
+        "Aiškus, prieinamas žodynas, leidžiantis suprasti šiandienos PG transformaciją.",
+        "PG poveikio darbui, verslui ir visuomenei vertinimo sistema.",
+        "Geresni patikimumo, saugumo, atskaitomybės ir atsakingo naudojimo vertinimo klausimai.",
+        "AI Reability Playbook, kuri paverčia supratimą į praktinius tolesnius veiksmus."
+      ],
+      "package": [
+        "THE _ AI _ POWER _ GAME.pdf - skaitmeninė knyga PDF formatu.",
+        "THE _ AI _ POWER _ GAME.epub - pakartojamas leidimas suderinamiems e-skaitytojams ir skaitymo programoms.",
+        "BUYER _ GUIDE.md - Atsisiųsti ir naudojimo rekomendacijas.",
+        "PERSONALAS _ USE _ LIcenSE.md - Asmeniniai naudojimo leidimai ir sąlygos.",
+        "Constellation name (optional)",
+        "SVARSTYMAS _ IR _ VEIKSMAI _ GUIDE.md - kompanionas vadovas apmąstymams ir taikymo.",
+        "AI _ READINESS _ CHECKLIST.md - praktinis parengties kontrolinis sąrašas.",
+        "WELCOME _ AND _ THANK _ YOU.md - žinutė iš leidėjo.",
+        "SHA256SUMS.txt - kontrolinės sumos failų vientisumui patikrinti."
+      ],
+      "title": "JI POWER GAME",
+      "subtitle": "PABRĖŽIMAS • ADAPT • TRIVĖ",
+      "strapline": "Praktinis vadovas pajėgų performuoti naują žvalgybos amžių.",
+      "overview": "Dirbtinis intelektas keičia ekonomikos augimą, įmonių konkurenciją, žmonių darbą, informacijos cirkuliavimą ir tautų įtaką. Tačiau antraštės retai paaiškina po šiais pakeitimais esančias sistemas. Ši knyga sujungia PG pagrindus - duomenis, modelius, skaičiavimą ir infrastruktūrą - su jų pasekmėmis rinkoms, karjerai, institucijoms ir visuomenei. Jame nagrinėjamos tiek galimybės, tiek sudėtingi pasitikėjimo, saugumo, atsakomybės ir žmogaus indėlio klausimai. Tikslas yra praktinis supratimas: padėti skaitytojams suprasti, kas keičiasi, užduoti geresnių klausimų, ir padaryti daugiau informacijos pasirinkimus.",
+      "audience": "Skaitytojai, studentai, specialistai, verslininkai, verslo vadovai, pedagogai ir sprendimus priimantys asmenys, kurie nori suprasti PG poveikį be programavimo pagrindo.",
+      "format": "PDF + EPUB",
+      "structure": "12 skyriai + AI Reability Playbook",
+      "delivery": "Vienas ZIP parsisiųsti 9 klientų failus",
+      "cta": "Suprask jėgas. Priimti pagrįstus sprendimus. Pasiruošti tam, kas bus toliau.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c"
+    },
+    "qsznm": {
+      "explore": [
+        "Neskaidrumas ir skaidrumas: ką PG sistemos atskleidžia, slepia ir sunku žinoti.",
+        "Modeliai, mokymo duomenys, modelio mokymosi, ir apibendrinimas.",
+        "Žetonai, skaičiavimo ištekliai, duomenys ir infrastruktūra už PG.",
+        "Lyginamosios vertės, vertinimas, patikimumas ir reikalavimų dėl rezultatų ribos.",
+        "Paaiškinamumas ir interpretatyvumas - ir ką paaiškinimai negali nustatyti.",
+        "Biatos, netikrumas, pasitikintys klaidos, AI agentai, leidimai, greitas injekcijos, ir žmogaus priežiūra."
+      ],
+      "takeaways": [
+        "Aiškesnis žodynas įvairioms PG neskaidrumo formoms.",
+        "Geresnis supratimas, kaip modeliai išmoksta ir generuoja rezultatus.",
+        "Kritinės lyginamųjų indeksų, reikalavimų dėl veiklos rezultatų ir PG paaiškinimų vertinimo priemonės.",
+        "Praktinis šališkumo, netikrumo, agentų leidimų ir atskaitomybės supratimas."
+      ],
+      "package": [],
+      "title": "BLACK DĖŽUTĖ",
+      "subtitle": "Paslėptų sistemų supratimas už dirbtinio intelekto",
+      "strapline": "Pažvelk už atsakymo. Ištirti sistemas, įrodymus, ir ribos už PG.",
+      "overview": "PG sistema gali skambėti taip, kad jos atsakymas būtų mažai matomas. BLACK BOX tiria, kad atotrūkis tarp sklandžiai produkcijos ir tikro supratimo. Jame nagrinėjama, kaip rengiami modeliai, kaip duomenys ir skaičiavimo infrastruktūra formuoja savo pajėgumus, kokie kriterijai ir paaiškinimai gali ir negali mums pasakyti ir kur atsiranda šališkumas, netikrumas ir patikimos klaidos. Jis taip pat svarsto naujus iššūkius, susijusius su PG agentais, deleguotais leidimais, greitu suleidimu ir žmogaus priežiūra. Skaitytojai yra pasirengę suabejoti veiklos rezultatais ir įvertinti, kada pagrįstai galima pasikliauti PG sistema.",
+      "audience": "Studentai, pedagogai, specialistai, vadovai, kūrėjai, politikos formuotojai, ir smalsus skaitytojai, kurie nori suprasti ir užduoti klausimus AI be reikalo būti mašinų mokymosi specialistai.",
+      "format": "Skaitmeninis ZIP paketas",
+      "structure": "12 skyriai",
+      "delivery": "Momentinis skaitmeninis atsisiuntimas per GumRoad",
+      "cta": "Eiti daugiau, nei sako AI. Suprasti, ką jos sistemos gali - ir negali - parodyti.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39"
+    },
+    "wdwtbf": {
+      "explore": [
+        "Žmogaus vertė, orumas ir pažangos prasmė.",
+        "Tapatybė, savitumas, atmintis ir asmeniniai pasakojimai.",
+        "Sąmonė, emocija, empatija, ir išorinių įrodymų ribos.",
+        "Meilė, santykiai, rūpestis ir priklausymas.",
+        "Privatumas, stebėjimas, laisvė, autonomija ir žmogaus agentūra.",
+        "Švietimas, ateities kartos, darbas, nelygybė, žmogaus teisės, ir galimos ateities, suformuotos superintelekto."
+      ],
+      "takeaways": [
+        "Sistema, pagal kurią mašinos atskiriamos nuo žmogaus vertės.",
+        "Aiškesnis požiūris į etikos klausimus, kuriuos kelia vis labiau įgalinti PG.",
+        "Geresnis supratimas, kodėl privatumui, laisvei, orumui ir agentūrai reikia apsaugos.",
+        "Į žmoniją orientuoti klausimai taikomi technologijoms, institucijoms ir viešajai politikai."
+      ],
+      "package": [],
+      "title": "HUMANITUMO BANDYMAS",
+      "subtitle": "Ar žmonija gali išlikti žmogumi superintelekto amžiuje?",
+      "strapline": "Žmogiškas vertybių technologijų tyrimas neturi pakeisti nuomonės.",
+      "overview": "Dirbtiniam intelektui augant, pagrindinis klausimas yra ne tik tai, ką mašinos galės padaryti. Būtent tai žmonės turi išsaugoti plečiantis technologinei galiai. HUMANITY TESTAS nagrinėja vertybes, kurios formuoja prasmingą žmogaus gyvenimą: orumą, tapatybę, sąmonę, emocijas, santykius, priežiūrą, privatumą, laisvę ir gebėjimą pasirinkti. Komitetas svarsto, kaip šias vertybes gali sutrukdyti vis pajėgesnės sistemos ir tai, ką žmonės, institucijos ir visuomenės gali padaryti, kad žmonių gerovė ir valdymas išliktų sprendimų dėl ateities centre.",
+      "audience": "Skaitytojai domisi PG, etika, filosofija, žmogaus teisėmis, švietimu, socialine politika ir žmogaus agentūros ateitimi, įskaitant studentus, pedagogus, specialistus ir sprendimus priimančius asmenis.",
+      "format": "Skaitmeninis ZIP paketas",
+      "structure": "15 skyriai",
+      "delivery": "Momentinis skaitmeninis atsisiuntimas per GumRoad",
+      "cta": "Išnagrinėti, kokią pažangą reikėtų saugoti, ir kas turi likti žmogiška.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203"
+    },
+    "ylxtub": {
+      "explore": [
+        "algoritminės galios ir duomenų pamatai kaip strateginis išteklius.",
+        "Puslaidininkiniai įrenginiai, skaičiavimo pajėgumai, debesijos infrastruktūra, duomenų centrai ir energija.",
+        "Platformos, koncentruota įtaka, rekomendacijų sistemos ir visuomenės dėmesys.",
+        "Priežiūra, automatiniai sprendimai, kibernetinė galia, saugumas ir strateginės silpnosios vietos.",
+        "Pasaulinė konkurencija, technologinė priklausomybė ir skaitmeninis suverenumas.",
+        "Valdymas, laisvė, atskaitomybė ir technologinės galios formavimo taisyklės."
+      ],
+      "takeaways": [
+        "Infrastruktūros žemėlapis, padedantis šiuolaikiniams PG.",
+        "Duomenų, lustų, debesijos pajėgumų ir platformų strateginės svarbos supratimas.",
+        "Technologinės priklausomybės ir skaitmeninio suverenumo tyrimo sistema.",
+        "Informuoti klausimai apie valdymą, kibernetinį saugumą, priežiūrą ir atskaitomybę."
+      ],
+      "package": [],
+      "title": "ALGORITHM EMPIRE",
+      "subtitle": "Kas kontroliuoja intelektą, kuris kontroliuoja mūsų pasaulį?",
+      "strapline": "Infrastruktūros ir institucijų už algoritminės galios tyrimas.",
+      "overview": "Dirbtinis intelektas taip pat yra galios infrastruktūra. Jos įtaka priklauso nuo duomenų, puslaidininkių, skaičiavimo pajėgumų, debesijos platformų, energijos, kapitalo ir prieigos prie jų taisyklių. ALGORITHM EMPIRE seka šiuos pamatus ištirti, kas turi, kontroliuoja ir priklauso nuo skaitmeninio pasaulio formavimo sistemų. Technologijų koncentracija susiejama su ekonomine konkurencija, nacionaliniu saugumu, skaitmeniniu suverenumu, priežiūra ir viešąja atskaitomybe. Vietoje to, kad PG traktuojama kaip atskiras išradimas, knygoje klausiama, kaip jos pagrindinės infrastruktūros kontrolė gali paveikti šalis, institucijas, įmones ir kasdienį gyvenimą.",
+      "audience": "Studentai, verslo lyderiai, pedagogai, politikos formuotojai, technologijų specialistai ir skaitytojai, suinteresuoti PG, geopolitika, technologijų politika, kibernetiniu saugumu, ekonomika ir tarptautine konkurencija.",
+      "format": "Skaitmeninis ZIP paketas",
+      "structure": "15 skyriai",
+      "delivery": "Momentinis skaitmeninis atsisiuntimas per GumRoad",
+      "cta": "Sekite infrastruktūrą. Suprask galią. Klausimas, kuris nustato taisykles.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460"
+    },
+    "qccitx": {
+      "explore": [
+        "Kodėl darbas yra daugiau nei užduočių sąrašas - ir kodėl užduotis ekspozicija nėra darbo praradimo prognozė.",
+        "Perėjimas nuo automatizavimo prie bendradarbiavimo ir organizacinių pasirinkimų už jį.",
+        "keisti profesijas, našumą, įgūdžius, perkvalifikavimą ir švietimą.",
+        "AI bendradarbiai, agentai, deleguotos užduotys, ir nuolatinis žmogaus sprendimų vaidmuo.",
+        "Mažos įmonės, verslumas, įvaikinimo kliūtys ir technologinė priklausomybė.",
+        "algoritminis valdymas, darbo vietos stebėjimas, darbuotojų balsas, privatumas, atskaitomybė ir sąžiningas darbas."
+      ],
+      "takeaways": [
+        "Tikslesnis būdas pagalvoti apie automatizavimą ir užimtumo prognozes.",
+        "Sistema, skirta įvertinti našumą ir paklausti, kas tai naudinga.",
+        "Praktinės perspektyvos darbuotojams, darbdaviams, pedagogams ir politikos formuotojams.",
+        "Į žmones orientuotas atsakingo įvaikinimo standartas ir sąžiningos darbo vietos apsaugos priemonės."
+      ],
+      "package": [],
+      "title": "Pastarasis DARBAS",
+      "subtitle": "Kaip AI transformuoti darbą - ir ką žmonės turi daryti toliau",
+      "strapline": "Aiškiai apžvelgti darbą, darbuotojus ir sąžiningo perėjimo sprendimus.",
+      "overview": "PG keičia žmonių atliekamą darbą, darbdavių įgūdžius ir organizacijų struktūrą. Bet nei masinis darbo vietų praradimas, nei be pastangų klestėjimas nėra patikimas aprašymas, kas bus toliau. LAISVAS DARBO VIETA atskiria užduočių automatizavimą nuo teiginių apie visą profesiją, ir nagrinėja, kaip technologija gali keisti našumą, darbo kokybę, darbo užmokestį, galimybes, ir nelygybė. Ji nagrinėja darbuotojų, darbdavių, pedagogų, įmonių ir vyriausybių pasirinkimo galimybes, politikos kryptis ir praktinius sprendimus, kuriais galima paremti sąžiningą perėjimą, kai žmonės išsaugo orumą, balsą ir galimybes.",
+      "audience": "Darbuotojai, studentai, darbo ieškantys asmenys, pedagogai, darbdaviai, vadovai, verslininkai, politikos formuotojai ir skaitytojai yra susiję su užimtumu, ekonominiais pokyčiais, darbo teisėmis ir žmogaus indėlio ateitimi.",
+      "format": "Skaitmeninis ZIP paketas",
+      "structure": "15 skyriai",
+      "delivery": "Momentinis skaitmeninis atsisiuntimas per GumRoad",
+      "cta": "Darbo ateitis yra žmogaus pasirinkimas. Suprasti jėgas - ir padėti formuoti rezultatą.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095"
+    },
+    "wydjxz": {
+      "explore": [
+        "AI POWER Žaidimas - suprasti pagrindus ir pasekmes naujo intelekto amžiaus.",
+        "AI BLACK BOX - ištirti paslėptas sistemas, vertinimas, išaiškinimas, ir priežiūra.",
+        "HUMANITY TEST - apsvarstyti orumą, tapatybę, privatumą, laisvę, ir žmogaus agentūra.",
+        "ALGORITHM EMPIRE - ištirti duomenis, lustai, platformos, infrastruktūra, ir skaitmeninės galios.",
+        "PASAULINĖ DARBO VIETA - ištirti darbo, įgūdžių, našumo pokyčius ir teisingą perėjimą prie darbo į žmones."
+      ],
+      "takeaways": [
+        "Penkios susijusios perspektyvos, o ne vienas siauras vaizdas iš PG.",
+        "Subalansuotas supratimas ne tik hype, baimė, ir supaprastintas prognozes.",
+        "technologijų, ekonomikos, visuomenės, etikos ir valdymo sąsajos.",
+        "Asmeninių, organizacinių, švietimo ir visuomenės politikos sprendimų klausimai ir sistemos."
+      ],
+      "package": [],
+      "title": "PAGRINDAS PRADĖTI PROCEDŪRĄ",
+      "subtitle": "SURINKIMAS",
+      "strapline": "Penkios esminės knygos. Viena susijusi kelionė per dirbtinio intelekto amžių.",
+      "overview": "PG AGE suburia penkias papildomas knygas, kad susidarytų platesnis dirbtinio intelekto ir su juo susijusių pasirinkimų vaizdas. Kolekcija pereina nuo PG pamatų ir paslėptų darbų prie poveikio žmogiškasioms vertybėms, pasaulinei technologinės galios infrastruktūrai ir darbo ateičiai. Kiekviena apimtis priartėja prie skirtingos tos pačios transformacijos dalies; kartu ji susieja techninę plėtrą su ekonominiais, socialiniais, etiniais ir instituciniais klausimais. Tai struktūrinė skaitymo kelionė tiems, kurie nori daugiau nei atskirų antraščių ar vienos perspektyvos PG.",
+      "audience": "Studentai, specialistai, pedagogai, verslininkai, verslo lyderiai, technologijų specialistai, politikos formuotojai, ir smalsių skaitytojų ieško plataus, į žmones orientuoto supratimo apie PG ir jos pasekmes.",
+      "format": "Filmų knygų skaitmeninė kolekcija",
+      "structure": "5 pilnos knygos",
+      "delivery": "Skaitmeninė prieiga prie penkių įtrauktų pavadinimų per \"Gumroad\" pirkimo biblioteką",
+      "cta": "Skaityti prijungtą istoriją apie AI sistemas, galią, žmogaus reikšmę, ir ateitį.",
+      "_translation_status": "machine-generated-unreviewed",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d"
+    }
+  }
 }
