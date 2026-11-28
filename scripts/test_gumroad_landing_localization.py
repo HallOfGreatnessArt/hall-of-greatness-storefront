@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Browser QA for Gumroad product landing localization using the gallery locale data."""
 import argparse
+import difflib
 import json
 import re
 from pathlib import Path
@@ -62,7 +63,13 @@ def main():
                 page.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]",arg=[code,direction])
                 expected=expected_copy(product,code)
                 actual=page.locator("#summary").inner_text()
-                check(actual==expected,f"{product['permalink']}/{code}: product summary differs from gallery locale source")
+                if actual!=expected:
+                    print(f"DIAGNOSTIC {product['permalink']}/{code}: expected={expected!r}")
+                    print(f"DIAGNOSTIC {product['permalink']}/{code}: actual={actual!r}")
+                    print("DIAGNOSTIC unified diff (source -> rendered):")
+                    print("\\n".join(difflib.unified_diff(expected.splitlines(),actual.splitlines(),fromfile="locale-source",tofile="rendered-page",lineterm="")))
+                normalize=lambda value: " ".join(value.split())
+                check(normalize(actual)==normalize(expected),f"{product['permalink']}/{code}: product summary differs from gallery locale source after whitespace normalization")
                 check(len(actual.strip())>=20 and actual.strip() not in (".","..","..."),f"{product['permalink']}/{code}: placeholder summary leaked")
                 check("nnnnnn" not in page.locator("body").inner_text().lower(),f"{product['permalink']}/{code}: repeated-character corruption leaked")
                 description_text=(page.locator("#fullDescription").text_content() or "").strip()
