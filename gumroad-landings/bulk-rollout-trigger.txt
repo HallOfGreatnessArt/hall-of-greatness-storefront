@@ -3,3 +3,5 @@ Pilot 1 eligible published product first; verify Gumroad sanitizer before contin
 Full rollout: process all remaining currently published eligible products after successful one-product sanitizer pilot.
 Retry full eligible landing-page rollout after fixing GitHub main-branch persistence race (re-preview and verify existing Gumroad custom pages, then persist every source and manifest entry).
 Retry persistence after enabling git rebase --autostash; publish any eligible products not already completed and commit verified sources plus manifest.
+
+Owner-authorized immediate run: start the existing automatic Gumroad future landing-page workflow now using its push trigger; process only currently published eligible products not already recorded as completed; preserve all Gumroad product settings and publication states.
