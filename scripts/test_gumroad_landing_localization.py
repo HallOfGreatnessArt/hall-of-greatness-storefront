@@ -57,11 +57,11 @@ def main():
             selected_codes=[args.language] if args.language else [code for code in options if code!="auto"]
             for code in selected_codes:
                 check(code in options, f"{product['permalink']}: requested language {code} is not offered; options={options}")
+                expected=expected_copy(product,code)
                 page.select_option("#lang",code)
                 entry=REG_BY_CODE.get(code,{"rtl":False})
                 direction="rtl" if entry.get("rtl") else "ltr"
-                page.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]",arg=[code,direction])
-                expected=expected_copy(product,code)
+                page.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]&&document.getElementById('summary').textContent===x[2]",arg=[code,direction,expected],timeout=5000)
                 actual=page.locator("#summary").inner_text()
                 if actual!=expected:
                     print(f"DIAGNOSTIC {product['permalink']}/{code}: expected={expected!r}")
