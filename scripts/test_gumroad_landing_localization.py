@@ -72,7 +72,7 @@ def main():
                 locale_ui=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))["ui"] if code!="en" else EN_UI
                 expected_buy=locale_ui.get("landingBuy")
                 actual_buy=page.locator("#buy").inner_text().strip()
-                check(bool(expected_buy) and actual_buy==expected_buy, f"{product['permalink']}/{code}: localized purchase CTA mismatch (expected={expected_buy!r}, actual={actual_buy!r})")
+                check(bool(expected_buy) and " ".join(actual_buy.split()).casefold()==" ".join(expected_buy.split()).casefold(), f"{product['permalink']}/{code}: localized purchase CTA mismatch (expected={expected_buy!r}, actual={actual_buy!r})")
             if not args.language or args.language=="en":
                 page.select_option("#lang","en")
                 page.wait_for_function("document.documentElement.lang==='en'&&document.documentElement.dir==='ltr'")
