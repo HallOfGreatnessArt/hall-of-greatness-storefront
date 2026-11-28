@@ -4,6 +4,7 @@ import argparse
 import difflib
 import json
 import re
+import unicodedata
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -21,6 +22,13 @@ EN_UI=CANONICAL.get("en",{})
 
 def check(value,message):
     if not value: raise AssertionError(message)
+
+def normalize_cta(value):
+    # The landing-page CSS renders purchase labels in uppercase. Some scripts,
+    # notably Greek, drop tonos when uppercased; compare CTA text without case
+    # or combining-diacritic differences while preserving the displayed copy.
+    folded=unicodedata.normalize("NFKD", " ".join(value.split()).casefold())
+    return "".join(char for char in folded if not unicodedata.combining(char))
 
 def expected_copy(product,code):
     key=product["permalink"]
@@ -86,7 +94,7 @@ def main():
                 locale_ui=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))["ui"] if code!="en" else EN_UI
                 expected_buy=locale_ui.get("landingBuy")
                 actual_buy=page.locator("#buy").inner_text().strip()
-                check(bool(expected_buy) and " ".join(actual_buy.split()).casefold()==" ".join(expected_buy.split()).casefold(), f"{product['permalink']}/{code}: localized purchase CTA mismatch (expected={expected_buy!r}, actual={actual_buy!r})")
+                check(bool(expected_buy) and normalize_cta(actual_buy)==normalize_cta(expected_buy), f"{product['permalink']}/{code}: localized purchase CTA mismatch (expected={expected_buy!r}, actual={actual_buy!r})")
             if not args.language or args.language=="en":
                 page.select_option("#lang","en")
                 page.wait_for_function("document.documentElement.lang==='en'&&document.documentElement.dir==='ltr'")
