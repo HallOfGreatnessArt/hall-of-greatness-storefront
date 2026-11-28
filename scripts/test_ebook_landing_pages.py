@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -20,6 +21,12 @@ EVIDENCE.mkdir(parents=True, exist_ok=True)
 def check(condition: bool, message: str) -> None:
     if not condition:
         raise AssertionError(message)
+
+
+def normalize_cta(value: str) -> str:
+    # The visual CTA is uppercase; normalize case and combining marks for QA.
+    folded = unicodedata.normalize("NFKD", " ".join(value.split()).casefold())
+    return "".join(char for char in folded if not unicodedata.combining(char))
 
 
 def main() -> None:
@@ -83,7 +90,7 @@ def main() -> None:
                 check(actual_title == translated["title"], f"{key}/{code}: translated title mismatch")
                 check(page.title() == translated["title"] + " | HALL OF GREATNESS Publishing", f"{key}/{code}: document title metadata mismatch")
                 expected_buy = locale_data["ui"]["landingBuy"]
-                check(page.locator("#buy").inner_text() == expected_buy, f"{key}/{code}: localized CTA mismatch")
+                check(normalize_cta(page.locator("#buy").inner_text()) == normalize_cta(expected_buy), f"{key}/{code}: localized CTA mismatch")
                 check(bool(page.locator("#overview").inner_text().strip()), f"{key}/{code}: translated overview missing")
                 visible_copy=page.locator("body").inner_text()
                 check(not re.search(r"(.)\1{5,}",visible_copy,re.I), f"{key}/{code}: repeated-character corruption leaked")
