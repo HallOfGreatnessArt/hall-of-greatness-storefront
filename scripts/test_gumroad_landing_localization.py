@@ -61,7 +61,14 @@ def main():
                 page.select_option("#lang",code)
                 entry=REG_BY_CODE.get(code,{"rtl":False})
                 direction="rtl" if entry.get("rtl") else "ltr"
-                page.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]&&document.getElementById('summary').textContent===x[2]",arg=[code,direction,expected],timeout=5000)
+                try:
+                    page.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]&&document.getElementById('summary').textContent===x[2]",arg=[code,direction,expected],timeout=5000)
+                except Exception:
+                    state=page.evaluate("(code) => ({selected:document.querySelector('#lang')?.value, options:Array.from(document.querySelectorAll('#lang option')).map(x=>x.value), htmlLang:document.documentElement.lang, htmlDir:document.documentElement.dir, summary:document.getElementById('summary')?.textContent, dataHasLanguage:typeof DATA!=='undefined'&&Boolean(DATA.translations&&DATA.translations[code]), dataSummary:typeof DATA!=='undefined'?DATA.translations?.[code]?.summary:null, readyState:document.readyState})",code)
+                    print(f"DIAGNOSTIC {product['permalink']}/{code}: expected={expected!r}")
+                    print(f"DIAGNOSTIC {product['permalink']}/{code}: browser_state={json.dumps(state,ensure_ascii=False)}")
+                    print(f"DIAGNOSTIC {product['permalink']}/{code}: page_errors={errors!r}")
+                    raise
                 actual=page.locator("#summary").inner_text()
                 if actual!=expected:
                     print(f"DIAGNOSTIC {product['permalink']}/{code}: expected={expected!r}")
