@@ -289,7 +289,7 @@ for path in pages:
         page = re.sub(r'(</footer>)', links + r'\n\1', page, count=1)
         page = page.replace("</style>", ".footer-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}.footer-links a{color:var(--gold);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-size:12px}\n</style>", 1)
     if "assets/utm-attribution.js" not in page:
-        page = page.replace("</body>", '<script src="../../assets/utm-attribution.js" defer></script>\\n</body>', 1)
+        page = page.replace("</body>", '<script src="../../assets/utm-attribution.js" defer></script>\n</body>', 1)
     path.write_text(page, encoding="utf-8")
 
 print(f"Updated {len(pages)} landing pages: artwork proportions, buyer guidance, SEO metadata, and trust navigation.")
