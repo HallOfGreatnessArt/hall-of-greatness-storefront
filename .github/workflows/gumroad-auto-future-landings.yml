@@ -18,7 +18,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: gumroad-future-landing-pages
+  # Shared repository-wide lock for every workflow that commits to main.
+  group: hall-of-greatness-main-writer
   cancel-in-progress: false
 
 jobs:
