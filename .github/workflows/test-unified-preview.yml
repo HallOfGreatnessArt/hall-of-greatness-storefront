@@ -1,0 +1,123 @@
+name: HALL OF GREATNESS unified preview QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "preview.html"
+      - "assets/hog-brand-system.css"
+      - "catalog-data.json"
+      - ".github/workflows/test-unified-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hog-unified-preview-qa
+  cancel-in-progress: true
+
+jobs:
+  mobile-desktop-browser-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out preview
+        uses: actions/checkout@v4
+
+      - name: Install Playwright and Chromium
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.56.0
+          python -m playwright install --with-deps chromium
+
+      - name: Run preview at mobile, tablet and desktop viewports
+        run: |
+          set -euo pipefail
+          mkdir -p preview-artifacts/screenshots
+          nohup python -m http.server 4173 --bind 127.0.0.1 >/tmp/hog-preview-server.log 2>&1 &
+          echo $! >/tmp/hog-preview-server.pid
+          python - <<'PY'
+          import time, urllib.request
+          for _ in range(30):
+              try:
+                  urllib.request.urlopen("http://127.0.0.1:4173/preview.html", timeout=2)
+                  break
+              except Exception:
+                  time.sleep(1)
+          else:
+              raise SystemExit("Preview server failed to start.")
+          PY
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+
+          root = Path(".")
+          catalog = json.loads((root / "catalog-data.json").read_text(encoding="utf-8"))
+          products = [p for p in catalog["products"] if p.get("published") is True and p.get("url") and p.get("landing_slug")]
+          assert products, "No published products with original Gumroad URLs and landing slugs."
+          assert len({p["url"] for p in products}) == len(products), "Duplicate Gumroad product URLs."
+          errors, results = [], []
+          base = "http://127.0.0.1:4173"
+          viewports = [
+              ("mobile-360", 360, 800),
+              ("mobile-390", 390, 844),
+              ("mobile-430", 430, 900),
+              ("tablet-768", 768, 1024),
+              ("desktop-1440", 1440, 1000),
+          ]
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={"width":390,"height":844}, device_scale_factor=1)
+              page.on("pageerror", lambda exc: errors.append(str(exc)))
+              response = page.goto(base + "/preview.html", wait_until="networkidle", timeout=60000)
+              assert response and response.status == 200, "Preview page did not return HTTP 200."
+              page.locator("#art-products .product-card").first.wait_for(timeout=30000)
+              assert "PREVIEW EDITION" in page.locator(".hog-preview-banner").inner_text()
+              assert page.locator('meta[name="robots"][content="noindex,nofollow"]').count() == 1
+              assert page.locator("#art-products .product-card").count() > 0, "Art catalogue did not render."
+              assert page.locator("#ebook-products .product-card").count() > 0, "E-book catalogue did not render."
+              for name, width, height in viewports:
+                  page.set_viewport_size({"width":width,"height":height})
+                  page.wait_for_timeout(150)
+                  dims = page.evaluate("""() => ({
+                    viewport: document.documentElement.clientWidth,
+                    document: document.documentElement.scrollWidth,
+                    body: document.body.scrollWidth,
+                    grid: getComputedStyle(document.querySelector('#art-products')).gridTemplateColumns,
+                    cards: document.querySelectorAll('#art-products .product-card').length
+                  })""")
+                  assert dims["document"] <= width + 1 and dims["body"] <= width + 1, f"Horizontal overflow at {name}: {dims}"
+                  assert dims["cards"] > 0, f"Product cards missing at {name}"
+                  if width <= 520:
+                      assert len(dims["grid"].split()) == 2, f"Expected two art-card columns at {name}: {dims['grid']}"
+                  page.screenshot(path=f"preview-artifacts/screenshots/{name}.png", full_page=True)
+                  results.append(f"PASS {name}: no horizontal overflow; {dims['cards']} art cards; grid={dims['grid']}")
+              # Search behavior: query for an exact product name from the live rendered cards.
+              page.set_viewport_size({"width":390,"height":844})
+              first_name = page.locator("#art-products .product-card h3").first.inner_text()
+              page.locator("#art-search").fill(first_name[:12])
+              assert page.locator("#art-products .product-card").count() >= 1, "Art search returned no matching card."
+              page.locator("#art-search").fill("")
+              # Preserve the original product purchase destination and detail-page path.
+              card = page.locator("#art-products .product-card").first
+              detail_path = card.get_attribute("data-product-url")
+              assert detail_path and detail_path.startswith("./landing/"), f"Card does not lead to gallery detail page: {detail_path}"
+              buy_link = card.locator(".actions a:not(.story)")
+              href = buy_link.get_attribute("href")
+              assert href and href.startswith("https://alshayebemad.gumroad.com/l/"), f"Original Gumroad buy link missing or changed: {href}"
+              assert card.locator(".actions a.story").get_attribute("href").startswith("./landing/"), "View-details link does not lead to the gallery landing page."
+              browser.close()
+          assert not errors, "Browser JavaScript errors: " + " | ".join(errors)
+          print("\n".join(results))
+          print(f"PASS catalog integrity: {len(products)} published product URLs and landing slugs present.")
+          print("PASS search, gallery detail navigation, original Gumroad checkout links, preview noindex banner.")
+          PY
+
+      - name: Upload responsive preview screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: hall-of-greatness-unified-preview-screenshots
+          path: preview-artifacts/screenshots/
+          if-no-files-found: error
+          retention-days: 14
