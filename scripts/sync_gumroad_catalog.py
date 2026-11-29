@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Read published Gumroad products and synchronize section tags into the storefront catalogue.
+"""Read published Gumroad products and synchronize the storefront catalogue.
 
 This script is read-only against Gumroad. It appends new published products and
-refreshes only the local catalogue tag field for known products; it never writes
-products, prices, files, publication state, or account settings back to Gumroad.
+refreshes verified USD prices and section tags in the local catalogue for known
+products. It never writes products, prices, files, publication state, or account
+settings back to Gumroad.
 """
 from __future__ import annotations
 
