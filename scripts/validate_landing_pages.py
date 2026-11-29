@@ -119,6 +119,8 @@ for product in published:
         fail(f"{path}: missing product-page RTL stylesheet rules")
     if not any(script.endswith("assets/landing-i18n.js") for script in parser.local_scripts):
         fail(f"{path}: missing multilingual product-page script")
+    if not any(script.endswith("assets/utm-attribution.js") for script in parser.local_scripts):
+        fail(f"{path}: missing campaign attribution hand-off script")
     if product["cover_url"] not in page:
         fail(f"{path}: catalogue cover URL is missing")
     if product["url"] not in page:
