@@ -755,10 +755,12 @@ section[id]{scroll-margin-top:104px}
 .tools input{min-height:46px;box-sizing:border-box}
 .filters button{min-height:40px}
 button,a,select,input{touch-action:manipulation}
-.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:100%;padding-inline:4px;box-sizing:border-box}
-.filters button{margin:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;min-width:0;flex:0 1 auto}
+#art-filters,#ebook-filters{display:flex!important;flex-flow:row wrap!important;justify-content:center;align-items:center;gap:6px;width:100%;max-width:100%;min-width:0;padding:0 4px;margin:12px auto 0;box-sizing:border-box;overflow:hidden}
+#art-filters button,#ebook-filters button{display:inline-flex;flex:0 1 auto!important;min-width:0!important;max-width:100%;margin:0!important;white-space:normal;overflow-wrap:anywhere;word-break:normal;box-sizing:border-box}
+#art-tools,#ebook-tools{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+#art-tools input,#ebook-tools input{width:100%;max-width:100%;box-sizing:border-box}
 .hog-emblem-glint{max-width:100%;pointer-events:none}
-@media(max-width:520px){.filters{gap:5px 6px;margin-inline:auto}.filters button{font-size:10px;padding:8px 9px;line-height:1.2}.wrap{overflow-x:clip}}
+@media(max-width:520px){#art-filters,#ebook-filters{gap:5px 6px}#art-filters button,#ebook-filters button{font-size:10px;padding:8px 9px;line-height:1.2}.wrap{overflow-x:clip}}
 
 @media(max-width:850px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:520px){
