@@ -48,7 +48,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  # Shared repository-wide lock for every workflow that commits to main.
+  group: hall-of-greatness-main-writer
   cancel-in-progress: false
 
 jobs:
@@ -123,6 +124,28 @@ jobs:
           PY
           python scripts/generate_landing_pages.py
           python scripts/enhance_landing_pages.py
+          # Idempotence gate: a second pass must not alter any landing page.
+          python - <<'PY'
+          import hashlib
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          def snapshot():
+              return {
+                  str(path.relative_to(Path("."))): hashlib.sha256(path.read_bytes()).hexdigest()
+                  for path in sorted(Path("landing").rglob("index.html"))
+              }
+
+          first = snapshot()
+          subprocess.run([sys.executable, "scripts/enhance_landing_pages.py"], check=True)
+          second = snapshot()
+          if first != second:
+              changed = sorted(set(first) | set(second))
+              changed = [name for name in changed if first.get(name) != second.get(name)]
+              raise SystemExit("Landing enhancer is not idempotent; second pass changed: " + ", ".join(changed[:20]))
+          print(f"PASS enhancer idempotence: {len(first)} landing pages unchanged on second pass.")
+          PY
           python scripts/generate_sitemap.py
           python scripts/validate_landing_pages.py
 

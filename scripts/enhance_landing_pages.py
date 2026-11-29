@@ -139,7 +139,8 @@ CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 PRODUCT_BY_SLUG = {p.get("landing_slug"): p for p in CATALOG.get("products", []) if p.get("published")}
 pages = sorted((ROOT / "landing").glob("*/index.html"))
 for path in pages:
-    page = path.read_text(encoding="utf-8")
+    original_page = path.read_text(encoding="utf-8")
+    page = original_page
     product = PRODUCT_BY_SLUG.get(path.parent.name, {})
     content_type = str(product.get("content_type", "art-decor")).strip().lower()
     is_art = content_type == "art-decor"
@@ -219,8 +220,9 @@ for path in pages:
     if "</style>" in page:
         if ".product-experience" not in page:
             page = page.replace("</style>", "\n/* Product-category learning and reading modules */\n.product-experience{margin:30px 0;padding:28px;border:1px solid var(--line);background:linear-gradient(135deg,#1d2422,#171b19)}\n.ebook-experience{border-color:#398d88;background:linear-gradient(135deg,#132f30,#171d1d)}\n.course-experience{border-color:#8762b5;background:linear-gradient(135deg,#2a2038,#191720)}\n.experience-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}\n.experience-points>div{padding:16px;border:1px solid #ffffff22;background:#ffffff08}\n.experience-points strong{display:block;color:#b8e8e2;font:600 15px Georgia;margin-bottom:8px}\n.course-experience .experience-points strong{color:#dfcaff}\n.experience-points p{font:14px/1.7 Arial,sans-serif!important;margin:0}\n.digital-delivery{border-left:3px solid #398d88;padding-left:22px}\n.course-experience~.digital-delivery{border-left-color:#8762b5}\n@media(max-width:760px){.product-experience{padding:18px}.experience-points{grid-template-columns:1fr}.digital-delivery{padding-left:16px}}\n" + "\n</style>", 1)
-        page = re.sub(r'/\* Buyer clarity and print guidance \*/.*?(?=</style>)', '', page, flags=re.S)
-        page = page.replace("</style>", STYLE + "\n</style>", 1)
+        # Replace the prior block and its leading whitespace so repeated runs are stable.
+        page = re.sub(r'\s*/\* Buyer clarity and print guidance \*/.*?(?=</style>)', '', page, flags=re.S)
+        page = page.replace("</style>", "\n" + STYLE.strip() + "\n</style>", 1)
     if is_art and 'class="purchase-strip"' not in page:
         start = page.find('<section class="hero"')
         end = page.find("</section>", start)
@@ -290,7 +292,8 @@ for path in pages:
         page = page.replace("</style>", ".footer-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}.footer-links a{color:var(--gold);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-size:12px}\n</style>", 1)
     if "assets/utm-attribution.js" not in page:
         page = page.replace("</body>", '<script src="../../assets/utm-attribution.js" defer></script>\n</body>', 1)
-    path.write_text(page, encoding="utf-8")
+    if page != original_page:
+        path.write_text(page, encoding="utf-8", newline="\n")
 
 print(f"Updated {len(pages)} landing pages: artwork proportions, buyer guidance, SEO metadata, and trust navigation.")
 
@@ -328,7 +331,8 @@ def set_meta_tag(page, attribute, key, value):
     return page.replace("</head>", tag + "</head>", 1)
 
 for path in pages:
-    page = path.read_text(encoding="utf-8")
+    original_page = path.read_text(encoding="utf-8")
+    page = original_page
     # Decode images asynchronously without changing their source, dimensions, or artwork.
     page = re.sub(r'<img\b(?![^>]*\bdecoding=)', '<img decoding="async"', page, flags=re.I)
     product = products_by_slug.get(path.parent.name)
@@ -393,6 +397,7 @@ for path in pages:
             '<script type="application/ld+json" id="product-jsonld">' + schema_json + '</script>\n</head>',
             1,
         )
-    path.write_text(page, encoding="utf-8")
+    if page != original_page:
+        path.write_text(page, encoding="utf-8", newline="\n")
 
 print(f"SEO metadata and Product structured data refreshed for {len(pages)} landing pages.")
