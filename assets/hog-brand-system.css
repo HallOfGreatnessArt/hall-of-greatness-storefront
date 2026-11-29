@@ -211,17 +211,17 @@ footer .gold{color:var(--hog-gold-light)}
 .work .actions a.story,
 .product-card .actions a.story:visited,
 .work .actions a.story:visited{
-  color:#17130c !important;
+  color:#000000 !important;
   background:linear-gradient(135deg,#f1dca7 0%,#d7b66e 100%) !important;
   border-color:#d7b66e !important;
-  font-weight:700;
+  font-weight:900;
   text-shadow:none;
 }
 .product-card .actions a.story:hover,
 .work .actions a.story:hover,
 .product-card .actions a.story:focus-visible,
 .work .actions a.story:focus-visible{
-  color:#100e09 !important;
+  color:#000000 !important;
   background:#f5e5bd !important;
   border-color:#f1dca7 !important;
 }
