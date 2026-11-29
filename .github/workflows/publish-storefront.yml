@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/publish-storefront.yml"
       - "index.html"
+      - "preview.html"
       - "publishing/**"
       - "scripts/generate_sitemap.py"
       - "scripts/validate_seo.py"
@@ -253,7 +254,7 @@ jobs:
           print(f"HTML/SEO/XML validation OK: homepage + {len(published)} landing pages; {len(locs)} sitemap URLs; {len(image_entries)} image entries.")
           PY
           mkdir -p _site
-          cp index.html catalog-data.json robots.txt sitemap.xml privacy.html terms.html contact.html _site/
+          cp index.html preview.html catalog-data.json robots.txt sitemap.xml privacy.html terms.html contact.html _site/
           cp -R assets locales _site/
           cp -R landing _site/
           cp -R publishing _site/
