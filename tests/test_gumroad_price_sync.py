@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Regression tests for safe Gumroad price synchronization."""
+import sys
 import unittest
+from pathlib import Path
+
+# Running this file directly sets sys.path to tests/, not the repository root.
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 from scripts.sync_gumroad_catalog import sync
 
