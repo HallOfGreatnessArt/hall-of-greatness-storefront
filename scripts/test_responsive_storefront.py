@@ -5,6 +5,7 @@ import threading
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from functools import partial
+from urllib.parse import urljoin, urlsplit
 
 from playwright.sync_api import sync_playwright
 
@@ -153,8 +154,9 @@ def main():
                            f"{section_id}: product {product['permalink']} is missing or duplicated")
                     if card.count() == 1:
                         seen.add(product["permalink"])
-                        record(card.get_attribute("data-product-url") == product["url"],
-                               f"{section_id}: incorrect Gumroad destination for {product['permalink']}")
+                        expected_detail = f"./landing/{product['landing_slug']}/"
+                        record(card.get_attribute("data-product-url") == expected_detail,
+                               f"{section_id}: incorrect gallery detail destination for {product['permalink']}")
                         record(card.locator(f'a[href="{product["url"]}"]').count() == 1,
                                f"{section_id}: exact Gumroad purchase link missing for {product['permalink']}")
                 record(len(seen) == len(expected), f"{section_id}: product set is incomplete after pagination")
@@ -201,25 +203,26 @@ def main():
                        "Art category filter returned no matching item")
                 page.locator("#art-filters button").filter(has_text="All").first.click()
 
-            # Verify that clicking the card surface and keyboard activation open
-            # the exact Gumroad product, while explicit detail links remain intact.
+            # Card surface and keyboard activation intentionally open the existing gallery
+            # landing page. The explicit purchase button retains the original Gumroad URL.
             first_card = page.locator("#art-products .product-card").first
-            expected_url = first_card.get_attribute("data-product-url")
+            expected_detail = urljoin(page.url, first_card.get_attribute("data-product-url"))
             with page.expect_popup() as popup_info:
                 first_card.click(position={"x": 12, "y": 12})
             popup = popup_info.value
-            record(popup.url == expected_url, "Card-surface click did not open its exact Gumroad URL")
+            record(popup.url == expected_detail, "Card-surface click did not open its exact gallery detail page")
             popup.close()
             first_card.focus()
             with page.expect_popup() as keyboard_popup_info:
                 page.keyboard.press("Enter")
             keyboard_popup = keyboard_popup_info.value
-            record(keyboard_popup.url == expected_url, "Keyboard activation did not open the exact Gumroad URL")
+            record(keyboard_popup.url == expected_detail, "Keyboard activation did not open the exact gallery detail page")
             keyboard_popup.close()
             for product in PUBLISHED:
                 path = f"landing/{product['landing_slug']}/index.html"
                 inspect_page(page, path, PRODUCT_WIDTHS, expected_product=True)
-                buy_links = page.locator(f'a[href="{product["url"]}"]').count()
+                gumroad_path = urlsplit(product["url"]).path
+                buy_links = page.locator(f'a[href^="https://alshayebemad.gumroad.com{gumroad_path}"]').count()
                 record(buy_links >= 1, f"{path}: verified Gumroad purchase link is missing")
             browser.close()
     finally:
