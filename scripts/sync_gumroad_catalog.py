@@ -265,6 +265,7 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
     used_slugs = {str(p.get("landing_slug")) for p in existing if p.get("landing_slug")}
     added: list[str] = []
     tag_updates: list[str] = []
+    price_updates: list[str] = []
 
     for product in products:
         permalink = extract_permalink(product)
@@ -276,9 +277,18 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
         # Keep current product content and presentation untouched; synchronize
         # only the tags that the owner configured in Gumroad product settings.
         if current is not None:
-            # Keep product copy, price, files, and Gumroad settings untouched.
-            # Refresh only read-only state metadata needed for safe page rollout.
+            # Preserve curated content and presentation, but synchronize the displayed
+            # base price from Gumroad. Prices are integer minor units (USD cents).
+            # Unsupported currencies fail closed and retain the last verified price.
             current["published"] = product.get("published") is True
+            try:
+                incoming_price = price_in_usd(product)
+            except ValueError as exc:
+                print(f"::warning::Keeping last verified price for {current.get('name') or permalink}: {exc}")
+            else:
+                if round(float(current.get("price_usd", -1)), 2) != incoming_price:
+                    current["price_usd"] = incoming_price
+                    price_updates.append(str(current.get("name") or permalink))
             customizable = product.get("customizable_price", product.get("pay_what_you_want"))
             if customizable is not None:
                 current["pay_what_you_want"] = bool(customizable)
@@ -308,7 +318,7 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
 
     catalog["product_count"] = len(existing)
     catalog["verified_at"] = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    return added, tag_updates
+    return added, tag_updates, price_updates
 
 def main() -> int:
     token = os.environ.get("GUMROAD_ACCESS_TOKEN", "").strip()
@@ -319,15 +329,18 @@ def main() -> int:
     verify_connected_store(token)
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     gumroad_products = fetch_products(token)
-    added, tag_updates = sync(gumroad_products, catalog)
+    added, tag_updates, price_updates = sync(gumroad_products, catalog)
 
-    if added or tag_updates:
+    if added or tag_updates or price_updates:
         CATALOG_PATH.write_text(
             json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
     print(f"Added {len(added)} newly published Gumroad product(s).")
     print(f"Refreshed Gumroad tag metadata for {len(tag_updates)} existing product(s).")
+    print(f"Updated verified USD prices for {len(price_updates)} existing product(s).")
+    for name in price_updates:
+        print(f" - price refreshed: {name}")
     if tag_updates:
         for name in tag_updates:
             print(f" - tags refreshed: {name}")
