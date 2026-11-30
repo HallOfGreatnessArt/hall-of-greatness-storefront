@@ -20,10 +20,10 @@ ARABIC_ENTRY = next(item for item in LANGUAGES["languages"] if item["code"] == "
 assert ARABIC_ENTRY["available"] is True, "Arabic must be genuinely enabled in locales/languages.json"
 PRODUCTS = [p for p in CATALOG["products"] if p.get("published") is True]
 
-def wait_language(page, code: str, direction: str, gumroad_label: str | None = None):
+def wait_language(page, code: str, direction: str, gumroad_label: str | None = None, require_ready: bool = False):
     try:
         page.wait_for_function(
-            """([lang, dir, label]) => {
+            """([lang, dir, label, requireReady]) => {
               const gumroadLinks = Array.from(document.querySelectorAll(
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
@@ -34,10 +34,10 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
               return document.documentElement.lang === lang &&
                 document.documentElement.dir === dir &&
                 (!document.querySelector("#language-select") || document.documentElement.dataset.languageSelectorReady === "true") &&
-                (!document.documentElement.dataset.languageReady || document.documentElement.dataset.languageReady === lang) &&
+                (!requireReady || document.documentElement.dataset.languageReady === lang) &&
                 labelsReady;
             }""",
-            arg=[code, direction, gumroad_label],
+            arg=[code, direction, gumroad_label, require_ready],
             timeout=15000,
         )
     except PlaywrightTimeoutError:
@@ -62,7 +62,7 @@ def test_local_homepage(browser):
     page.wait_for_function("document.documentElement.dataset.language === 'en'")
     home_options = page.locator("#language-select").evaluate("(el) => Array.from(el.options).map(option => option.value)")
     assert "ar" in home_options, f"Arabic option missing from test registry: {home_options}"
-    wait_language(page, "en", "ltr", "Visit Gumroad store ↗")
+    wait_language(page, "en", "ltr", "Visit Gumroad store ↗", require_ready=True)
     english_hero = page.locator(".hero h1").inner_text()
     assert "Art, knowledge" in english_hero
     assert page.locator("#art-decor .head h2").inner_text() == "Art & Decor"
@@ -72,7 +72,7 @@ def test_local_homepage(browser):
     assert len(set(section_descriptions)) == 3, "Each storefront section must have its own description"
 
     page.select_option("#language-select", "ar")
-    wait_language(page, "ar", "rtl", "تفضل بزيارة متجر Gumroad ↗")
+    wait_language(page, "ar", "rtl", "تفضل بزيارة متجر Gumroad ↗", require_ready=True)
     arabic_hero = normalized(page.locator(".hero h1").inner_text())
     assert "فن يحمل حكاية." in arabic_hero, arabic_hero
     assert page.locator("#art-decor .head h2").inner_text() == "الفن والديكور"
@@ -88,16 +88,16 @@ def test_local_homepage(browser):
     assert page.evaluate("localStorage.getItem('hog-language')") == "ar"
 
     page.reload(wait_until="domcontentloaded")
-    wait_language(page, "ar", "rtl")
+    wait_language(page, "ar", "rtl", require_ready=True)
     assert "فن يحمل حكاية." in normalized(page.locator(".hero h1").inner_text())
 
     page.select_option("#language-select", "en")
-    wait_language(page, "en", "ltr")
+    wait_language(page, "en", "ltr", require_ready=True)
     assert "Art, knowledge" in page.locator(".hero h1").inner_text()
     assert page.evaluate("localStorage.getItem('hog-language')") == "en"
 
     page.reload(wait_until="domcontentloaded")
-    wait_language(page, "en", "ltr")
+    wait_language(page, "en", "ltr", require_ready=True)
     assert "Art, knowledge" in page.locator(".hero h1").inner_text()
     page.close()
 
@@ -169,15 +169,15 @@ def test_published_site(browser):
     options = page.locator("#language-select option").evaluate_all("(nodes) => nodes.map(n => n.value)")
     assert "ar" in options, f"Arabic missing from published homepage selector: {options}"
     page.select_option("#language-select", "ar")
-    wait_language(page, "ar", "rtl")
+    wait_language(page, "ar", "rtl", require_ready=True)
     assert "فن يحمل حكاية." in normalized(page.locator(".hero h1").inner_text())
     page.reload(wait_until="domcontentloaded")
-    wait_language(page, "ar", "rtl")
+    wait_language(page, "ar", "rtl", require_ready=True)
     assert "فن يحمل حكاية." in normalized(page.locator(".hero h1").inner_text())
     page.select_option("#language-select", "en")
-    wait_language(page, "en", "ltr")
+    wait_language(page, "en", "ltr", require_ready=True)
     page.reload(wait_until="domcontentloaded")
-    wait_language(page, "en", "ltr")
+    wait_language(page, "en", "ltr", require_ready=True)
     assert "Art, knowledge" in page.locator(".hero h1").inner_text()
     print("PUBLISHED HOMEPAGE: genuine Arabic option, Arabic ↔ English, RTL/LTR, and refresh persistence passed.")
 
@@ -195,14 +195,14 @@ def test_published_site(browser):
         english_title = page.locator("[data-hog-title]").inner_text().strip()
         assert english_title, f"{slug}: published English title is empty"
         page.select_option("#hog-page-language", "ar")
-        wait_language(page, "ar", "rtl")
+        wait_language(page, "ar", "rtl", require_ready=True)
         expected_title = ARABIC["products"][slug]["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
         assert actual_title == expected_title, f"{slug}: expected Arabic title {expected_title!r}, got {actual_title!r}"
         description = page.locator("[data-hog-full-description]").inner_text().strip()
         assert description, f"{slug}: published Arabic description is empty"
         page.select_option("#hog-page-language", "en")
-        wait_language(page, "en", "ltr")
+        wait_language(page, "en", "ltr", require_ready=True)
         assert page.locator("[data-hog-title]").inner_text().strip() == english_title, f"{slug}: English title did not restore"
         tested += 1
     print(f"PUBLISHED PRODUCT PAGES: {tested}/{len(PRODUCTS)} passed genuine Arabic ↔ English switching, RTL/LTR, title and description checks.")
