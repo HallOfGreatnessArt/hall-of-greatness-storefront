@@ -49,6 +49,14 @@ def validate_html(path, expected_canonical, homepage=False):
 
 home_path = ROOT / "index.html"
 validate_html(home_path, BASE, homepage=True)
+home_source = home_path.read_text(encoding="utf-8")
+assert 'href="./products/"' in home_source, "Homepage is missing the product directory link"
+directory_path = ROOT / "products" / "index.html"
+directory_source = validate_html(directory_path, BASE + "products/")
+directory_links = [p for p in published if f'href="../landing/{p["landing_slug"].strip("/")}/"' in directory_source]
+assert len(directory_links) == len(published), f"Product directory must link all {len(published)} published landing pages; found {len(directory_links)}"
+assert directory_source.count('href="../landing/') == len(published), "Product directory contains duplicate or unexpected landing links"
+
 for product in published:
     slug = product["landing_slug"].strip("/")
     path = ROOT / "landing" / slug / "index.html"
@@ -65,7 +73,7 @@ sm = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9",
       "image": "http://www.google.com/schemas/sitemap-image/1.1"}
 assert root.tag == "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset"
 locs = [node.text for node in root.findall("sm:url/sm:loc", sm)]
-expected = {BASE, BASE + "privacy.html", BASE + "terms.html", BASE + "contact.html"}
+expected = {BASE, BASE + "privacy.html", BASE + "terms.html", BASE + "contact.html", BASE + "products/"}
 expected.update(BASE + "landing/" + p["landing_slug"].strip("/") + "/" for p in published)
 publishing_pages = [
     "publishing/", "publishing/books/",

@@ -34,6 +34,7 @@ jobs:
           set -euo pipefail
           python scripts/generate_landing_pages.py
           python scripts/enhance_landing_pages.py
+          python scripts/generate_product_directory.py
           python scripts/generate_sitemap.py
           python scripts/validate_landing_pages.py
       - name: Validate HTML, SEO metadata, robots.txt and sitemap XML

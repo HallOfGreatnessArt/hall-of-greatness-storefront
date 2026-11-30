@@ -21,7 +21,7 @@ PUBLISHING_PAGES = [
     "publishing/about/",
     "publishing/rights/",
 ]
-URLS = [BASE, BASE + "privacy.html", BASE + "terms.html", BASE + "contact.html"]
+URLS = [BASE, BASE + "privacy.html", BASE + "terms.html", BASE + "contact.html", BASE + "products/"]
 URLS.extend(BASE + path for path in PUBLISHING_PAGES)
 
 lines = [

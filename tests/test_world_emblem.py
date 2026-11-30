@@ -27,7 +27,9 @@ def check_viewport(browser, width, height):
     assert page.locator(".hog-crown-tile").count() == 1
     assert page.locator(".hog-wordmark").inner_text() == "HALL OF GREATNESS"
     assert language.is_visible()
-    assert nav.locator("a").count() == 4
+    nav_links = nav.locator("a")
+    assert nav_links.count() == 5, f"Expected five primary navigation links, found {nav_links.count()}"
+    assert [link.get_attribute("href") for link in nav_links.all()] == ["#art-decor", "#ebooks", "#courses", "./publishing/", "#artist"]
     assert all(link.is_visible() for link in nav.locator("a").all())
     assert page.locator("#art-tools #art-search").count() == 1
     assert page.locator("#art-tools #art-filters").count() == 1
@@ -69,7 +71,7 @@ def main():
             browser = p.chromium.launch()
             for width, height in ((390, 844), (360, 800), (768, 1024), (1280, 900)):
                 check_viewport(browser, width, height)
-            print("PASS: permanent compact header has identical height at every scroll position; identity, language and all four links stay visible; artwork search and filters remain in place; no horizontal overflow.")
+            print("PASS: permanent compact header has identical height at every scroll position; identity, language and all five primary navigation links stay visible; artwork search and filters remain in place; no horizontal overflow.")
             browser.close()
     finally:
         server.shutdown()
