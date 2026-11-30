@@ -190,6 +190,13 @@ def test_published_site(browser):
         page.wait_for_function("document.documentElement.lang === 'en'", timeout=20000)
         selector = page.locator("#hog-page-language")
         selector.wait_for(timeout=15000)
+        # The selector is populated asynchronously by landing-i18n.js after
+        # its language-registry fetch. Waiting only for the static HTML
+        # document lang="en" can race that initialization and see Auto alone.
+        page.wait_for_function(
+            "document.querySelector('#hog-page-language').options.length > 1",
+            timeout=15000,
+        )
         options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
         assert "ar" in options, f"{slug}: Arabic missing from published product selector: {options}"
         english_title = page.locator("[data-hog-title]").inner_text().strip()
