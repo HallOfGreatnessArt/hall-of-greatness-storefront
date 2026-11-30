@@ -278,7 +278,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog-data.json landing/ locales/ public-gumroad-discovery-report.json
+          git add catalog-data.json landing/ locales/ public-gumroad-discovery-report.json sitemap.xml robots.txt
           if git diff --cached --quiet; then
             echo "No catalogue or landing-page changes to persist."
             exit 0
