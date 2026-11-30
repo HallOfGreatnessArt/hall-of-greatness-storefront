@@ -21,23 +21,37 @@ assert ARABIC_ENTRY["available"] is True, "Arabic must be genuinely enabled in l
 PRODUCTS = [p for p in CATALOG["products"] if p.get("published") is True]
 
 def wait_language(page, code: str, direction: str, gumroad_label: str | None = None):
-    page.wait_for_function(
-        """([lang, dir, label]) => {
-          const gumroadLinks = Array.from(document.querySelectorAll(
-            '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
-          ));
-          const labelsReady = label === null || (
-            gumroadLinks.length === 3 &&
-            gumroadLinks.every(link => link.textContent.trim() === label)
-          );
-          return document.documentElement.lang === lang &&
-            document.documentElement.dir === dir &&
-            (!document.documentElement.dataset.languageReady || document.documentElement.dataset.languageReady === lang) &&
-            labelsReady;
-        }""",
-        arg=[code, direction, gumroad_label],
-        timeout=15000,
-    )
+    try:
+        page.wait_for_function(
+            """([lang, dir, label]) => {
+              const gumroadLinks = Array.from(document.querySelectorAll(
+                '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
+              ));
+              const labelsReady = label === null || (
+                gumroadLinks.length === 3 &&
+                gumroadLinks.every(link => link.textContent.trim() === label)
+              );
+              return document.documentElement.lang === lang &&
+                document.documentElement.dir === dir &&
+                (!document.querySelector("#language-select") || document.documentElement.dataset.languageSelectorReady === "true") &&
+                (!document.documentElement.dataset.languageReady || document.documentElement.dataset.languageReady === lang) &&
+                labelsReady;
+            }""",
+            arg=[code, direction, gumroad_label],
+            timeout=15000,
+        )
+    except PlaywrightTimeoutError:
+        state = page.evaluate("""() => ({
+          lang: document.documentElement.lang,
+          dir: document.documentElement.dir,
+          language: document.documentElement.dataset.language,
+          ready: document.documentElement.dataset.languageReady,
+          selectorReady: document.documentElement.dataset.languageSelectorReady,
+          selected: document.querySelector('#language-select')?.value,
+          options: Array.from(document.querySelectorAll('#language-select option')).map(x => x.value)
+        })""")
+        print(f"LANGUAGE WAIT FAILED: expected {code}/{direction}; actual state={state}")
+        raise
 
 def normalized(text: str) -> str:
     return " ".join(text.split())
