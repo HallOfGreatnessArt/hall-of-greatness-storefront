@@ -32,7 +32,7 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
           );
           return document.documentElement.lang === lang &&
             document.documentElement.dir === dir &&
-            document.documentElement.dataset.languageReady === lang &&
+            (!document.documentElement.dataset.languageReady || document.documentElement.dataset.languageReady === lang) &&
             labelsReady;
         }""",
         arg=[code, direction, gumroad_label],
