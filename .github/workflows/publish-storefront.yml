@@ -376,6 +376,11 @@ jobs:
           python scripts/test_localized_browser.py --live-only
           python - <<'PY'
           from urllib.request import urlopen
+          from xml.etree import ElementTree as ET
+          with urlopen(base + "sitemap.xml", timeout=30) as response:
+              sitemap_root = ET.fromstring(response.read())
+          sitemap_ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          landing_count = sum(1 for node in sitemap_root.findall(".//sm:loc", sitemap_ns) if "/landing/" in (node.text or ""))
           base = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
           paths = [
               "", "publishing/", "publishing/books/",
@@ -394,7 +399,7 @@ jobs:
                       assert "Art &amp; Decor" in body and "E-Books" in body and "Courses" in body, "Gallery sections missing"
                       assert 'href="./publishing/"' in body, "Publishing navigation link missing"
                   if path == "products/":
-                      assert body.count("href=\\"../landing/") == 82, "Product directory must expose all 82 direct product links"
+                      assert body.count("href=" + chr(34) + "../landing/") == landing_count, "Product directory must link every product landing page in the sitemap"
                   if path and path.startswith("publishing/"):
                       assert "<title>" in body and "</title>" in body, f"{path}: missing title"
                   print(f"PASS live {path or 'homepage'}")
