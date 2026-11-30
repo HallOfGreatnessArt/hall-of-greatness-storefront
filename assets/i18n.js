@@ -26,6 +26,6 @@ document.documentElement.dataset.languageReady=l;
 window.HOG_T=t;window.HOG_SET_LANGUAGE=setLang;const selector=document.getElementById("language-select");const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();let initial=saved||"auto";
 // Register the change handler before asynchronously populating language options.
 // This prevents a fast user/browser selection from racing loadRegistry().
-if(selector){selector.addEventListener("change",()=>{const value=selector.value;try{if(value==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",value)}catch(e){}setLang(value);});document.documentElement.dataset.languageSelectorReady="true";}
-(async()=>{await loadRegistry();if(selector)selector.value=initial;await setLang(initial);})();
+if(selector){selector.addEventListener("change",()=>{const value=selector.value;try{if(value==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",value)}catch(e){}setLang(value);});}
+(async()=>{await loadRegistry();if(selector)selector.value=initial;await setLang(initial);document.documentElement.dataset.languageSelectorReady="true";})();
 })();
