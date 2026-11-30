@@ -377,11 +377,11 @@ jobs:
           python - <<'PY'
           from urllib.request import urlopen
           from xml.etree import ElementTree as ET
+          base = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
           with urlopen(base + "sitemap.xml", timeout=30) as response:
               sitemap_root = ET.fromstring(response.read())
           sitemap_ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
           landing_count = sum(1 for node in sitemap_root.findall(".//sm:loc", sitemap_ns) if "/landing/" in (node.text or ""))
-          base = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
           paths = [
               "", "publishing/", "publishing/books/",
               "publishing/books/the-ai-power-game/",
