@@ -2,16 +2,50 @@
 """Regression tests for safe Gumroad price synchronization."""
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 # Running this file directly sets sys.path to tests/, not the repository root.
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from scripts.sync_gumroad_catalog import sync
+from scripts.sync_gumroad_catalog import fetch_products, sync
 
 
 class GumroadPriceSyncTests(unittest.TestCase):
+    def test_fetch_products_follows_every_next_page_url(self):
+        import json
+        class Response:
+            def __init__(self, payload): self.payload = payload
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self): return json.dumps(self.payload).encode("utf-8")
+        responses = [
+            Response({"success": True, "products": [{"permalink": "first"}], "next_page_url": "/v2/products?page=2"}),
+            Response({"success": True, "products": [{"permalink": "second"}], "next_page_url": "https://api.gumroad.com/v2/products?page=3"}),
+            Response({"success": True, "products": [{"permalink": "third"}]}),
+        ]
+        requested = []
+        def fake_urlopen(request, timeout):
+            requested.append(request.full_url)
+            return responses.pop(0)
+        with patch("scripts.sync_gumroad_catalog.urllib.request.urlopen", side_effect=fake_urlopen):
+            products = fetch_products("test-token")
+        self.assertEqual([p["permalink"] for p in products], ["first", "second", "third"])
+        self.assertEqual(requested[1], "https://api.gumroad.com/v2/products?page=2")
+        self.assertEqual(requested[2], "https://api.gumroad.com/v2/products?page=3")
+
+    def test_fetch_products_rejects_untrusted_next_page_url(self):
+        import json
+        class Response:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return json.dumps({"success": True, "products": [], "next_page_url": "https://example.com/steal"}).encode("utf-8")
+        with patch("scripts.sync_gumroad_catalog.urllib.request.urlopen", return_value=Response()):
+            with self.assertRaisesRegex(RuntimeError, "unexpected Gumroad pagination URL"):
+                fetch_products("test-token")
+
     def test_existing_product_price_refreshes_without_overwriting_curated_fields(self):
         product = {
             "name": "Artwork", "permalink": "artwork", "price_cents": 299,

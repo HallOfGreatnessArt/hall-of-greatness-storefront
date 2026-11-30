@@ -51,7 +51,9 @@ class ProductClassificationTests(unittest.TestCase):
         bundle = next(p for p in published if p["permalink"] == "wydjxz")
         self.assertEqual(bundle["content_type"], "ebook")
         self.assertTrue(bundle["is_bundle"])
-        self.assertEqual(bundle["price_usd"], 20)
+        # Price is synchronized from Gumroad and may change independently of classification.
+        self.assertIsInstance(bundle.get("price_usd"), (int, float))
+        self.assertGreater(bundle["price_usd"], 0)
         self.assertEqual(len(bundle["bundle_contents"]), 5)
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))

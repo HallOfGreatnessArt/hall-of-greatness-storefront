@@ -7,6 +7,7 @@ import html
 import json
 import re
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -329,6 +330,8 @@ def set_meta_tag(page, attribute, key, value):
 
 for path in pages:
     page = path.read_text(encoding="utf-8")
+    # Remove literal escaped newline tokens accidentally emitted before the document.
+    page = re.sub(r"^(?:\\n)+", "", page)
     # Decode images asynchronously without changing their source, dimensions, or artwork.
     page = re.sub(r'<img\b(?![^>]*\bdecoding=)', '<img decoding="async"', page, flags=re.I)
     product = products_by_slug.get(path.parent.name)
@@ -336,6 +339,30 @@ for path in pages:
     canonical = html_lib.unescape(canonical_match.group(1)) if canonical_match else ""
     if not canonical:
         canonical = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/landing/" + path.parent.name + "/"
+    if product and product.get("price_usd") is not None:
+        amount = f'{float(product["price_usd"]):.2f}'
+        price_container = re.compile(
+            r'(<(?:div|span|p)\b[^>]*class=["\'][^"\']*\bprice\b[^"\']*["\'][^>]*>)(.*?)(</(?:div|span|p)\s*>)',
+            flags=re.I | re.S,
+        )
+        def refresh_visible_price(match):
+            inner, count = re.subn(r'\$\s*[0-9][0-9,]*(?:\.[0-9]{1,2})?', "$" + amount, match.group(2), count=1)
+            return match.group(1) + inner + match.group(3) if count else match.group(0)
+        page = price_container.sub(refresh_visible_price, page)
+        page = set_meta_tag(page, "property", "product:price:amount", amount)
+        product_parts = urlsplit(str(product.get("url", "")))
+        def refresh_checkout_href(match):
+            raw = html_lib.unescape(match.group(2))
+            parts = urlsplit(raw)
+            if (parts.scheme, parts.netloc, parts.path) != (product_parts.scheme, product_parts.netloc, product_parts.path):
+                return match.group(0)
+            query = parse_qsl(parts.query, keep_blank_values=True)
+            if not any(key == "price" for key, _ in query):
+                return match.group(0)
+            query = [(key, amount if key == "price" else value) for key, value in query]
+            updated = urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
+            return match.group(1) + html_lib.escape(updated, quote=True) + match.group(3)
+        page = re.sub(r'(\s+href=["\'])([^"\']+)(["\'])', refresh_checkout_href, page, flags=re.I)
     canonical_pattern = re.compile(
         r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>\s*',
         flags=re.I,

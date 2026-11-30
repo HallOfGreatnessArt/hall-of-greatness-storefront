@@ -17,7 +17,7 @@ import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "catalog-data.json"
@@ -228,30 +228,43 @@ def verify_connected_store(token: str) -> None:
 
 
 def fetch_products(token: str) -> list[dict]:
-    request = urllib.request.Request(
-        API_URL,
-        headers={
+    """Fetch every product page; Gumroad returns only the first ten by default."""
+    url = API_URL
+    products: list[dict] = []
+    visited: set[str] = set()
+    max_pages = 100
+    for page_number in range(1, max_pages + 1):
+        if url in visited:
+            raise RuntimeError(f"Gumroad product pagination loop detected at {url}")
+        visited.add(url)
+        parsed = urlparse(url)
+        if parsed.scheme != "https" or parsed.hostname != "api.gumroad.com" or not parsed.path.startswith("/v2/products"):
+            raise RuntimeError(f"Refusing unexpected Gumroad pagination URL: {url}")
+        request = urllib.request.Request(url, headers={
             "Authorization": f"Bearer {token}",
             "Accept": "application/json",
             "User-Agent": "HALL-OF-GREATNESS-storefront-sync/1.0",
-        },
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")[:500]
-        raise RuntimeError(f"Gumroad API returned HTTP {exc.code}: {body}") from exc
-    except urllib.error.URLError as exc:
-        raise RuntimeError(f"Could not reach Gumroad API: {exc}") from exc
-
-    if payload.get("success") is not True:
-        raise RuntimeError(f"Gumroad API did not confirm success: {payload}")
-    products = payload.get("products")
-    if not isinstance(products, list):
-        raise RuntimeError("Gumroad API response did not contain a products list")
-    return products
-
+        })
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", errors="replace")[:500]
+            raise RuntimeError(f"Gumroad API returned HTTP {exc.code}: {body}") from exc
+        except urllib.error.URLError as exc:
+            raise RuntimeError(f"Could not reach Gumroad API: {exc}") from exc
+        if payload.get("success") is not True:
+            raise RuntimeError(f"Gumroad API did not confirm success on page {page_number}: {payload}")
+        page_products = payload.get("products")
+        if not isinstance(page_products, list):
+            raise RuntimeError(f"Gumroad API response page {page_number} did not contain a products list")
+        products.extend(page_products)
+        next_page_url = payload.get("next_page_url")
+        if not next_page_url:
+            print(f"Fetched {len(products)} Gumroad products across {page_number} page(s).")
+            return products
+        url = urljoin("https://api.gumroad.com", str(next_page_url))
+    raise RuntimeError(f"Gumroad product pagination exceeded the safety limit of {max_pages} pages.")
 
 def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
     existing = catalog.setdefault("products", [])
