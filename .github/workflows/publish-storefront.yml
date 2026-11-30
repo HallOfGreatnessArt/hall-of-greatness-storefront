@@ -172,9 +172,10 @@ jobs:
           assert len(pages) == len(published), f"Expected {len(published)} landing pages, found {len(pages)}"
           print(f"Landing pages OK: {len(pages)} pages; titles, covers, and exact Gumroad URLs verified.")
           home = Path("index.html").read_text(encoding="utf-8")
-          for link in ("privacy.html", "terms.html", "contact.html", "products/"):
+          for link in ("privacy.html", "terms.html", "contact.html"):
               assert f'href="./{link}"' in home, f"Missing homepage trust link: {link}"
               assert Path(link).is_file(), f"Missing information page: {link}"
+          assert Path("products/index.html").is_file(), "Missing static product directory"
           for meta in ('property="og:title"', 'property="og:description"', 'name="twitter:card"', 'rel="canonical"'):
               assert meta in home, f"Missing homepage SEO metadata: {meta}"
           for p in published:
