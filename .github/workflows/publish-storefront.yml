@@ -10,6 +10,8 @@ on:
       - "preview.html"
       - "publishing/**"
       - "scripts/generate_sitemap.py"
+      - "scripts/generate_product_directory.py"
+      - "products/**"
       - "scripts/validate_seo.py"
       - "catalog-data.json"
       - "landing/**"
@@ -131,7 +133,9 @@ jobs:
           PY
           python scripts/generate_landing_pages.py
           python scripts/enhance_landing_pages.py
+          python scripts/generate_product_directory.py
           python scripts/generate_sitemap.py
+          python scripts/validate_seo.py
           python scripts/validate_landing_pages.py
 
       - name: Validate all product landing pages
@@ -168,7 +172,7 @@ jobs:
           assert len(pages) == len(published), f"Expected {len(published)} landing pages, found {len(pages)}"
           print(f"Landing pages OK: {len(pages)} pages; titles, covers, and exact Gumroad URLs verified.")
           home = Path("index.html").read_text(encoding="utf-8")
-          for link in ("privacy.html", "terms.html", "contact.html"):
+          for link in ("privacy.html", "terms.html", "contact.html", "products/"):
               assert f'href="./{link}"' in home, f"Missing homepage trust link: {link}"
               assert Path(link).is_file(), f"Missing information page: {link}"
           for meta in ('property="og:title"', 'property="og:description"', 'name="twitter:card"', 'rel="canonical"'):
@@ -189,7 +193,7 @@ jobs:
               "publishing/about/", "publishing/rights/",
           ]
           actual_sitemap_count = len(list(Path("sitemap.xml").read_text(encoding="utf-8").split("<loc>"))) - 1
-          expected_sitemap_count = len(published) + 4 + len(publishing_sitemap_paths)
+          expected_sitemap_count = len(published) + 4 + len(publishing_sitemap_paths) + 1
           assert actual_sitemap_count == expected_sitemap_count, (
               f"Expected {expected_sitemap_count} sitemap URLs "
               f"({len(published)} products + 4 core + {len(publishing_sitemap_paths)} Publishing), "
@@ -248,6 +252,7 @@ jobs:
               "publishing/about/", "publishing/rights/",
           ]
           expected.update("https://hallofgreatnessart.github.io/hall-of-greatness-storefront/" + path for path in publishing_paths)
+          expected.add("https://hallofgreatnessart.github.io/hall-of-greatness-storefront/products/")
           assert set(locs) == expected, f"Sitemap URL mismatch: expected {len(expected)}, found {len(locs)}"
           for relative in publishing_paths:
               page = Path(relative) / "index.html"
@@ -266,6 +271,7 @@ jobs:
           cp -R assets locales _site/
           cp -R landing _site/
           cp -R publishing _site/
+          cp -R products _site/
           echo "Storefront artifact prepared with all product landing pages."
 
       - name: Run responsive layout and three-section browser checks
@@ -376,7 +382,7 @@ jobs:
               "publishing/books/the-ai-black-box/",
               "publishing/books/the-humanity-test/",
               "publishing/books/the-algorithm-empire/",
-              "publishing/about/", "publishing/rights/",
+              "publishing/about/", "publishing/rights/", "products/",
               "sitemap.xml", "robots.txt",
           ]
           for path in paths:
@@ -386,6 +392,8 @@ jobs:
                   if path == "":
                       assert "Art &amp; Decor" in body and "E-Books" in body and "Courses" in body, "Gallery sections missing"
                       assert 'href="./publishing/"' in body, "Publishing navigation link missing"
+                  if path == "products/":
+                      assert body.count("href=\\"../landing/") == 82, "Product directory must expose all 82 direct product links"
                   if path and path.startswith("publishing/"):
                       assert "<title>" in body and "</title>" in body, f"{path}: missing title"
                   print(f"PASS live {path or 'homepage'}")
