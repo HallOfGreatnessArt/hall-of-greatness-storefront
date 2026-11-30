@@ -59,7 +59,7 @@ def normalized(text: str) -> str:
 def test_local_homepage(browser):
     page = browser.new_page(locale="en-US")
     page.goto(LOCAL_BASE, wait_until="domcontentloaded")
-    page.wait_for_function("document.documentElement.dataset.language === 'en'")
+    page.wait_for_function("document.documentElement.dataset.languageReady === 'en' && document.documentElement.dataset.languageSelectorReady === 'true'")
     home_options = page.locator("#language-select").evaluate("(el) => Array.from(el.options).map(option => option.value)")
     assert "ar" in home_options, f"Arabic option missing from test registry: {home_options}"
     wait_language(page, "en", "ltr", "Visit Gumroad store ↗", require_ready=True)
@@ -165,7 +165,7 @@ def test_published_site(browser):
     page.on("console", lambda message: print(f"LIVE CONSOLE {message.type}: {message.text}") if message.type == "error" else None)
     page.goto(LIVE_BASE, wait_until="domcontentloaded", timeout=60000)
     page.locator("#language-select").wait_for(timeout=30000)
-    page.wait_for_function("document.documentElement.lang === 'en'", timeout=20000)
+    page.wait_for_function("document.documentElement.lang === 'en' && document.documentElement.dataset.languageReady === 'en' && document.documentElement.dataset.languageSelectorReady === 'true'", timeout=20000)
     options = page.locator("#language-select option").evaluate_all("(nodes) => nodes.map(n => n.value)")
     assert "ar" in options, f"Arabic missing from published homepage selector: {options}"
     page.select_option("#language-select", "ar")
