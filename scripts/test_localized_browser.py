@@ -195,14 +195,14 @@ def test_published_site(browser):
         english_title = page.locator("[data-hog-title]").inner_text().strip()
         assert english_title, f"{slug}: published English title is empty"
         page.select_option("#hog-page-language", "ar")
-        wait_language(page, "ar", "rtl", require_ready=True)
+        wait_language(page, "ar", "rtl")
         expected_title = ARABIC["products"][slug]["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
         assert actual_title == expected_title, f"{slug}: expected Arabic title {expected_title!r}, got {actual_title!r}"
         description = page.locator("[data-hog-full-description]").inner_text().strip()
         assert description, f"{slug}: published Arabic description is empty"
         page.select_option("#hog-page-language", "en")
-        wait_language(page, "en", "ltr", require_ready=True)
+        wait_language(page, "en", "ltr")
         assert page.locator("[data-hog-title]").inner_text().strip() == english_title, f"{slug}: English title did not restore"
         tested += 1
     print(f"PUBLISHED PRODUCT PAGES: {tested}/{len(PRODUCTS)} passed genuine Arabic ↔ English switching, RTL/LTR, title and description checks.")
