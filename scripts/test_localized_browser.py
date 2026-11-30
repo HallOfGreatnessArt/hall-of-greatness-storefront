@@ -32,6 +32,7 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
           );
           return document.documentElement.lang === lang &&
             document.documentElement.dir === dir &&
+            document.documentElement.dataset.languageReady === lang &&
             labelsReady;
         }""",
         arg=[code, direction, gumroad_label],
@@ -145,6 +146,9 @@ def test_all_product_pages(browser):
 
 def test_published_site(browser):
     page = browser.new_page(locale="en-US")
+    page.on("pageerror", lambda error: print(f"LIVE PAGE ERROR: {error}"))
+    page.on("requestfailed", lambda request: print(f"LIVE REQUEST FAILED: {request.url} :: {request.failure}"))
+    page.on("console", lambda message: print(f"LIVE CONSOLE {message.type}: {message.text}") if message.type == "error" else None)
     page.goto(LIVE_BASE, wait_until="domcontentloaded", timeout=60000)
     page.locator("#language-select").wait_for(timeout=30000)
     page.wait_for_function("document.documentElement.lang === 'en'", timeout=20000)
