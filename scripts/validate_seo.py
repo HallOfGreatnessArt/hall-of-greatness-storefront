@@ -88,5 +88,53 @@ assert set(locs) == expected, f"Sitemap mismatch: expected {len(expected)} URLs,
 image_entries = root.findall("sm:url/image:image", sm)
 assert len(image_entries) == len(published), f"Expected {len(published)} image entries, got {len(image_entries)}"
 
+# Regression coverage for the issues found in the 2026-11-30 JavaScript-rendered audit.
+audited_product_slugs = [
+    "a-shelter-of-love", "a-stairway-of-hands", "aurelle", "golden-flow",
+    "last-cry-of-earth", "roots-of-tenderness", "serenity", "silent-horizons",
+    "the-art-of-stillness", "the-coptic-soul-of-egypt", "the-golden-gaze",
+    "the-golden-veil-of-serenity", "the-humanity-legacy",
+    "the-light-we-leave-each-other", "the-queen-of-the-nile",
+    "the-tree-that-refused-to-die", "the-ai-black-box",
+    "the-humanity-test", "the-algorithm-empire",
+    "the-ai-power-game-understand-adapt-thrive",
+]
+audit_descriptions = []
+for slug in audited_product_slugs:
+    page = ROOT / "landing" / slug / "index.html"
+    parser = SEOParser()
+    parser.feed(page.read_text(encoding="utf-8"))
+    descriptions = [m.get("content", "").strip() for m in parser.meta
+                    if m.get("name", "").lower() == "description"]
+    assert len(descriptions) == 1, f"{page}: expected exactly one meta description"
+    description = descriptions[0]
+    assert 70 <= len(description) <= 160, f"{page}: meta description length {len(description)} outside 70-160"
+    audit_descriptions.append(description)
+assert len(audit_descriptions) == len(set(audit_descriptions)), "Duplicate descriptions remain in audited product pages"
+
+# The two broken internal links must point to the actual catalog landing slugs.
+heritage = (ROOT / "landing/egyptian-coptic-heritage/index.html").read_text(encoding="utf-8")
+legacy = (ROOT / "landing/the-humanity-legacy/index.html").read_text(encoding="utf-8")
+assert "../eternal-egypt-the-timeless-spirit-of-an-ancient-civilization/" in heritage
+assert "../eternal-egypt/" not in heritage
+assert "../a-bond-beyond-words-the-beauty-of-unconditional-love/" in legacy
+assert "../a-bond-beyond-words/" not in legacy
+assert (ROOT / "landing/eternal-egypt-the-timeless-spirit-of-an-ancient-civilization/index.html").is_file()
+assert (ROOT / "landing/a-bond-beyond-words-the-beauty-of-unconditional-love/index.html").is_file()
+
+# Keep page titles concise and heading hierarchy explicit on audited publishing pages.
+for relative, maximum in [
+    ("landing/the-ai-power-game-understand-adapt-thrive/index.html", 60),
+    ("publishing/index.html", 60),
+    ("publishing/rights/index.html", 60),
+]:
+    source = (ROOT / relative).read_text(encoding="utf-8")
+    parser = SEOParser()
+    parser.feed(source)
+    title = "".join(parser.title_text).strip()
+    assert len(title) <= maximum, f"{relative}: title too long ({len(title)})"
+books_page = (ROOT / "publishing/books/index.html").read_text(encoding="utf-8")
+assert '<h2 class="section-title">Explore the books</h2>' in books_page
+
 print(f"SEO validation passed: homepage + {len(published)} landing pages.")
 print(f"robots.txt passed; sitemap XML valid with {len(locs)} URLs and {len(image_entries)} image entries.")
