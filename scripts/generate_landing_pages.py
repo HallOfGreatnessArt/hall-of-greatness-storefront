@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
+EBOOK_COPY = json.loads((ROOT / "ebook-copy.json").read_text(encoding="utf-8"))
 PRODUCTS = {p["permalink"]: p for p in CATALOG["products"] if p.get("published")}
 USAGE = {
     "Humanity": "A meaningful focal point for homes, offices, educational spaces, galleries, and places where human stories matter.",
@@ -28,6 +29,10 @@ def money(value):
 def render(product):
     title = product["name"].strip()
     summary = product["summary"].strip()
+    if len(summary) < 70 or summary == ".":
+        editorial = EBOOK_COPY.get(product.get("permalink"), {}).get("en", {})
+        summary = editorial.get("overview", "").strip() or editorial.get("strapline", "").strip() or title
+    meta_description = summary if len(summary) <= 160 else summary[:157].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
     full_description = product.get("full_description", "").strip()
     full_description = re.sub(r"^\s*Share\s*(?:\r?\n)+", "", full_description, flags=re.I)
     description_paragraphs = [part.strip() for part in full_description.split("\n\n") if part.strip()]
@@ -76,7 +81,7 @@ def render(product):
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="{esc(summary[:250])}">
+<meta name="description" content="{esc(meta_description)}">
 <meta name="theme-color" content="#11110f">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="product"><meta property="og:title" content="{esc(title)} | HALL OF GREATNESS">
