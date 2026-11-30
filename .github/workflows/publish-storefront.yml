@@ -31,6 +31,7 @@ on:
       - "scripts/translate_catalog.py"
       - "scripts/validate_locales.py"
       - "scripts/test_localized_browser.py"
+      - "scripts/test_live_sitemap.py"
       - "locales/**"
       - "assets/i18n.js"
       - "assets/landing-i18n.js"
@@ -405,3 +406,6 @@ jobs:
                   print(f"PASS live {path or 'homepage'}")
           print("Live gallery and Publishing smoke checks passed.")
           PY
+
+      - name: Verify live sitemap and robots.txt using a Googlebot user agent
+        run: python scripts/test_live_sitemap.py
