@@ -2,16 +2,18 @@
 "use strict";
 const body=document.body, permalink=body.dataset.productPermalink||"";
 const select=document.getElementById("hog-page-language");
-let registry=[];
+let registry=[], applyVersion=0;
 async function init(){
- try{const r=await fetch("../../locales/languages.json");if(r.ok)registry=((await r.json()).languages||[]).filter(x=>x.code==="en"||x.available!==false);}catch(e){}
+ try{const r=await fetch("../../locales/languages.json",{cache:"no-store"});if(r.ok)registry=((await r.json()).languages||[]).filter(x=>x.code==="en"||x.available!==false);}catch(e){}
  if(select&&registry.length)select.innerHTML='<option value="auto">🌐 Auto</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
+  const version=++applyVersion;
   const lang=code==="auto"?auto():code;let data={};
-  if(lang!=="en"){try{const r=await fetch("../../locales/"+encodeURIComponent(lang)+".json");if(r.ok)data=await r.json();}catch(e){}}
-  const restoreSelectors=["[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];
+  if(lang!=="en"){try{const r=await fetch("../../locales/"+encodeURIComponent(lang)+".json",{cache:"no-store"});if(r.ok)data=await r.json();}catch(e){}}
+  if(version!==applyVersion)return;
+  const restoreSelectors=[".eyebrow",".section h2",".section p","[data-hog-full-description]","[data-hog-product-details]","[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];
   restoreSelectors.forEach(selector=>document.querySelectorAll(selector).forEach(el=>{if(el.dataset.hogDefaultHtml===undefined)el.dataset.hogDefaultHtml=el.innerHTML;el.innerHTML=el.dataset.hogDefaultHtml;}));
   if(document.documentElement.dataset.hogDefaultTitle===undefined)document.documentElement.dataset.hogDefaultTitle=document.title;
   document.title=document.documentElement.dataset.hogDefaultTitle;
