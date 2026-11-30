@@ -80,7 +80,7 @@ if actual_slugs != expected_slugs:
 for product in published:
     path = ROOT / "landing" / product["landing_slug"] / "index.html"
     page = path.read_text(encoding="utf-8")
-    if "</script>\\n" in page or "\\n</body>" in page or "\\n</html>" in page:
+    if r"\\n" in page:
         fail(f"literal backslash-n leaked into markup: {path}")
 
     parser = PageParser()
