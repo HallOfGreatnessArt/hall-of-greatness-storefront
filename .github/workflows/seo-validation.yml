@@ -19,6 +19,7 @@ on:
       - "landing/**"
       - "scripts/**"
       - ".github/workflows/seo-validation.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
