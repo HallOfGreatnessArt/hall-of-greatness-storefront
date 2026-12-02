@@ -1,10 +1,10 @@
 # HALL OF GREATNESS — Digital Art Gallery
 
-A mobile-first, responsive storefront for the HALL OF GREATNESS digital art catalogue.
+A mobile-first, responsive storefront for the HALL OF GREATNESS digital product catalogue.
 
 ## Contents
 - `index.html` — dark-and-gold gallery with featured works, live product covers, collections, search, and category filters.
-- `catalog-data.json` — catalogue snapshot of 37 product records: 33 individual artworks and 4 bundles; public Gumroad visibility must be checked separately. Unpublished drafts are excluded.
+- `catalog-data.json` — verified published-product catalogue; unpublished drafts are excluded.
 - `landing/` — individual product and collection landing pages.
 - `scripts/generate_landing_pages.py` — creates missing landing pages from the verified catalogue while preserving existing hand-crafted pages.
 - `locales/languages.json` and `locales/*.json` — registered languages, localized interface copy, and product descriptions.
@@ -15,6 +15,9 @@ A mobile-first, responsive storefront for the HALL OF GREATNESS digital art cata
 - `scripts/enhance_landing_pages.py` — adds localized full-description containers, product specifications, and RTL layout support to product pages.
 - `.github/workflows/publish-storefront.yml` — scheduled (every 15 minutes) and manually triggered catalogue sync, page generation, validation, and GitHub Pages deployment.
 - `scripts/sync_gumroad_catalog.py` — read-only Gumroad product sync that appends newly published products only; existing catalogue entries are not rewritten.
+
+## Storefront sections
+The gallery has four tag-driven sections: Art & Decor (`art-decor`), E-Books (`ebook`), Educational Courses (`course`), and Digital Lifestyle (`digital-lifestyle`) for wallpapers, custom icons, themes, and device-personalization products. Exact-permalink classifications are used only as a compatibility fallback when Gumroad tags do not identify a section.
 
 ## Product and account integrity
 The storefront is a presentation layer. It links to existing Gumroad product pages and does not change product names, prices, files, covers, bundle contents, or publication settings. The catalogue includes only published products from the connected Emad Alshayeb creator account.
