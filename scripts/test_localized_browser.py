@@ -126,7 +126,7 @@ def test_all_product_pages(browser):
             module = {
                 "ebook": "#reading-experience.ebook-experience",
                 "course": "#learning-experience.course-experience",
-                "digital-lifestyle": "#digital-lifestyle-experience.digital-lifestyle-experience",
+                "digital-lifestyle": "#digital-lifestyle-experience.lifestyle-experience",
             }[content_type]
             assert page.locator(module).count() == 1, f"{slug}: dedicated {content_type} module missing"
 
