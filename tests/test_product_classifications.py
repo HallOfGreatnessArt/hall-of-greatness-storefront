@@ -35,7 +35,7 @@ class ProductClassificationTests(unittest.TestCase):
                     "tags": [],
                 })
 
-    def test_existing_catalogue_is_classified_into_exactly_three_sections(self):
+    def test_existing_catalogue_is_classified_into_four_sections(self):
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
