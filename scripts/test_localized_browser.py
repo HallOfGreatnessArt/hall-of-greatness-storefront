@@ -28,7 +28,7 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
               const labelsReady = label === null || (
-                gumroadLinks.length === 3 &&
+                gumroadLinks.length === document.querySelectorAll("[data-gallery-unit]").length &&
                 gumroadLinks.every(link => link.textContent.trim() === label)
               );
               return document.documentElement.lang === lang &&
@@ -68,8 +68,9 @@ def test_local_homepage(browser):
     assert page.locator("#art-decor .head h2").inner_text() == "Art & Decor"
     assert page.locator("#ebooks .head h2").inner_text() == "E-Books"
     assert page.locator("#courses .head h2").inner_text() == "Educational Courses"
-    section_descriptions = [page.locator(f"#{section} .head p").inner_text() for section in ("art-decor", "ebooks", "courses")]
-    assert len(set(section_descriptions)) == 3, "Each storefront section must have its own description"
+    assert page.locator("#digital-lifestyle .head h2").inner_text() == "Digital Lifestyle"
+    section_descriptions = [page.locator(f"#{section} .head p").inner_text() for section in ("art-decor", "ebooks", "courses", "digital-lifestyle")]
+    assert len(set(section_descriptions)) == 4, "Each storefront section must have its own description"
 
     page.select_option("#language-select", "ar")
     wait_language(page, "ar", "rtl", "تفضل بزيارة متجر Gumroad ↗", require_ready=True)
@@ -78,9 +79,11 @@ def test_local_homepage(browser):
     assert page.locator("#art-decor .head h2").inner_text() == "الفن والديكور"
     assert page.locator("#ebooks .head h2").inner_text() == "الكتب الإلكترونية"
     assert page.locator("#courses .head h2").inner_text() == "الكورسات التعليمية"
+    assert page.locator("#digital-lifestyle .head h2").inner_text() == "الحياة الرقمية"
     assert page.locator("#ebook-search").get_attribute("placeholder") == "ابحث في الكتب الإلكترونية..."
     assert page.locator("#course-search").get_attribute("placeholder") == "ابحث في الكورسات التعليمية..."
-    for unit in ("art", "ebooks", "courses"):
+    assert page.locator("#digital-lifestyle-search").get_attribute("placeholder") == "ابحث في منتجات الحياة الرقمية..."
+    for unit in ("art", "ebooks", "courses", "digital-lifestyle"):
         actual_label = normalized(page.locator(f'[data-gallery-unit="{unit}"] .section-links a[href="https://alshayebemad.gumroad.com/"]').inner_text())
         assert actual_label.casefold() == "تفضل بزيارة متجر Gumroad ↗".casefold(), f"Arabic Gumroad label mismatch in {unit}: {actual_label!r}"
     assert page.locator("#artist").count() == 1
@@ -118,9 +121,13 @@ def test_all_product_pages(browser):
         assert original_title, f"{slug}: empty English product title"
         content_type = product.get("content_type", "art-decor")
         assert page.locator("body").get_attribute("data-content-type") == content_type, f"{slug}: content type marker mismatch"
-        if content_type in {"ebook", "course"}:
+        if content_type in {"ebook", "course", "digital-lifestyle"}:
             assert page.locator("#room-showcase, #printing, .purchase-strip").count() == 0, f"{slug}: art-only display or print copy leaked into {content_type}"
-            module = "#reading-experience.ebook-experience" if content_type == "ebook" else "#learning-experience.course-experience"
+            module = {
+                "ebook": "#reading-experience.ebook-experience",
+                "course": "#learning-experience.course-experience",
+                "digital-lifestyle": "#digital-lifestyle-experience.digital-lifestyle-experience",
+            }[content_type]
             assert page.locator(module).count() == 1, f"{slug}: dedicated {content_type} module missing"
 
         page.select_option("#hog-page-language", "ar")
