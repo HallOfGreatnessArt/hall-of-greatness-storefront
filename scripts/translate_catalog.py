@@ -294,12 +294,26 @@ for lang in REG:
             if not p.get("published") or not p.get("permalink"):
                 continue
             item=products.setdefault(p["permalink"],{})
-            if str(item.get("title_ar","")).strip():
+            existing_title=str(item.get("title_ar","")).strip()
+            # Never let an HTML entity emitted by a translation model corrupt a
+            # buyer-facing product title. Preserve the verified Gumroad name as
+            # the safe fallback; product names and brand wording must remain exact.
+            if existing_title:
+                if re.search(r"&(?:apos|amp|lt|gt|quot);", existing_title, flags=re.I):
+                    item["title_ar"]=str(p.get("name","")).strip()
+                    item["_title_translation_status"]="source-title-preserved-unsafe-entity"
+                    print(f"SAFE TITLE FALLBACK: {code}/{key}; preserved verified source product name.")
                 continue
             title_values=translate_many([p.get("name","")],code)
             if title_values and title_values[0].strip():
-                item["title_ar"]=title_values[0].strip()
-                item["_title_translation_status"]="machine-generated-unreviewed"
+                translated_title=title_values[0].strip()
+                if re.search(r"&(?:apos|amp|lt|gt|quot);", translated_title, flags=re.I):
+                    translated_title=str(p.get("name","")).strip()
+                    item["_title_translation_status"]="source-title-preserved-unsafe-entity"
+                    print(f"SAFE TITLE FALLBACK: {code}/{key}; preserved verified source product name.")
+                else:
+                    item["_title_translation_status"]="machine-generated-unreviewed"
+                item["title_ar"]=translated_title
 
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(old,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
