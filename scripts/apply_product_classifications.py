@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Classify published Gumroad catalogue products into the three storefront sections.
+"""Classify published Gumroad catalogue products into the four storefront sections.
 
 Gumroad API tags are authoritative when they identify a section. The exact-
 permalink manifest is a compatibility fallback for the already-published
@@ -31,8 +31,21 @@ TAG_TYPES = {
     "online-course": "course",
     "educational-course": "course",
     "training": "course",
+    "digital-lifestyle": "digital-lifestyle",
+    "digital-products": "digital-lifestyle",
+    "device-customization": "digital-lifestyle",
+    "phone-wallpapers": "digital-lifestyle",
+    "app-icons": "digital-lifestyle",
+    "custom-icons": "digital-lifestyle",
+    "iphone-icons": "digital-lifestyle",
+    "android-custom": "digital-lifestyle",
+    "mobile-design": "digital-lifestyle",
+    "smartphone-themes": "digital-lifestyle",
+    "mobile-themes": "digital-lifestyle",
+    "desktop-wallpapers": "digital-lifestyle",
+    "computer-wallpapers": "digital-lifestyle",
 }
-CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses"}
+CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses", "digital-lifestyle": "digital-lifestyle"}
 VALID_TYPES = set(CANONICAL_TAG)
 
 
@@ -103,6 +116,8 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
             tags.append(canonical)
         product["tags"] = tags
         product["content_type"] = content_type
+        if fallback and fallback.get("category"):
+            product["category"] = str(fallback["category"])
         applied += 1
     return applied
 

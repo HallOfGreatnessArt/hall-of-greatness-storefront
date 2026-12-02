@@ -2,7 +2,7 @@
   "source": "Public Gumroad product page (no OAuth)",
   "account": "Emad Alshayeb",
   "verified_at": "2026-12-02",
-  "product_count": 82,
+  "product_count": 83,
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
@@ -3098,6 +3098,42 @@
       "content_type": "art-decor",
       "pay_what_you_want": false,
       "currency": "usd"
+    },
+    {
+      "name": "4K Luxury Wallpapers & Custom App Icons",
+      "price_usd": 6.0,
+      "url": "https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons",
+      "permalink": "qaffby",
+      "published": true,
+      "is_bundle": false,
+      "pay_what_you_want": false,
+      "currency": "usd",
+      "category": "Digital Lifestyle",
+      "landing_slug": "4k-luxury-wallpapers-custom-app-icons",
+      "cover_url": "https://public-files.gumroad.com/wkiyzw7j4pg88kd295rzsib4xfk7",
+      "summary": "A coordinated luxury phone makeover: 20 high-resolution portrait wallpapers, 50 matching PNG app icons and a setup guide. Two ZIP downloads for personal device customization.",
+      "product_details": {
+        "wallpapers": "20 PNG files · 1290 × 2796 px",
+        "custom_app_icons": "50 PNG files · 1024 × 1024 px",
+        "files_included": "Two ZIP downloads: wallpapers; app icons and setup guide",
+        "compatibility": "iPhone and supported Android customization options",
+        "license": "Personal use only"
+      },
+      "full_description": "Give your phone a refined, coordinated look.\n\nBring a touch of quiet luxury to your everyday screen with a coordinated collection of dark, elegant phone wallpapers and custom app icons. Designed around rich tones, geometric details and metallic-inspired accents, this set helps create a clean, polished look across your home and lock screens.\n\nWHAT'S INCLUDED\n\n20 portrait phone wallpapers in PNG format, each supplied at 1290 × 2796 pixels. The collection explores obsidian black, midnight sapphire, burgundy, emerald, charcoal and bronze-inspired palettes, with text-free designs that leave room for your clock and widgets.\n\n50 custom app icons in PNG format, each supplied at 1024 × 1024 pixels, covering everyday essentials, social, media, productivity and AI-related apps.\n\nSetup and usage guide with practical steps for downloading the files, applying wallpapers and setting up custom icons on supported devices.\n\nHOW TO USE YOUR COLLECTION\n\nDownload both ZIP files and extract them on your device. Choose a wallpaper and save it to your photo library. Apply it to your lock screen or home screen. Use the included guide to set up custom icons. On iPhone, this may involve the Shortcuts app; Android steps depend on your device, launcher and customization options.\n\nFILES AND DELIVERY\n\nYour purchase includes two ZIP downloads: one containing the wallpaper collection and one containing the app icons and setup guide. This is a digital product; no physical item will be shipped. Files are available to download after purchase.\n\nLICENSE\n\nFor personal use on your own devices only. You may not resell, redistribute, share, sublicense or upload the original files, in whole or in part.\n\nPlease note: Wallpaper files are 1290 × 2796 pixels. They are high-resolution portrait wallpapers, but this pixel size is not the standard 4K UHD resolution. Device display, icon customization features and setup steps may vary by model and operating system.",
+      "tags": [
+        "digital-download",
+        "phone-wallpapers",
+        "dark-aesthetic",
+        "app-icons",
+        "luxury-wallpaper",
+        "iphone-icons",
+        "android-custom",
+        "custom-icons",
+        "gold-aesthetic",
+        "mobile-design",
+        "digital-lifestyle"
+      ],
+      "content_type": "digital-lifestyle"
     }
   ],
   "metadata_updated_at": "2026-11-09"

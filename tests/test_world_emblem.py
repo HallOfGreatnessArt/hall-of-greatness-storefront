@@ -28,12 +28,12 @@ def check_viewport(browser, width, height):
     assert page.locator(".hog-wordmark").inner_text() == "HALL OF GREATNESS"
     assert language.is_visible()
     nav_links = nav.locator("a")
-    assert nav_links.count() == 5, f"Expected five primary navigation links, found {nav_links.count()}"
-    assert [link.get_attribute("href") for link in nav_links.all()] == ["#art-decor", "#ebooks", "#courses", "./publishing/", "#artist"]
+    assert nav_links.count() == 6, f"Expected six primary navigation links, found {nav_links.count()}"
+    assert [link.get_attribute("href") for link in nav_links.all()] == ["#art-decor", "#ebooks", "#courses", "#digital-lifestyle", "./publishing/", "#artist"]
     assert all(link.is_visible() for link in nav.locator("a").all())
     assert page.locator("#art-tools #art-search").count() == 1
     assert page.locator("#art-tools #art-filters").count() == 1
-    for section in ("art-decor", "ebooks", "courses", "artist"):
+    for section in ("art-decor", "ebooks", "courses", "digital-lifestyle", "artist"):
         assert page.locator(f"#{section}").count() == 1
 
     initial_height = header.evaluate("(el)=>el.getBoundingClientRect().height")

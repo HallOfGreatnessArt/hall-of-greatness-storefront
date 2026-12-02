@@ -1,10 +1,21 @@
 {
-  "schema_version": 2,
-  "description": "Three-section product taxonomy for HALL OF GREATNESS. Gumroad tags are authoritative when present; this exact-permalink registry preserves the classification of the existing published catalogue.",
+  "schema_version": 3,
+  "description": "Four-section product taxonomy for HALL OF GREATNESS. Gumroad tags are authoritative when present; this exact-permalink registry preserves classifications for products whose tags do not identify a storefront section.",
   "tag_taxonomy": {
     "art-decor": "art-decor",
     "ebooks": "ebook",
-    "courses": "course"
+    "courses": "course",
+    "digital-lifestyle": "digital-lifestyle",
+    "phone-wallpapers": "digital-lifestyle",
+    "app-icons": "digital-lifestyle",
+    "custom-icons": "digital-lifestyle",
+    "iphone-icons": "digital-lifestyle",
+    "android-custom": "digital-lifestyle",
+    "mobile-design": "digital-lifestyle",
+    "smartphone-themes": "digital-lifestyle",
+    "mobile-themes": "digital-lifestyle",
+    "desktop-wallpapers": "digital-lifestyle",
+    "computer-wallpapers": "digital-lifestyle"
   },
   "products": {
     "oubirh": {
@@ -431,6 +442,13 @@
       "content_type": "art-decor",
       "tags": [
         "art-decor"
+      ]
+    },
+    "qaffby": {
+      "content_type": "digital-lifestyle",
+      "category": "Digital Lifestyle",
+      "tags": [
+        "digital-lifestyle"
       ]
     }
   }

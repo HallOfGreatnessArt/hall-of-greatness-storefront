@@ -65,6 +65,10 @@ jobs:
       - name: Check Python script syntax
         run: python -m compileall -q scripts
 
+      - name: Test four-section product classification and the verified Digital Lifestyle product
+        if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
+        run: python tests/test_product_classifications.py
+
       - name: Test Gumroad product-detail extraction boundaries
         if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
         run: python tests/test_gumroad_product_detail_extraction.py
