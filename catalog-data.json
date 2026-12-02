@@ -3130,8 +3130,10 @@
         "android-custom",
         "custom-icons",
         "gold-aesthetic",
-        "mobile-design"
-      ]
+        "mobile-design",
+        "digital-lifestyle"
+      ],
+      "content_type": "digital-lifestyle"
     }
   ],
   "metadata_updated_at": "2026-11-09"
