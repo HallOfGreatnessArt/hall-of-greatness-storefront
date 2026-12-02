@@ -64,6 +64,12 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
 
+    def test_device_customization_tags_are_supported(self):
+        catalog = {"products": [{"permalink": "device-kit", "published": True, "tags": ["phone-wallpapers", "app-icons"]}]}
+        apply_classifications(catalog, {"products": {}})
+        self.assertEqual(catalog["products"][0]["content_type"], "digital-lifestyle")
+        self.assertIn("digital-lifestyle", catalog["products"][0]["tags"])
+
     def test_digital_lifestyle_tag_is_supported(self):
         catalog = {"products": [{"permalink": "phone-kit", "published": True, "tags": ["digital-lifestyle"]}]}
         apply_classifications(catalog, {"products": {}})
