@@ -28,7 +28,7 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
               const labelsReady = label === null || (
-                gumroadLinks.length === document.querySelectorAll("[data-gallery-unit]").length &&
+                gumroadLinks.length === document.querySelectorAll('[data-gallery-unit]:not([data-gallery-unit="about"])').length &&
                 gumroadLinks.every(link => link.textContent.trim() === label)
               );
               return document.documentElement.lang === lang &&
