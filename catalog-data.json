@@ -6,7 +6,7 @@
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
-      "price_usd": 10,
+      "price_usd": 10.0,
       "url": "https://alshayebemad.gumroad.com/l/oubirh",
       "permalink": "oubirh",
       "published": true,
@@ -53,7 +53,7 @@
     },
     {
       "name": "EGYPTIAN & COPTIC HERITAGE",
-      "price_usd": 10,
+      "price_usd": 10.0,
       "url": "https://alshayebemad.gumroad.com/l/hqpird",
       "permalink": "hqpird",
       "published": true,
@@ -95,7 +95,7 @@
     },
     {
       "name": "THE HUMANITY LEGACY",
-      "price_usd": 10,
+      "price_usd": 10.0,
       "url": "https://alshayebemad.gumroad.com/l/wdtvt",
       "permalink": "wdtvt",
       "published": true,
@@ -144,7 +144,7 @@
     },
     {
       "name": "THE ART OF STILLNESS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFSTILLNESS",
       "permalink": "mxrljy",
       "published": true,
@@ -180,7 +180,7 @@
     },
     {
       "name": "GEOMETRY OF ELEGANCE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/GEOMETRYOFELEGANCE",
       "permalink": "gusqyc",
       "published": true,
@@ -216,7 +216,7 @@
     },
     {
       "name": "CITIES OF TOMORROW   Where Innovation Meets Imagination",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/CITIESOFTOMORROW",
       "permalink": "aenwi",
       "published": true,
@@ -252,7 +252,7 @@
     },
     {
       "name": "NATURE'S MAJESTY   The Timeless Beauty of Nature",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/NATURESMAJESTY",
       "permalink": "gynmhv",
       "published": true,
@@ -288,7 +288,7 @@
     },
     {
       "name": "MEDITERRANEAN DREAMS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/MEDITERRANEANDREAMS",
       "permalink": "jrsgce",
       "published": true,
@@ -325,7 +325,7 @@
     },
     {
       "name": "SILENT HORIZONS .",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/SILENTHORIZONS",
       "permalink": "ukxrmq",
       "published": true,
@@ -362,7 +362,7 @@
     },
     {
       "name": "GOLDEN FLOW   The Art of Timeless Luxury",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/GOLDENFLOW",
       "permalink": "yhkokf",
       "published": true,
@@ -399,7 +399,7 @@
     },
     {
       "name": "BEYOND THE UNIVERSE 🌏 ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/nxkxyq",
       "permalink": "nxkxyq",
       "published": true,
@@ -436,7 +436,7 @@
     },
     {
       "name": "A Shelter of Love ♥ ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/AShelterofLove",
       "permalink": "mzlqxg",
       "published": true,
@@ -472,7 +472,7 @@
     },
     {
       "name": "The Celestial Garden – A Dance Beneath the Moon",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/etqsav",
       "permalink": "etqsav",
       "published": true,
@@ -508,7 +508,7 @@
     },
     {
       "name": "THE GOLDEN VEIL OF SERENITY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/TheGoldenVeilofSerenity",
       "permalink": "vwrllor",
       "published": true,
@@ -544,7 +544,7 @@
     },
     {
       "name": "THE HAND THAT HOLDS TOMORROW",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/gkwadk",
       "permalink": "gkwadk",
       "published": true,
@@ -581,7 +581,7 @@
     },
     {
       "name": "THE GOLDEN THREAD OF HUMANITY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEGOLDENTHREADOFHUMANITY",
       "permalink": "rglfun",
       "published": true,
@@ -617,7 +617,7 @@
     },
     {
       "name": "ROOTS OF TENDERNESS ♥ ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/ROOTSOFTENDERNESS",
       "permalink": "cotnkm",
       "published": true,
@@ -653,7 +653,7 @@
     },
     {
       "name": "AURELLE 👑 ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/AURELLE",
       "permalink": "kaztbw",
       "published": true,
@@ -689,7 +689,7 @@
     },
     {
       "name": "THE ART OF INNER PEACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFINNERPEACE",
       "permalink": "cuitvq",
       "published": true,
@@ -726,7 +726,7 @@
     },
     {
       "name": "SERENITY 🤍",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/SERENITY",
       "permalink": "rabhc",
       "published": true,
@@ -762,7 +762,7 @@
     },
     {
       "name": "THE TREE THAT REFUSED TO DIE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THETREETHATREFUSEDTODIE",
       "permalink": "ycltf",
       "published": true,
@@ -798,7 +798,7 @@
     },
     {
       "name": "THE LIGHT WE LEAVE EACH OTHER 🕯 ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/bctcdz",
       "permalink": "bctcdz",
       "published": true,
@@ -834,7 +834,7 @@
     },
     {
       "name": "A STAIRWAY OF HANDS ✊️",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/msuzc",
       "permalink": "msuzc",
       "published": true,
@@ -871,7 +871,7 @@
     },
     {
       "name": "THE LEGACY OF GENERATIONS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THELEGACYOFGENERATIONS",
       "permalink": "tzlsv",
       "published": true,
@@ -907,7 +907,7 @@
     },
     {
       "name": "The Mediterranean Muse",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/TheMediterraneanMuse",
       "permalink": "bgqxwm",
       "published": true,
@@ -943,7 +943,7 @@
     },
     {
       "name": "Last Cry of Earth 🌏 ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/LastCryofEarth",
       "permalink": "aedllm",
       "published": true,
@@ -980,7 +980,7 @@
     },
     {
       "name": "THE GOLDEN GAZE 👁 ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/TheGoldenGaze",
       "permalink": "smuewa",
       "published": true,
@@ -1016,7 +1016,7 @@
     },
     {
       "name": "The Queen Of The Nile 👑 ",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/TheQueenOfTheNile",
       "permalink": "jzjbrg",
       "published": true,
@@ -1052,7 +1052,7 @@
     },
     {
       "name": "The Coptic Soul of Egypt",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/TheCopticSoulofEgypt",
       "permalink": "csyqhm",
       "published": true,
@@ -1088,7 +1088,7 @@
     },
     {
       "name": "THE NILE'S ETERNAL GRACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THENILESETERNALGRACE",
       "permalink": "jvffaq",
       "published": true,
@@ -1123,7 +1123,7 @@
     },
     {
       "name": "A BOND BEYOND WORDS The Beauty of Unconditional Love",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/ABONDBEYONDWORDS",
       "permalink": "kjclzu",
       "published": true,
@@ -1160,7 +1160,7 @@
     },
     {
       "name": "GLOBAL ART & IMAGINATION",
-      "price_usd": 10,
+      "price_usd": 10.0,
       "url": "https://alshayebemad.gumroad.com/l/xvccaj",
       "permalink": "xvccaj",
       "published": true,
@@ -1208,7 +1208,7 @@
     },
     {
       "name": "ETERNAL EGYPT The Timeless Spirit of an Ancient Civilization",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/EternalEgypt",
       "permalink": "wjxgxb",
       "published": true,
@@ -1248,7 +1248,7 @@
     },
     {
       "name": "THE CLOCKMAKER'S DREAM",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THECLOCKMAKERSDREAM",
       "permalink": "fgdpqp",
       "published": true,
@@ -1283,7 +1283,7 @@
     },
     {
       "name": "THE FIRST LIGHT",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/TheFirstLight",
       "permalink": "ngqan",
       "published": true,
@@ -1319,7 +1319,7 @@
     },
     {
       "name": "A PRAYER FOR TOMORROW",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/APRAYERFORTOMORROW",
       "permalink": "wgojq",
       "published": true,
@@ -1355,7 +1355,7 @@
     },
     {
       "name": "AHLAN RAMADAN 🌙",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/AhlanRamadan",
       "permalink": "gljhyf",
       "published": true,
@@ -1392,7 +1392,7 @@
     },
     {
       "name": "THE COURAGE TO BEGIN AGAIN",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THECOURAGETOBEGINAGAIN",
       "permalink": "dveiqu",
       "published": true,
@@ -1429,7 +1429,7 @@
     },
     {
       "name": "A WORLD BUILT ON KINDNESS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/AWORLDBUILTONKINDNESS",
       "permalink": "bqgrph",
       "published": true,
@@ -1466,7 +1466,7 @@
     },
     {
       "name": "THE LAST EMBRACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THELASTEMBRACE",
       "permalink": "wpottc",
       "published": true,
@@ -1504,7 +1504,7 @@
     },
     {
       "name": "THE TREE OF FAITH",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THETREEOFFAITH",
       "permalink": "lvrxre",
       "published": true,
@@ -1540,7 +1540,7 @@
     },
     {
       "name": "PLANTING TOMORROW",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/PLANTINGTOMORROW",
       "permalink": "csytag",
       "published": true,
@@ -1576,7 +1576,7 @@
     },
     {
       "name": "THE BRIDGE OF HOPE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEBRIDGEOFHOPE",
       "permalink": "dtgnt",
       "published": true,
@@ -1612,7 +1612,7 @@
     },
     {
       "name": "A WORLD BLESSED WITH PEACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/AWORLDBLESSEDWITHPEACE",
       "permalink": "mfpenw",
       "published": true,
@@ -1648,7 +1648,7 @@
     },
     {
       "name": "THE DOOR OF MERCY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEDOOROFMERCY",
       "permalink": "oyzmq",
       "published": true,
@@ -1684,7 +1684,7 @@
     },
     {
       "name": "THE GIFT OF ANOTHER DAY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEGIFTOFANOTHERDAY",
       "permalink": "ygyyhg",
       "published": true,
@@ -1720,7 +1720,7 @@
     },
     {
       "name": "THE WORLD WE PRAY FOR",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEWORLDWEPRAYFOR",
       "permalink": "dovnhc",
       "published": true,
@@ -1756,7 +1756,7 @@
     },
     {
       "name": "THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE",
-      "price_usd": 7,
+      "price_usd": 7.0,
       "url": "https://alshayebemad.gumroad.com/l/THEAIPOWERGAME",
       "permalink": "isbsay",
       "published": true,
@@ -1791,7 +1791,7 @@
     },
     {
       "name": "THE LAST LIBRARY OF HUMANITY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THELASTLIBRARYOFHUMANITY",
       "permalink": "xqeqaf",
       "published": true,
@@ -1829,7 +1829,7 @@
     },
     {
       "name": "THE ARCHITECTURE OF SILENCE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEARCHITECTUREOFSILENCE",
       "permalink": "auccyj",
       "published": true,
@@ -1867,7 +1867,7 @@
     },
     {
       "name": "THE GARDEN OF IMPOSSIBLE FLOWERS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/lgrqvk",
       "permalink": "lgrqvk",
       "published": true,
@@ -1905,7 +1905,7 @@
     },
     {
       "name": "JAZZ AFTER MIDNIGHT",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/bdtgaq",
       "permalink": "bdtgaq",
       "published": true,
@@ -1943,7 +1943,7 @@
     },
     {
       "name": "THE HANDS THAT HEAL THE WORLD",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEHANDSTHATHEALTHEWORLD",
       "permalink": "hjheeq",
       "published": true,
@@ -1981,7 +1981,7 @@
     },
     {
       "name": "WHEN HUMANITY BECOMES ONE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/WHENHUMANITYBECOMESONE",
       "permalink": "pfpru",
       "published": true,
@@ -2018,7 +2018,7 @@
     },
     {
       "name": "THE GUARDIANS OF TOMORROW",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEGUARDIANSOFTOMORROW",
       "permalink": "frjnal",
       "published": true,
@@ -2056,7 +2056,7 @@
     },
     {
       "name": "A THOUSAND HEARTS, ONE HOPE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/ATHOUSANDHEARTSONEHOPE",
       "permalink": "pmfah",
       "published": true,
@@ -2094,7 +2094,7 @@
     },
     {
       "name": "THE SILENT HEROES",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THESILENTHEROES",
       "permalink": "aaiaau",
       "published": true,
@@ -2132,7 +2132,7 @@
     },
     {
       "name": "THE BRIDGE OF A THOUSAND SOULS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEBRIDGEOFATHOUSANDSOULS",
       "permalink": "sngdim",
       "published": true,
@@ -2169,7 +2169,7 @@
     },
     {
       "name": "THE LIGHT BETWEEN GENERATIONS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THELIGHTBETWEENGENERATIONS",
       "permalink": "kmnqsqe",
       "published": true,
@@ -2207,7 +2207,7 @@
     },
     {
       "name": "THE GUIDING STAR",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/wcgqob",
       "permalink": "wcgqob",
       "published": true,
@@ -2243,7 +2243,7 @@
     },
     {
       "name": "The AI Black Box",
-      "price_usd": 7,
+      "price_usd": 7.0,
       "url": "https://alshayebemad.gumroad.com/l/Theaiblackbox",
       "permalink": "qsznm",
       "published": true,
@@ -2278,7 +2278,7 @@
     },
     {
       "name": "The Humanity Test",
-      "price_usd": 7,
+      "price_usd": 7.0,
       "url": "https://alshayebemad.gumroad.com/l/TheHumanityTest",
       "permalink": "wdwtbf",
       "published": true,
@@ -2313,7 +2313,7 @@
     },
     {
       "name": "THE ALGORITHM EMPIRE",
-      "price_usd": 7,
+      "price_usd": 7.0,
       "url": "https://alshayebemad.gumroad.com/l/THEALGORITHMEMPIRE",
       "permalink": "ylxtub",
       "published": true,
@@ -2348,7 +2348,7 @@
     },
     {
       "name": "THE LAST JOB ?",
-      "price_usd": 7,
+      "price_usd": 7.0,
       "url": "https://alshayebemad.gumroad.com/l/THELASTJOB",
       "permalink": "qccitx",
       "published": true,
@@ -2383,7 +2383,7 @@
     },
     {
       "name": "THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION",
-      "price_usd": 15,
+      "price_usd": 15.0,
       "url": "https://alshayebemad.gumroad.com/l/THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION",
       "permalink": "wydjxz",
       "published": true,
@@ -2431,7 +2431,7 @@
     },
     {
       "name": "ROOTED IN LIGHT",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/ROOTEDINLIGHT",
       "permalink": "padpwr",
       "published": true,
@@ -2471,7 +2471,7 @@
     },
     {
       "name": "THE PATH OF GRACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEPATHOFGRACE",
       "permalink": "uprzbi",
       "published": true,
@@ -2511,7 +2511,7 @@
     },
     {
       "name": "WHERE HOPE TAKES ROOT",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/WHEREHOPETAKESROOT",
       "permalink": "kwwilq",
       "published": true,
@@ -2551,7 +2551,7 @@
     },
     {
       "name": "BEYOND THE SILENCE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/BEYONDTHESILENCE",
       "permalink": "qppmkg",
       "published": true,
@@ -2591,7 +2591,7 @@
     },
     {
       "name": "WHERE THE EARTH REMEMBERS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/WHERETHEEARTHREMEMBERS",
       "permalink": "axwtec",
       "published": true,
@@ -2631,7 +2631,7 @@
     },
     {
       "name": "AZURE WHISPER",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/AZUREWHISPER",
       "permalink": "mstqgf",
       "published": true,
@@ -2671,7 +2671,7 @@
     },
     {
       "name": "A LEGACY IN OUR HANDS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/ALEGACYINOURHANDS",
       "permalink": "yeyujq",
       "published": true,
@@ -2711,7 +2711,7 @@
     },
     {
       "name": "THE QUIET EMBRACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEQUIETEMBRACE",
       "permalink": "idekm",
       "published": true,
@@ -2750,7 +2750,7 @@
     },
     {
       "name": "THE GIFT OF LOVE ♥",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEGIFTOFLOVE",
       "permalink": "xlyziq",
       "published": true,
@@ -2789,7 +2789,7 @@
     },
     {
       "name": "THE RISE OF KINDNESS",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THERISEOFKINDNESS",
       "permalink": "mpjth",
       "published": true,
@@ -2828,7 +2828,7 @@
     },
     {
       "name": "THE SANCTUARY OF LOVE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THESANCTUARYOFLOVE",
       "permalink": "hlwczy",
       "published": true,
@@ -2867,7 +2867,7 @@
     },
     {
       "name": "THE EMBRACE OF ETERNITY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEEMBRACEOFETERNITY",
       "permalink": "rlvhbo",
       "published": true,
@@ -2906,7 +2906,7 @@
     },
     {
       "name": "HARMONY IN MOTION",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/HARMONYINMOTION",
       "permalink": "kvdyrb",
       "published": true,
@@ -2945,7 +2945,7 @@
     },
     {
       "name": "THE AWAKENING OF GRACE",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEAWAKENINGOFGRACE",
       "permalink": "utvkva",
       "published": true,
@@ -2984,7 +2984,7 @@
     },
     {
       "name": "THE ART OF LIFTING EACH OTHER",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFLIFTINGEACHOTHER",
       "permalink": "nmewgt",
       "published": true,
@@ -3023,7 +3023,7 @@
     },
     {
       "name": "THE GOLDEN THREAD OF CONNECTION",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/THEGOLDENTHREADOFCONNECTION",
       "permalink": "gadozo",
       "published": true,
@@ -3062,7 +3062,7 @@
     },
     {
       "name": "EMBRACE OF ETERNITY",
-      "price_usd": 2,
+      "price_usd": 2.0,
       "url": "https://alshayebemad.gumroad.com/l/EMBRACEOFETERNITY",
       "permalink": "dynbtp",
       "published": true,
@@ -3101,7 +3101,7 @@
     },
     {
       "name": "4K Luxury Wallpapers & Custom App Icons",
-      "price_usd": 6,
+      "price_usd": 6.0,
       "url": "https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons",
       "permalink": "qaffby",
       "published": true,
