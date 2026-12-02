@@ -152,12 +152,12 @@ for product in published:
     if content_type == "art-decor":
         if 'id="printing"' not in page or 'id="room-showcase"' not in page:
             fail(f"{path}: art product missing print guidance or artwork presentation")
-    elif content_type in {"ebook", "course"}:
+    elif content_type in {"ebook", "course", "digital-lifestyle"}:
         forbidden = ('id="room-showcase"', 'id="printing"', 'class="purchase-strip"', "Imagine it in a refined frame", "Make the artwork part of your space", "More than decoration. A feeling that stays.", "Let your space tell a story.")
         leaked = [phrase for phrase in forbidden if phrase in page]
         if leaked:
             fail(f"{path}: art-only presentation leaked into {content_type} page: {leaked}")
-        expected = "ebook-experience" if content_type == "ebook" else "course-experience"
+        expected = {"ebook": "ebook-experience", "course": "course-experience", "digital-lifestyle": "digital-lifestyle-experience"}[content_type]
         if expected not in page:
             fail(f"{path}: missing dedicated {content_type} experience module")
     else:
