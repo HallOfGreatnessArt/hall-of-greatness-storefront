@@ -86,7 +86,7 @@ jobs:
           }
           python scripts/sync_gumroad_catalog.py
 
-      - name: Classify products into Art & Decor, E-Books and Courses
+      - name: Classify products into Art & Decor, E-Books, Courses and Digital Lifestyle
         run: |
           set -euo pipefail
           python scripts/apply_product_classifications.py
