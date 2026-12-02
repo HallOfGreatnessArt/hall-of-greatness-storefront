@@ -18,6 +18,7 @@ USAGE = {
     "Elegance": "A refined accent for living rooms, bedrooms, offices, boutique hotels, wellness spaces, and considered interiors.",
     "Global": "An expressive statement for homes, creative studios, offices, hospitality spaces, and interiors shaped by imagination.",
     "Collection": "A coordinated art collection for homes, offices, hotels, galleries, reception areas, and curated interiors.",
+    "Digital Lifestyle": "A polished digital experience for smartphones, tablets, computers, and the personal spaces where everyday technology becomes part of your style.",
 }
 
 def esc(value):
@@ -75,8 +76,9 @@ def render(product):
   <p>{bundle_intro}</p>
   <ul class="contents">{''.join(items)}</ul>
 </section>"""
-    subtitle = ("The complete five-book collection on artificial intelligence" if product.get("content_type") == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if product.get("content_type") == "ebook" else "An original digital artwork from HALL OF GREATNESS")
-    digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection." if product.get("content_type") == "ebook" else "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+    lifestyle = product.get("content_type") == "digital-lifestyle"
+    subtitle = ("The complete five-book collection on artificial intelligence" if product.get("content_type") == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if product.get("content_type") == "ebook" else "A digital lifestyle collection for personal device customization" if lifestyle else "An original digital artwork from HALL OF GREATNESS")
+    digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection." if product.get("content_type") == "ebook" else "This is a digital device-customization product. No physical item will be shipped. After purchase, download the supplied wallpaper and icon files and follow the included setup guide. Compatibility and customization steps may vary by device and operating system; review the product specifications and personal-use license before purchase." if lifestyle else "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
     return f'''<!doctype html>
 <html lang="en">
 <head>
