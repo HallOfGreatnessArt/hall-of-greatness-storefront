@@ -5,7 +5,17 @@
     "art-decor": "art-decor",
     "ebooks": "ebook",
     "courses": "course",
-    "digital-lifestyle": "digital-lifestyle"
+    "digital-lifestyle": "digital-lifestyle",
+    "phone-wallpapers": "digital-lifestyle",
+    "app-icons": "digital-lifestyle",
+    "custom-icons": "digital-lifestyle",
+    "iphone-icons": "digital-lifestyle",
+    "android-custom": "digital-lifestyle",
+    "mobile-design": "digital-lifestyle",
+    "smartphone-themes": "digital-lifestyle",
+    "mobile-themes": "digital-lifestyle",
+    "desktop-wallpapers": "digital-lifestyle",
+    "computer-wallpapers": "digital-lifestyle"
   },
   "products": {
     "oubirh": {
