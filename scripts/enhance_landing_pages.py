@@ -146,7 +146,8 @@ for path in pages:
     is_art = content_type == "art-decor"
     is_ebook = content_type == "ebook"
     is_course = content_type == "course"
-    if content_type not in {"art-decor", "ebook", "course"}:
+    is_lifestyle = content_type == "digital-lifestyle"
+    if content_type not in {"art-decor", "ebook", "course", "digital-lifestyle"}:
         raise SystemExit(f"Unknown content_type for {path}: {content_type!r}")
     permalink = str(product.get("permalink", ""))
     if permalink:
@@ -219,7 +220,7 @@ for path in pages:
         page = page.replace("</body>", '<script src="../../assets/landing-i18n.js" defer></script>\n</body>', 1)
     if "</style>" in page:
         if ".product-experience" not in page:
-            page = page.replace("</style>", "\n/* Product-category learning and reading modules */\n.product-experience{margin:30px 0;padding:28px;border:1px solid var(--line);background:linear-gradient(135deg,#1d2422,#171b19)}\n.ebook-experience{border-color:#398d88;background:linear-gradient(135deg,#132f30,#171d1d)}\n.course-experience{border-color:#8762b5;background:linear-gradient(135deg,#2a2038,#191720)}\n.experience-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}\n.experience-points>div{padding:16px;border:1px solid #ffffff22;background:#ffffff08}\n.experience-points strong{display:block;color:#b8e8e2;font:600 15px Georgia;margin-bottom:8px}\n.course-experience .experience-points strong{color:#dfcaff}\n.experience-points p{font:14px/1.7 Arial,sans-serif!important;margin:0}\n.digital-delivery{border-left:3px solid #398d88;padding-left:22px}\n.course-experience~.digital-delivery{border-left-color:#8762b5}\n@media(max-width:760px){.product-experience{padding:18px}.experience-points{grid-template-columns:1fr}.digital-delivery{padding-left:16px}}\n" + "\n</style>", 1)
+            page = page.replace("</style>", "\n/* Product-category learning and reading modules */\n.product-experience{margin:30px 0;padding:28px;border:1px solid var(--line);background:linear-gradient(135deg,#1d2422,#171b19)}\n.ebook-experience{border-color:#398d88;background:linear-gradient(135deg,#132f30,#171d1d)}\n.course-experience{border-color:#8762b5;background:linear-gradient(135deg,#2a2038,#191720)}\n.lifestyle-experience{border-color:#4c9b78;background:linear-gradient(135deg,#12382d,#17271f)}\n.lifestyle-experience .experience-points strong{color:#bce8d2}\n.experience-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}\n.experience-points>div{padding:16px;border:1px solid #ffffff22;background:#ffffff08}\n.experience-points strong{display:block;color:#b8e8e2;font:600 15px Georgia;margin-bottom:8px}\n.course-experience .experience-points strong{color:#dfcaff}\n.experience-points p{font:14px/1.7 Arial,sans-serif!important;margin:0}\n.digital-delivery{border-left:3px solid #398d88;padding-left:22px}\n.course-experience~.digital-delivery{border-left-color:#8762b5}\n@media(max-width:760px){.product-experience{padding:18px}.experience-points{grid-template-columns:1fr}.digital-delivery{padding-left:16px}}\n" + "\n</style>", 1)
         page = re.sub(r'/\* Buyer clarity and print guidance \*/.*?(?=</style>)', '', page, flags=re.S)
         page = page.replace("</style>", STYLE + "\n</style>", 1)
     if is_art and 'class="purchase-strip"' not in page:
@@ -275,6 +276,21 @@ for path in pages:
             page = page.replace("Let your space tell a story.", "Take the next step in your learning.")
             page = page.replace("Choose art that reflects what you value—and let its meaning live with you.", "Choose a learning experience that supports your goals and start building new skills.")
             page = page.replace("Get " + str(product.get("name", "")) + " ↗", "Explore the course ↗")
+        elif is_lifestyle:
+            experience = """<section class="section product-experience lifestyle-experience" id="digital-lifestyle-experience">
+  <div class="eyebrow">Personalize your digital world</div><h2>Make every screen feel like yours.</h2>
+  <p>Build a coordinated visual identity for your phone with elegant wallpapers, matching custom app icons, and a practical setup guide. The collection is designed to make everyday device use feel more personal and polished.</p>
+  <div class="experience-points"><div><strong>20 phone wallpapers</strong><p>Portrait PNG wallpapers at 1290 × 2796 pixels, in a selection of refined dark and rich color palettes.</p></div><div><strong>50 custom app icons</strong><p>Square PNG icons at 1024 × 1024 pixels for everyday, social, media, productivity, and AI-related apps.</p></div><div><strong>Simple setup guidance</strong><p>Two ZIP downloads with practical instructions. Compatibility and steps vary by device, launcher, and operating system.</p></div></div>
+</section>
+<section class="section digital-delivery" id="digital-delivery"><div class="eyebrow">Your digital set</div><h2>Download, customize, enjoy</h2><p>After checkout, download the two ZIP files through Gumroad, extract the contents, and follow the included setup guide. This is a digital product; no physical item will be shipped. The license is for personal use on your own devices only.</p></section>
+"""
+            if 'id="digital-lifestyle-experience"' not in page:
+                page = page.replace('<section class="closing"', experience + '<section class="closing"', 1)
+            page = page.replace("An original digital artwork from HALL OF GREATNESS", "A digital lifestyle collection for personal device customization")
+            page = page.replace("Explore &amp; Get the Artwork ↗", "Explore &amp; Get the Digital Set ↗")
+            page = page.replace("Let your space tell a story.", "Make every screen feel like yours.")
+            page = page.replace("Choose art that reflects what you value—and let its meaning live with you.", "Choose a coordinated look for your phone and make everyday digital moments feel more personal.")
+            page = page.replace("Get " + str(product.get("name", "")) + " ↗", "Get the digital set ↗")
         page = page.replace("Art with a Soul. A Message Without Borders.", "Knowledge. Ideas. Discovery.")
         page = page.replace("Digital artwork · Instant download through Gumroad", "Digital product · Access through Gumroad")
         page = page.replace("Digital art", "Digital product")
