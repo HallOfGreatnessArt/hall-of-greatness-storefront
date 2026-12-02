@@ -34,6 +34,16 @@ TAG_TYPES = {
     "digital-lifestyle": "digital-lifestyle",
     "digital-products": "digital-lifestyle",
     "device-customization": "digital-lifestyle",
+    "phone-wallpapers": "digital-lifestyle",
+    "app-icons": "digital-lifestyle",
+    "custom-icons": "digital-lifestyle",
+    "iphone-icons": "digital-lifestyle",
+    "android-custom": "digital-lifestyle",
+    "mobile-design": "digital-lifestyle",
+    "smartphone-themes": "digital-lifestyle",
+    "mobile-themes": "digital-lifestyle",
+    "desktop-wallpapers": "digital-lifestyle",
+    "computer-wallpapers": "digital-lifestyle",
 }
 CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses", "digital-lifestyle": "digital-lifestyle"}
 VALID_TYPES = set(CANONICAL_TAG)
