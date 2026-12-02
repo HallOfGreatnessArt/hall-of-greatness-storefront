@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for the three-section Gumroad product taxonomy."""
+"""Regression tests for the four-section Gumroad product taxonomy."""
 import json
 import sys
 import unittest
@@ -24,6 +24,8 @@ class ProductClassificationTests(unittest.TestCase):
             "qccitx": "THE LAST JOB",
         }
         known = {p.get("permalink") for p in self.catalog["products"]}
+        if "qaffby" not in known:
+            self.catalog["products"].append({"name":"4K Luxury Wallpapers & Custom App Icons","permalink":"qaffby","published":True,"price_usd":6,"url":"https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons","tags":["phone-wallpapers","app-icons"]})
         for permalink, name in expected_new_books.items():
             if permalink not in known:
                 self.catalog["products"].append({
@@ -37,7 +39,7 @@ class ProductClassificationTests(unittest.TestCase):
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
-        self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course"} for p in published))
+        self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course", "digital-lifestyle"} for p in published))
         # One legacy ebook plus the four newly imported books.
         self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 6)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx"}
@@ -55,8 +57,17 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertIsInstance(bundle.get("price_usd"), (int, float))
         self.assertGreater(bundle["price_usd"], 0)
         self.assertEqual(len(bundle["bundle_contents"]), 5)
+        lifestyle = next(p for p in published if p["permalink"] == "qaffby")
+        self.assertEqual(lifestyle["content_type"], "digital-lifestyle")
+        self.assertEqual(lifestyle["category"], "Digital Lifestyle")
+        self.assertIn("digital-lifestyle", lifestyle["tags"])
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
+
+    def test_digital_lifestyle_tag_is_supported(self):
+        catalog = {"products": [{"permalink": "phone-kit", "published": True, "tags": ["digital-lifestyle"]}]}
+        apply_classifications(catalog, {"products": {}})
+        self.assertEqual(catalog["products"][0]["content_type"], "digital-lifestyle")
 
     def test_gumroad_course_tag_overrides_legacy_art_fallback(self):
         catalog = {"products": [{"permalink": "course-1", "published": True, "tags": ["courses"]}]}
