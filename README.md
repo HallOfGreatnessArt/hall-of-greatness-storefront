@@ -1,4 +1,4 @@
-# HALL OF GREATNESS — Digital Art Gallery
+# HALL OF GREATNESS — Digital Product Gallery
 
 A mobile-first, responsive storefront for the HALL OF GREATNESS digital product catalogue.
 
