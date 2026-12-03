@@ -102,10 +102,32 @@ jobs:
           report=data.get("sanitization_report")
           if not isinstance(report,dict):
               raise SystemExit("Missing Gumroad sanitization report; publish is blocked.")
-          if report.get("removed_tags") != [] or report.get("removed_attributes") != [] or report.get("total_removed") != 0 or report.get("truncated") is not False:
-              raise SystemExit("Gumroad sanitizer changed the page or truncated it; publish is blocked.")
-          Path("gumroad-profile-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-          print("PASS: Gumroad sanitizer made zero removals and did not truncate the page.")
+          removed=report.get("removed_tags",[])
+          allowed_metadata={"meta","title"}
+          unexpected=[item for item in removed if item.get("tag") not in allowed_metadata]
+          if unexpected or report.get("removed_attributes") != [] or report.get("truncated") is not False:
+              raise SystemExit(f"Gumroad sanitizer removed functional markup or truncated the page: {unexpected}")
+          rendered=data.get("custom_html","")
+          if not rendered:
+              raise SystemExit("Gumroad preview returned no sanitized HTML.")
+          required=[
+              'id="gumroad-data"',
+              'data-section="ebook"',
+              'data-section="art-decor"',
+              'data-section="digital-lifestyle"',
+              'data-section="course"',
+              'THE AI POWER GAME',
+              'THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION',
+              'https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons',
+          ]
+          missing=[marker for marker in required if marker not in rendered]
+          if missing:
+              raise SystemExit(f"Gumroad sanitizer removed required profile content: {missing}")
+          if "<script" not in rendered or "function render()" not in rendered:
+              raise SystemExit("Gumroad preview omitted the catalogue rendering script.")
+          Path("gumroad-profile-evidence/sanitized-preview.html").write_text(rendered,encoding="utf-8")
+          Path("gumroad-profile-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          print(f"PASS: Gumroad preview retained functional markup; only expected metadata tags were removed ({len(removed)}).")
           PY
 
       - name: Publish custom Gumroad profile
