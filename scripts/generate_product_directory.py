@@ -9,10 +9,10 @@ BASE = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 PUBLISHED = [p for p in CATALOG["products"] if p.get("published") and p.get("landing_slug")]
 GROUPS = [
+    ("ebook", "Books &amp; Publications", "Ideas, knowledge, and perspectives for curious minds."),
     ("art-decor", "Art &amp; Decor", "Curated digital artworks and collections."),
-    ("ebook", "E-Books", "Ideas, knowledge, and perspectives for curious minds."),
-    ("course", "Courses", "Structured learning experiences from HALL OF GREATNESS."),
     ("digital-lifestyle", "Digital Lifestyle", "Digital products for devices, screens, and everyday personalization."),
+    ("course", "Courses", "Structured learning experiences from HALL OF GREATNESS."),
 ]
 
 def esc(value):
@@ -21,7 +21,15 @@ def esc(value):
 def render_group(kind, heading, intro):
     products = [p for p in PUBLISHED if p.get("content_type") == kind]
     if not products:
-        return ""
+        if kind != "course":
+            return ""
+        return (
+            '<section class="directory-section" id="courses">'
+            f'<h2>{heading} <span>(Coming soon)</span></h2>'
+            f'<p class="section-intro">{intro}</p>'
+            '<p class="empty-state">This space is reserved for upcoming HALL OF GREATNESS courses. New learning experiences will appear here when published.</p>'
+            '</section>'
+        )
     items = []
     for product in sorted(products, key=lambda p: p["name"].casefold()):
         slug = product["landing_slug"].strip("/")
@@ -60,11 +68,11 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All Products | HALL OF GREATNESS</title>
-<meta name="description" content="Browse all {total} published digital artworks, e-books, and courses from HALL OF GREATNESS. Explore each product page and its story.">
+<meta name="description" content="Browse all {total} published books, original art, digital lifestyle products, and upcoming courses from HALL OF GREATNESS. Explore each product page and its story.">
 <link rel="canonical" href="{directory_url}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="All Products | HALL OF GREATNESS">
-<meta property="og:description" content="Browse all {total} published digital artworks, e-books, and courses from HALL OF GREATNESS.">
+<meta property="og:description" content="Browse all {total} published books, original art, digital lifestyle products, and upcoming courses from HALL OF GREATNESS.">
 <meta property="og:url" content="{directory_url}">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="All Products | HALL OF GREATNESS">
