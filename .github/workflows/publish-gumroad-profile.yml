@@ -63,7 +63,7 @@ jobs:
             exit 1
           }
           mkdir -p gumroad-profile-evidence
-          gumroad user page preview gumroad-profile/index.html --json --no-input --non-interactive > gumroad-profile-evidence/preview.json
+          gumroad pages preview gumroad-profile/index.html --json --no-input --non-interactive > gumroad-profile-evidence/preview.json
           python - <<'PY'
           import json
           from pathlib import Path
@@ -85,7 +85,7 @@ jobs:
           GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
         run: |
           set -euo pipefail
-          gumroad user page publish gumroad-profile/index.html --json --no-input --non-interactive > gumroad-profile-evidence/publish.json
+          gumroad pages push profile gumroad-profile/index.html --json --no-input --non-interactive > gumroad-profile-evidence/publish.json
           python - <<'PY'
           import json
           from pathlib import Path
