@@ -22,6 +22,7 @@ class ProductClassificationTests(unittest.TestCase):
             "wdwtbf": "The Humanity Test",
             "ylxtub": "THE ALGORITHM EMPIRE",
             "qccitx": "THE LAST JOB",
+            "bfkoa": "THE FINAL FRONTIER",
         }
         known = {p.get("permalink") for p in self.catalog["products"]}
         for permalink, name in expected_new_books.items():
@@ -38,9 +39,10 @@ class ProductClassificationTests(unittest.TestCase):
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
         self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course"} for p in published))
-        # One legacy ebook plus the four newly imported books.
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 6)
-        new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx"}
+        # One legacy ebook plus six additional published books, including the latest
+        # public Gumroad discovery (THE FINAL FRONTIER).
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
+        new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx", "bfkoa"}
         classified_new_books = {
             p["permalink"] for p in published if p["content_type"] == "ebook"
         } & new_book_permalinks
