@@ -13,6 +13,7 @@ on:
       - "assets/**"
       - "scripts/**"
       - "landing/**"
+      - "gumroad-profile/**"
       - "index.html"
       - "tests/**"
   pull_request:
