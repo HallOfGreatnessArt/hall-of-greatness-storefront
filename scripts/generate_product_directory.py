@@ -12,6 +12,7 @@ GROUPS = [
     ("art-decor", "Art &amp; Decor", "Curated digital artworks and collections."),
     ("ebook", "E-Books", "Ideas, knowledge, and perspectives for curious minds."),
     ("course", "Courses", "Structured learning experiences from HALL OF GREATNESS."),
+    ("digital-lifestyle", "Digital Lifestyle", "Digital products for devices, screens, and everyday personalization."),
 ]
 
 def esc(value):
