@@ -67,11 +67,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 </main>
 <footer><div class="brand">HALL OF <span>GREATNESS</span></div><p>Meaningful ideas. Original art. A legacy of imagination.</p><p>Every product opens its existing Gumroad page and checkout.</p></footer>
 </div>
+<script type="application/json" id="gumroad-data">__GUMROAD_PRODUCTS__</script>
 <script>
 (function(){
 "use strict";
 const sectionMap = __SECTION_MAP__;
-const fallbackCover = "https://public-files.gumroad.com/seespc0rnc1yu7plx3m3s5wcl7p7";
 const dataNode = document.getElementById("gumroad-data");
 const search = document.getElementById("search");
 const targets = Array.from(document.querySelectorAll("[data-section]"));
@@ -80,6 +80,12 @@ function esc(value){return String(value == null ? "" : value).replace(/[&<>"']/g
 function productImage(p){
  const candidates=[p.thumbnail_url,p.preview_url,p.cover_url,p.image_url,p.cover&&p.cover.url,p.covers&&p.covers[0]&&(p.covers[0].url||p.covers[0].original_url)];
  return candidates.find(x=>typeof x==="string"&&/^https:\/\//i.test(x))||"";
+}
+function formatPrice(p){
+ const amount=Number(p.price_usd);
+ if(!Number.isFinite(amount)) return "Price unavailable";
+ const currency=String(p.currency||"usd").toUpperCase();
+ try{return new Intl.NumberFormat(undefined,{style:"currency",currency}).format(amount);}catch(e){return currency+" "+amount.toFixed(2);}
 }
 function productUrl(p){
  if(typeof p.url==="string"&&/^https:\/\//i.test(p.url)) return p.url;
@@ -100,7 +106,7 @@ function render(){
    const desc=esc(p.description||p.summary||"Discover this HALL OF GREATNESS product.");
    const url=esc(productUrl(p));
    const media=image?'<img loading="lazy" src="'+esc(image)+'" alt="'+title+'">':'<div class="placeholder">'+title+'</div>';
-   return '<article class="card"><div class="card-media">'+media+'</div><div class="card-copy"><h3>'+title+'</h3><p>'+desc+'</p><div class="card-bottom"><span class="price" data-gumroad-product="'+esc(slug)+'" data-gumroad-field="price">View price</span><a class="view" href="'+url+'">View product</a></div></div></article>';
+   return '<article class="card"><div class="card-media">'+media+'</div><div class="card-copy"><h3>'+title+'</h3><p>'+desc+'</p><div class="card-bottom"><span class="price">'+esc(formatPrice(p))+'</span><a class="view" href="'+url+'">View product</a></div></div></article>';
   }).join("");
  }
  const feature=products.find(p=>(p.permalink||p.custom_permalink)==="wydjxz");
