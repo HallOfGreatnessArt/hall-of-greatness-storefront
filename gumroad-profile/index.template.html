@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover HALL OF GREATNESS: original digital art and decor, books and publications, and educational creations.">
+<meta name="theme-color" content="#11110f">
+<title>HALL OF GREATNESS — Art, Books & Ideas</title>
+<style>
+:root{color-scheme:dark;--bg:#11110f;--panel:#1c1a16;--ink:#f4efe4;--muted:#b9af9c;--gold:#d8b66b;--line:#40382b;--serif:Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#493a20,transparent 48%),var(--bg);color:var(--ink);font:16px/1.65 Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{padding:24px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{font:18px var(--serif);letter-spacing:3px;text-decoration:none}.brand span,.gold{color:var(--gold)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:11px;text-transform:uppercase;letter-spacing:1.2px}
+.hero{text-align:center;padding:74px 0 50px}.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:10px}
+h1{font:clamp(42px,7vw,76px)/1.05 var(--serif);font-weight:400;margin:17px auto;max-width:900px}h1 em{color:#efd99d;font-style:normal}
+.hero p{color:var(--muted);font:18px/1.8 var(--serif);max-width:680px;margin:18px auto}
+.featured{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;background:linear-gradient(120deg,#292319,#191713);border:1px solid var(--line);padding:clamp(20px,4vw,42px);margin:0 auto 64px;border-radius:12px}
+.featured .label{font-size:10px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}.featured h2{font:clamp(27px,4vw,42px)/1.15 var(--serif);font-weight:400;margin:12px 0}
+.featured p{color:var(--muted);max-width:550px}.featured .cta{display:inline-flex;margin-top:10px;padding:12px 18px;background:var(--gold);color:#17140e;text-decoration:none;font-size:11px;letter-spacing:1px;text-transform:uppercase;border-radius:4px}
+.featured-art{min-height:230px;border:1px solid #5a4a2d;background:radial-gradient(circle at 50% 40%,#72572b,#282116 70%);display:grid;place-items:center;text-align:center;padding:24px}
+.featured-art img{max-width:100%;max-height:300px;object-fit:contain}.featured-art span{font:italic 25px var(--serif);color:#efd99d}
+.toolbar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 auto 36px}.toolbar input{width:min(420px,100%);background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:13px 15px;border-radius:5px}
+.section{padding:38px 0 48px;border-top:1px solid var(--line);scroll-margin-top:20px}.section-head{text-align:center;margin-bottom:25px}.section-head .eyebrow{font-size:10px}
+.section-head h2{font:clamp(29px,4vw,40px) var(--serif);font-weight:400;margin:8px 0}.section-head p{color:var(--muted);margin:0 auto;max-width:620px;font:15px/1.7 var(--serif)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow:hidden;display:flex;flex-direction:column}
+.card-media{aspect-ratio:4/3;background:#242018;display:grid;place-items:center;overflow:hidden}.card-media img{width:100%;height:100%;object-fit:cover}.card-media .placeholder{font:italic 20px var(--serif);color:#c8a65e;padding:20px;text-align:center}
+.card-copy{padding:15px;display:flex;flex:1;flex-direction:column}.card h3{font:20px/1.3 var(--serif);font-weight:400;margin:0 0 8px}.card p{font:13px/1.6 var(--serif);color:var(--muted);margin:0 0 14px}
+.card-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}.price{color:#efd99d;font-size:15px}.view{color:var(--gold);font-size:10px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 10px;border-radius:4px}
+.empty{color:var(--muted);text-align:center;padding:24px}.count{color:var(--gold);font:12px Arial;margin-top:5px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);text-align:center;font:13px var(--serif)}
+@media(max-width:800px){.featured{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding:54px 0 36px}nav{gap:11px}.card h3{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="/">HALL OF <span>GREATNESS</span></a>
+<nav aria-label="Main navigation">
+<a href="#books">Books</a><a href="#art">Art & Decor</a><a href="#lifestyle">Digital Lifestyle</a><a href="#courses">Courses</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">Art with a Soul. A Message Without Borders.</div>
+<h1>Ideas that inspire.<br><em>Art that belongs.</em></h1>
+<p>Explore two creative worlds under one roof: thoughtful books and publications, alongside original art and digital decor created to enrich spaces and broaden perspectives.</p>
+</section>
+<section class="featured" aria-labelledby="featured-title">
+<div>
+<div class="label">Featured collection · Five books</div>
+<h2 id="featured-title">THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION</h2>
+<p>One collection. Five essential perspectives on artificial intelligence, work, power, humanity, and the frontier ahead.</p>
+<a class="cta" href="https://alshayebemad.gumroad.com/l/THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION">Explore the collection</a>
+</div>
+<div class="featured-art" id="featured-cover"><span>THE AI AGE<br>THE COMPLETE FIVE-BOOK COLLECTION</span></div>
+</section>
+<div class="toolbar"><input id="search" type="search" placeholder="Search books, artworks, and collections…" aria-label="Search products"></div>
+<div id="catalogue" aria-live="polite">
+<section class="section" id="books"><div class="section-head"><div class="eyebrow">Knowledge & perspectives</div><h2>Books & Publications</h2><p>Explore books that examine technology, society, work, and the choices shaping our shared future.</p></div><div class="cards" data-section="ebook"><p class="empty">Loading books…</p></div></section>
+<section class="section" id="art"><div class="section-head"><div class="eyebrow">Original digital creations</div><h2>Art & Decor</h2><p>Original artworks and curated collections for meaningful spaces, thoughtful interiors, and personal inspiration.</p></div><div class="cards" data-section="art-decor"><p class="empty">Loading artworks…</p></div></section>
+<section class="section" id="lifestyle"><div class="section-head"><div class="eyebrow">Personalize your digital world</div><h2>Digital Lifestyle</h2><p>Digital products for devices, screens, and everyday digital expression.</p></div><div class="cards" data-section="digital-lifestyle"><p class="empty">More creations will appear here as they are published.</p></div></section>
+<section class="section" id="courses"><div class="section-head"><div class="eyebrow">Learn & grow</div><h2>Courses</h2><p>Structured learning experiences and practical resources for curious minds.</p></div><div class="cards" data-section="course"><p class="empty">New learning experiences will appear here when available.</p></div></section>
+</div>
+</main>
+<footer><div class="brand">HALL OF <span>GREATNESS</span></div><p>Meaningful ideas. Original art. A legacy of imagination.</p><p>Every product opens its existing Gumroad page and checkout.</p></footer>
+</div>
+<script type="application/json" id="gumroad-data">__GUMROAD_PRODUCTS__</script>
+<script>
+(function(){
+"use strict";
+const sectionMap = __SECTION_MAP__;
+const dataNode = document.getElementById("gumroad-data");
+const search = document.getElementById("search");
+const targets = Array.from(document.querySelectorAll("[data-section]"));
+let products = [];
+function esc(value){return String(value == null ? "" : value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function productImage(p){
+ const candidates=[p.cover_url,p.thumbnail_url,p.preview_url,p.image_url,p.cover&&p.cover.url,p.covers&&p.covers[0]&&(p.covers[0].url||p.covers[0].original_url)];
+ return candidates.find(x=>typeof x==="string"&&/^https:\/\//i.test(x))||"";
+}
+function formatPrice(p){
+ const amount=Number(p.price_usd);
+ if(!Number.isFinite(amount)) return "Price unavailable";
+ const currency=String(p.currency||"usd").toUpperCase();
+ try{return new Intl.NumberFormat(undefined,{style:"currency",currency}).format(amount);}catch(e){return currency+" "+amount.toFixed(2);}
+}
+function productUrl(p){
+ if(typeof p.url==="string"&&/^https:\/\//i.test(p.url)) return p.url;
+ const slug=p.permalink||p.custom_permalink;
+ return slug ? "https://alshayebemad.gumroad.com/l/"+encodeURIComponent(slug) : "#";
+}
+function render(){
+ const term=(search.value||"").trim().toLowerCase();
+ for(const target of targets){
+  const kind=target.dataset.section;
+  const list=products.filter(p=>sectionMap[p.permalink||p.custom_permalink]===kind)
+    .filter(p=>([p.name,p.description,p.summary].join(" ")).toLowerCase().includes(term));
+  if(!list.length){target.innerHTML='<p class="empty">'+(term?'No matching products in this section.':'No products are currently listed in this section.')+'</p>';continue;}
+  target.innerHTML=list.map(p=>{
+   const slug=p.permalink||p.custom_permalink||"";
+   const image=productImage(p);
+   const title=esc(p.name||p.title||"Untitled product");
+   const desc=esc(p.description||p.summary||"Discover this HALL OF GREATNESS product.");
+   const url=esc(productUrl(p));
+   const media=image?'<img loading="lazy" src="'+esc(image)+'" alt="'+title+'">':'<div class="placeholder">'+title+'</div>';
+   return '<article class="card"><div class="card-media">'+media+'</div><div class="card-copy"><h3>'+title+'</h3><p>'+desc+'</p><div class="card-bottom"><span class="price">'+esc(formatPrice(p))+'</span><a class="view" href="'+url+'">View product</a></div></div></article>';
+  }).join("");
+ }
+ const feature=products.find(p=>(p.permalink||p.custom_permalink)==="wydjxz");
+ if(feature){const image=productImage(feature);if(image){document.getElementById("featured-cover").innerHTML='<img src="'+esc(image)+'" alt="THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION">';}}
+}
+function init(){
+ if(!dataNode){document.querySelectorAll(".cards").forEach(el=>el.innerHTML='<p class="empty">The live Gumroad catalogue could not be loaded. Please use the direct product links below.</p>');return;}
+ try{
+  const data=JSON.parse(dataNode.textContent||"{}");
+  products=Array.isArray(data.products)?data.products:[];
+  render();
+ }catch(e){document.querySelectorAll(".cards").forEach(el=>el.innerHTML='<p class="empty">The catalogue is temporarily unavailable.</p>');}
+}
+search.addEventListener("input",render);
+if(dataNode)init();else document.addEventListener("DOMContentLoaded",init);
+})();
+</script>
+</body>
+</html>

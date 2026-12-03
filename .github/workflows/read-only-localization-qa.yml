@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - "fix/**"
+      - "feat/**"
     paths:
       - ".github/workflows/read-only-localization-qa.yml"
       - "catalog-data.json"
@@ -17,6 +18,7 @@ on:
   pull_request:
     branches:
       - main
+      - "feat/**"
     paths:
       - ".github/workflows/read-only-localization-qa.yml"
       - "catalog-data.json"
