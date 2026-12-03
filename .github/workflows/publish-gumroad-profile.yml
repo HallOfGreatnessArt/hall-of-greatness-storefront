@@ -1,6 +1,22 @@
 name: Preview and Publish Gumroad Profile
 
 on:
+  push:
+    branches:
+      - "feat/gumroad-profile-books-art-separation-2026-12-03"
+    paths:
+      - "catalog-data.json"
+      - "gumroad-profile/**"
+      - "scripts/generate_gumroad_profile.py"
+      - ".github/workflows/publish-gumroad-profile.yml"
+  pull_request:
+    branches:
+      - "feat/digital-lifestyle-section-2026-12-02"
+    paths:
+      - "catalog-data.json"
+      - "gumroad-profile/**"
+      - "scripts/generate_gumroad_profile.py"
+      - ".github/workflows/publish-gumroad-profile.yml"
   workflow_dispatch:
     inputs:
       publish:
