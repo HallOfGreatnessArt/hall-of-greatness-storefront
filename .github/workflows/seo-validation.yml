@@ -9,6 +9,7 @@ on:
       - "index.html"
       - "catalog-data.json"
       - "landing/**"
+      - "gumroad-profile/**"
       - "scripts/**"
       - ".github/workflows/seo-validation.yml"
   pull_request:
