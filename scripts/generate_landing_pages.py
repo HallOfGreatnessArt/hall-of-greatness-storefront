@@ -148,7 +148,7 @@ html[dir="rtl"] .closing{{text-align:center}}
 <a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Explore &amp; Get the Artwork ↗</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
 <div class="art"><img src="{esc(cover)}" alt="{esc(title)} digital artwork" loading="eager" fetchpriority="high"></div></section>
 <section class="section"><div class="eyebrow">The meaning behind the artwork</div><h2>More than decoration. A feeling that stays.</h2><p>{esc(summary)}</p><p>Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty. Let this work become part of the atmosphere you create and the feeling you want your space to hold.</p></section>
-{f"""<section class="section" id="full-description"><div class="eyebrow">Complete artwork story</div><h2>Full product description</h2>{full_description_html}</section>""" if full_description_html else ""}
+{f"""<section class="section" id="full-description" data-hog-full-description><div class="eyebrow">Complete artwork story</div><h2>Full product description</h2>{full_description_html or f"<p>{esc(summary)}</p>"}</section>"""}
 {f"""<section class="section" id="product-details"><div class="eyebrow">What is included</div><h2>Product specifications</h2>{details_html}</section>""" if details_html else ""}
 {contents_html}
 <section class="section"><div class="eyebrow">Where it belongs</div><h2>Art that finds its place</h2><p>{esc(USAGE.get(category, USAGE["Global"]))}</p></section>

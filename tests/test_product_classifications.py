@@ -22,6 +22,7 @@ class ProductClassificationTests(unittest.TestCase):
             "wdwtbf": "The Humanity Test",
             "ylxtub": "THE ALGORITHM EMPIRE",
             "qccitx": "THE LAST JOB",
+            "bfkoa": "THE FINAL FRONTIER",
         }
         known = {p.get("permalink") for p in self.catalog["products"]}
         for permalink, name in expected_new_books.items():
@@ -38,9 +39,10 @@ class ProductClassificationTests(unittest.TestCase):
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
         self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course"} for p in published))
-        # One legacy ebook plus the four newly imported books.
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 6)
-        new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx"}
+        # One legacy ebook plus six additional published books, including the latest
+        # public Gumroad discovery (THE FINAL FRONTIER).
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
+        new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx", "bfkoa"}
         classified_new_books = {
             p["permalink"] for p in published if p["content_type"] == "ebook"
         } & new_book_permalinks
@@ -57,6 +59,16 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(len(bundle["bundle_contents"]), 5)
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
+
+    def test_phone_wallpaper_tags_are_classified_as_art_decor(self):
+        catalog = {"products": [{
+            "permalink": "phone-wallpaper-pack", "published": True,
+            "tags": ["digital-download", "phone-wallpapers", "app-icons"],
+        }]}
+        applied = apply_classifications(catalog, {"products": {}})
+        self.assertEqual(applied, 1)
+        self.assertEqual(catalog["products"][0]["content_type"], "art-decor")
+        self.assertIn("art-decor", catalog["products"][0]["tags"])
 
     def test_gumroad_course_tag_overrides_legacy_art_fallback(self):
         catalog = {"products": [{"permalink": "course-1", "published": True, "tags": ["courses"]}]}
