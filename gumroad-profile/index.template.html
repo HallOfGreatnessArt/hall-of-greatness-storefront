@@ -32,6 +32,7 @@ h1{font:clamp(42px,7vw,76px)/1.05 var(--serif);font-weight:400;margin:17px auto;
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);text-align:center;font:13px var(--serif)}
 @media(max-width:800px){.featured{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding:54px 0 36px}nav{gap:11px}.card h3{font-size:19px}}
+.course-catalogue .course-empty{border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;line-height:1.7;color:var(--muted);background:rgba(255,255,255,.025)}
 </style>
 </head>
 <body>
@@ -62,7 +63,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 <section class="section" id="books"><div class="section-head"><div class="eyebrow">Knowledge & perspectives</div><h2>Books & Publications</h2><p>Explore books that examine technology, society, work, and the choices shaping our shared future.</p></div><div class="cards" data-section="ebook"><p class="empty">Loading books…</p></div></section>
 <section class="section" id="art"><div class="section-head"><div class="eyebrow">Original digital creations</div><h2>Art & Decor</h2><p>Original artworks and curated collections for meaningful spaces, thoughtful interiors, and personal inspiration.</p></div><div class="cards" data-section="art-decor"><p class="empty">Loading artworks…</p></div></section>
 <section class="section" id="lifestyle"><div class="section-head"><div class="eyebrow">Personalize your digital world</div><h2>Digital Lifestyle</h2><p>Digital products for devices, screens, and everyday digital expression.</p></div><div class="cards" data-section="digital-lifestyle"><p class="empty">More creations will appear here as they are published.</p></div></section>
-<section class="section" id="courses"><div class="section-head"><div class="eyebrow">Learn & grow</div><h2>Courses</h2><p>Structured learning experiences and practical resources for curious minds.</p></div><div class="cards" data-section="course"><p class="empty">New learning experiences will appear here when available.</p></div></section>
+<section class="section" id="courses"><div class="section-head"><div class="eyebrow">Learn & grow</div><h2>Courses</h2><p>Structured learning experiences and practical resources for curious minds.</p></div><div class="cards course-catalogue" data-section="course" data-empty-message="This section is reserved for upcoming HALL OF GREATNESS courses. New courses and learning resources will appear here when published."><p class="empty course-empty">This section is reserved for upcoming HALL OF GREATNESS courses. New courses and learning resources will appear here when published.</p></div></section>
 </div>
 </main>
 <footer><div class="brand">HALL OF <span>GREATNESS</span></div><p>Meaningful ideas. Original art. A legacy of imagination.</p><p>Every product opens its existing Gumroad page and checkout.</p></footer>
@@ -98,7 +99,7 @@ function render(){
   const kind=target.dataset.section;
   const list=products.filter(p=>sectionMap[p.permalink||p.custom_permalink]===kind)
     .filter(p=>([p.name,p.description,p.summary].join(" ")).toLowerCase().includes(term));
-  if(!list.length){target.innerHTML='<p class="empty">'+(term?'No matching products in this section.':'No products are currently listed in this section.')+'</p>';continue;}
+  if(!list.length){target.innerHTML='<p class="empty">'+esc(term?'No matching products in this section.':(target.dataset.emptyMessage||'No products are currently listed in this section.'))+'</p>';continue;}
   target.innerHTML=list.map(p=>{
    const slug=p.permalink||p.custom_permalink||"";
    const image=productImage(p);
