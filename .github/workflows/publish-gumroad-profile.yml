@@ -1,0 +1,105 @@
+name: Preview and Publish Gumroad Profile
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the reviewed custom profile to the live Gumroad storefront"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gumroad-custom-profile
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out storefront source
+        uses: actions/checkout@v4
+
+      - name: Generate the profile from the verified catalogue
+        run: |
+          set -euo pipefail
+          python scripts/generate_gumroad_profile.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path("catalog-data.json").read_text(encoding="utf-8"))
+          page=Path("gumroad-profile/index.html").read_text(encoding="utf-8")
+          published=[p for p in data["products"] if p.get("published") is True]
+          assert len(published) == len({p["permalink"] for p in published})
+          assert 'href="https://alshayebemad.gumroad.com/l/THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION"' in page
+          assert 'THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION' in page
+          assert 'data-section="ebook"' in page and 'data-section="art-decor"' in page
+          assert 'data-section="digital-lifestyle"' in page and 'data-section="course"' in page
+          assert 'gumroad-data' in page and 'data-gumroad-field="price"' in page
+          assert 'THE AI POWER GAME' not in page
+          print(f"PASS: profile template covers all {len(published)} published catalogue products.")
+          PY
+
+      - name: Install Gumroad CLI
+        run: |
+          set -euo pipefail
+          curl -fsSL https://gumroad.com/install-cli.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+          command -v gumroad
+          gumroad --help >/dev/null
+
+      - name: Preview profile with Gumroad sanitizer
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "${GUMROAD_ACCESS_TOKEN:-}" || {
+            echo "::error::Repository secret GUMROAD_ACCESS_TOKEN is not configured."
+            exit 1
+          }
+          mkdir -p gumroad-profile-evidence
+          gumroad pages preview gumroad-profile/index.html --json --no-input --non-interactive > gumroad-profile-evidence/preview.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path("gumroad-profile-evidence/preview.json").read_text(encoding="utf-8"))
+          if data.get("success") is not True:
+              raise SystemExit("Gumroad profile preview did not report success.")
+          report=data.get("sanitization_report")
+          if not isinstance(report,dict):
+              raise SystemExit("Missing Gumroad sanitization report; publish is blocked.")
+          if report.get("removed_tags") != [] or report.get("removed_attributes") != [] or report.get("total_removed") != 0 or report.get("truncated") is not False:
+              raise SystemExit("Gumroad sanitizer changed the page or truncated it; publish is blocked.")
+          Path("gumroad-profile-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print("PASS: Gumroad sanitizer made zero removals and did not truncate the page.")
+          PY
+
+      - name: Publish custom Gumroad profile
+        if: ${{ inputs.publish }}
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+        run: |
+          set -euo pipefail
+          gumroad pages push profile gumroad-profile/index.html --json --no-input --non-interactive > gumroad-profile-evidence/publish.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path("gumroad-profile-evidence/publish.json").read_text(encoding="utf-8"))
+          if data.get("success") is not True:
+              raise SystemExit("Gumroad did not confirm profile publication.")
+          print("PASS: Gumroad confirmed custom profile publication.")
+          PY
+
+      - name: Upload preview and publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gumroad-profile-evidence
+          path: gumroad-profile-evidence/
+          if-no-files-found: warn
+          retention-days: 30
