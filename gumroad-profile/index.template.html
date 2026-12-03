@@ -78,7 +78,7 @@ const targets = Array.from(document.querySelectorAll("[data-section]"));
 let products = [];
 function esc(value){return String(value == null ? "" : value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function productImage(p){
- const candidates=[p.thumbnail_url,p.preview_url,p.cover_url,p.image_url,p.cover&&p.cover.url,p.covers&&p.covers[0]&&(p.covers[0].url||p.covers[0].original_url)];
+ const candidates=[p.cover_url,p.thumbnail_url,p.preview_url,p.image_url,p.cover&&p.cover.url,p.covers&&p.covers[0]&&(p.covers[0].url||p.covers[0].original_url)];
  return candidates.find(x=>typeof x==="string"&&/^https:\/\//i.test(x))||"";
 }
 function formatPrice(p){
