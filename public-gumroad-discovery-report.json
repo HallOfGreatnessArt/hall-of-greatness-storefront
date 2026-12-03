@@ -1,12 +1,14 @@
 {
   "profile_url": "https://alshayebemad.gumroad.com/",
-  "public_products_total": 9,
-  "public_products_discovered": 12,
+  "public_products_total": 14,
+  "public_products_discovered": 17,
   "catalog_products_before": 82,
-  "new_products_discovered": 0,
-  "new_products_imported": [],
-  "catalog_products_after": 82,
+  "new_products_discovered": 1,
+  "new_products_imported": [
+    "bfkoa"
+  ],
+  "catalog_products_after": 83,
   "discovery_complete": true,
   "unmatched_public_products_after_import": [],
-  "status": "no_new_products"
+  "status": "imported"
 }

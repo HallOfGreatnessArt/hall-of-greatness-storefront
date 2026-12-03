@@ -1,8 +1,8 @@
 {
   "source": "Public Gumroad product page (no OAuth)",
   "account": "Emad Alshayeb",
-  "verified_at": "2026-12-02",
-  "product_count": 82,
+  "verified_at": "2026-12-03",
+  "product_count": 84,
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
@@ -3098,6 +3098,69 @@
       "content_type": "art-decor",
       "pay_what_you_want": false,
       "currency": "usd"
+    },
+    {
+      "name": "THE FINAL FRONTIER",
+      "price_usd": 9.99,
+      "url": "https://alshayebemad.gumroad.com/l/TheFinalFrontier",
+      "permalink": "bfkoa",
+      "published": true,
+      "is_bundle": false,
+      "bundle_contents": [],
+      "bundle_item_names": [],
+      "category": "Humanity",
+      "landing_slug": "the-final-frontier",
+      "cover_url": "https://public-files.gumroad.com/15p6nvvxtykb7omaccgfg5qiarev",
+      "summary": "THE FINAL FRONTIER The Unseen Risks, Ultimate Questions, and Future of Human Civilization By Emad Alshayeb | HALL OF GREATNESS Publishing Artificial...",
+      "full_description": "Share\n\nTHE FINAL FRONTIER\n\nThe Unseen Risks, Ultimate Questions, and Future of Human Civilization\n\nBy Emad Alshayeb | HALL OF GREATNESS Publishing\n\nArtificial intelligence is changing more than the tools we use. It is reshaping work, power, knowledge, institutions, and the choices that may define humanity’s future.\n\nTHE FINAL FRONTIER examines the deeper questions behind this transformation: the risks that deserve serious attention, the responsibilities that accompany technological power, and the decisions that will influence the kind of civilization we leave to future generations.\n\nInside the book\n\nThe less visible risks and wider consequences of advanced AI.\n\nThe human, ethical, social, and institutional questions raised by increasingly capable technologies.\n\nThe relationship between innovation, responsibility, power, and human dignity.\n\nThe choices facing societies as they navigate an uncertain technological future.\n\nWho should read it?\n\nReaders interested in artificial intelligence, technology and society, AI ethics, the future of work, public policy, philosophy, and the long-term future of human civilization.\n\nWhat you receive\n\nA digital book package delivered as a ZIP download through Gumroad after purchase. This is a digital product; no physical book will be shipped.\n\nAuthor: Emad Alshayeb\n\nPublisher: HALL OF GREATNESS Publishing\n\nA book about the choices that remain ours—even as the future changes.\n\nEXPLORE THE COMPLETE FIVE-BOOK COLLECTION\n\nThis title is part of THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION from HALL OF GREATNESS Publishing. Continue exploring the connected perspectives on AI systems, work, digital power, human values, and humanity’s future.\n\nDiscover the complete five-book collection\n\n.",
+      "product_details": {
+        "files_included": "1 file · ZIP · 1.2 MB"
+      },
+      "description_source": "Public Gumroad product page; no OAuth",
+      "pay_what_you_want": false,
+      "currency": "usd",
+      "tags": [
+        "ebook",
+        "nonfiction",
+        "science",
+        "philosophy",
+        "technology",
+        "humanity",
+        "future",
+        "ai",
+        "civilization",
+        "ai-ethics",
+        "ebooks"
+      ],
+      "content_type": "ebook"
+    },
+    {
+      "name": "4K Luxury Wallpapers & Custom App Icons",
+      "price_usd": 6.0,
+      "url": "https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons",
+      "permalink": "4KLuxuryWallpapersCustomAppIcons",
+      "published": true,
+      "is_bundle": false,
+      "pay_what_you_want": false,
+      "currency": "usd",
+      "category": "Elegance",
+      "landing_slug": "4k-luxury-wallpapers-and-custom-app-icons",
+      "cover_url": "https://public-files.gumroad.com/2pqszgkwv5pt3ilp6cnxtcs5ysyf",
+      "summary": "Give your phone a refined, coordinated look. Bring a touch of quiet luxury to your everyday screen with a coordinated collection of dark, elegant phone wallpapers and custom app icons. Designed around rich tones, geometric details and metallic-inspired accents, this set helps create a clean, polished look across your home and lock screens.",
+      "tags": [
+        "digital-download",
+        "phone-wallpapers",
+        "dark-aesthetic",
+        "app-icons",
+        "luxury-wallpaper",
+        "iphone-icons",
+        "android-custom",
+        "custom-icons",
+        "gold-aesthetic",
+        "mobile-design",
+        "art-decor"
+      ],
+      "content_type": "art-decor"
     }
   ],
   "metadata_updated_at": "2026-11-09"
