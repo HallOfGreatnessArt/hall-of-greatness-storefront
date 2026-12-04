@@ -99,6 +99,12 @@ async function init(){
   if(p.product_details){const box=document.querySelector("[data-hog-product-details]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());const labels=lang==="ar"?{files_included:"الملفات المرفقة",product_type:"نوع المنتج",delivery:"التسليم",physical_item:"المنتج المادي",printing:"الطباعة",usage:"الاستخدام والترخيص",bundle_item_count:"محتويات المجموعة"}:{};Object.entries(p.product_details).forEach(([k,v])=>{if(!v)return;const el=document.createElement("p"),strong=document.createElement("strong");strong.textContent=(labels[k]||k.replace(/_/g," "))+": ";el.append(strong,document.createTextNode(v));box.appendChild(el);});}}
   if(lang==="ar" && body.dataset.contentType==="ebook"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="كتاب إلكتروني · HALL OF GREATNESS";}
   if(lang==="ar" && body.dataset.contentType==="course"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="دورة تعليمية · HALL OF GREATNESS";}
+  // Re-assert the authoritative product title after all localized page updates.
+  // Product titles are plain text: never pass them through innerHTML or HTML decoding.
+  if(lang==="ar" && p.title_ar){
+   document.querySelectorAll("[data-hog-title]").forEach(el=>{el.textContent=p.title_ar;});
+   document.title=p.title_ar+" | HALL OF GREATNESS";
+  }
   if(select)select.value=code;
   document.documentElement.dataset.hogLanguageReady=lang;
  }
