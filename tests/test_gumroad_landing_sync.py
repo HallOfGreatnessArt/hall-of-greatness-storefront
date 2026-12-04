@@ -48,6 +48,12 @@ class GumroadLandingSyncTests(unittest.TestCase):
         self.assertNotIn("Old title", updated)
         self.assertNotIn("Old long copy", updated)
 
+    def test_short_official_summary_updates_visible_copy_but_preserves_seo_description(self):
+        page = '<html><head><meta name="description" content="A carefully written search description with sufficient length to meet SEO requirements."></head><body><p data-hog-summary>Old visible summary.</p></body></html>'
+        updated = refresh_landing_html(page, {"summary": "A concise Gumroad summary."})
+        self.assertIn("A concise Gumroad summary.", updated)
+        self.assertIn("A carefully written search description with sufficient length to meet SEO requirements.", updated)
+
     def test_does_not_replace_external_links_or_unmarked_titles(self):
         page = '<html><head><title>Keep title</title></head><body><h1>Curated heading</h1><a href="https://example.com">External</a></body></html>'
         product = {
