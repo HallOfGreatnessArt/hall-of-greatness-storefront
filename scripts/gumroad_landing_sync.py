@@ -18,7 +18,9 @@ def refresh_landing_html(page: str, product: dict) -> str:
     """Refresh only source-owned visible fields; preserve page design and curated modules."""
     name = str(product.get("name") or "").strip()
     summary = str(product.get("summary") or "").strip()
-    description = str(product.get("full_description") or summary).strip()
+    description = str(product.get("full_description") or "").strip()
+    if len(re.sub(r"\\W", "", description)) < 35 or description.strip() in {".", "-", "—"}:
+        description = ""
     cover = str(product.get("cover_url") or "").strip()
     checkout = str(product.get("url") or "").strip()
 
@@ -39,7 +41,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page, count=1, flags=re.I | re.S,
         )
 
-    if summary:
+    if len(re.sub(r"\\W", "", summary)) >= 35 and summary.strip() not in {".", "-", "—"}:
         page = _replace_inner(
             page,
             r'(<p\b[^>]*\bdata-hog-summary\b[^>]*>)(.*?)(</p\s*>)',
@@ -105,7 +107,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
         try:
             data = json.loads(schema.group(2))
             data["name"] = name or data.get("name", "")
-            data["description"] = summary or data.get("description", "")
+            data["description"] = summary if len(re.sub(r"\\W", "", summary)) >= 35 and summary.strip() not in {".", "-", "—"} else data.get("description", "")
             if cover:
                 data["image"] = [cover]
             if checkout:
