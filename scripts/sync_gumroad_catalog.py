@@ -408,9 +408,11 @@ def main() -> int:
     verify_connected_store(token)
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     gumroad_products = fetch_products(token)
+    before = json.dumps(catalog, ensure_ascii=False, sort_keys=True)
     added, tag_updates, price_updates = sync(gumroad_products, catalog)
+    after = json.dumps(catalog, ensure_ascii=False, sort_keys=True)
 
-    if added or tag_updates or price_updates:
+    if after != before:
         CATALOG_PATH.write_text(
             json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
