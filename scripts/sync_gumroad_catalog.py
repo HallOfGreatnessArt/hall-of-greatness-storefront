@@ -266,69 +266,129 @@ def fetch_products(token: str) -> list[dict]:
         url = urljoin("https://api.gumroad.com", str(next_page_url))
     raise RuntimeError(f"Gumroad product pagination exceeded the safety limit of {max_pages} pages.")
 
-def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
+def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], list[str]]:
+    """Synchronize canonical commercial content from Gumroad without touching locale files."""
     existing = catalog.setdefault("products", [])
-    by_permalink = {
-        str(p.get("permalink", "")).strip().lower(): p
-        for p in existing if p.get("permalink")
-    }
-    by_url = {
-        product_identity_url(p.get("url")): p
-        for p in existing if product_identity_url(p.get("url"))
-    }
+    by_permalink = {str(p.get("permalink", "")).strip().lower(): p for p in existing if p.get("permalink")}
+    by_url = {product_identity_url(p.get("url")): p for p in existing if product_identity_url(p.get("url"))}
+    by_name = {clean_text(p.get("name")).casefold(): p for p in existing if p.get("name")}
     used_slugs = {str(p.get("landing_slug")) for p in existing if p.get("landing_slug")}
-    added: list[str] = []
-    tag_updates: list[str] = []
-    price_updates: list[str] = []
+    added, tag_updates, price_updates = [], [], []
 
     for product in products:
         permalink = extract_permalink(product)
-        incoming_url = product_identity_url(product_url(product, permalink)) if permalink else ""
-        current = by_permalink.get(permalink.strip().lower()) if permalink else None
-        if current is None and incoming_url:
-            current = by_url.get(incoming_url)
+        if not permalink:
+            continue
+        incoming_url = product_identity_url(product_url(product, permalink))
+        current = by_permalink.get(permalink.casefold()) or by_url.get(incoming_url)
+        if product.get("published") is not True:
+            if current is not None:
+                current["published"] = False
+            continue
 
-        # Keep current product content and presentation untouched; synchronize
-        # only the tags that the owner configured in Gumroad product settings.
-        if current is not None:
-            # Preserve curated content and presentation, but synchronize the displayed
-            # base price from Gumroad. Prices are integer minor units (USD cents).
-            # Unsupported currencies fail closed and retain the last verified price.
-            current["published"] = product.get("published") is True
+        if current is None:
             try:
-                incoming_price = price_in_usd(product)
+                record = build_record(product, used_slugs)
             except ValueError as exc:
-                print(f"::warning::Keeping last verified price for {current.get('name') or permalink}: {exc}")
-            else:
-                if round(float(current.get("price_usd", -1)), 2) != incoming_price:
-                    current["price_usd"] = incoming_price
-                    price_updates.append(str(current.get("name") or permalink))
-            customizable = product.get("customizable_price", product.get("pay_what_you_want"))
-            if customizable is not None:
-                current["pay_what_you_want"] = bool(customizable)
-            if product.get("currency"):
-                current["currency"] = str(product["currency"]).lower()
-            incoming_tags = normalize_gumroad_tags(product.get("tags"))
-            if incoming_tags and current.get("tags") != incoming_tags:
-                current["tags"] = incoming_tags
-                tag_updates.append(str(current.get("name") or permalink))
+                print(f"::warning::Skipping {product.get('name', permalink)}: {exc}")
+                continue
+            if isinstance(product.get("description"), str):
+                record["full_description"] = product["description"]
+            if isinstance(product.get("additional_details"), list):
+                record["product_details"] = product["additional_details"]
+            existing.append(record)
+            by_permalink[permalink.casefold()] = record
+            by_name[clean_text(record.get("name")).casefold()] = record
+            used_slugs.add(record["landing_slug"])
+            added.append(record["name"])
+            current = record
             continue
 
-        # Never import or prepare a product that Gumroad currently marks unpublished.
-        if product.get("published") is not True or not permalink:
-            continue
+        changed = False
+        current["published"] = True
+        canonical_name = clean_text(product.get("name"))
+        if canonical_name and current.get("name") != canonical_name:
+            current["name"] = canonical_name
+            changed = True
         try:
-            record = build_record(product, used_slugs)
+            price = price_in_usd(product)
         except ValueError as exc:
-            print(f"::warning::Skipping {product.get('name', permalink)}: {exc}")
-            continue
-        existing.append(record)
-        by_permalink[permalink.strip().lower()] = record
-        record_url_identity = product_identity_url(record.get("url"))
-        if record_url_identity:
-            by_url[record_url_identity] = record
-        used_slugs.add(record["landing_slug"])
-        added.append(record["name"])
+            print(f"::warning::Keeping last verified price for {current.get('name')}: {exc}")
+        else:
+            if round(float(current.get("price_usd", -1)), 2) != price:
+                current["price_usd"] = price
+                price_updates.append(canonical_name or permalink)
+                changed = True
+        canonical_url = product_url(product, permalink)
+        if current.get("url") != canonical_url:
+            current["url"] = canonical_url
+            changed = True
+        current["permalink"] = permalink
+        if product.get("currency"):
+            current["currency"] = str(product["currency"]).lower()
+        pw = product.get("customizable_price", product.get("pay_what_you_want"))
+        if pw is not None:
+            current["pay_what_you_want"] = bool(pw)
+
+        summary = extract_summary(product)
+        if summary and current.get("summary") != summary:
+            current["summary"] = summary
+            changed = True
+        description = product.get("description")
+        if isinstance(description, str) and description.strip() and current.get("full_description") != description:
+            current["full_description"] = description
+            changed = True
+        details = product.get("additional_details")
+        if isinstance(details, list) and details and current.get("product_details") != details:
+            current["product_details"] = details
+            changed = True
+
+        # A video cover is never used as an image. Prefer a real image cover or thumbnail.
+        cover = ""
+        for item in product.get("covers") or []:
+            if isinstance(item, dict) and item.get("type") != "video":
+                candidate = item.get("url")
+                if isinstance(candidate, str) and candidate.startswith("https://"):
+                    cover = candidate
+                    break
+        if not cover:
+            for key in ("thumbnail_url", "cover_url", "preview_url"):
+                candidate = product.get(key)
+                if isinstance(candidate, str) and candidate.startswith("https://"):
+                    cover = candidate
+                    break
+        if cover and current.get("cover_url") != cover:
+            current["cover_url"] = cover
+            changed = True
+
+        tags = normalize_gumroad_tags(product.get("tags"))
+        if tags and current.get("tags") != tags:
+            current["tags"] = tags
+            tag_updates.append(canonical_name or permalink)
+            changed = True
+        category = product.get("category")
+        if isinstance(category, dict) and category.get("path"):
+            if current.get("gumroad_category") != category["path"]:
+                current["gumroad_category"] = category["path"]
+                changed = True
+
+        current["is_bundle"] = bool(product.get("is_bundle", False))
+        if current["is_bundle"]:
+            raw_items = product.get("bundle_contents") or product.get("bundle_products") or []
+            resolved = []
+            for item in raw_items:
+                item_name = item.get("name", "") if isinstance(item, dict) else str(item)
+                item_permalink = item.get("permalink", "") if isinstance(item, dict) else ""
+                match = by_permalink.get(str(item_permalink).casefold()) if item_permalink else None
+                if match is None and item_name:
+                    match = by_name.get(clean_text(item_name).casefold())
+                if match and match.get("permalink"):
+                    resolved.append(match["permalink"])
+            if resolved and current.get("bundle_contents") != resolved:
+                current["bundle_contents"] = resolved
+                changed = True
+        if changed:
+            print(f"Updated canonical Gumroad content: {canonical_name or permalink}")
 
     catalog["product_count"] = len(existing)
     catalog["verified_at"] = dt.datetime.now(dt.timezone.utc).date().isoformat()
