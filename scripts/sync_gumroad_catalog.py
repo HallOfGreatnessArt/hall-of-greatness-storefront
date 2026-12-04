@@ -422,6 +422,8 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
         if changed:
             print(f"Updated canonical Gumroad content: {canonical_name or permalink}")
 
+    # The storefront catalogue intentionally contains published products only.
+    existing[:] = [item for item in existing if item.get("published") is True]
     catalog["product_count"] = len(existing)
     catalog["verified_at"] = dt.datetime.now(dt.timezone.utc).date().isoformat()
     return added, tag_updates, price_updates
