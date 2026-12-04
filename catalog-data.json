@@ -2,7 +2,7 @@
   "source": "Public Gumroad product page (no OAuth)",
   "account": "Emad Alshayeb",
   "verified_at": "2026-12-04",
-  "product_count": 84,
+  "product_count": 85,
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
@@ -3176,6 +3176,43 @@
         "zukunft-ki"
       ],
       "gumroad_category": "writing-and-publishing"
+    },
+    {
+      "name": "THE ROYAL DIGITAL EXPERIENCE — Signature Collection",
+      "price_usd": 6,
+      "url": "https://alshayebemad.gumroad.com/l/THEROYALDIGITALEXPERIENCE",
+      "permalink": "issoog",
+      "published": true,
+      "is_bundle": false,
+      "category": "Digital Lifestyle",
+      "landing_slug": "the-royal-digital-experience-signature-collection",
+      "cover_url": "https://public-files.gumroad.com/m2r35nx1yo6it0tsgenlmn0mnodq",
+      "summary": "A coordinated luxury smartphone customization collection: 12 wallpapers, 60 PNG/SVG icons, static widget artwork, screen concepts, and bilingual guides.",
+      "full_description": "<hr><h3>DEUTSCH</h3><p><strong>THE ROYAL DIGITAL EXPERIENCE</strong> ist eine abgestimmte Premium-Kollektion zur individuellen Gestaltung des Smartphone-Bildschirms. Enthalten sind 12 Wallpaper, 60 PNG-/SVG-App-Icons, 6 statische Widget-Grafiken, 3 Layout-Konzepttafeln sowie Anleitungen auf Englisch und Arabisch. Die Sammlung bietet drei abgestimmte Stilrichtungen: Royal Gold, Obsidian Gold und Champagne. Digitaler ZIP-Download; die Einrichtung hängt vom Gerät, Betriebssystem und Launcher ab. Die Widget-Grafiken sind statisch und keine interaktiven Widgets.</p><p><strong>Suchbegriffe:</strong> Smartphone Design, Handy Hintergrundbilder, App Icons PNG SVG, luxuriöse Handy Anpassung.</p><h3>हिन्दी</h3><p><strong>THE ROYAL DIGITAL EXPERIENCE</strong> स्मार्टफोन स्क्रीन को एक सुंदर और समन्वित रूप देने वाला प्रीमियम डिजिटल संग्रह है। इसमें 12 वॉलपेपर, 60 PNG/SVG ऐप आइकन, 6 स्थिर विजेट आर्टवर्क, 3 होम-स्क्रीन लेआउट कॉन्सेप्ट और अंग्रेज़ी व अरबी में गाइड शामिल हैं। तीन शैली विकल्प हैं: Royal Gold, Obsidian Gold और Champagne। ZIP डिजिटल डाउनलोड। सेटअप डिवाइस, ऑपरेटिंग सिस्टम और लॉन्चर पर निर्भर करता है। विजेट चित्र स्थिर हैं, इंटरैक्टिव विजेट नहीं।</p><p><strong>खोज शब्द:</strong> स्मार्टफोन थीम, मोबाइल वॉलपेपर, PNG SVG ऐप आइकन, फोन कस्टमाइज़ेशन।</p><h3>বাংলা</h3><p><strong>THE ROYAL DIGITAL EXPERIENCE</strong> স্মার্টফোনের স্ক্রিনকে সমন্বিত ও আভিজাত্যপূর্ণভাবে সাজানোর একটি প্রিমিয়াম ডিজিটাল সংগ্রহ। এতে রয়েছে ১২টি ওয়ালপেপার, ৬০টি PNG/SVG অ্যাপ আইকন, ৬টি স্থির উইজেট আর্টওয়ার্ক, ৩টি হোম-স্ক্রিন লেআউট ধারণা এবং ইংরেজি ও আরবি নির্দেশিকা। তিনটি স্টাইল: Royal Gold, Obsidian Gold ও Champagne। ZIP ডিজিটাল ডাউনলোড। সেটআপ ডিভাইস, অপারেটিং সিস্টেম ও লঞ্চারের ওপর নির্ভরশীল। উইজেটের ছবিগুলো স্থির, ইন্টারঅ্যাকটিভ উইজেট নয়।</p><p><strong>অনুসন্ধান শব্দ:</strong> স্মার্টফোন থিম, মোবাইল ওয়ালপেপার, PNG SVG অ্যাপ আইকন, ফোন কাস্টমাইজেশন।</p>",
+      "product_details": {
+        "wallpapers": "12 designs · PNG + JPG",
+        "app_icons": "60 icons · PNG + SVG",
+        "widget_artwork": "6 static panels",
+        "home_screen_concepts": "3 visual boards",
+        "guides": "English + Arabic",
+        "license": "Personal use"
+      },
+      "tags": [
+        "smartphone",
+        "digital-assets",
+        "phone-wallpapers",
+        "home-screen",
+        "app-icons",
+        "luxury-design",
+        "मोबाइल-वॉलपेपर",
+        "মোবাইল-ওয়ালপেপার",
+        "handy-design",
+        "handy-themes"
+      ],
+      "currency": "usd",
+      "pay_what_you_want": false,
+      "content_type": "digital-lifestyle",
+      "description_source": "Gumroad published product API"
     }
   ],
   "metadata_updated_at": "2026-11-09"
