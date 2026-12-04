@@ -49,7 +49,7 @@ class GumroadPriceSyncTests(unittest.TestCase):
     def test_existing_product_refreshes_gumroad_canonical_fields_and_preserves_storefront_slug(self):
         product = {
             "name": "Artwork", "permalink": "artwork", "price_cents": 299,
-            "currency": "usd", "published": True, "tags": ["art-decor"],
+            "currency": "usd", "published": True, "tags": ["art-decor"], "summary": "Artwork",
         }
         catalog = {"products": [{
             "name": "Curated Artwork", "permalink": "artwork", "url": "https://gumroad.com/l/artwork",
