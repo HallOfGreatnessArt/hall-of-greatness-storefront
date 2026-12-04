@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Regression tests for preserving Arabic product titles."""
+import sys
 import unittest
+from pathlib import Path
+
+# Tests run as standalone scripts in GitHub Actions; expose repository root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.product_title_safety import resolve_arabic_title
 
 
