@@ -4,7 +4,8 @@
   "tag_taxonomy": {
     "art-decor": "art-decor",
     "ebooks": "ebook",
-    "courses": "course"
+    "courses": "course",
+    "digital-lifestyle": "digital-lifestyle"
   },
   "products": {
     "oubirh": {
@@ -428,6 +429,90 @@
       ]
     },
     "yeyujq": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "bfkoa": {
+      "content_type": "ebook",
+      "tags": [
+        "ebooks"
+      ]
+    },
+    "qaffby": {
+      "content_type": "digital-lifestyle",
+      "tags": [
+        "digital-lifestyle"
+      ]
+    },
+    "issoog": {
+      "content_type": "digital-lifestyle",
+      "tags": [
+        "digital-lifestyle"
+      ]
+    },
+    "wcgqob": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "idekm": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "xlyziq": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "mpjth": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "hlwczy": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "rlvhbo": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "kvdyrb": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "utvkva": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "nmewgt": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "gadozo": {
+      "content_type": "art-decor",
+      "tags": [
+        "art-decor"
+      ]
+    },
+    "dynbtp": {
       "content_type": "art-decor",
       "tags": [
         "art-decor"

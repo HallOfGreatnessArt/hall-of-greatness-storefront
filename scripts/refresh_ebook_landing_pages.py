@@ -7,7 +7,7 @@ CAT=json.loads((ROOT/"catalog-data.json").read_text(encoding="utf-8"))
 COPY=json.loads((ROOT/"ebook-copy.json").read_text(encoding="utf-8"))
 REG=json.loads((ROOT/"locales/languages.json").read_text(encoding="utf-8"))["languages"]
 I18N=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
-match=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",I18N)
+match=re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=",I18N)
 if not match: raise SystemExit("Cannot read gallery language dictionary.")
 UI=json.loads(match.group(1))
 def digest(obj): return __import__("hashlib").sha256(json.dumps(obj,ensure_ascii=False,sort_keys=True).encode()).hexdigest()

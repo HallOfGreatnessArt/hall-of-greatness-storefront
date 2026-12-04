@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for the three-section Gumroad product taxonomy."""
+"""Regression tests for the four-section Gumroad product taxonomy."""
 import json
 import sys
 import unittest
@@ -33,13 +33,13 @@ class ProductClassificationTests(unittest.TestCase):
                     "tags": [],
                 })
 
-    def test_existing_catalogue_is_classified_into_exactly_three_sections(self):
+    def test_existing_catalogue_is_classified_into_all_four_sections(self):
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
-        self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course"} for p in published))
-        # One legacy ebook plus the four newly imported books.
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 6)
+        self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course", "digital-lifestyle"} for p in published))
+        # One legacy ebook, four newly imported books, the collection, and THE FINAL FRONTIER.
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx"}
         classified_new_books = {
             p["permalink"] for p in published if p["content_type"] == "ebook"
@@ -58,6 +58,27 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
 
+
+    def test_all_new_catalogue_artwork_products_have_manifest_fallbacks(self):
+        apply_classifications(self.catalog, self.manifest)
+        for permalink in ("wcgqob", "idekm", "xlyziq", "mpjth", "hlwczy", "rlvhbo", "kvdyrb", "utvkva", "nmewgt", "gadozo", "dynbtp"):
+            product = next(p for p in self.catalog["products"] if p.get("permalink") == permalink)
+            self.assertEqual(product["content_type"], "art-decor")
+            self.assertIn("art-decor", product["tags"])
+
+    def test_digital_lifestyle_products_are_classified_in_their_own_section(self):
+        apply_classifications(self.catalog, self.manifest)
+        for permalink in ("qaffby", "issoog"):
+            product = next(p for p in self.catalog["products"] if p.get("permalink") == permalink)
+            self.assertEqual(product["content_type"], "digital-lifestyle")
+            self.assertIn("digital-lifestyle", product["tags"])
+
+    def test_final_frontier_is_classified_as_an_ebook(self):
+        apply_classifications(self.catalog, self.manifest)
+        product = next(p for p in self.catalog["products"] if p.get("permalink") == "bfkoa")
+        self.assertEqual(product["content_type"], "ebook")
+        self.assertIn("ebooks", product["tags"])
+
     def test_gumroad_course_tag_overrides_legacy_art_fallback(self):
         catalog = {"products": [{"permalink": "course-1", "published": True, "tags": ["courses"]}]}
         applied = apply_classifications(catalog, {"products": {"course-1": {"content_type": "art-decor", "tags": ["art-decor"]}}})
@@ -70,6 +91,20 @@ class ProductClassificationTests(unittest.TestCase):
             catalog = {"products": [{"permalink": "book-1", "published": True, "tags": [tag]}]}
             apply_classifications(catalog, {"products": {}})
             self.assertEqual(catalog["products"][0]["content_type"], "ebook")
+
+
+    def test_digital_lifestyle_manifest_fallback_and_gumroad_tag(self):
+        catalog = {"products": [
+            {"permalink": "legacy-phone-kit", "published": True, "tags": ["phone-wallpapers"]},
+            {"permalink": "new-phone-kit", "published": True, "tags": ["digital-assets", "smartphone"]},
+        ]}
+        manifest = {"products": {
+            "legacy-phone-kit": {"content_type": "digital-lifestyle", "tags": ["digital-lifestyle"]},
+            "new-phone-kit": {"content_type": "digital-lifestyle", "tags": ["digital-lifestyle"]},
+        }}
+        apply_classifications(catalog, manifest)
+        self.assertTrue(all(p["content_type"] == "digital-lifestyle" for p in catalog["products"]))
+        self.assertTrue(all("digital-lifestyle" in p["tags"] for p in catalog["products"]))
 
     def test_unknown_tags_fail_closed_and_do_not_guess_a_section(self):
         catalog = {"products": [{"permalink": "unknown-1", "published": True, "tags": ["miscellaneous"]}]}
