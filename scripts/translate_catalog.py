@@ -296,17 +296,21 @@ for lang in REG:
             item=products.setdefault(p["permalink"],{})
             source_title=str(p.get("name","")).strip()
             title_status=item.get("_title_translation_status","")
-            # Preserve exact source branding when an ampersand is part of the
-            # product name. The offline translator has previously converted
-            # this character into the literal HTML entity text "&apos;".
-            # Correct only machine-generated/unreviewed titles; never replace
-            # editorially reviewed Arabic titles.
-            if "&" in source_title and title_status != "editorially-reviewed":
-                if item.get("title_ar") != source_title:
-                    item["title_ar"]=source_title
-                    item["_title_translation_status"]="source-title-preserved"
+            # Preserve every existing Arabic title, including editorial drafts.
+            # Repair only the known malformed literal entity produced for this
+            # source ampersand; never replace a valid Arabic translation merely
+            # because the English product name contains "&".
+            existing_title=str(item.get("title_ar","")).strip()
+            if existing_title:
+                if "&" in source_title and "&apos;" in existing_title:
+                    item["title_ar"]=existing_title.replace("&apos;", "&")
+                    item["_title_translation_status"]="source-title-entity-repaired"
                 continue
-            if str(item.get("title_ar","")).strip():
+            # For a new branded product containing an ampersand, retain its
+            # exact source title rather than letting the offline model corrupt it.
+            if "&" in source_title:
+                item["title_ar"]=source_title
+                item["_title_translation_status"]="source-title-preserved"
                 continue
             title_values=translate_many([source_title],code)
             if title_values and title_values[0].strip():
