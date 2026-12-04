@@ -4,7 +4,8 @@
   "tag_taxonomy": {
     "art-decor": "art-decor",
     "ebooks": "ebook",
-    "courses": "course"
+    "courses": "course",
+    "digital-lifestyle": "digital-lifestyle"
   },
   "products": {
     "oubirh": {
@@ -437,6 +438,18 @@
       "content_type": "ebook",
       "tags": [
         "ebooks"
+      ]
+    },
+    "qaffby": {
+      "content_type": "digital-lifestyle",
+      "tags": [
+        "digital-lifestyle"
+      ]
+    },
+    "issoog": {
+      "content_type": "digital-lifestyle",
+      "tags": [
+        "digital-lifestyle"
       ]
     }
   }
