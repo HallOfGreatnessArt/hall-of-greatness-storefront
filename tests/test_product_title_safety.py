@@ -25,6 +25,14 @@ class ProductTitleSafetyTests(unittest.TestCase):
         self.assertEqual(title, "4K Luxury Wallpapers & Custom App Icons")
         self.assertEqual(action, "repaired")
 
+    def test_repairs_html_quoted_corruption_by_restoring_exact_source_title(self):
+        title, action = resolve_arabic_title(
+            "THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE",
+            "&quot; AI POWER GAME - UnderSTAND • ADAPT; THRIVE",
+        )
+        self.assertEqual(title, "THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE")
+        self.assertEqual(action, "repaired")
+
     def test_preserves_existing_non_entity_title(self):
         title, action = resolve_arabic_title("A & B", "ألف وباء")
         self.assertEqual(title, "ألف وباء")
