@@ -86,6 +86,15 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page = re.sub(r'(\bhref=["\'])([^"\']+)(["\'])', replace_checkout, page, flags=re.I)
 
     if description:
+        # If an existing hand-crafted page has no full-description module,
+        # insert the official description before its closing purchase section.
+        if not re.search(r'<section\\b[^>]*\\bid=["\\']full-description["\\']', page, flags=re.I):
+            paragraphs = "".join("<p>" + _escaped(part.strip()) + "</p>" for part in re.split(r"\\n{2,}", description) if part.strip())
+            section_html = '<section class="section" id="full-description" data-hog-full-description><div class="eyebrow">Complete product description</div><h2>Full product description</h2>' + paragraphs + '</section>\\n'
+            if '<section class="closing"' in page:
+                page = page.replace('<section class="closing"', section_html + '<section class="closing"', 1)
+            elif "</main>" in page:
+                page = page.replace("</main>", section_html + "</main>", 1)
         section = re.search(r'(<section\b[^>]*\bid=["\']full-description["\'][^>]*>)(.*?)(</section\s*>)', page, flags=re.I | re.S)
         if section:
             body = section.group(2)
