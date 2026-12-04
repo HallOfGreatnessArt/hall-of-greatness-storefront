@@ -66,6 +66,52 @@ class GumroadPriceSyncTests(unittest.TestCase):
         self.assertEqual(added, [])
         self.assertEqual(tag_updates, [])
         self.assertEqual(price_updates, ["Curated Artwork"])
+        self.assertEqual(content_updates, ["Artwork"])
+
+    def test_existing_product_refreshes_name_description_cover_and_url_but_keeps_landing_slug(self):
+        product = {
+            "id": "gumroad-id-1", "name": "Official New Title", "permalink": "official-new-title",
+            "short_url": "https://alshayebemad.gumroad.com/l/official-new-title",
+            "description": "<p>Official first paragraph with enough detail.</p><p>Official second paragraph.</p>",
+            "summary": "Official summary from Gumroad", "thumbnail_url": "https://cdn.example/new-cover.jpg",
+            "price_cents": 500, "currency": "usd", "published": True, "tags": ["art-decor"],
+        }
+        catalog = {"products": [{
+            "product_id": "gumroad-id-1", "name": "Old Title", "permalink": "old-title",
+            "url": "https://alshayebemad.gumroad.com/l/old-title", "price_usd": 5.00,
+            "summary": "Old summary", "full_description": "Old description",
+            "cover_url": "https://cdn.example/old-cover.jpg", "landing_slug": "stable-landing-path",
+            "tags": ["art-decor"], "published": True,
+        }]}
+        added, tag_updates, price_updates, content_updates = sync([product], catalog)
+        saved = catalog["products"][0]
+        self.assertEqual(added, [])
+        self.assertEqual(saved["name"], "Official New Title")
+        self.assertEqual(saved["permalink"], "official-new-title")
+        self.assertEqual(saved["url"], "https://alshayebemad.gumroad.com/l/official-new-title")
+        self.assertEqual(saved["summary"], "Official summary from Gumroad")
+        self.assertIn("Official second paragraph.", saved["full_description"])
+        self.assertEqual(saved["cover_url"], "https://cdn.example/new-cover.jpg")
+        self.assertEqual(saved["landing_slug"], "stable-landing-path")
+        self.assertEqual(content_updates, ["Official New Title"])
+
+    def test_new_product_import_contains_full_description_and_source_id(self):
+        product = {
+            "id": "new-id", "name": "New Artwork", "permalink": "new-artwork",
+            "short_url": "https://alshayebemad.gumroad.com/l/new-artwork",
+            "description": "<p>A full product description with useful detail.</p><p>Second paragraph.</p>",
+            "summary": "A useful summary for the new artwork.",
+            "thumbnail_url": "https://cdn.example/new-art.jpg",
+            "price_cents": 200, "currency": "usd", "published": True,
+            "tags": ["art-decor"],
+        }
+        catalog = {"products": []}
+        added, _, _, content_updates = sync([product], catalog)
+        self.assertEqual(added, ["New Artwork"])
+        saved = catalog["products"][0]
+        self.assertEqual(saved["product_id"], "new-id")
+        self.assertIn("Second paragraph.", saved["full_description"])
+        self.assertEqual(content_updates, [])
 
     def test_unchanged_price_is_not_reported_as_update(self):
         catalog = {"products": [{"name": "Artwork", "permalink": "artwork",
