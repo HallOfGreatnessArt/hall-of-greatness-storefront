@@ -272,6 +272,7 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
     by_permalink = {str(p.get("permalink", "")).strip().lower(): p for p in existing if p.get("permalink")}
     by_url = {product_identity_url(p.get("url")): p for p in existing if product_identity_url(p.get("url"))}
     by_name = {clean_text(p.get("name")).casefold(): p for p in existing if p.get("name")}
+    incoming_by_name = {clean_text(p.get("name")).casefold(): extract_permalink(p) for p in products if p.get("name") and extract_permalink(p)}
     used_slugs = {str(p.get("landing_slug")) for p in existing if p.get("landing_slug")}
     added, tag_updates, price_updates = [], [], []
 
@@ -381,7 +382,11 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
                 item_permalink = item.get("permalink", "") if isinstance(item, dict) else ""
                 match = by_permalink.get(str(item_permalink).casefold()) if item_permalink else None
                 if match is None and item_name:
-                    match = by_name.get(clean_text(item_name).casefold())
+                    normalized_name = clean_text(item_name).casefold()
+                    match = by_name.get(normalized_name)
+                    if match is None and incoming_by_name.get(normalized_name):
+                        resolved.append(incoming_by_name[normalized_name])
+                        continue
                 if match and match.get("permalink"):
                     resolved.append(match["permalink"])
             if resolved and current.get("bundle_contents") != resolved:
