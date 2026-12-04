@@ -114,6 +114,14 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
             if fallback_tags and type_from_tags(fallback_tags) != fallback_type:
                 raise ValueError(f"Manifest tags do not match content_type for {permalink}")
 
+        # Gumroad's descriptive SEO tags often omit the storefront section tag.
+        # Preserve a previously verified catalogue classification when neither
+        # source tags nor the curated permalink manifest supplies a replacement.
+        stored_type = str(product.get("content_type", "")).strip().lower()
+        if stored_type and stored_type not in VALID_TYPES:
+            raise ValueError(f"Invalid stored content_type for {permalink}: {stored_type}")
+        fallback_type = fallback_type or stored_type or None
+
         # Real Gumroad tags take precedence over the legacy curated fallback.
         content_type = tagged_type or fallback_type
         if content_type is None:
