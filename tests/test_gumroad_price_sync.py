@@ -88,6 +88,7 @@ class GumroadPriceSyncTests(unittest.TestCase):
         self.assertEqual(added, [])
         self.assertEqual(saved["name"], "Official New Title")
         self.assertEqual(saved["permalink"], "official-new-title")
+        self.assertIn("old-title", saved["permalink_aliases"])
         self.assertEqual(saved["url"], "https://alshayebemad.gumroad.com/l/official-new-title")
         self.assertEqual(saved["summary"], "Official summary from Gumroad")
         self.assertIn("Official second paragraph.", saved["full_description"])
