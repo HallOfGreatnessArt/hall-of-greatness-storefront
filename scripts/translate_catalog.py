@@ -294,9 +294,21 @@ for lang in REG:
             if not p.get("published") or not p.get("permalink"):
                 continue
             item=products.setdefault(p["permalink"],{})
+            source_title=str(p.get("name","")).strip()
+            title_status=item.get("_title_translation_status","")
+            # Preserve exact source branding when an ampersand is part of the
+            # product name. The offline translator has previously converted
+            # this character into the literal HTML entity text "&apos;".
+            # Correct only machine-generated/unreviewed titles; never replace
+            # editorially reviewed Arabic titles.
+            if "&" in source_title and title_status != "editorially-reviewed":
+                if item.get("title_ar") != source_title:
+                    item["title_ar"]=source_title
+                    item["_title_translation_status"]="source-title-preserved"
+                continue
             if str(item.get("title_ar","")).strip():
                 continue
-            title_values=translate_many([p.get("name","")],code)
+            title_values=translate_many([source_title],code)
             if title_values and title_values[0].strip():
                 item["title_ar"]=title_values[0].strip()
                 item["_title_translation_status"]="machine-generated-unreviewed"
