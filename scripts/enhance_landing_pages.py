@@ -6,6 +6,7 @@ The catalogue cover is never cropped, stretched, or duplicated as two different 
 import html
 import json
 import re
+from gumroad_landing_sync import refresh_landing_html
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -179,6 +180,10 @@ for path in pages:
         page = re.sub(r"<h1\b", '<h1 data-hog-title', page, count=1, flags=re.I)
     if "data-hog-subtitle" not in page:
         page = page.replace('<div class="sub"', '<div class="sub" data-hog-subtitle', 1)
+    # Refresh source-owned fields from the verified catalogue while retaining
+    # the existing hand-crafted page layout and curated sections.
+    if product:
+        page = refresh_landing_html(page, product)
     # Normalize localization markers on every run; the scheduled workflow runs repeatedly.
     page = re.sub(
         r'(<section\b[^>]*\bid="full-description")([^>]*)>',
