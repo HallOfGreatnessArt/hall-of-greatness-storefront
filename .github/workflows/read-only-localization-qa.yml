@@ -80,6 +80,10 @@ jobs:
         if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
         run: python tests/test_gumroad_price_sync.py
 
+      - name: Apply canonical product section classifications
+        if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
+        run: python scripts/apply_product_classifications.py
+
       - name: Install offline translation engine
         if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
         run: python -m pip install --disable-pip-version-check argostranslate
