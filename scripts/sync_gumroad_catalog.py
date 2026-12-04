@@ -79,7 +79,7 @@ def extract_full_description(product: dict) -> str:
 
 def extract_summary(product: dict) -> str:
     summary = clean_text(product.get("summary") or product.get("custom_summary"))
-    if summary:
+    if len(summary) >= 35 and summary not in {".", "-", "—"}:
         return summary
     description = extract_full_description(product)
     blocks = [clean_text(part) for part in description.split("\n\n")]
@@ -324,11 +324,11 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
                 current["cover_url"] = incoming_cover
                 changed = True
             incoming_summary = extract_summary(product)
-            if incoming_summary and current.get("summary") != incoming_summary:
+            if len(incoming_summary) >= 35 and incoming_summary not in {".", "-", "—"} and current.get("summary") != incoming_summary:
                 current["summary"] = incoming_summary
                 changed = True
             incoming_description = extract_full_description(product)
-            if incoming_description and current.get("full_description") != incoming_description:
+            if len(clean_text(incoming_description)) >= 35 and clean_text(incoming_description) not in {".", "-", "—"} and current.get("full_description") != incoming_description:
                 current["full_description"] = incoming_description
                 changed = True
             incoming_product_url = product_url(product, permalink) if permalink else ""
