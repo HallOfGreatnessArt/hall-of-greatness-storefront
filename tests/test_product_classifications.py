@@ -38,8 +38,8 @@ class ProductClassificationTests(unittest.TestCase):
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
         self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course", "digital-lifestyle"} for p in published))
-        # One legacy ebook plus the four newly imported books.
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 6)
+        # One legacy ebook, four newly imported books, the collection, and THE FINAL FRONTIER.
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx"}
         classified_new_books = {
             p["permalink"] for p in published if p["content_type"] == "ebook"
@@ -57,6 +57,20 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(len(bundle["bundle_contents"]), 5)
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
+
+
+    def test_digital_lifestyle_products_are_classified_in_their_own_section(self):
+        apply_classifications(self.catalog, self.manifest)
+        for permalink in ("qaffby", "issoog"):
+            product = next(p for p in self.catalog["products"] if p.get("permalink") == permalink)
+            self.assertEqual(product["content_type"], "digital-lifestyle")
+            self.assertIn("digital-lifestyle", product["tags"])
+
+    def test_final_frontier_is_classified_as_an_ebook(self):
+        apply_classifications(self.catalog, self.manifest)
+        product = next(p for p in self.catalog["products"] if p.get("permalink") == "bfkoa")
+        self.assertEqual(product["content_type"], "ebook")
+        self.assertIn("ebooks", product["tags"])
 
     def test_gumroad_course_tag_overrides_legacy_art_fallback(self):
         catalog = {"products": [{"permalink": "course-1", "published": True, "tags": ["courses"]}]}
