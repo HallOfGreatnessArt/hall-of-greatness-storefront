@@ -67,11 +67,20 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
     if not isinstance(products, list) or not isinstance(classifications, dict):
         raise ValueError("Catalogue products and classification manifest products must be valid objects")
 
-    by_permalink = {
-        str(product.get("permalink", "")).strip(): product
-        for product in products
-        if isinstance(product, dict) and product.get("permalink")
-    }
+    by_permalink = {}
+    for product in products:
+        if not isinstance(product, dict):
+            continue
+        permalink = str(product.get("permalink", "")).strip()
+        if permalink:
+            by_permalink[permalink] = product
+        for alias in product.get("permalink_aliases", []):
+            alias = str(alias).strip()
+            if alias:
+                by_permalink.setdefault(alias, product)
+    # Historical manifest entries may refer to a previous Gumroad permalink.
+    # They remain valid only when sync_gumroad_catalog preserved that alias on
+    # the same product record. Truly unknown manifest entries still fail closed.
     missing = sorted(set(classifications) - set(by_permalink))
     if missing:
         raise ValueError("Classification manifest references unknown catalogue permalinks: " + ", ".join(missing))
