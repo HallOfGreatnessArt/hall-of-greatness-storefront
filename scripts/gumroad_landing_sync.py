@@ -77,13 +77,40 @@ def refresh_landing_html(page: str, product: dict) -> str:
     if checkout:
         parts = urlsplit(checkout)
         if parts.scheme == "https" and parts.hostname and (parts.hostname == "gumroad.com" or parts.hostname.endswith(".gumroad.com")):
+            # Only purchase CTA buttons are source-owned; related-product links stay intact.
             def replace_checkout(match):
-                raw = html.unescape(match.group(2))
-                old = urlsplit(raw)
-                if old.scheme == "https" and old.hostname and (old.hostname == "gumroad.com" or old.hostname.endswith(".gumroad.com")) and "/l/" in old.path:
-                    return match.group(1) + _escaped(checkout) + match.group(3)
-                return match.group(0)
-            page = re.sub(r'(\bhref=["\'])([^"\']+)(["\'])', replace_checkout, page, flags=re.I)
+                return match.group(1) + _escaped(checkout) + match.group(3)
+            page = re.sub(r'(<a\\b(?=[^>]*\\bclass=["\\'][^"\\']*\\bbtn\\b)[^>]*\\bhref=["\\'])([^"\\']+)(["\\'])', replace_checkout, page, flags=re.I)
+
+    if product.get("price_usd") is not None:
+        amount = f'${float(product["price_usd"]):,.2f}'
+        page = re.sub(
+            r'(<(?:div|span|p)\\b[^>]*\\bclass=["\\'][^"\\']*\\bprice\\b[^"\\']*["\\'][^>]*>)(.*?)(</(?:div|span|p)\\s*>)',
+            lambda m: m.group(1) + re.sub(r'\\$\\s*[0-9][0-9,]*(?:\\.[0-9]{1,2})?', amount, m.group(2), count=1) + m.group(3),
+            page, count=1, flags=re.I | re.S,
+        )
+        page = re.sub(
+            r'(<meta\\b(?=[^>]*\\bproperty=["\\']product:price:amount["\\'])[^>]*\\bcontent=["\\'])(.*?)(["\\'][^>]*>)',
+            lambda m: m.group(1) + f'{float(product["price_usd"]):.2f}' + m.group(3),
+            page, count=1, flags=re.I | re.S,
+        )
+    schema = re.search(r'(<script\\b[^>]*\\bid=["\\']product-jsonld["\\'][^>]*>)(.*?)(</script\\s*>)', page, flags=re.I | re.S)
+    if schema:
+        import json
+        try:
+            data = json.loads(schema.group(2))
+            data["name"] = name or data.get("name", "")
+            data["description"] = summary or data.get("description", "")
+            if cover:
+                data["image"] = [cover]
+            if checkout:
+                data.setdefault("offers", {})["url"] = checkout
+            if product.get("price_usd") is not None:
+                data.setdefault("offers", {})["price"] = f'{float(product["price_usd"]):.2f}'
+            updated_schema = json.dumps(data, ensure_ascii=False).replace("<", "\\\\u003c").replace(">", "\\\\u003e").replace("&", "\\\\u0026")
+            page = page[:schema.start()] + schema.group(1) + updated_schema + schema.group(3) + page[schema.end():]
+        except (ValueError, TypeError):
+            pass
 
     if description:
         # If an existing hand-crafted page has no full-description module,
