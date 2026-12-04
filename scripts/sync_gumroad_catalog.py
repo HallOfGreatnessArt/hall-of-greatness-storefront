@@ -139,6 +139,20 @@ def normalize_gumroad_tags(value: object) -> list[str]:
     return result
 
 
+def normalize_product_details(value: object) -> dict:
+    """Convert Gumroad additional_details arrays into the storefront's keyed schema."""
+    if isinstance(value, dict):
+        return {str(k): str(v) for k, v in value.items() if v is not None and str(v).strip()}
+    if isinstance(value, list):
+        result = {}
+        for item in value:
+            if isinstance(item, dict):
+                key = str(item.get("name", "")).strip()
+                val = str(item.get("value", "")).strip()
+                if key and val:
+                    result[re.sub(r"[^a-z0-9]+", "_", key.lower()).strip("_")] = val
+        return result
+    return {}
 def price_in_usd(product: dict) -> float:
     currency = str(product.get("currency") or "usd").lower()
     if currency != "usd":
@@ -309,7 +323,7 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             if isinstance(product.get("description"), str):
                 record["full_description"] = product["description"]
             if isinstance(product.get("additional_details"), list):
-                record["product_details"] = product["additional_details"]
+                record["product_details"] = normalize_product_details(product["additional_details"])
             existing.append(record)
             by_permalink[permalink.casefold()] = record
             by_name[clean_text(record.get("name")).casefold()] = record
@@ -353,8 +367,8 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             current["full_description"] = description
             changed = True
         details = product.get("additional_details")
-        if isinstance(details, list) and details and current.get("product_details") != details:
-            current["product_details"] = details
+        if isinstance(details, list) and details and current.get("product_details") != normalize_product_details(details):
+            current["product_details"] = normalize_product_details(details)
             changed = True
 
         # A video cover is never used as an image. Prefer a real image cover or thumbnail.
