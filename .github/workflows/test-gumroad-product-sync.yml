@@ -10,6 +10,7 @@ on:
       - "tests/test_gumroad_price_sync.py"
       - "tests/test_gumroad_landing_sync.py"
       - ".github/workflows/test-gumroad-product-sync.yml"
+      - "tests/**"
   push:
     branches: ["fix/gumroad-product-data-sync-2026-12-04"]
     paths:
