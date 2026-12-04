@@ -8,8 +8,8 @@ New/changed products are translated automatically during storefront builds.
 import hashlib, json, re
 from pathlib import Path
 
-from scripts.product_title_safety import resolve_arabic_title
-
+from product_title_safety import resolve_arabic_title
+\n
 import argostranslate.package
 import argostranslate.translate
 
