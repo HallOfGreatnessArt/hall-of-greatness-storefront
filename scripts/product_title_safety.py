@@ -26,12 +26,9 @@ def _is_suspicious_english_fallback(source_title: str, existing_title: str) -> b
     words = re.findall(r"[A-Za-z]+", existing_title)
     if len(words) < 3 or _has_arabic(existing_title):
         return False
-    source_words = re.findall(r"[A-Za-z]+", source_title)
-    if len(source_words) < 3:
-        return False
-    normalize = lambda items: {word.casefold() for word in items}
-    overlap = len(normalize(words) & normalize(source_words))
-    return overlap / max(1, len(normalize(words) | normalize(source_words))) >= 0.8
+    # A multi-word Latin-script value in the Arabic-only title field is an
+    # untranslated fallback. Preserve short brand names and acronyms.
+    return len(words) >= 3
 
 
 def resolve_arabic_title(source_title: str, existing_title: str):
@@ -41,7 +38,7 @@ def resolve_arabic_title(source_title: str, existing_title: str):
     if existing_title:
         # A single known legacy apostrophe entity can be repaired deterministically.
         if "&" in source_title and "&apos;" in existing_title and not re.search(r"&(?:quot|amp|lt|gt);", existing_title, re.I):
-            return html.unescape(existing_title), "repaired"
+            return existing_title.replace("&apos;", "&"), "repaired"
         if _looks_malformed(existing_title) or _is_suspicious_english_fallback(source_title, existing_title):
             return "", "translate"
         return existing_title, "preserved"
