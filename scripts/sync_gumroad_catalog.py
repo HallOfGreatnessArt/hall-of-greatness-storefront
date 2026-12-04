@@ -80,13 +80,14 @@ def extract_summary(product: dict) -> str:
 
 
 def extract_cover(product: dict) -> str:
+    """Return an actual image URL; never use a video cover in an img element."""
+    for cover in product.get("covers") or []:
+        if isinstance(cover, dict) and str(cover.get("type", "")).lower() != "video":
+            value = cover.get("url")
+            if isinstance(value, str) and value.startswith("https://"):
+                return value
     for key in ("thumbnail_url", "cover_url", "preview_url"):
         value = product.get(key)
-        if isinstance(value, str) and value.startswith("https://"):
-            return value
-    covers = product.get("covers") or []
-    if covers and isinstance(covers[0], dict):
-        value = covers[0].get("url")
         if isinstance(value, str) and value.startswith("https://"):
             return value
     return ""
@@ -288,8 +289,20 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             continue
 
         if current is None:
+            product_for_record = dict(product)
+            if product.get("is_bundle"):
+                raw_members = product.get("bundle_contents") or product.get("bundle_products") or []
+                resolved_members = []
+                for member in raw_members:
+                    member_name = member.get("name", "") if isinstance(member, dict) else str(member)
+                    member_permalink = member.get("permalink", "") if isinstance(member, dict) else ""
+                    if not member_permalink and member_name:
+                        member_permalink = incoming_by_name.get(clean_text(member_name).casefold(), "")
+                    if member_permalink:
+                        resolved_members.append(member_permalink)
+                product_for_record["bundle_contents"] = resolved_members
             try:
-                record = build_record(product, used_slugs)
+                record = build_record(product_for_record, used_slugs)
             except ValueError as exc:
                 print(f"::warning::Skipping {product.get('name', permalink)}: {exc}")
                 continue
