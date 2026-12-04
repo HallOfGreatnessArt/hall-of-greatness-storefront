@@ -49,8 +49,11 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx", "bfkoa"}
         classified_new_books = {
-            p["permalink"] for p in published if p["content_type"] == "ebook"
-        } & new_book_permalinks
+            permalink
+            for p in published if p["content_type"] == "ebook"
+            for permalink in [p.get("permalink"), *(p.get("permalink_aliases") or [])]
+            if permalink in new_book_permalinks
+        }
         self.assertEqual(classified_new_books, new_book_permalinks)
         book = next(
             p for p in published
