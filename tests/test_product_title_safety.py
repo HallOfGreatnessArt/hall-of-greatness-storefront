@@ -47,6 +47,12 @@ class ProductTitleSafetyTests(unittest.TestCase):
     def test_new_non_ampersand_product_requests_translation(self):
         self.assertEqual(resolve_arabic_title("New Artwork", ""), ("", "translate"))
 
+    def test_preserves_distinct_valid_display_title(self):
+        self.assertEqual(
+            resolve_arabic_title("The AI Power Game", "قوة الذكاء الاصطناعي"),
+            ("قوة الذكاء الاصطناعي", "preserved"),
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
