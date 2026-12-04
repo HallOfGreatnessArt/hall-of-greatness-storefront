@@ -24,7 +24,12 @@ class ProductClassificationTests(unittest.TestCase):
             "qccitx": "THE LAST JOB",
             "bfkoa": "THE FINAL FRONTIER",
         }
-        known = {p.get("permalink") for p in self.catalog["products"]}
+        known = {
+            value
+            for p in self.catalog["products"]
+            for value in [p.get("permalink"), *(p.get("permalink_aliases") or [])]
+            if value
+        }
         for permalink, name in expected_new_books.items():
             if permalink not in known:
                 self.catalog["products"].append({
@@ -47,7 +52,10 @@ class ProductClassificationTests(unittest.TestCase):
             p["permalink"] for p in published if p["content_type"] == "ebook"
         } & new_book_permalinks
         self.assertEqual(classified_new_books, new_book_permalinks)
-        book = next(p for p in published if p["permalink"] == "isbsay")
+        book = next(
+            p for p in published
+            if p.get("permalink") == "isbsay" or "isbsay" in p.get("permalink_aliases", [])
+        )
         self.assertEqual(book["content_type"], "ebook")
         self.assertIn("ebooks", book["tags"])
         bundle = next(p for p in published if p["permalink"] == "wydjxz")
@@ -96,7 +104,10 @@ class ProductClassificationTests(unittest.TestCase):
     def test_application_is_idempotent(self):
         apply_classifications(self.catalog, self.manifest)
         apply_classifications(self.catalog, self.manifest)
-        book = next(p for p in self.catalog["products"] if p["permalink"] == "isbsay")
+        book = next(
+            p for p in self.catalog["products"]
+            if p.get("permalink") == "isbsay" or "isbsay" in p.get("permalink_aliases", [])
+        )
         self.assertEqual(book["tags"].count("ebooks"), 1)
 
     def test_legacy_manifest_permalink_resolves_through_product_alias(self):
