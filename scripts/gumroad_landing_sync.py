@@ -69,6 +69,12 @@ def refresh_landing_html(page: str, product: dict) -> str:
                 tag = tag[:-1] + ' src="' + _escaped(cover) + '">'
             return tag
         page = re.sub(r'<img\b[^>]*>', update_image, page, flags=re.I | re.S)
+        # Keep the visible image alternative text aligned with the official title.
+        page = re.sub(
+            r'(<img\b[^>]*\bdata-hog-cover\b[^>]*\balt=["\'])(.*?)(["\'])',
+            lambda m: m.group(1) + _escaped(name or "Digital artwork") + m.group(3),
+            page, count=1, flags=re.I | re.S,
+        )
 
         page = re.sub(
             r'(<meta\b(?=[^>]*\bproperty=["\']og:image["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)',
