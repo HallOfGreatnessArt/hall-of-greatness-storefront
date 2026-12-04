@@ -62,7 +62,11 @@ def refresh_landing_html(page: str, product: dict) -> str:
             seen_first = True
             is_room_art = bool(re.search(r'\bclass=["\'][^"\']*\broom-artwork\b', tag, flags=re.I))
             if not (is_first or is_room_art):
-                return tag
+                if re.search(r'\\balt=["\\']', tag, flags=re.I):
+                tag = re.sub(r'\\balt=(["\\']).*?\\1', 'alt="' + _escaped(name or "Digital artwork") + '"', tag, count=1, flags=re.I | re.S)
+            else:
+                tag = tag[:-1] + ' alt="' + _escaped(name or "Digital artwork") + '">'
+            return tag
             if re.search(r'\bsrc=["\']', tag, flags=re.I):
                 tag = re.sub(r'\bsrc=(["\']).*?\1', 'src="' + _escaped(cover) + '"', tag, count=1, flags=re.I | re.S)
             else:
