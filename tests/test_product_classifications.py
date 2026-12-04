@@ -99,6 +99,16 @@ class ProductClassificationTests(unittest.TestCase):
         book = next(p for p in self.catalog["products"] if p["permalink"] == "isbsay")
         self.assertEqual(book["tags"].count("ebooks"), 1)
 
+    def test_legacy_manifest_permalink_resolves_through_product_alias(self):
+        catalog = {"products": [{
+            "permalink": "current-link", "permalink_aliases": ["legacy-link"],
+            "published": True, "tags": [],
+        }]}
+        manifest = {"products": {"legacy-link": {"content_type": "art-decor", "tags": ["art-decor"]}}}
+        apply_classifications(catalog, manifest)
+        product = catalog["products"][0]
+        self.assertEqual(product["content_type"], "art-decor")
+        self.assertEqual(product["permalink"], "current-link")
     def test_unknown_manifest_permalink_fails_closed(self):
         with self.assertRaisesRegex(ValueError, "unknown catalogue permalinks"):
             apply_classifications(self.catalog, {"products": {"not-a-real-product": {"content_type": "ebook", "tags": ["ebooks"]}}})
