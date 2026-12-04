@@ -9,7 +9,6 @@ import hashlib, json, re
 from pathlib import Path
 
 from product_title_safety import resolve_arabic_title
-\n
 import argostranslate.package
 import argostranslate.translate
 
