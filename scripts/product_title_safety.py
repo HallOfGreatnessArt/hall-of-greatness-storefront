@@ -36,10 +36,11 @@ def resolve_arabic_title(source_title: str, existing_title: str):
     source_title = str(source_title or "").strip()
     existing_title = str(existing_title or "").strip()
     if existing_title:
+        # A single known legacy apostrophe entity can be repaired deterministically.
+        if "&" in source_title and "&apos;" in existing_title and not re.search(r"&(?:quot|amp|lt|gt);", existing_title, re.I):
+            return html.unescape(existing_title), "repaired"
         if _looks_malformed(existing_title) or _is_suspicious_english_fallback(source_title, existing_title):
             return "", "translate"
-        if "&" in source_title and "&apos;" in existing_title:
-            return html.unescape(existing_title), "repaired"
         return existing_title, "preserved"
     if "&" in source_title:
         return source_title, "source-preserved"
