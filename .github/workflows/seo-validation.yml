@@ -32,6 +32,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Apply canonical product section classifications
+        run: python scripts/apply_product_classifications.py
       - name: Generate landing pages and sitemap
         run: |
           set -euo pipefail
