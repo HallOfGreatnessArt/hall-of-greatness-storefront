@@ -16,11 +16,14 @@ class GumroadLandingSyncTests(unittest.TestCase):
 <meta property="og:title" content="Old title">
 <meta property="og:description" content="Old summary">
 <meta property="og:image" content="https://cdn.example/old.jpg">
+<meta property="product:price:amount" content="5.00">
+<script type="application/ld+json" id="product-jsonld">{"name":"Old title","description":"Old summary","image":["https://cdn.example/old.jpg"],"offers":{"url":"https://alshayebemad.gumroad.com/l/old","price":"5.00"}}</script>
 </head><body>
 <h1 data-hog-title>Old title</h1>
 <p class="desc" data-hog-summary>Old summary</p>
 <div class="art"><img src="https://cdn.example/old.jpg" alt="Old title"></div>
 <section id="full-description"><div>Keep this section heading</div><h2>Story</h2><p>Old long copy</p></section>
+<div class="price">$5.00</div>
 <a class="btn" href="https://alshayebemad.gumroad.com/l/old">Buy</a>
 <section id="custom-curated"><p>Do not remove</p></section>
 </body></html>"""
@@ -30,12 +33,15 @@ class GumroadLandingSyncTests(unittest.TestCase):
             "full_description": "First official paragraph.\n\nSecond official paragraph.",
             "cover_url": "https://cdn.example/new.jpg",
             "url": "https://alshayebemad.gumroad.com/l/new",
+            "price_usd": 2.5,
         }
         updated = refresh_landing_html(page, product)
         self.assertIn("<h1 data-hog-title>New official title</h1>", updated)
         self.assertIn("New official summary", updated)
         self.assertIn("https://cdn.example/new.jpg", updated)
         self.assertIn("https://alshayebemad.gumroad.com/l/new", updated)
+        self.assertIn("$2.50", updated)
+        self.assertIn('"price": "2.50"', updated)
         self.assertIn("Second official paragraph.", updated)
         self.assertIn('id="custom-curated"', updated)
         self.assertIn("Do not remove", updated)
