@@ -93,6 +93,15 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
         tags = normalize_tags(product.get("tags", []))
         tagged_type = type_from_tags(tags)
         fallback = classifications.get(permalink)
+        if fallback is None:
+            # A source permalink can change while the curated classification
+            # manifest still references the previous permalink. Resolve that
+            # entry through the alias preserved by the Gumroad sync.
+            for alias in product.get("permalink_aliases", []):
+                alias = str(alias).strip()
+                if alias in classifications:
+                    fallback = classifications[alias]
+                    break
         fallback_type = None
         fallback_tags = []
         if fallback is not None:
