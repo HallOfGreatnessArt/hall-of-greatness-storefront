@@ -28,7 +28,7 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
               const labelsReady = label === null || (
-                gumroadLinks.length === 3 &&
+                gumroadLinks.length === 4 &&
                 gumroadLinks.every(link => link.textContent.trim() === label)
               );
               return document.documentElement.lang === lang &&
@@ -48,7 +48,8 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
           ready: document.documentElement.dataset.languageReady,
           selectorReady: document.documentElement.dataset.languageSelectorReady,
           selected: document.querySelector('#language-select')?.value,
-          options: Array.from(document.querySelectorAll('#language-select option')).map(x => x.value)
+          options: Array.from(document.querySelectorAll('#language-select option')).map(x => x.value),
+          gumroadLinks: Array.from(document.querySelectorAll('[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]')).map(x => x.textContent.trim())
         })""")
         print(f"LANGUAGE WAIT FAILED: expected {code}/{direction}; actual state={state}")
         raise
