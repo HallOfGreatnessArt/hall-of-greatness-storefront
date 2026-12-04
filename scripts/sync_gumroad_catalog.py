@@ -313,6 +313,10 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
                 current["product_id"] = incoming_id
                 changed = True
             if permalink and current.get("permalink") != permalink:
+                previous_permalink = str(current.get("permalink") or "").strip()
+                aliases = current.setdefault("permalink_aliases", [])
+                if previous_permalink and previous_permalink != permalink and previous_permalink not in aliases:
+                    aliases.append(previous_permalink)
                 current["permalink"] = permalink
                 changed = True
             incoming_name = clean_text(product.get("name"))
