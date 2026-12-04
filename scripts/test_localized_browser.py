@@ -20,10 +20,10 @@ ARABIC_ENTRY = next(item for item in LANGUAGES["languages"] if item["code"] == "
 assert ARABIC_ENTRY["available"] is True, "Arabic must be genuinely enabled in locales/languages.json"
 PRODUCTS = [p for p in CATALOG["products"] if p.get("published") is True]
 
-def wait_language(page, code: str, direction: str, gumroad_label: str | None = None, require_ready: bool = False):
+def wait_language(page, code: str, direction: str, gumroad_label: str | None = None, require_ready: bool = False, product_ready: bool = False):
     try:
         page.wait_for_function(
-            """([lang, dir, label, requireReady]) => {
+            """([lang, dir, label, requireReady, productReady]) => {
               const gumroadLinks = Array.from(document.querySelectorAll(
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
@@ -35,9 +35,10 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
                 document.documentElement.dir === dir &&
                 (!document.querySelector("#language-select") || document.documentElement.dataset.languageSelectorReady === "true") &&
                 (!requireReady || document.documentElement.dataset.languageReady === lang) &&
+                (!productReady || document.documentElement.dataset.hogLanguageReady === lang) &&
                 labelsReady;
             }""",
-            arg=[code, direction, gumroad_label, require_ready],
+            arg=[code, direction, gumroad_label, require_ready, product_ready],
             timeout=15000,
         )
     except PlaywrightTimeoutError:
@@ -114,7 +115,7 @@ def test_all_product_pages(browser):
         page.wait_for_function("document.querySelector('#hog-page-language').options.length > 1")
         product_options = page.locator("#hog-page-language").evaluate("(el) => Array.from(el.options).map(option => option.value)")
         assert "ar" in product_options, f"{slug}: Arabic option missing from test registry: {product_options}"
-        wait_language(page, "en", "ltr")
+        wait_language(page, "en", "ltr", product_ready=True)
         original_title = page.locator("[data-hog-title]").inner_text().strip()
         assert original_title, f"{slug}: empty English product title"
         content_type = product.get("content_type", "art-decor")
@@ -125,7 +126,7 @@ def test_all_product_pages(browser):
             assert page.locator(module).count() == 1, f"{slug}: dedicated {content_type} module missing"
 
         page.select_option("#hog-page-language", "ar")
-        wait_language(page, "ar", "rtl")
+        wait_language(page, "ar", "rtl", product_ready=True)
         expected_title = ARABIC["products"][slug]["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
         if actual_title != expected_title:
@@ -161,7 +162,7 @@ def test_all_product_pages(browser):
             assert "خطوتك التالية" in page.locator(".closing h2").inner_text(), f"{slug}: Arabic course call to action missing"
 
         page.select_option("#hog-page-language", "en")
-        wait_language(page, "en", "ltr")
+        wait_language(page, "en", "ltr", product_ready=True)
         restored_title = page.locator("[data-hog-title]").inner_text().strip()
         assert restored_title == original_title, f"{slug}: English title did not restore"
         tested += 1
