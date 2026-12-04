@@ -128,7 +128,29 @@ def test_all_product_pages(browser):
         wait_language(page, "ar", "rtl")
         expected_title = ARABIC["products"][slug]["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
-        assert actual_title == expected_title, f"{slug}: expected {expected_title!r}, got {actual_title!r}"
+        if actual_title != expected_title:
+            browser_locale = page.evaluate("""async (slug) => {
+              const script = Array.from(document.scripts).find(item => item.src.includes("landing-i18n.js"));
+              const scriptUrl = script ? script.src : null;
+              const siteRoot = scriptUrl ? new URL("../../", scriptUrl).href : null;
+              const localeUrl = siteRoot ? new URL("locales/ar.json", siteRoot).href : null;
+              let payload = null, status = null, fetchError = null;
+              try {
+                const response = await fetch(localeUrl, {cache: "no-store"});
+                status = response.status;
+                payload = await response.json();
+              } catch (error) { fetchError = String(error); }
+              return {
+                pageUrl: location.href, scriptUrl, localeUrl, status, fetchError,
+                bodyPermalink: document.body.dataset.productPermalink,
+                fetchedTitle: payload && payload.products && payload.products[slug] ? payload.products[slug].title_ar : null,
+                renderedTitle: document.querySelector("[data-hog-title]")?.textContent || null
+              };
+            }""", slug)
+            raise AssertionError(
+                f"{slug}: expected {expected_title!r}, got {actual_title!r}; "
+                f"browser locale diagnostics={browser_locale!r}"
+            )
         assert page.locator("[data-hog-full-description]").count() == 1
         assert page.locator("[data-hog-full-description]").inner_text().strip()
         if content_type == "ebook":
