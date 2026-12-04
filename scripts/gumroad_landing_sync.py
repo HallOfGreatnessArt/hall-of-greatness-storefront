@@ -53,22 +53,22 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page = re.sub(pattern, lambda m: m.group(1) + _escaped(meta_summary) + m.group(3), page, count=1, flags=re.I | re.S)
 
     if cover:
-        # The first artwork image is the canonical product cover. Keep all room/mockup
-        # assets untouched; update only the hero cover and explicitly marked copies.
-        img_pattern = r'<img\b[^>]*>'
-        images = list(re.finditer(img_pattern, page, flags=re.I | re.S))
-        for index, match in enumerate(images):
+        # Update the hero cover and the dedicated artwork presentation only.
+        seen_first = False
+        def update_image(match):
+            nonlocal seen_first
             tag = match.group(0)
-            if index == 0 or re.search(r'\bclass=["\'][^"\']*room-artwork', tag, flags=re.I):
-                if re.search(r'\bsrc=["\']', tag, flags=re.I):
-                    tag = re.sub(r'\bsrc=(["\']).*?\1', 'src="' + _escaped(cover) + '"', tag, count=1, flags=re.I | re.S)
-                else:
-                    tag = tag[:-1] + ' src="' + _escaped(cover) + '">'
-                if 'data-hog-cover' not in tag:
-                    tag = tag[:-1] + ' data-hog-cover>'
-                page = page[:match.start()] + tag + page[match.end():]
-                # Recompute later offsets after the first replacement.
-                break
+            is_first = not seen_first
+            seen_first = True
+            is_room_art = bool(re.search(r'\bclass=["\'][^"\']*\broom-artwork\b', tag, flags=re.I))
+            if not (is_first or is_room_art):
+                return tag
+            if re.search(r'\bsrc=["\']', tag, flags=re.I):
+                tag = re.sub(r'\bsrc=(["\']).*?\1', 'src="' + _escaped(cover) + '"', tag, count=1, flags=re.I | re.S)
+            else:
+                tag = tag[:-1] + ' src="' + _escaped(cover) + '">'
+            return tag
+        page = re.sub(r'<img\b[^>]*>', update_image, page, flags=re.I | re.S)
 
         page = re.sub(
             r'(<meta\b(?=[^>]*\bproperty=["\']og:image["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)',
