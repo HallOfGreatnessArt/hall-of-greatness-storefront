@@ -59,6 +59,13 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
 
 
+    def test_all_new_catalogue_artwork_products_have_manifest_fallbacks(self):
+        apply_classifications(self.catalog, self.manifest)
+        for permalink in ("wcgqob", "idekm", "xlyziq", "mpjth", "hlwczy", "rlvhbo", "kvdyrb", "utvkva", "nmewgt", "gadozo", "dynbtp"):
+            product = next(p for p in self.catalog["products"] if p.get("permalink") == permalink)
+            self.assertEqual(product["content_type"], "art-decor")
+            self.assertIn("art-decor", product["tags"])
+
     def test_digital_lifestyle_products_are_classified_in_their_own_section(self):
         apply_classifications(self.catalog, self.manifest)
         for permalink in ("qaffby", "issoog"):
