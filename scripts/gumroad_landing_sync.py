@@ -44,18 +44,22 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page, count=1, flags=re.I | re.S,
         )
 
-    if len(re.sub(r"\\W", "", summary)) >= 35 and summary.strip() not in {".", "-", "—"}:
+    valid_summary = len(re.sub(r"\W", "", summary)) >= 10 and summary.strip() not in {".", "-", "—"}
+    if valid_summary:
         page = _replace_inner(
             page,
             r'(<p\b[^>]*\bdata-hog-summary\b[^>]*>)(.*?)(</p\s*>)',
             _escaped(summary),
         )
-        for attr in ("name", "property"):
-            key = "description" if attr == "name" else "og:description"
-            pattern = r'(<meta\b(?=[^>]*\b' + attr + r'=["\']' + re.escape(key) + r'["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)'
-            limit = 157 if attr == "name" else 250
-            meta_summary = summary if len(summary) <= limit else summary[:limit - 3].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+        # Search description is validated at 70–160 characters by the site QA.
+        if len(summary) >= 70:
+            meta_summary = summary if len(summary) <= 157 else summary[:154].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+            pattern = r'(<meta\b(?=[^>]*\bname=["\']description["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)'
             page = re.sub(pattern, lambda m: m.group(1) + _escaped(meta_summary) + m.group(3), page, count=1, flags=re.I | re.S)
+        social_summary = summary if len(summary) <= 250 else summary[:247].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+        pattern = r'(<meta\b(?=[^>]*\bproperty=["\']og:description["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)'
+        page = re.sub(pattern, lambda m: m.group(1) + _escaped(social_summary) + m.group(3), page, count=1, flags=re.I | re.S)
+
 
     if cover:
         # Update the hero cover and dedicated room-artwork image, not mockups.
