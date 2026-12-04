@@ -70,11 +70,11 @@ def infer_category(product: dict) -> str:
 def extract_full_description(product: dict) -> str:
     """Convert Gumroad's HTML description into readable, paragraph-preserving text."""
     description = html.unescape(str(product.get("description") or ""))
-    description = re.sub(r"<(script|style)\\b[^>]*>.*?</\\1>", " ", description, flags=re.I | re.S)
-    description = re.sub(r"<\\s*br\\s*/?\\s*>|</\\s*(p|div|li|h[1-6])\\s*>", "\\n", description, flags=re.I)
+    description = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", description, flags=re.I | re.S)
+    description = re.sub(r"<\s*br\s*/?\s*>|</\s*(p|div|li|h[1-6])\s*>", "\n", description, flags=re.I)
     description = re.sub(r"<[^>]+>", " ", description)
-    lines = [re.sub(r"\\s+", " ", line).strip() for line in description.splitlines()]
-    return "\\n\\n".join(line for line in lines if line)
+    lines = [re.sub(r"\s+", " ", line).strip() for line in description.splitlines()]
+    return "\n\n".join(line for line in lines if line)
 
 
 def extract_summary(product: dict) -> str:
