@@ -67,7 +67,6 @@ class GumroadPriceSyncTests(unittest.TestCase):
         self.assertEqual(tag_updates, [])
         self.assertEqual(price_updates, ["Artwork"])
         self.assertEqual(content_updates, ["Artwork"])
-        self.assertEqual(content_updates, ["Artwork"])
 
     def test_existing_product_refreshes_name_description_cover_and_url_but_keeps_landing_slug(self):
         product = {
