@@ -48,7 +48,9 @@ def refresh_landing_html(page: str, product: dict) -> str:
         for attr in ("name", "property"):
             key = "description" if attr == "name" else "og:description"
             pattern = r'(<meta\b(?=[^>]*\b' + attr + r'=["\']' + re.escape(key) + r'["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)'
-            page = re.sub(pattern, lambda m: m.group(1) + _escaped(summary[:250]) + m.group(3), page, count=1, flags=re.I | re.S)
+            limit = 157 if attr == "name" else 250
+            meta_summary = summary if len(summary) <= limit else summary[:limit - 3].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+            page = re.sub(pattern, lambda m: m.group(1) + _escaped(meta_summary) + m.group(3), page, count=1, flags=re.I | re.S)
 
     if cover:
         # The first artwork image is the canonical product cover. Keep all room/mockup
