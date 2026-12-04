@@ -30,9 +30,12 @@ def refresh_landing_html(page: str, product: dict) -> str:
             r'(<h1\b[^>]*\bdata-hog-title\b[^>]*>)(.*?)(</h1\s*>)',
             _escaped(name),
         )
+        page_title = name + " | HALL OF GREATNESS"
+        if len(page_title) > 60:
+            page_title = name
         page = re.sub(
             r'<title>.*?</title>',
-            '<title>' + _escaped(name) + ' | HALL OF GREATNESS</title>',
+            '<title>' + _escaped(page_title) + '</title>',
             page, count=1, flags=re.I | re.S,
         )
         page = re.sub(
