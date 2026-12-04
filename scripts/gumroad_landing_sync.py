@@ -53,7 +53,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page = re.sub(pattern, lambda m: m.group(1) + _escaped(meta_summary) + m.group(3), page, count=1, flags=re.I | re.S)
 
     if cover:
-        # Update the hero cover and the dedicated artwork presentation only.
+        # Update the hero cover and dedicated room-artwork image, not mockups.
         seen_first = False
         def update_image(match):
             nonlocal seen_first
@@ -62,24 +62,17 @@ def refresh_landing_html(page: str, product: dict) -> str:
             seen_first = True
             is_room_art = bool(re.search(r'\bclass=["\'][^"\']*\broom-artwork\b', tag, flags=re.I))
             if not (is_first or is_room_art):
-            if re.search(r"\\balt=[\\\"']", tag, flags=re.I):
-                tag = re.sub(r"\\balt=([\\\"']).*?\\1", 'alt="' + _escaped(name or "Digital artwork") + '"', tag, count=1, flags=re.I | re.S)
-            else:
-                tag = tag[:-1] + ' alt="' + _escaped(name or "Digital artwork") + '">'
-            return tag
+                return tag
             if re.search(r'\bsrc=["\']', tag, flags=re.I):
                 tag = re.sub(r'\bsrc=(["\']).*?\1', 'src="' + _escaped(cover) + '"', tag, count=1, flags=re.I | re.S)
             else:
                 tag = tag[:-1] + ' src="' + _escaped(cover) + '">'
+            if re.search(r'\balt=["\']', tag, flags=re.I):
+                tag = re.sub(r'\balt=(["\']).*?\1', 'alt="' + _escaped(name or "Digital artwork") + '"', tag, count=1, flags=re.I | re.S)
+            else:
+                tag = tag[:-1] + ' alt="' + _escaped(name or "Digital artwork") + '">'
             return tag
         page = re.sub(r'<img\b[^>]*>', update_image, page, flags=re.I | re.S)
-        # Keep the visible image alternative text aligned with the official title.
-        page = re.sub(
-            r'(<img\b[^>]*\bdata-hog-cover\b[^>]*\balt=["\'])(.*?)(["\'])',
-            lambda m: m.group(1) + _escaped(name or "Digital artwork") + m.group(3),
-            page, count=1, flags=re.I | re.S,
-        )
-
         page = re.sub(
             r'(<meta\b(?=[^>]*\bproperty=["\']og:image["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)',
             lambda m: m.group(1) + _escaped(cover) + m.group(3),
