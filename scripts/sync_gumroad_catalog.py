@@ -82,7 +82,7 @@ def extract_summary(product: dict) -> str:
     if summary:
         return summary
     description = extract_full_description(product)
-    blocks = [clean_text(part) for part in re.split(r"\\n{2,}", description)]
+    blocks = [clean_text(part) for part in description.split("\n\n")]
     blocks = [part for part in blocks if len(part) >= 35]
     if blocks:
         return blocks[0][:420]
