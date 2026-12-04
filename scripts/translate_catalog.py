@@ -70,7 +70,15 @@ def translate_many(values, target):
     result=[]
     for value in values:
         # Argos splits longer content into sentence-sized segments internally.
-        try: result.append(translator.translate(str(value)))
+        try:
+            translated=translator.translate(str(value))
+            # Never persist Argos output containing Unicode's replacement
+            # character: it indicates a decoding/model corruption. Reject the
+            # whole batch so callers preserve the last verified locale copy.
+            if "\\ufffd" in translated:
+                print(f"UNSAFE TRANSLATION {target}: Unicode replacement character detected; preserving existing locale content.")
+                return None
+            result.append(translated)
         except Exception as exc:
             print(f"Translation failed for {target}: {exc}")
             return None
