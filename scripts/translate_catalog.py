@@ -75,7 +75,7 @@ def translate_many(values, target):
             # Never persist Argos output containing Unicode's replacement
             # character: it indicates a decoding/model corruption. Reject the
             # whole batch so callers preserve the last verified locale copy.
-            if "\\ufffd" in translated:
+            if "\ufffd" in translated:
                 print(f"UNSAFE TRANSLATION {target}: Unicode replacement character detected; preserving existing locale content.")
                 return None
             result.append(translated)
