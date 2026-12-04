@@ -432,6 +432,12 @@
       "tags": [
         "art-decor"
       ]
+    },
+    "bfkoa": {
+      "content_type": "ebook",
+      "tags": [
+        "ebooks"
+      ]
     }
   }
 }
