@@ -1,0 +1,37 @@
+name: Test Gumroad product and landing synchronization
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/sync_gumroad_catalog.py"
+      - "scripts/gumroad_landing_sync.py"
+      - "scripts/enhance_landing_pages.py"
+      - "tests/test_gumroad_price_sync.py"
+      - "tests/test_gumroad_landing_sync.py"
+      - ".github/workflows/test-gumroad-product-sync.yml"
+  push:
+    branches: ["fix/gumroad-product-data-sync-2026-12-04"]
+    paths:
+      - "scripts/sync_gumroad_catalog.py"
+      - "scripts/gumroad_landing_sync.py"
+      - "scripts/enhance_landing_pages.py"
+      - "tests/test_gumroad_price_sync.py"
+      - "tests/test_gumroad_landing_sync.py"
+      - ".github/workflows/test-gumroad-product-sync.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  targeted-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test Gumroad catalogue synchronization
+        run: python tests/test_gumroad_price_sync.py
+      - name: Test existing landing page synchronization
+        run: python tests/test_gumroad_landing_sync.py
