@@ -19,7 +19,7 @@ REG=REGISTRY_DATA["languages"]
 CAT=json.loads((ROOT/"catalog-data.json").read_text(encoding="utf-8"))
 EBOOK_COPY=json.loads((ROOT/"ebook-copy.json").read_text(encoding="utf-8"))
 source=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
-match=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",source)
+match=re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=",source)
 if not match: raise SystemExit("Could not locate canonical UI dictionary.")
 UI_DICTIONARY=json.loads(match.group(1))
 ui=UI_DICTIONARY["en"]
