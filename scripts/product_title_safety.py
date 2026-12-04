@@ -1,7 +1,6 @@
 """Quality checks for Arabic display titles without overwriting sound translations."""
 import html
 import re
-import unicodedata
 
 
 def _looks_malformed(value: str) -> bool:
@@ -28,7 +27,11 @@ def _is_suspicious_english_fallback(source_title: str, existing_title: str) -> b
     if len(words) < 3 or _has_arabic(existing_title):
         return False
     source_words = re.findall(r"[A-Za-z]+", source_title)
-    return len(source_words) >= 3 and len(words) >= 3
+    if len(source_words) < 3:
+        return False
+    normalize = lambda items: {word.casefold() for word in items}
+    overlap = len(normalize(words) & normalize(source_words))
+    return overlap / max(1, len(normalize(words) | normalize(source_words))) >= 0.8
 
 
 def resolve_arabic_title(source_title: str, existing_title: str):
