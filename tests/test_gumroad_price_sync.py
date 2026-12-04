@@ -46,7 +46,7 @@ class GumroadPriceSyncTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "unexpected Gumroad pagination URL"):
                 fetch_products("test-token")
 
-    def test_existing_product_price_refreshes_without_overwriting_curated_fields(self):
+    def test_existing_product_syncs_authoritative_name_and_price_while_preserving_storefront_fields(self):
         product = {
             "name": "Artwork", "permalink": "artwork", "price_cents": 299,
             "currency": "usd", "published": True, "tags": ["art-decor"],
@@ -56,16 +56,17 @@ class GumroadPriceSyncTests(unittest.TestCase):
             "price_usd": 9.99, "summary": "Curated copy", "cover_url": "https://example.com/cover.jpg",
             "landing_slug": "curated-artwork", "tags": ["art-decor"], "published": True,
         }]}
-        added, tag_updates, price_updates = sync([product], catalog)
+        added, tag_updates, price_updates, content_updates = sync([product], catalog)
         saved = catalog["products"][0]
         self.assertEqual(saved["price_usd"], 2.99)
         self.assertEqual(saved["summary"], "Curated copy")
         self.assertEqual(saved["cover_url"], "https://example.com/cover.jpg")
         self.assertEqual(saved["landing_slug"], "curated-artwork")
-        self.assertEqual(saved["name"], "Curated Artwork")
+        self.assertEqual(saved["name"], "Artwork")
         self.assertEqual(added, [])
         self.assertEqual(tag_updates, [])
-        self.assertEqual(price_updates, ["Curated Artwork"])
+        self.assertEqual(price_updates, ["Artwork"])
+        self.assertEqual(content_updates, ["Artwork"])
         self.assertEqual(content_updates, ["Artwork"])
 
     def test_existing_product_refreshes_name_description_cover_and_url_but_keeps_landing_slug(self):
