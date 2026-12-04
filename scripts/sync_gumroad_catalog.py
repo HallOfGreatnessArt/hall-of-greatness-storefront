@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Read published Gumroad products and synchronize the storefront catalogue.
 
-This script is read-only against Gumroad. It appends new published products and
-refreshes verified USD prices and section tags in the local catalogue for known
+This script is read-only against Gumroad. It imports newly published products
+and refreshes source-owned content, verified USD prices, and tags for known
 products. It never writes products, prices, files, publication state, or account
 settings back to Gumroad.
 """
@@ -78,7 +78,7 @@ def extract_full_description(product: dict) -> str:
 
 
 def extract_summary(product: dict) -> str:
-    summary = clean_text(product.get("summary"))
+    summary = clean_text(product.get("summary") or product.get("custom_summary"))
     if summary:
         return summary
     description = extract_full_description(product)
