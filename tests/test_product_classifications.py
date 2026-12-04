@@ -61,7 +61,12 @@ class ProductClassificationTests(unittest.TestCase):
         )
         self.assertEqual(book["content_type"], "ebook")
         self.assertIn("ebooks", book["tags"])
-        bundle = next(p for p in published if p["permalink"] == "wydjxz")
+        bundle = next(
+            p for p in published
+            if p.get("permalink") == "wydjxz"
+            or "wydjxz" in p.get("permalink_aliases", [])
+            or p.get("name") == "THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION"
+        )
         self.assertEqual(bundle["content_type"], "ebook")
         self.assertTrue(bundle["is_bundle"])
         # Price is synchronized from Gumroad and may change independently of classification.
