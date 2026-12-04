@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Read published Gumroad products and synchronize the storefront catalogue.
 
-This script is read-only against Gumroad. It appends new published products and
-refreshes verified USD prices and section tags in the local catalogue for known
+This script is read-only against Gumroad. It imports newly published products
+and refreshes source-owned content, verified USD prices, and tags for known
 products. It never writes products, prices, files, publication state, or account
 settings back to Gumroad.
 """
@@ -67,12 +67,22 @@ def infer_category(product: dict) -> str:
     return "Global"
 
 
+def extract_full_description(product: dict) -> str:
+    """Convert Gumroad's HTML description into readable, paragraph-preserving text."""
+    description = html.unescape(str(product.get("description") or ""))
+    description = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", description, flags=re.I | re.S)
+    description = re.sub(r"<\s*br\s*/?\s*>|</\s*(p|div|li|h[1-6])\s*>", "\n", description, flags=re.I)
+    description = re.sub(r"<[^>]+>", " ", description)
+    lines = [re.sub(r"\s+", " ", line).strip() for line in description.splitlines()]
+    return "\n\n".join(line for line in lines if line)
+
+
 def extract_summary(product: dict) -> str:
-    summary = clean_text(product.get("summary"))
-    if summary:
+    summary = clean_text(product.get("summary") or product.get("custom_summary"))
+    if summary and summary not in {".", "-", "—"}:
         return summary
-    description = str(product.get("description") or "")
-    blocks = [clean_text(part) for part in re.split(r"(?:\r?\n){2,}|</p>|<br\s*/?>", description, flags=re.I)]
+    description = extract_full_description(product)
+    blocks = [clean_text(part) for part in description.split("\n\n")]
     blocks = [part for part in blocks if len(part) >= 35]
     if blocks:
         return blocks[0][:420]
@@ -174,6 +184,7 @@ def build_record(product: dict, used_slugs: set[str]) -> dict:
         raise ValueError("bundle contents were not supplied by the product-list response; skipping until verified")
     record = {
         "name": name,
+        "product_id": str(product.get("id") or ""),
         "price_usd": price_in_usd(product),
         "url": product_url(product, permalink),
         "permalink": permalink,
@@ -189,6 +200,7 @@ def build_record(product: dict, used_slugs: set[str]) -> dict:
         "landing_slug": slug,
         "cover_url": cover,
         "summary": summary,
+        "full_description": extract_full_description(product) or summary,
     }
     incoming_tags = normalize_gumroad_tags(product.get("tags"))
     if incoming_tags:
@@ -266,7 +278,7 @@ def fetch_products(token: str) -> list[dict]:
         url = urljoin("https://api.gumroad.com", str(next_page_url))
     raise RuntimeError(f"Gumroad product pagination exceeded the safety limit of {max_pages} pages.")
 
-def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
+def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], list[str], list[str]]:
     existing = catalog.setdefault("products", [])
     by_permalink = {
         str(p.get("permalink", "")).strip().lower(): p
@@ -280,21 +292,55 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
     added: list[str] = []
     tag_updates: list[str] = []
     price_updates: list[str] = []
+    content_updates: list[str] = []
 
     for product in products:
         permalink = extract_permalink(product)
         incoming_url = product_identity_url(product_url(product, permalink)) if permalink else ""
         current = by_permalink.get(permalink.strip().lower()) if permalink else None
+        incoming_id = str(product.get("id") or "")
+        if current is None and incoming_id:
+            current = next((p for p in existing if str(p.get("product_id") or "") == incoming_id), None)
         if current is None and incoming_url:
             current = by_url.get(incoming_url)
 
-        # Keep current product content and presentation untouched; synchronize
-        # only the tags that the owner configured in Gumroad product settings.
+        # Gumroad is authoritative for source-owned product fields. Keep the
+        # existing landing slug and all storefront-only editorial/localization data.
         if current is not None:
-            # Preserve curated content and presentation, but synchronize the displayed
-            # base price from Gumroad. Prices are integer minor units (USD cents).
-            # Unsupported currencies fail closed and retain the last verified price.
+            changed = False
             current["published"] = product.get("published") is True
+            if incoming_id and current.get("product_id") != incoming_id:
+                current["product_id"] = incoming_id
+                changed = True
+            if permalink and current.get("permalink") != permalink:
+                previous_permalink = str(current.get("permalink") or "").strip()
+                aliases = current.setdefault("permalink_aliases", [])
+                if previous_permalink and previous_permalink != permalink and previous_permalink not in aliases:
+                    aliases.append(previous_permalink)
+                current["permalink"] = permalink
+                changed = True
+            incoming_name = clean_text(product.get("name"))
+            if incoming_name and current.get("name") != incoming_name:
+                current["name"] = incoming_name
+                changed = True
+            incoming_cover = extract_cover(product)
+            if incoming_cover and current.get("cover_url") != incoming_cover:
+                current["cover_url"] = incoming_cover
+                changed = True
+            incoming_summary = extract_summary(product)
+            if incoming_summary and incoming_summary not in {".", "-", "—"} and current.get("summary") != incoming_summary:
+                current["summary"] = incoming_summary
+                changed = True
+            incoming_description = extract_full_description(product)
+            if len(clean_text(incoming_description)) >= 35 and clean_text(incoming_description) not in {".", "-", "—"} and current.get("full_description") != incoming_description:
+                current["full_description"] = incoming_description
+                changed = True
+            incoming_product_url = product_url(product, permalink) if permalink else ""
+            if incoming_product_url and current.get("url") != incoming_product_url:
+                current["url"] = incoming_product_url
+                changed = True
+            if changed:
+                content_updates.append(str(current.get("name") or permalink))
             try:
                 incoming_price = price_in_usd(product)
             except ValueError as exc:
@@ -332,7 +378,7 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str]]:
 
     catalog["product_count"] = len(existing)
     catalog["verified_at"] = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    return added, tag_updates, price_updates
+    return added, tag_updates, price_updates, content_updates
 
 def main() -> int:
     token = os.environ.get("GUMROAD_ACCESS_TOKEN", "").strip()
@@ -343,15 +389,16 @@ def main() -> int:
     verify_connected_store(token)
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     gumroad_products = fetch_products(token)
-    added, tag_updates, price_updates = sync(gumroad_products, catalog)
+    added, tag_updates, price_updates, content_updates = sync(gumroad_products, catalog)
 
-    if added or tag_updates or price_updates:
+    if added or tag_updates or price_updates or content_updates:
         CATALOG_PATH.write_text(
             json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
     print(f"Added {len(added)} newly published Gumroad product(s).")
     print(f"Refreshed Gumroad tag metadata for {len(tag_updates)} existing product(s).")
+    print(f"Updated source-owned product content for {len(content_updates)} existing product(s).")
     print(f"Updated verified USD prices for {len(price_updates)} existing product(s).")
     for name in price_updates:
         print(f" - price refreshed: {name}")

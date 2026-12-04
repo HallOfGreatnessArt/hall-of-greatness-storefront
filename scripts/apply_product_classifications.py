@@ -67,11 +67,20 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
     if not isinstance(products, list) or not isinstance(classifications, dict):
         raise ValueError("Catalogue products and classification manifest products must be valid objects")
 
-    by_permalink = {
-        str(product.get("permalink", "")).strip(): product
-        for product in products
-        if isinstance(product, dict) and product.get("permalink")
-    }
+    by_permalink = {}
+    for product in products:
+        if not isinstance(product, dict):
+            continue
+        permalink = str(product.get("permalink", "")).strip()
+        if permalink:
+            by_permalink[permalink] = product
+        for alias in product.get("permalink_aliases", []):
+            alias = str(alias).strip()
+            if alias:
+                by_permalink.setdefault(alias, product)
+    # Historical manifest entries may refer to a previous Gumroad permalink.
+    # They remain valid only when sync_gumroad_catalog preserved that alias on
+    # the same product record. Truly unknown manifest entries still fail closed.
     missing = sorted(set(classifications) - set(by_permalink))
     if missing:
         raise ValueError("Classification manifest references unknown catalogue permalinks: " + ", ".join(missing))
@@ -84,6 +93,15 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
         tags = normalize_tags(product.get("tags", []))
         tagged_type = type_from_tags(tags)
         fallback = classifications.get(permalink)
+        if fallback is None:
+            # A source permalink can change while the curated classification
+            # manifest still references the previous permalink. Resolve that
+            # entry through the alias preserved by the Gumroad sync.
+            for alias in product.get("permalink_aliases", []):
+                alias = str(alias).strip()
+                if alias in classifications:
+                    fallback = classifications[alias]
+                    break
         fallback_type = None
         fallback_tags = []
         if fallback is not None:
@@ -95,6 +113,14 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
             fallback_tags = normalize_tags(fallback.get("tags", []))
             if fallback_tags and type_from_tags(fallback_tags) != fallback_type:
                 raise ValueError(f"Manifest tags do not match content_type for {permalink}")
+
+        # Gumroad's descriptive SEO tags often omit the storefront section tag.
+        # Preserve a previously verified catalogue classification when neither
+        # source tags nor the curated permalink manifest supplies a replacement.
+        stored_type = str(product.get("content_type", "")).strip().lower()
+        if stored_type and stored_type not in VALID_TYPES:
+            raise ValueError(f"Invalid stored content_type for {permalink}: {stored_type}")
+        fallback_type = fallback_type or stored_type or None
 
         # Real Gumroad tags take precedence over the legacy curated fallback.
         content_type = tagged_type or fallback_type

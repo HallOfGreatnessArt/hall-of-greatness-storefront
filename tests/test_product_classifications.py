@@ -24,7 +24,12 @@ class ProductClassificationTests(unittest.TestCase):
             "qccitx": "THE LAST JOB",
             "bfkoa": "THE FINAL FRONTIER",
         }
-        known = {p.get("permalink") for p in self.catalog["products"]}
+        known = {
+            value
+            for p in self.catalog["products"]
+            for value in [p.get("permalink"), *(p.get("permalink_aliases") or [])]
+            if value
+        }
         for permalink, name in expected_new_books.items():
             if permalink not in known:
                 self.catalog["products"].append({
@@ -44,13 +49,24 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx", "bfkoa"}
         classified_new_books = {
-            p["permalink"] for p in published if p["content_type"] == "ebook"
-        } & new_book_permalinks
+            permalink
+            for p in published if p["content_type"] == "ebook"
+            for permalink in [p.get("permalink"), *(p.get("permalink_aliases") or [])]
+            if permalink in new_book_permalinks
+        }
         self.assertEqual(classified_new_books, new_book_permalinks)
-        book = next(p for p in published if p["permalink"] == "isbsay")
+        book = next(
+            p for p in published
+            if p.get("permalink") == "isbsay" or "isbsay" in p.get("permalink_aliases", [])
+        )
         self.assertEqual(book["content_type"], "ebook")
         self.assertIn("ebooks", book["tags"])
-        bundle = next(p for p in published if p["permalink"] == "wydjxz")
+        bundle = next(
+            p for p in published
+            if p.get("permalink") == "wydjxz"
+            or "wydjxz" in p.get("permalink_aliases", [])
+            or p.get("name") == "THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION"
+        )
         self.assertEqual(bundle["content_type"], "ebook")
         self.assertTrue(bundle["is_bundle"])
         # Price is synchronized from Gumroad and may change independently of classification.
@@ -96,9 +112,22 @@ class ProductClassificationTests(unittest.TestCase):
     def test_application_is_idempotent(self):
         apply_classifications(self.catalog, self.manifest)
         apply_classifications(self.catalog, self.manifest)
-        book = next(p for p in self.catalog["products"] if p["permalink"] == "isbsay")
+        book = next(
+            p for p in self.catalog["products"]
+            if p.get("permalink") == "isbsay" or "isbsay" in p.get("permalink_aliases", [])
+        )
         self.assertEqual(book["tags"].count("ebooks"), 1)
 
+    def test_legacy_manifest_permalink_resolves_through_product_alias(self):
+        catalog = {"products": [{
+            "permalink": "current-link", "permalink_aliases": ["legacy-link"],
+            "published": True, "tags": [],
+        }]}
+        manifest = {"products": {"legacy-link": {"content_type": "art-decor", "tags": ["art-decor"]}}}
+        apply_classifications(catalog, manifest)
+        product = catalog["products"][0]
+        self.assertEqual(product["content_type"], "art-decor")
+        self.assertEqual(product["permalink"], "current-link")
     def test_unknown_manifest_permalink_fails_closed(self):
         with self.assertRaisesRegex(ValueError, "unknown catalogue permalinks"):
             apply_classifications(self.catalog, {"products": {"not-a-real-product": {"content_type": "ebook", "tags": ["ebooks"]}}})
