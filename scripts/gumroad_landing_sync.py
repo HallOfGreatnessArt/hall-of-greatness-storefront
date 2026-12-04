@@ -25,7 +25,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
     if name:
         page = _replace_inner(
             page,
-            r'(<h1\\b[^>]*\\bdata-hog-title\\b[^>]*>)(.*?)(</h1\\s*>)',
+            r'(<h1\b[^>]*\bdata-hog-title\b[^>]*>)(.*?)(</h1\s*>)',
             _escaped(name),
         )
         page = re.sub(
@@ -34,7 +34,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page, count=1, flags=re.I | re.S,
         )
         page = re.sub(
-            r'(<meta\\b(?=[^>]*\\bproperty=["\\']og:title["\\'])[^>]*\\bcontent=["\\'])(.*?)(["\\'][^>]*>)',
+            r'(<meta\b(?=[^>]*\bproperty=["\']og:title["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)',
             lambda m: m.group(1) + _escaped(name + " | HALL OF GREATNESS") + m.group(3),
             page, count=1, flags=re.I | re.S,
         )
@@ -42,24 +42,24 @@ def refresh_landing_html(page: str, product: dict) -> str:
     if summary:
         page = _replace_inner(
             page,
-            r'(<p\\b[^>]*\\bdata-hog-summary\\b[^>]*>)(.*?)(</p\\s*>)',
+            r'(<p\b[^>]*\bdata-hog-summary\b[^>]*>)(.*?)(</p\s*>)',
             _escaped(summary),
         )
         for attr in ("name", "property"):
             key = "description" if attr == "name" else "og:description"
-            pattern = r'(<meta\\b(?=[^>]*\\b' + attr + r'=["\\']' + re.escape(key) + r'["\\'])[^>]*\\bcontent=["\\'])(.*?)(["\\'][^>]*>)'
+            pattern = r'(<meta\b(?=[^>]*\b' + attr + r'=["\']' + re.escape(key) + r'["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)'
             page = re.sub(pattern, lambda m: m.group(1) + _escaped(summary[:250]) + m.group(3), page, count=1, flags=re.I | re.S)
 
     if cover:
         # The first artwork image is the canonical product cover. Keep all room/mockup
         # assets untouched; update only the hero cover and explicitly marked copies.
-        img_pattern = r'<img\\b[^>]*>'
+        img_pattern = r'<img\b[^>]*>'
         images = list(re.finditer(img_pattern, page, flags=re.I | re.S))
         for index, match in enumerate(images):
             tag = match.group(0)
-            if index == 0 or re.search(r'\\bclass=["\\'][^"\\']*room-artwork', tag, flags=re.I):
-                if re.search(r'\\bsrc=["\\']', tag, flags=re.I):
-                    tag = re.sub(r'\\bsrc=(["\\']).*?\\1', 'src="' + _escaped(cover) + '"', tag, count=1, flags=re.I | re.S)
+            if index == 0 or re.search(r'\bclass=["\'][^"\']*room-artwork', tag, flags=re.I):
+                if re.search(r'\bsrc=["\']', tag, flags=re.I):
+                    tag = re.sub(r'\bsrc=(["\']).*?\1', 'src="' + _escaped(cover) + '"', tag, count=1, flags=re.I | re.S)
                 else:
                     tag = tag[:-1] + ' src="' + _escaped(cover) + '">'
                 if 'data-hog-cover' not in tag:
@@ -69,7 +69,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
                 break
 
         page = re.sub(
-            r'(<meta\\b(?=[^>]*\\bproperty=["\\']og:image["\\'])[^>]*\\bcontent=["\\'])(.*?)(["\\'][^>]*>)',
+            r'(<meta\b(?=[^>]*\bproperty=["\']og:image["\'])[^>]*\bcontent=["\'])(.*?)(["\'][^>]*>)',
             lambda m: m.group(1) + _escaped(cover) + m.group(3),
             page, count=1, flags=re.I | re.S,
         )
@@ -83,15 +83,15 @@ def refresh_landing_html(page: str, product: dict) -> str:
                 if old.scheme == "https" and old.hostname and (old.hostname == "gumroad.com" or old.hostname.endswith(".gumroad.com")) and "/l/" in old.path:
                     return match.group(1) + _escaped(checkout) + match.group(3)
                 return match.group(0)
-            page = re.sub(r'(\\bhref=["\\'])([^"\\']+)(["\\'])', replace_checkout, page, flags=re.I)
+            page = re.sub(r'(\bhref=["\'])([^"\']+)(["\'])', replace_checkout, page, flags=re.I)
 
     if description:
-        section = re.search(r'(<section\\b[^>]*\\bid=["\\']full-description["\\'][^>]*>)(.*?)(</section\\s*>)', page, flags=re.I | re.S)
+        section = re.search(r'(<section\b[^>]*\bid=["\']full-description["\'][^>]*>)(.*?)(</section\s*>)', page, flags=re.I | re.S)
         if section:
             body = section.group(2)
-            heading = re.search(r'<h2\\b[^>]*>.*?</h2\\s*>', body, flags=re.I | re.S)
+            heading = re.search(r'<h2\b[^>]*>.*?</h2\s*>', body, flags=re.I | re.S)
             heading_end = heading.end() if heading else 0
-            paragraphs = "".join("<p>" + _escaped(part.strip()) + "</p>" for part in re.split(r"\\n{2,}", description) if part.strip())
+            paragraphs = "".join("<p>" + _escaped(part.strip()) + "</p>" for part in re.split(r"\n{2,}", description) if part.strip())
             body = body[:heading_end] + paragraphs
             page = page[:section.start()] + section.group(1) + body + section.group(3) + page[section.end():]
 
