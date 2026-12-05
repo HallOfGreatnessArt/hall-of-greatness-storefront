@@ -287,3 +287,17 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Historical EPUB audit confirms Chapter 7 is capabilities/limitations and Chapter 8 is real-world applications.
 - Batch 24 is a practical applications brief labelled Chapter 7, but its content belongs with Chapter 8's established scope. It was not inserted into Chapter 7; reconcile it with Chapter 8 during its reconstruction.
 - Chapter 7 historical assessment inventory: 10 MCQs, 8 true/false, 5 short-answer prompts and a 100-point rubric. Newly reconstructed assessment content in this source is not asserted to be text-identical to the historical items.
+
+
+### Chapter 8 — saved working source
+- Canonical title and scope confirmed by `AUDIT-MATRIX-V2-BASELINE-01.md`: **تطبيقات الذكاء الاصطناعي في العالم الحقيقي**.
+- Reconstructed source: `source/chapters/08-ai-real-world-applications-ar.md`.
+- Covers education, healthcare, business/marketing/customer service, industry/logistics, media/creative work, public services, use-case selection, pilot design, baseline and impact metrics, case studies, exercises and a 100-point project rubric.
+- Batch 24's applications brief was used as a scoped planning input, not copied as a finished chapter; its sector guardrails and pilot framework were expanded into a learner-facing chapter.
+- Saved commit: `c15a28e3eae444e8936adf3ec0f232001809d8cb`.
+- Status: reconstructed educational draft saved; editorial and cross-chapter consistency review pending; not approved for commercial release.
+
+### Chapter 8 boundary and quality notes
+- Chapter 8 follows the canonical baseline title; the historical reconstruction map records real-world applications as Chapter 8.
+- Chapter 9 remains the primary home for human responsibility, trust, ethics and governance. Chapter 8 includes only sector-specific safeguards needed to teach practical application.
+- Case studies in this draft are explicitly fictional teaching scenarios. No productivity percentages or deployment outcomes are presented as measured facts.
