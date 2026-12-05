@@ -62,3 +62,9 @@ Any numerical values in this example must be explicitly labelled illustrative/si
 - Claim IDs, exact paragraph/page/EPUB locations, citation insertion and final wording remain open.
 
 **Status: CHAPTER 3 SOURCE BASE STRENGTHENED — CLAIM-LEVEL VERIFICATION OPEN — NOT APPROVED FOR SALE.**
+
+
+## Source-check notes — Batch 20
+- Mitchell's official CMU author page identifies *Machine Learning* (McGraw-Hill, 1997), gives the experience-based definition and chapter outline including neural networks, hypothesis evaluation and reinforcement learning. Treat as a classic textbook definition, not the only possible definition.
+- Search/open checks for the DOI/Nature page and MIT Press page were not accessible through the web retrieval interface in this pass. Their bibliographic entries are retained as established references but should be checked against publisher records before final release.
+- The report does not claim that every cited page was independently opened or that manuscript claims were verified.
