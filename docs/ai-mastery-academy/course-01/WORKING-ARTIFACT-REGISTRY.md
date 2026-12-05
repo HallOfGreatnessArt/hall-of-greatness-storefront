@@ -59,7 +59,15 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Eight-gate full-book quality closure (Batch 15)
+## Latest batch — Assessment source reconciliation findings (Batch 16)
+- Confirmed standalone legacy assessment blocks in the supplied TXT for Chapters 3, 4 and 5, distinct from current EPUB in-chapter assessments.
+- Defined item-level reconciliation categories: exact duplicate, near duplicate, unique/complementary, conflict and unverified.
+- Established safeguards against wholesale append/delete and against assuming the earlier TXT supersedes the later EPUB.
+- Inspected Chapter 7 XHTML directly: numbered section content is embedded in single-item ordered lists; a naïve conversion risks semantic/reading-order damage. A controlled content-preserving reconstruction is required.
+- Batch record: `BATCH-16-ASSESSMENT-RECONCILIATION-CH03-05.md`.
+- Assessment keys remain unverified pending question-by-question comparison; no commercial release approval.
+
+## Previous batch — Eight-gate full-book quality closure (Batch 15)
 - Re-audited V2.10: ZIP PASS; mimetype first/stored; 18 manifest entries; unique IDs; no missing targets; spine resolves; 10/10 chapter XHTML parse.
 - Recorded semantic heading counts: Chapter 7 has only 2 total headings (one h1 and one h2), versus 23–34 headings in most other chapters; Chapter 1 and 2 also need heading normalization.
 - Confirmed three generations are not synchronized: TXT v0.1, PDF V2.0, EPUB V2.10.
