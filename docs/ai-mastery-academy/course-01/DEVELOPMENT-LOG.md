@@ -102,3 +102,12 @@ Every development batch must record:
 - status: WORKING / REVIEW / RELEASE CANDIDATE / APPROVED.
 
 No change is considered complete merely because a file was generated. Each batch must be committed to this project branch with a descriptive commit message. Merge to the default branch only after explicit review and approval.
+
+
+## 7. Batch 18 — Claim-to-source verification register
+- Consolidated the ten existing chapter audit records into a course-wide claim/source risk matrix.
+- Checked official source identity and scope for OECD/LEGAL/0449 and revisions, NIST AI 600-1, Stanford HAI AI Index 2026, and the European Commission AI Act implementation timeline.
+- Recorded source gaps and required actions chapter by chapter, including primary historical sources, technical references, sector evidence, legal jurisdiction and currency.
+- Created `BATCH-18-CLAIM-SOURCE-VERIFICATION-REGISTER.md` and updated the working artifact registry.
+- Important limitation: this batch did not perform a fresh sentence-by-sentence citation map against the EPUB/TXT/PDF binaries because those source files were not present in the active working filesystem. No claim-level release gate is declared closed.
+- Status: INTERNAL QA ONLY — NOT APPROVED FOR SALE.
