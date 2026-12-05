@@ -139,3 +139,11 @@ No change is considered complete merely because a file was generated. Each batch
 - Shift effort to learning value, practical application, examples, exercises, assessments, language/editing, consistency, layout, EPUB/PDF integrity and final buyer ZIP.
 - Execute integrated chapter passes and minimize standalone research/report cycles. Keep concise source notes and record meaningful changes.
 - This streamlining does not authorize unsupported claims or waive final content, technical, rendering and package checks.
+
+
+## 12. Batch 22 — Chapter 5 practical AI system architecture
+- Added `BATCH-22-CH05-AI-SYSTEM-ARCHITECTURE.md` as a streamlined educational development brief.
+- Focus: AI application layers, request lifecycle, RAG workflow, bounded tool use/agents, operational monitoring, security, permissions and human approval.
+- Added a customer-support case exercise and a compact set of suggested diagrams/glossary terms.
+- Followed the project owner's streamlined QA decision: concise source notes and essential accuracy checks, not exhaustive claim-by-claim academic mapping.
+- No manuscript binary edited; integration into canonical editable source remains pending. Release status unchanged.
