@@ -118,3 +118,9 @@ No change is considered complete merely because a file was generated. Each batch
 - Checked primary records / official publication pages and added chronology/attribution safeguards.
 - No edits to manuscript binaries; exact claim-to-location mapping remains open pending access to the canonical source files.
 - Release remains INTERNAL QA ONLY — NOT APPROVED FOR SALE.
+
+
+## 9. Batch 20 — Chapter 3 machine-learning technical sources
+- Created `BATCH-20-CH03-ML-TECHNICAL-SOURCES.md` with bibliographic records and scope limits for core ML/DL definitions, backpropagation, Transformers, reinforcement learning, generalization and data leakage.
+- Checked the author-hosted Mitchell textbook record and used primary/publisher/technical source records for the other listed works; exact manuscript claim mapping remains open.
+- No manuscript binary was edited. Status remains INTERNAL QA ONLY — NOT APPROVED FOR SALE.
