@@ -124,3 +124,10 @@ No change is considered complete merely because a file was generated. Each batch
 - Created `BATCH-20-CH03-ML-TECHNICAL-SOURCES.md` with bibliographic records and scope limits for core ML/DL definitions, backpropagation, Transformers, reinforcement learning, generalization and data leakage.
 - Checked the author-hosted Mitchell textbook record and used primary/publisher/technical source records for the other listed works; exact manuscript claim mapping remains open.
 - No manuscript binary was edited. Status remains INTERNAL QA ONLY — NOT APPROVED FOR SALE.
+
+
+## 10. Batch 21 — Chapter 4 symbolic and hybrid AI source audit
+- Created `BATCH-21-CH04-SYMBOLIC-HYBRID-SOURCES.md` covering DENDRAL, MYCIN, R1/XCON, knowledge representation/inference and neuro-symbolic surveys.
+- Used NASA NTRS, AI Magazine/AAAI, PubMed and institutional archival records to identify source scope and evidence limitations.
+- Recorded the XCON attribution correction: the 1984 R1 and Beyond article is by Stephen Polit; John McDermott is described as developer of R1/XCON. Also documented why MYCIN certainty factors must not be casually equated with calibrated probabilities.
+- No manuscript binary was edited; exact claim mapping remains open pending canonical manuscript access. Status: INTERNAL QA ONLY — NOT APPROVED FOR SALE.
