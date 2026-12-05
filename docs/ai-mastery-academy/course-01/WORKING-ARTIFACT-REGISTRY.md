@@ -14,13 +14,14 @@
 | V2.6 WORKING Chapter 7 calibration refinement | Superseded working derivative | `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d` |
 | V2.7 WORKING Chapter 8 impact evaluation | Superseded working derivative | `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9` |
 | V2.8 WORKING Chapter 9 governance and incident response | Superseded working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
-| V2.9 WORKING Chapter 10 scenario planning | Current working derivative | `93a02d1335aa160af2a1b8ab3d485356c66afe5a1f3818e5619cf3002a449089` |
+| V2.9 WORKING Chapter 10 scenario planning | Superseded content baseline | `93a02d1335aa160af2a1b8ab3d485356c66afe5a1f3818e5619cf3002a449089` |
+| V2.10 WORKING EPUB package repair | Current working derivative; internal QA only | `5b98d085953feb5333454e43090d469dc28fce06409d7cb3ffaacaa510bc9eca` |
 | V2.8 WORKING Chapter 9 governance and incident response | Current working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.9_WORKING_CH10_SCENARIO_PLANNING.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.10_WORKING_EPUB_PACKAGE_REPAIR.epub`
 
-Includes all V2.8 work through Chapter 9 plus Chapter 10's seven-step scenario-planning method, four illustrative pathways, early-warning indicators and robust-decision guidance. V2.8 remains preserved as predecessor.
+This is a package-level repair derivative of V2.9. It removes two missing SVG manifest entries, makes image manifest IDs unique, updates modified metadata, and rebuilds the ZIP with the required mimetype ordering. It does not change chapter prose. V2.9 remains preserved as the content baseline.
 
 ## Local working files
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
@@ -32,6 +33,7 @@ Includes all V2.8 work through Chapter 9 plus Chapter 10's seven-step scenario-p
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.7_WORKING_CH08_IMPACT_EVALUATION.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.8_WORKING_CH09_GOVERNANCE_INCIDENT_RESPONSE.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.9_WORKING_CH10_SCENARIO_PLANNING.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.10_WORKING_EPUB_PACKAGE_REPAIR.epub`
 
 The V2.8 binary exists in the active working environment and its SHA-256 has been verified. GitHub currently stores the audit/change-control records and hashes; the EPUB binary itself has not yet been committed as a repository asset.
 
@@ -52,7 +54,17 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Chapter 10 scenario planning (Batch 13)
+## Latest batch — Full-book QA audit and EPUB package repair (Batch 14)
+- Inspected V2.9 EPUB, the complete Arabic TXT manuscript and the older V2.0 346-page PDF.
+- Found two absent SVG manifest targets and duplicate image manifest IDs in V2.9; repaired in V2.10.
+- V2.10 revalidation: ZIP PASS; mimetype first/stored PASS; 18 manifest entries; unique IDs; no missing targets; 12 spine items resolve; XML/XHTML/OPF parsing PASS.
+- Identified cross-version drift: TXT is an earlier v0.1 draft; PDF is V2.0; EPUB is V2.9. The PDF lacks several later EPUB additions and must be regenerated from a canonical source.
+- Identified Chapter 7 semantic heading/list nesting issue, heading normalization needs in Chapters 1–2, answer-key and rubric verification work, and TXT duplicate assessment blocks in Chapters 3–5.
+- SHA-256 V2.10: `5b98d085953feb5333454e43090d469dc28fce06409d7cb3ffaacaa510bc9eca`.
+- Batch record: `BATCH-14-FULL-BOOK-QA-AUDIT.md`.
+- Commercial status remains NOT APPROVED FOR SALE; EPUBCheck and reader QA are still required.
+
+## Previous batch — Chapter 10 scenario planning (Batch 13)
 - Added a seven-step method for constructing, testing and updating future scenarios.
 - Added four illustrative pathways: responsible integration, uneven progress, limited adoption, and disruption/declining trust.
 - Added early-warning indicators, review triggers and robust decisions across scenarios.
