@@ -181,3 +181,12 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Corrected attribution caution: the R1/XCON article at DOI 10.1609/aimag.v5i4.460 is authored by Stephen Polit, not John McDermott; McDermott is discussed as the system's developer. Do not misattribute the article.
 - No manuscript edits or sentence-level mapping; canonical book binaries not available in active workspace. Chapter 4 claim verification remains open.
 - Report: `BATCH-21-CH04-SYMBOLIC-HYBRID-SOURCES.md`. Release remains not approved.
+
+
+## Project decision — streamlined educational-course QA
+- **Owner decision (2026-12-05):** Keep source-to-claim checking proportionate to a commercial educational course; do not expand it into exhaustive academic peer review.
+- Review core references and correct clear factual/date/attribution errors only. Do not require sentence-by-sentence citation mapping for every claim.
+- Prioritize instructional clarity, practical examples, learner outcomes, exercises/assessments, language, consistency, layout, EPUB/PDF integrity and customer-ready packaging.
+- Work in integrated chapter/batch passes; avoid prolonged research-only batches and unnecessary reports.
+- Maintain a concise source list and record material corrections, but do not block progress on exhaustive bibliography minutiae.
+- Preserve all prior work and version history. Commercial release still requires a complete editorial, structural, rendering and package QA pass; the new policy does not waive those checks.
