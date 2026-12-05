@@ -340,3 +340,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Duplicate-numbered file `04-neural-networks-deep-learning-ar.md` retained as a supplemental candidate for selective comparison/merger into Chapter 3; not treated as a separate Chapter 4 and not deleted.
 - Remaining blockers: canonical editable source, full text reconciliation, item-level answer-key QA, claim/reference verification, editorial pass, visual/accessibility QA, EPUBCheck/reader QA, synchronized PDF and customer ZIP.
 - Report commit: `55e53b3e90b1c0cb928f8dceb6fcec32dd9cd4a7`.
+
+
+## Batch 24 — Chapter 7 structural heading re-check
+- Re-read the current Chapter 7 Markdown source on the planning branch; counted 41 headings (1 H1, 21 H2, 19 H3–H6) and approximately 3,699 whitespace-separated tokens.
+- Confirms that the current editable source is no longer limited to the two-heading structure recorded in the historical EPUB audit.
+- This is a Markdown-source finding only. The earlier V2.10 EPUB XHTML defect remains historically valid; semantic XHTML headings, EPUB navigation/TOC and reader behavior remain unverified until a canonical EPUB is rebuilt and tested.
+- Decision: mark the two-heading defect addressed in the current Markdown working source; keep EPUB semantic validation open. No release approval.
+- Batch record: `docs/ai-mastery-academy/course-01/BATCH-24-CH07-STRUCTURAL-HEADING-RECHECK.md`.
