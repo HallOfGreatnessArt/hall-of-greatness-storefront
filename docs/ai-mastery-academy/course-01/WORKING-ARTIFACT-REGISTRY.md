@@ -190,3 +190,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Work in integrated chapter/batch passes; avoid prolonged research-only batches and unnecessary reports.
 - Maintain a concise source list and record material corrections, but do not block progress on exhaustive bibliography minutiae.
 - Preserve all prior work and version history. Commercial release still requires a complete editorial, structural, rendering and package QA pass; the new policy does not waive those checks.
+
+
+## Batch 22 — Chapter 5 practical AI system architecture
+- Created a concise chapter development brief covering application layers, request lifecycle, RAG, bounded agents/tool calling, operations, security and human oversight.
+- Added a practical customer-support architecture exercise, three failure scenarios and a short visual/glossary plan.
+- Source notes use NIST AI 600-1, current OWASP GenAI security resources and current developer documentation as practical examples; vendor-specific details are not treated as universal architecture rules.
+- No manuscript binary was edited in this batch; integration awaits the canonical editable master.
+- Report: `BATCH-22-CH05-AI-SYSTEM-ARCHITECTURE.md`. This is a development brief, not release approval.
