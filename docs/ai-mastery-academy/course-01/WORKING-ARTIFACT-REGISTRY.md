@@ -147,3 +147,14 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Build and verify the customer ZIP only after all release gates pass.
 
 **Release status: INTERNAL WORKING ONLY — NOT APPROVED FOR SALE.**
+
+
+## Latest batch — Claim-to-source verification register (Batch 18)
+- Consolidated the existing chapter reference audits (Chapters 1–10) into a course-wide source-risk matrix.
+- Checked official identity/scope for OECD/LEGAL/0449 and its 2023/2024 revisions; NIST AI 600-1 (GenAI Profile, published 2024 and updated 2026); Stanford HAI AI Index 2026; and the European Commission AI Act implementation timeline.
+- Recorded primary-source gaps in Chapter 2 (Logic Theorist, Perceptron, Lisp, AlphaGo, GPT-3, ChatGPT and AI-winter context).
+- Recorded technical evidence gaps in Chapters 3–6, sector/deployment evidence gaps in Chapter 8, jurisdiction/effective-date risks in Chapter 9, and dated report/forecast qualification needs in Chapter 10.
+- Explicitly distinguishes bibliographic identity verification from claim-level support; bibliography presence alone does not close a claim.
+- Batch record: `BATCH-18-CLAIM-SOURCE-VERIFICATION-REGISTER.md`.
+- Limitation: source binaries were not available in the active filesystem for fresh line-by-line extraction in this batch; report consolidates existing chapter audits and official-source checks. Claim-level mapping for every material claim remains open.
+- Commercial status remains NOT APPROVED FOR SALE.
