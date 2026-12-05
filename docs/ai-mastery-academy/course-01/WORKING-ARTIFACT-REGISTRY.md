@@ -8,12 +8,13 @@
 | V2.1 WORKING Chapter 1 reconciled | Superseded working derivative | `ab7d7371273c6354460528fd25117836f1b03a757f8f66113f67d58ad900d573` |
 | V2.1.1 WORKING Chapter 1 refined | Superseded working derivative | `ced79e22dde186ab339feec30dc77d7e9ae4cbcbb1aa6301e238077d7371fcdb` |
 | V2.2 WORKING Arabic figures | Superseded working derivative | `cb4947ac2f4d32d74c1f67896d16085393c8397455943f97b9417d829e0f2b3a` |
-| V2.3 WORKING Chapter 2 historical sources | Current working derivative | `49555be92028e5b8bae9cc97727c039f86fd750f745a2a4ebdb1cbe167813e87` |
+| V2.3 WORKING Chapter 2 historical sources | Superseded working derivative | `49555be92028e5b8bae9cc97727c039f86fd750f745a2a4ebdb1cbe167813e87` |
+| V2.4 WORKING merged Chapters 2–5 | Current working derivative | `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_CH02_HISTORY_SOURCES.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.4_WORKING_MERGED_CH02_CH03_CH04_CH05.epub`
 
-Includes all V2.2 working content plus the Chapter 2 DENDRAL historical clarification and two additional cited sources (Feigenbaum, 1977; Lindsay et al., 1993).
+Includes V2.2 baseline refinements, Chapter 2 DENDRAL historical source enhancements, and the pedagogical enhancements for Chapters 3–5. The two V2.3 derivatives are preserved as predecessors; V2.4 is the current merged working source.
 
 Includes:
 - Chapter 1 duplicate OECD warning removed; one remains.
@@ -26,8 +27,10 @@ Includes:
 ## Local files
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_CH02_HISTORY_SOURCES.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_PEDAGOGICAL_ENHANCEMENTS.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.4_WORKING_MERGED_CH02_CH03_CH04_CH05.epub`
 
-The V2.3 binary exists in the active working environment. Its exact SHA-256 is recorded above and in Batch 07. The GitHub branch stores the audit and change-control record; the binary itself is not yet committed as a repository asset.
+V2.4 exists in the active working environment. Its exact SHA-256 is recorded above and in Batch 08. GitHub currently stores audit/change-control records and hashes; the EPUB binary itself is not yet committed as a repository asset.
 
 ## Completed audit records
 - `AUDIT-MATRIX-V2-BASELINE-01.md` — ten-chapter baseline matrix.
@@ -46,7 +49,16 @@ The V2.3 binary exists in the active working environment. Its exact SHA-256 is r
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Chapter 2 historical source enhancement (Batch 07)
+## Latest batch — Merge of pedagogical enhancements (Batch 08)
+- Reconciled the two V2.3 branches: Chapter 2 historical source update plus Chapters 3–5 pedagogical enhancements.
+- Chapter 3 adds a worked confusion matrix and data-splitting/leakage guidance.
+- Chapter 4 adds a worked forward/backward chaining example.
+- Chapter 5 adds validation-set lifecycle explanation and agent security controls.
+- ZIP integrity: PASS; mimetype first and uncompressed: PASS; 15 package XML/OPF/XHTML/SVG/NCX documents parse; 21 archive entries retained.
+- SHA-256: `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc`.
+- Batch record: `BATCH-08-MERGED-PEDAGOGICAL-ENHANCEMENTS-QA.md`.
+
+## Previous batch — Chapter 2 historical source enhancement (Batch 07)
 - DENDRAL is now dated to the Stanford project start in 1965, distinguishing that date from later technical reports/publications.
 - Added in-text citations and bibliography entries for Feigenbaum (1977) and Lindsay et al. (1993).
 - V2.3 ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/SVG documents parse: PASS.
