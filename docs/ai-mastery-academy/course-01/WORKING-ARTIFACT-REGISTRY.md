@@ -166,3 +166,10 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Explicitly noted Newell & Simon as authors of the 1956 IRE paper; do not attribute that particular paper to J. C. Shaw without a separate source.
 - No manuscript edits or claim-level verification were made because the canonical manuscript binaries were not available in the active filesystem.
 - Report: `BATCH-19-CH02-PRIMARY-HISTORY-SOURCES.md`. Status: source set strengthened; claim mapping remains open.
+
+
+## Batch 20 — Chapter 3 machine-learning technical source set
+- Added source records for Mitchell (1997), Goodfellow/Bengio/Courville (2016), Rumelhart/Hinton/Williams (1986), Vaswani et al. (2017), Sutton & Barto (2018), and scikit-learn's data-leakage guidance.
+- Recorded technical distinctions: AI/ML/DL taxonomy is introductory rather than exhaustive; supervised/unsupervised/reinforcement categories overlap with other learning dimensions; backpropagation computes gradients while optimizers update parameters; inference is not automatic parameter training; data leakage includes preprocessing, temporal and target leakage.
+- Source report: `BATCH-20-CH03-ML-TECHNICAL-SOURCES.md`.
+- No manuscript text was changed and no claim-level paragraph mapping was possible because canonical manuscript binaries were not present in the active filesystem. Chapter 3 claim-level verification remains open; sale approval not granted.
