@@ -173,3 +173,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Recorded technical distinctions: AI/ML/DL taxonomy is introductory rather than exhaustive; supervised/unsupervised/reinforcement categories overlap with other learning dimensions; backpropagation computes gradients while optimizers update parameters; inference is not automatic parameter training; data leakage includes preprocessing, temporal and target leakage.
 - Source report: `BATCH-20-CH03-ML-TECHNICAL-SOURCES.md`.
 - No manuscript text was changed and no claim-level paragraph mapping was possible because canonical manuscript binaries were not present in the active filesystem. Chapter 3 claim-level verification remains open; sale approval not granted.
+
+
+## Batch 21 — Chapter 4 symbolic, expert-system and neuro-symbolic sources
+- Added evidence records for DENDRAL, MYCIN, R1/XCON, and modern neuro-symbolic computing.
+- Checked NASA NTRS records for DENDRAL papers; identified MYCIN source records and the distinction between certainty factors and probabilities; checked the original AI Magazine/AAAI technology-transfer account for XCON; checked the 2025 IEEE TPAMI neuro-symbolic survey bibliographic record.
+- Corrected attribution caution: the R1/XCON article at DOI 10.1609/aimag.v5i4.460 is authored by Stephen Polit, not John McDermott; McDermott is discussed as the system's developer. Do not misattribute the article.
+- No manuscript edits or sentence-level mapping; canonical book binaries not available in active workspace. Chapter 4 claim verification remains open.
+- Report: `BATCH-21-CH04-SYMBOLIC-HYBRID-SOURCES.md`. Release remains not approved.
