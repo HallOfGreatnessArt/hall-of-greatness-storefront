@@ -236,3 +236,20 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Added a 100-point rubric and a 30-day practice plan.
 - The brief is saved in GitHub; it has not yet been merged into the canonical EPUB/PDF manuscript.
 - Release status remains **WORKING — NOT APPROVED FOR SALE**.
+
+
+## Reconstructed chapter source files — 2026-12-06
+| Chapter | Current working source | Status |
+|---|---|---|
+| 01 | `source/chapters/01-introduction-to-ai-ar.md` | Reconstructed draft; editorial review pending |
+| 02 | `source/chapters/02-history-of-ai-ar.md` | Reconstructed draft; editorial review pending |
+| 03 | `source/chapters/03-machine-learning-fundamentals-ar.md` | Reconstructed draft; editorial review pending |
+| 04 | `source/chapters/04-symbolic-data-driven-hybrid-ai-ar.md` | Corrected scope; reconstructed draft; editorial review pending |
+
+### Chapter 4 title/scope correction
+- The historical Chapter 4 audit and Batch 21 source register confirm the chapter scope as **Symbolic, Data-Driven and Hybrid AI**, including knowledge representation, inference, expert systems (DENDRAL, MYCIN, R1/XCON), and hybrid architectures.
+- The file `source/chapters/04-neural-networks-deep-learning-ar.md` was created in error under the Chapter 4 number. It is retained for audit/history only and is **SUPERSEDED / NOT THE CHAPTER 4 SOURCE**. Its neural-network content overlaps the Chapter 3 learning path and must not be assembled as Chapter 4.
+- The correct Chapter 4 working source is `source/chapters/04-symbolic-data-driven-hybrid-ai-ar.md`.
+- Corrected Chapter 4 commit: `750de1836690c03e27a270d0f9bbf68b48fcac02`.
+- Erroneous earlier Chapter 4 draft commit: `223f7bb06f0ab513e79631a6dcbc43089a0cba36`.
+- This correction preserves history and prevents accidental inclusion of the wrong draft in the canonical book.
