@@ -311,3 +311,13 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Source basis: `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` and `CHAPTER-RECONSTRUCTION-MAP-2026-12-06.md`.
 - Open checks: jurisdiction-specific legal review, source/date/link verification, question-key validation, editorial review and synchronized EPUB/PDF QA.
 - Commit: `b9c2db14f06b2804294dfd7c16f120876b7c3d08`.
+
+
+## Reconstructed Chapter 10 — 2026-12-06
+- File: `source/chapters/10-intelligent-world-future-ar.md`
+- Title: `العالم الذكي ومستقبل الذكاء الاصطناعي`
+- Status: complete reconstructed educational draft saved to the planning branch; not verbatim recovery and not release-approved.
+- Scope: intelligent-world concept, IoT, cloud/edge, robotics, digital twins, multimodal and multi-agent systems, work/economic impacts, scenario planning, sustainability, hypothetical smart-city water/energy case, labs, final assessment and course capstone.
+- Source basis: `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` and `CHAPTER-RECONSTRUCTION-MAP-2026-12-06.md`.
+- Open checks: verify dated institutional claims and references, review assessment keys, editorial and pedagogical QA, then synchronized EPUB/PDF and device QA.
+- Commit: `f1f98d345b78f3c6b4a61d8e171203be0d835fbf`.
