@@ -158,3 +158,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Batch record: `BATCH-18-CLAIM-SOURCE-VERIFICATION-REGISTER.md`.
 - Limitation: source binaries were not available in the active filesystem for fresh line-by-line extraction in this batch; report consolidates existing chapter audits and official-source checks. Claim-level mapping for every material claim remains open.
 - Commercial status remains NOT APPROVED FOR SALE.
+
+
+## Batch 19 — Chapter 2 primary history sources
+- Added a curated primary-source record for Logic Theory Machine, Perceptron, Dartmouth proposal/workshop, LISP, AlphaGo, GPT-3 and ChatGPT public introduction.
+- Recorded chronology/attribution cautions: 1955 Dartmouth proposal vs 1956 workshop; Perceptron early reports vs 1958 article; LISP development vs 1960 publication; AlphaGo vs AlphaGo Zero; GPT-3 research model vs later products.
+- Explicitly noted Newell & Simon as authors of the 1956 IRE paper; do not attribute that particular paper to J. C. Shaw without a separate source.
+- No manuscript edits or claim-level verification were made because the canonical manuscript binaries were not available in the active filesystem.
+- Report: `BATCH-19-CH02-PRIMARY-HISTORY-SOURCES.md`. Status: source set strengthened; claim mapping remains open.
