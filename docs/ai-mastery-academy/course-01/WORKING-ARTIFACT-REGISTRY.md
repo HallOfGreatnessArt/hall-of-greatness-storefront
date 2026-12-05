@@ -301,3 +301,13 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Chapter 8 follows the canonical baseline title; the historical reconstruction map records real-world applications as Chapter 8.
 - Chapter 9 remains the primary home for human responsibility, trust, ethics and governance. Chapter 8 includes only sector-specific safeguards needed to teach practical application.
 - Case studies in this draft are explicitly fictional teaching scenarios. No productivity percentages or deployment outcomes are presented as measured facts.
+
+
+## Reconstructed Chapter 09 — 2026-12-06
+- File: `source/chapters/09-human-ai-responsibility-trust-ethics-ar.md`
+- Title: `الإنسان والذكاء الاصطناعي — المسؤولية والثقة والأخلاق`
+- Status: complete reconstructed educational draft saved to the planning branch; not verbatim recovery and not release-approved.
+- Scope: human rights, ethics/law distinctions, accountability, privacy, fairness, transparency, safety, cybersecurity, human oversight, deepfakes, governance, incident response, assessment and 100-point project rubric.
+- Source basis: `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` and `CHAPTER-RECONSTRUCTION-MAP-2026-12-06.md`.
+- Open checks: jurisdiction-specific legal review, source/date/link verification, question-key validation, editorial review and synchronized EPUB/PDF QA.
+- Commit: `b9c2db14f06b2804294dfd7c16f120876b7c3d08`.
