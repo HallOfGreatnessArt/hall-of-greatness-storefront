@@ -253,3 +253,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Corrected Chapter 4 commit: `750de1836690c03e27a270d0f9bbf68b48fcac02`.
 - Erroneous earlier Chapter 4 draft commit: `223f7bb06f0ab513e79631a6dcbc43089a0cba36`.
 - This correction preserves history and prevents accidental inclusion of the wrong draft in the canonical book.
+
+
+### Chapter 5 — saved working source
+- Canonical working title confirmed by `AUDIT-MATRIX-V2-BASELINE-01.md`: **كيف تعمل أنظمة الذكاء الاصطناعي؟**
+- Scope follows the baseline and Batch 22 brief: system components and data flow; model development/training; loss, backpropagation and optimization in context; inference; applications; agents/tool use; deployment/monitoring; security and human oversight.
+- Working source: `source/chapters/05-how-ai-systems-work-ar.md`.
+- Saved commit: `91543e8744d4fc47fcc58a77a249e3b9347de4c5`.
+- Status: reconstructed educational draft saved; editorial and cross-chapter consistency review pending; not approved for commercial release.
