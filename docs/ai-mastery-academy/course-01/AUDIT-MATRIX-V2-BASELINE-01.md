@@ -94,3 +94,11 @@ A chapter is not marked APPROVED until every applicable item is evidenced and th
 8. Record evidence and commit before proceeding to Chapter 2.
 
 **Current release decision:** Course V2 is still a development project. No PDF, EPUB, or ZIP from the supplied files is approved for commercial sale.
+
+
+## 7. Follow-up corrections from Batch 04–05A
+
+- The Chapter 9 summary flag above was a false positive: its actual heading is `الملخص العلمي للفصل`. Chapter 9 does have a closing summary.
+- The two figures in V2.0 EPUB were confirmed as real embedded SVG assets and were absent from V2.0 WORKING. The current V2.2 working derivative restores Arabic-first PNG figures in Chapters 3 and 5, with captions and alt text.
+- The Chapter 3 figure is an AI ⊃ ML ⊃ DL conceptual hierarchy. The Chapter 5 figure is an Arabic lifecycle flow with goal/risk definition, data preparation, training/configuration, evaluation, deployment/inference, monitoring, and human review.
+- These restored figures pass package inclusion/reference checks and were visually inspected as standalone PNGs. Reader-application testing remains open.
