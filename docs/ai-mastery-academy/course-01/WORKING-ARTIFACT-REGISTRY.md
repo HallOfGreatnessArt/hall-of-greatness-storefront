@@ -221,3 +221,10 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Introduced NIST AI RMF/GenAI Profile, OECD AI Principles, UNESCO AI ethics recommendation and EU AI Act as distinct framework/policy types; regulatory dates and obligations must be checked at publication.
 - Followed streamlined QA: concise references and practical accuracy, not exhaustive academic claim mapping.
 - Report: `BATCH-25-CH08-AI-ETHICS-GOVERNANCE-RISK.md`. Canonical manuscript integration pending; not release approval.
+
+
+## Batch 26 — Chapter 9 future of AI
+- Added a balanced practical chapter brief covering multimodal systems, agents, robotics, task-level workforce change, skills, social/economic/environmental implications and uncertainty.
+- Added three explicitly illustrative future scenarios and a personal AI-readiness exercise.
+- Concise sources: ILO, OECD Employment Outlook, Stanford AI Index, IEA Energy and AI, and NIST AI RMF. Avoids unsupported forecasts and fixed job-loss predictions.
+- Report: `BATCH-26-CH09-FUTURE-OF-AI.md`. Canonical manuscript integration pending; not release approval.
