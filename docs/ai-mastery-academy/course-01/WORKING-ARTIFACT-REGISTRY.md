@@ -359,3 +359,14 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Integration commit: `53f9906885c3ec380b542e2018eb23498f28061a`.
 - Chapter 3: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/03-machine-learning-fundamentals-ar.md
 - This is a working-source integration, not final editorial approval. Check formula rendering, section numbering, assessment alignment and references during the consolidated editorial pass. No commercial release approval.
+
+
+## Batch 26 — Chapter 3/6 overlap and numbering correction
+- Re-read the current Chapter 3 and Chapter 6 Markdown sources before editing.
+- Fixed a numbering defect introduced by the earlier neural-network integration: the seven subsequent numbered sections now run sequentially from 5 through 11 (no repeated “11”).
+- Tightened Chapter 3's discussion of train/validation/test splits, leakage and data quality/fairness to teach the machine-learning concepts while directing detailed dataset preparation, leakage patterns, data-quality dimensions, privacy and governance to Chapter 6.
+- Chapter 3 is now approximately 3,557 whitespace-separated tokens. The 11 numbered instructional sections are sequential; the file's assessment, glossary and references remain present.
+- Chapter 6 remains the dedicated data foundations chapter and was not edited in this batch.
+- Commit: `54598fdb660a666d2db77d77e803af05f35659d8`.
+- Chapter 3: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/03-machine-learning-fundamentals-ar.md
+- This is a structural/editorial refinement, not a full assessment, reference or release sign-off. Cross-chapter examples and assessment alignment remain in the whole-book pass. No commercial release approval.
