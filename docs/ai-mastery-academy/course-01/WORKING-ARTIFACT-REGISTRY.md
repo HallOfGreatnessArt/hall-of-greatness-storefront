@@ -13,12 +13,14 @@
 | V2.5 WORKING Chapter 6 data quality refinement | Superseded working derivative | `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe` |
 | V2.6 WORKING Chapter 7 calibration refinement | Superseded working derivative | `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d` |
 | V2.7 WORKING Chapter 8 impact evaluation | Superseded working derivative | `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9` |
+| V2.8 WORKING Chapter 9 governance and incident response | Superseded working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
+| V2.9 WORKING Chapter 10 scenario planning | Current working derivative | `93a02d1335aa160af2a1b8ab3d485356c66afe5a1f3818e5619cf3002a449089` |
 | V2.8 WORKING Chapter 9 governance and incident response | Current working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.8_WORKING_CH09_GOVERNANCE_INCIDENT_RESPONSE.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.9_WORKING_CH10_SCENARIO_PLANNING.epub`
 
-Includes all V2.7 work through Chapter 8 plus Chapter 9 governance operations: system register, responsibility allocation, incident response, evidence preservation, corrective action and a hypothetical admissions-ranking incident exercise.
+Includes all V2.8 work through Chapter 9 plus Chapter 10's seven-step scenario-planning method, four illustrative pathways, early-warning indicators and robust-decision guidance. V2.8 remains preserved as predecessor.
 
 ## Local working files
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
@@ -29,6 +31,7 @@ Includes all V2.7 work through Chapter 8 plus Chapter 9 governance operations: s
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.6_WORKING_CH07_CALIBRATION_REFINEMENT.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.7_WORKING_CH08_IMPACT_EVALUATION.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.8_WORKING_CH09_GOVERNANCE_INCIDENT_RESPONSE.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.9_WORKING_CH10_SCENARIO_PLANNING.epub`
 
 The V2.8 binary exists in the active working environment and its SHA-256 has been verified. GitHub currently stores the audit/change-control records and hashes; the EPUB binary itself has not yet been committed as a repository asset.
 
@@ -49,7 +52,16 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Chapter 9 governance and incident response (Batch 12)
+## Latest batch — Chapter 10 scenario planning (Batch 13)
+- Added a seven-step method for constructing, testing and updating future scenarios.
+- Added four illustrative pathways: responsible integration, uneven progress, limited adoption, and disruption/declining trust.
+- Added early-warning indicators, review triggers and robust decisions across scenarios.
+- Explicitly states that pathways are not probability-ranked forecasts and prohibits unsupported numerical probabilities.
+- ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/NCX/SVG documents parse.
+- SHA-256: `93a02d1335aa160af2a1b8ab3d485356c66afe5a1f3818e5619cf3002a449089`.
+- Batch record: `BATCH-13-CHAPTER-10-SCENARIO-PLANNING.md`.
+
+## Previous batch — Chapter 9 governance and incident response (Batch 12)
 - Added a minimum AI system register and explicit responsibility/stop-authority allocation.
 - Added a seven-stage incident response sequence: detection, containment, affected-person protection, evidence preservation, analysis/escalation, correction/verification, learning/documentation.
 - Added a hypothetical admissions-ranking incident exercise.
@@ -58,7 +70,7 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - SHA-256: `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754`.
 - Batch record: `BATCH-12-CHAPTER-09-GOVERNANCE-INCIDENT-RESPONSE.md`.
 
-## Previous batch — Chapter 8 impact evaluation (Batch 11)
+## Earlier batch — Chapter 8 impact evaluation (Batch 11)
 - Added impact-evaluation design: baseline, outcome and harm indicators, suitable comparison, lifecycle cost and uncertainty reporting.
 - Added feasibility/impact decision card with non-compensable legal and safety gates.
 - Added predictive-maintenance example distinguishing test metrics/alerts from measured operational impact.
