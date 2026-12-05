@@ -261,3 +261,15 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Working source: `source/chapters/05-how-ai-systems-work-ar.md`.
 - Saved commit: `91543e8744d4fc47fcc58a77a249e3b9347de4c5`.
 - Status: reconstructed educational draft saved; editorial and cross-chapter consistency review pending; not approved for commercial release.
+
+
+### Chapter 6 — saved working source
+- Canonical title and scope confirmed by `AUDIT-MATRIX-V2-BASELINE-01.md`: **البيانات ودورها في بناء الذكاء الاصطناعي** — data types/sources/quality, preparation, labels, bias, privacy, training/validation/test, leakage and monitoring.
+- Working source: `source/chapters/06-data-in-ai-ar.md`.
+- Saved commit: `8682c179841b7113ca0c580baa881cc4717fb74b`.
+- Status: reconstructed educational draft saved; editorial and cross-chapter consistency review pending; not approved for commercial release.
+
+### Batch 23 scope conflict — flagged, not silently merged
+- The file `BATCH-23-CH06-GENERATIVE-AI-LLMS.md` is titled as Chapter 6 but covers generative AI/LLMs, tokens, prompts, hallucinations and multimodal systems.
+- The canonical baseline assigns Chapter 6 to data foundations and already lists generative AI/LLMs within Chapter 3's scope. Therefore Batch 23 is **misnumbered or mis-scoped** relative to the canonical baseline and has not been merged into Chapter 6.
+- Resolve its intended placement during whole-course reconciliation; do not renumber or duplicate its material automatically.
