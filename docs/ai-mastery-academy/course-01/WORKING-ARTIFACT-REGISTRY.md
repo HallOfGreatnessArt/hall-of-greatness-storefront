@@ -7,10 +7,13 @@
 | Supplied V2.0 WORKING EPUB | Baseline working input | `15bff80ee5e3ecaf10212d14ca5991f83636fd12b0da89ddcc90644eb5d7fcf3` |
 | V2.1 WORKING Chapter 1 reconciled | Superseded working derivative | `ab7d7371273c6354460528fd25117836f1b03a757f8f66113f67d58ad900d573` |
 | V2.1.1 WORKING Chapter 1 refined | Superseded working derivative | `ced79e22dde186ab339feec30dc77d7e9ae4cbcbb1aa6301e238077d7371fcdb` |
-| V2.2 WORKING Arabic figures | Current working derivative | `cb4947ac2f4d32d74c1f67896d16085393c8397455943f97b9417d829e0f2b3a` |
+| V2.2 WORKING Arabic figures | Superseded working derivative | `cb4947ac2f4d32d74c1f67896d16085393c8397455943f97b9417d829e0f2b3a` |
+| V2.3 WORKING Chapter 2 historical sources | Current working derivative | `49555be92028e5b8bae9cc97727c039f86fd750f745a2a4ebdb1cbe167813e87` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_CH02_HISTORY_SOURCES.epub`
+
+Includes all V2.2 working content plus the Chapter 2 DENDRAL historical clarification and two additional cited sources (Feigenbaum, 1977; Lindsay et al., 1993).
 
 Includes:
 - Chapter 1 duplicate OECD warning removed; one remains.
@@ -20,10 +23,11 @@ Includes:
 - Chapter 5 Arabic-first AI system lifecycle figure.
 - Figure captions, descriptive Arabic alt text, image manifest declarations, and responsive figure styling.
 
-## Local file
-`/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
+## Local files
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_CH02_HISTORY_SOURCES.epub`
 
-The binary exists in the active working environment. The GitHub branch contains audit and change-log records; the EPUB binary itself has not yet been committed to the repository.
+The V2.3 binary exists in the active working environment. Its exact SHA-256 is recorded above and in Batch 07. The GitHub branch stores the audit and change-control record; the binary itself is not yet committed as a repository asset.
 
 ## Completed audit records
 - `AUDIT-MATRIX-V2-BASELINE-01.md` — ten-chapter baseline matrix.
@@ -41,6 +45,13 @@ The binary exists in the active working environment. The GitHub branch contains 
 - `CHAPTER-08-REAL-WORLD-APPLICATIONS-AUDIT.md` — Chapter 8 sector evidence, impact measures and assessment audit.
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
+
+## Latest batch — Chapter 2 historical source enhancement (Batch 07)
+- DENDRAL is now dated to the Stanford project start in 1965, distinguishing that date from later technical reports/publications.
+- Added in-text citations and bibliography entries for Feigenbaum (1977) and Lindsay et al. (1993).
+- V2.3 ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/SVG documents parse: PASS.
+- Official EPUBCheck and reader/device QA remain outstanding.
+- Batch record: `CHAPTER-02-HISTORICAL-SOURCE-ENHANCEMENT-BATCH-07.md`.
 
 ## Validation recorded
 - ZIP integrity: PASS.
@@ -60,7 +71,7 @@ The binary exists in the active working environment. The GitHub branch contains 
 - Restore/verify all missing figures and tables across the course, not only Chapters 3 and 5.
 - Create one canonical approved source and regenerate synchronized PDF/EPUB.
 - Inspect the complete 346-page PDF, including every figure/table/assessment.
-- Commit the approved binary build and its hash to GitHub.
+- Commit the approved binary build and its hash to GitHub (working binaries are currently retained locally; only audit records and hashes are in GitHub).
 - Build and verify the customer ZIP only after all release gates pass.
 
 **Release status: INTERNAL WORKING ONLY — NOT APPROVED FOR SALE.**
