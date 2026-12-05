@@ -147,3 +147,11 @@ No change is considered complete merely because a file was generated. Each batch
 - Added a customer-support case exercise and a compact set of suggested diagrams/glossary terms.
 - Followed the project owner's streamlined QA decision: concise source notes and essential accuracy checks, not exhaustive claim-by-claim academic mapping.
 - No manuscript binary edited; integration into canonical editable source remains pending. Release status unchanged.
+
+
+## 13. Batch 23 — Chapter 6 generative AI and LLMs
+- Created `BATCH-23-CH06-GENERATIVE-AI-LLMS.md` as a practical development brief.
+- Topics: generative AI and LLMs, tokenization/context windows, reusable six-part prompt structure, multimodal workflows, hallucinations and verification.
+- Added prompt-improvement, claim-verification and multimodal exercises plus a learner mini-project.
+- Source notes reference current OpenAI documentation and NIST AI 600-1; model-specific limits are intentionally not hardcoded.
+- No canonical manuscript binary edited. Integration and one focused editorial pass remain pending. Release status unchanged.
