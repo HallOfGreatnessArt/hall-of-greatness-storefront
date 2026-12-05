@@ -213,3 +213,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Added a risk-aware use-case selection framework, measurable pilot lifecycle, fictional case studies, learner exercises and assessment checklist.
 - Recorded essential sector guardrails: human oversight, privacy, safety, bias, rights, appeal and verification; avoided unsupported universal productivity or job-replacement claims.
 - Report: `BATCH-24-CH07-AI-APPLICATIONS-WORK-LIFE.md`. Canonical manuscript integration remains pending; not release approval.
+
+
+## Batch 25 — Chapter 8 AI ethics, governance and risk
+- Added a practical chapter brief on privacy, data protection, bias/fairness, transparency, accountability, human oversight, safety and security.
+- Added a seven-step governance checklist, fictional AI recruitment case and applied exercises.
+- Introduced NIST AI RMF/GenAI Profile, OECD AI Principles, UNESCO AI ethics recommendation and EU AI Act as distinct framework/policy types; regulatory dates and obligations must be checked at publication.
+- Followed streamlined QA: concise references and practical accuracy, not exhaustive academic claim mapping.
+- Report: `BATCH-25-CH08-AI-ETHICS-GOVERNANCE-RISK.md`. Canonical manuscript integration pending; not release approval.
