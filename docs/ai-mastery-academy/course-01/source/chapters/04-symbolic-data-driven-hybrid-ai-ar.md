@@ -333,8 +333,8 @@
 2. Brachman, R. J., & Levesque, H. J. (2004), *Knowledge Representation and Reasoning*.
 3. Jackson, P. (1998), *Introduction to Expert Systems*, 3rd edition.
 4. Buchanan, B. G., & Shortliffe, E. H. (eds.) (1984), *Rule-Based Expert Systems: The MYCIN Experiments of the Stanford Heuristic Programming Project*.
-5. Buchanan, B. G., et al. (1969), “Applications of artificial intelligence for chemical inference. II. A computer program to decide structure for aliphatic ketones from low resolution mass spectra using the DENDRAL algorithm,” *Journal of the American Chemical Society*, 91(11), 2975–2979.
-6. Polit, S. (1984), “R1 and Beyond: AI Technology Transfer at DEC,” *AI Magazine*, 5(4), 76–78.
+5. Buchanan, B. G., Djerassi, C., Duffield, A. M., Feigenbaum, E. A., Lederberg, J., Robertson, A. V., & Sutherland, G. L. (1969), “Applications of artificial intelligence for chemical inference. II. A computer program to decide structure for aliphatic ketones from low resolution mass spectra using the DENDRAL algorithm,” *Journal of the American Chemical Society*, 91(11), 2975–2979. NASA record: https://ntrs.nasa.gov/citations/19700039932.
+6. Polit, S. (1984), “R1 and Beyond: AI Technology Transfer at Digital Equipment Corporation,” *AI Magazine*, 5(4), 76–78. https://doi.org/10.1609/aimag.v5i4.460.
 7. Wang, W., Yang, Y., & Wu, F. (2025), “Towards Data-And Knowledge-Driven AI: A Survey on Neuro-Symbolic Computing,” *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 47(2), 878–899.
 8. Mitchell, T. M. (1997), *Machine Learning*.
 
