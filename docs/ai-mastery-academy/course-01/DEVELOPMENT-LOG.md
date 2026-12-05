@@ -111,3 +111,10 @@ No change is considered complete merely because a file was generated. Each batch
 - Created `BATCH-18-CLAIM-SOURCE-VERIFICATION-REGISTER.md` and updated the working artifact registry.
 - Important limitation: this batch did not perform a fresh sentence-by-sentence citation map against the EPUB/TXT/PDF binaries because those source files were not present in the active working filesystem. No claim-level release gate is declared closed.
 - Status: INTERNAL QA ONLY — NOT APPROVED FOR SALE.
+
+
+## 8. Batch 19 — Chapter 2 primary history sources
+- Created `BATCH-19-CH02-PRIMARY-HISTORY-SOURCES.md` with bibliographic records and evidence boundaries for Logic Theory Machine, Perceptron, Dartmouth proposal, LISP, AlphaGo, GPT-3 and ChatGPT's 30 November 2022 public introduction.
+- Checked primary records / official publication pages and added chronology/attribution safeguards.
+- No edits to manuscript binaries; exact claim-to-location mapping remains open pending access to the canonical source files.
+- Release remains INTERNAL QA ONLY — NOT APPROVED FOR SALE.
