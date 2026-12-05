@@ -59,7 +59,16 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Assessment source reconciliation findings (Batch 16)
+## Latest batch — Assessment inventory and Chapter 7 key linkage (Batch 17)
+- Inventoried assessment and answer-key structures in all ten EPUB chapter files.
+- Chapter 7: 10 MCQs, 7 true/false statements, 5 short-answer prompts, and an eight-criterion project rubric.
+- Chapter 7 rubric arithmetic verified: total 100 points.
+- Arithmetic checked for visible rubrics in Chapters 2, 6, 7, 8 and 10: each stated total is 100; this does not certify pedagogical quality or answer correctness.
+- Identified compact/un-numbered answer key formats as alignment risks; recommended explicit numbering and consistent “indicative answers” labels.
+- Batch record: `BATCH-17-ASSESSMENT-INVENTORY-CH07-KEY-LINKAGE.md`.
+- Full item-level answer correctness and outcome alignment remain open; no release gate closed.
+
+## Previous batch — Assessment source reconciliation findings (Batch 16)
 - Confirmed standalone legacy assessment blocks in the supplied TXT for Chapters 3, 4 and 5, distinct from current EPUB in-chapter assessments.
 - Defined item-level reconciliation categories: exact duplicate, near duplicate, unique/complementary, conflict and unverified.
 - Established safeguards against wholesale append/delete and against assuming the earlier TXT supersedes the later EPUB.
