@@ -198,3 +198,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Source notes use NIST AI 600-1, current OWASP GenAI security resources and current developer documentation as practical examples; vendor-specific details are not treated as universal architecture rules.
 - No manuscript binary was edited in this batch; integration awaits the canonical editable master.
 - Report: `BATCH-22-CH05-AI-SYSTEM-ARCHITECTURE.md`. This is a development brief, not release approval.
+
+
+## Batch 23 — Chapter 6 generative AI and LLMs
+- Added a practical chapter brief covering generative AI/LLMs, tokens and context windows, prompt engineering, multimodal workflows, hallucinations and verification.
+- Included three classroom exercises, a mini-project, suggested visuals and an assessment checklist.
+- Kept model-specific limits out of static teaching claims; current documentation is referenced for checks at publication time.
+- Followed streamlined QA policy: concise authoritative source notes, no exhaustive claim-by-claim mapping.
+- Report: `BATCH-23-CH06-GENERATIVE-AI-LLMS.md`. Canonical manuscript integration remains pending; not release approval.
