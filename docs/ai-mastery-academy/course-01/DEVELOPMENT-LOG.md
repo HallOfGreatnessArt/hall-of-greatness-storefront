@@ -171,3 +171,11 @@ No change is considered complete merely because a file was generated. Each batch
 - Added a seven-step AI governance checklist, fictional recruitment-screening scenario and classroom exercises.
 - Source notes reference NIST AI RMF and GenAI Profile, OECD AI Principles, UNESCO Recommendation and European Commission AI Act page; legal obligations are explicitly jurisdiction- and date-dependent.
 - No canonical manuscript binary edited. Integration and focused editorial review remain pending; release status unchanged.
+
+
+## 16. Batch 26 — Chapter 9 future of AI
+- Created `BATCH-26-CH09-FUTURE-OF-AI.md` as a practical chapter development brief.
+- Covers multimodal systems, bounded agents, robotics, task transformation, future skills and economic/social/environmental implications.
+- Added three illustrative scenarios, a personal AI-readiness plan and discussion questions.
+- Source notes reference ILO, OECD, Stanford AI Index, IEA and NIST; projections are clearly labelled uncertain.
+- No canonical manuscript binary edited. Integration and focused editorial review remain pending; release status unchanged.
