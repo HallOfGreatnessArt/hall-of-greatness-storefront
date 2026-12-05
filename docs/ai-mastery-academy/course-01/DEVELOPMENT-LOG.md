@@ -1,0 +1,104 @@
+# AI MASTERY ACADEMY — COURSE 01
+## V2 Development Log & Release Plan
+
+**Project:** مدخل إلى الذكاء الاصطناعي والعالم الذكي  
+**Author:** EMAD ALSHAYEB  
+**Publisher:** HALL OF GREATNESS  
+**Working language:** Arabic  
+**Audit date:** 2026-12-05  
+**Target release:** V2 — commercial/customer-ready package  
+**Status:** AUDIT IN PROGRESS — NOT APPROVED FOR SALE
+
+## 1. Source files inspected
+
+- `AI_Mastery_Academy_Course_01_Complete_Book_AR.txt`
+- `AI_MASTERY_ACADEMY_COURSE01_AR_v2.0.epub`
+- `AI_MASTERY_ACADEMY_COURSE01_AR_v2.0_WORKING.epub`
+- `AI_MASTERY_ACADEMY_COURSE01_AR_v2.0_FINAL_LAYOUT.pdf`
+- `AI_MASTERY_ACADEMY_PHASE2_BATCH01_CHAPTER01_IMPLEMENTATION.docx`
+- `AI_MASTERY_ACADEMY_COURSE01_AR_v1.3_EDITORIAL_REVIEW.epub`
+
+The course contains ten chapters, from AI fundamentals and history through AI/ML/DL, symbolic and data-driven AI, system operation, data, capabilities and limitations, applications, ethics/governance, and the intelligent-world outlook.
+
+## 2. Evidence-based baseline findings
+
+1. The Phase 2 Batch 01 report confirms that selected Chapter 1 improvements were inserted into the **WORKING** EPUB: a reflowable comparison table, an OECD-definition caveat, an expanded operational lifecycle including review/logging/correction or shutdown, evaluation measures for a hypothetical case, a high-impact-error safeguard, and terminology/grammar corrections.
+2. The same report explicitly says Chapter 1 is not yet approved: references have not been checked claim-by-claim; cross-reader visual review is incomplete; assessment questions and answer key have not had an independent pedagogical review; and proposed illustrations remain incomplete. The reported ZIP/XML checks are not equivalent to EPUBCheck or visual QA.
+3. The Chapter 1 WORKING XHTML is longer than the corresponding Chapter 1 in the supplied V2.0 EPUB. Therefore the supplied V2.0 EPUB and the WORKING EPUB are not interchangeable release artifacts; changes must be reconciled deliberately.
+4. The supplied V2.0 PDF is 346 pages. It must be checked against the exact approved EPUB/source before being declared synchronized.
+5. The source manuscript has ten chapters and contains chapter learning outcomes, terminology, exercises/assessments, answer keys, projects, summaries, and references in multiple chapters. These elements require a cross-chapter consistency audit, not just proofreading.
+6. No evidence in the inspected materials establishes a completed end-to-end visual review, verified live-link/reference audit, full accessibility check, or final customer ZIP validation.
+
+## 3. V2 improvement plan
+
+### P0 — Release integrity and source control
+- Establish one canonical editable source and a controlled chapter-by-chapter change log.
+- Reconcile the V2.0 EPUB, WORKING EPUB, PDF, and complete TXT manuscript; never silently overwrite or assume they are identical.
+- Freeze approved chapter content before final EPUB/PDF export.
+- Record source file hashes, version identifiers, and build outputs for each release candidate.
+
+### P1 — Pedagogical quality across all ten chapters
+- Normalize chapter architecture: purpose, measurable learning outcomes, prerequisites, concept explanation, examples, misconception alerts, practical activity/case, knowledge check, answer explanations, summary, glossary, and references.
+- Audit alignment between each learning outcome, the teaching content, exercises, answer key, and chapter project.
+- Improve assessment quality: varied difficulty, plausible distractors, unambiguous wording, balanced answer distribution, and explanations for correct answers; avoid answer-pattern clues.
+- Add a cumulative course capstone that connects technical understanding, data, evaluation, safety, governance, and human oversight.
+- Include an instructor/learner progression map and estimated study time only where defensible.
+
+### P2 — Technical accuracy, currency, and evidence
+- Verify every citation and URL; map important claims to primary or authoritative sources.
+- Label dated facts, current capabilities, forecasts, and hypothetical examples distinctly.
+- Review time-sensitive AI material and regulatory statements as of the publication date; do not imply a forecast is a settled fact.
+- Standardize Arabic technical terminology and English equivalents in a single course glossary.
+- Add a transparent note on the course's scope, intended audience, prerequisites, and limits.
+
+### P3 — Learning design and visual communication
+- Create original diagrams for AI/ML/DL relationships, system lifecycle, training vs inference, data lifecycle, evaluation, human oversight, and AI risk governance.
+- Use consistent diagram captions, numbering, alt text, and in-text references.
+- Add worked examples and compact comparison tables where they improve understanding; avoid decorative visuals that do not teach.
+- Review Arabic RTL layout, mixed Arabic/English terms, tables, equations, headings, page breaks, and readability at mobile/tablet/desktop sizes.
+
+### P4 — Production and commercial package
+- Build a synchronized, accessible PDF and validated reflowable EPUB from the same approved source.
+- Run EPUBCheck and structural validation; inspect rendered pages and EPUB behavior in multiple readers.
+- Check PDF fonts, embedding, selectable text, bookmarks/TOC, links, page numbering, margins, metadata, and print quality.
+- Produce a customer ZIP containing the final PDF, final EPUB, a concise getting-started/read-me file, version/release notes, and a clearly scoped personal-use license. Add supplementary worksheets only if fully completed and tested.
+- Verify ZIP integrity, filenames, file sizes, and that every included file opens correctly. Do not publish draft, working, review, or editorial files to customers.
+
+## 4. Release gates — all must pass
+
+- Content and factual review: PASS
+- Citation and link verification: PASS
+- Arabic language and terminology consistency: PASS
+- Pedagogical assessment and answer-key audit: PASS
+- EPUB structural validation including EPUBCheck: PASS
+- EPUB visual/device-reader review: PASS
+- PDF visual, font, navigation, and print review: PASS
+- PDF/EPUB/source synchronization: PASS
+- Customer ZIP integrity and contents verification: PASS
+- License, metadata, and product description review: PASS
+
+Until every gate is evidenced, status remains **NOT APPROVED FOR SALE**.
+
+## 5. Execution sequence
+
+1. Complete the ten-chapter diagnostic matrix.
+2. Approve a single course-wide editorial and pedagogical standard.
+3. Improve chapters in controlled batches; after each batch update the log and run structural checks.
+4. Conduct whole-course consistency, reference, and assessment audits.
+5. Freeze the release source and generate synchronized EPUB/PDF.
+6. Complete device/rendering QA and technical validation.
+7. Build and test the final customer ZIP.
+8. Prepare the commercial listing copy and product metadata only after package approval.
+
+## 6. Change-log protocol
+
+Every development batch must record:
+- date, chapter(s), and exact files changed;
+- issue and evidence;
+- approved change and rationale;
+- files produced and their hashes;
+- tests run and results;
+- unresolved issues and owner/next action;
+- status: WORKING / REVIEW / RELEASE CANDIDATE / APPROVED.
+
+No change is considered complete merely because a file was generated. Each batch must be committed to this project branch with a descriptive commit message. Merge to the default branch only after explicit review and approval.
