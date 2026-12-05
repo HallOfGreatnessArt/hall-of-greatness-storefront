@@ -370,3 +370,13 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Commit: `54598fdb660a666d2db77d77e803af05f35659d8`.
 - Chapter 3: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/03-machine-learning-fundamentals-ar.md
 - This is a structural/editorial refinement, not a full assessment, reference or release sign-off. Cross-chapter examples and assessment alignment remain in the whole-book pass. No commercial release approval.
+
+
+## Batch 27 — Chapter 4 symbolic/data-driven/hybrid AI review
+- Re-read the Chapter 4 source and confirmed its intended scope and sequence: symbolic representation, knowledge bases and inference engines, forward/backward chaining, expert systems, data-driven approaches, balanced comparison, hybrid/neuro-symbolic systems, a bounded inventory case, labs, assessment, glossary and references.
+- Confirmed the three historical examples are explicitly scoped: DENDRAL as a chemistry research program, MYCIN as an experimental decision-support system for limited infection/antimicrobial tasks (not a deployed autonomous physician), and R1/XCON as a configuration system for DEC VAX orders.
+- Corrected the DENDRAL 1969 reference to include the full author list and NASA technical record; corrected the Polit article title and added its DOI. The distinction between article author Stephen Polit and R1 developer John McDermott is explicitly retained.
+- Chapter 4 source: approximately 3,083 whitespace-separated tokens; its major numbered sections run 1–12 and its assessment includes 10 questions with explained answer key. This count is descriptive, not a claim of final completeness.
+- Commit: `c65f0637d8e2776151819ddc99a9895aec83251e`.
+- Chapter 4: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/04-symbolic-data-driven-hybrid-ai-ar.md
+- Remaining work: verify every citation and link in the consolidated reference pass; review assessment keys and project rubric; check cross-chapter terminology and editorial consistency. No commercial release approval.
