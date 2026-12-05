@@ -11,12 +11,13 @@
 | V2.3 WORKING Chapter 2 historical sources | Superseded working derivative | `49555be92028e5b8bae9cc97727c039f86fd750f745a2a4ebdb1cbe167813e87` |
 | V2.4 WORKING merged Chapters 2–5 | Superseded working derivative | `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc` |
 | V2.5 WORKING Chapter 6 data quality refinement | Superseded working derivative | `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe` |
-| V2.6 WORKING Chapter 7 calibration refinement | Current working derivative | `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d` |
+| V2.6 WORKING Chapter 7 calibration refinement | Superseded working derivative | `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d` |
+| V2.7 WORKING Chapter 8 impact evaluation | Current working derivative | `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.6_WORKING_CH07_CALIBRATION_REFINEMENT.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.7_WORKING_CH08_IMPACT_EVALUATION.epub`
 
-Includes all V2.5 work (Chapters 2–6) plus a worked Chapter 7 calibration example, reliability-diagram interpretation, subgroup calibration caution, and error/coverage trade-off for abstention. All earlier versions remain preserved as predecessors.
+Includes all V2.6 work through Chapter 7 plus Chapter 8 impact-evaluation design, feasibility decision card, lifecycle cost accounting and a predictive-maintenance evaluation example. All earlier versions remain preserved as predecessors.
 
 Includes:
 - Chapter 1 duplicate OECD warning removed; one remains.
@@ -33,6 +34,7 @@ Includes:
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.4_WORKING_MERGED_CH02_CH03_CH04_CH05.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.5_WORKING_CH06_DATA_QUALITY_REFINEMENT.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.6_WORKING_CH07_CALIBRATION_REFINEMENT.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.7_WORKING_CH08_IMPACT_EVALUATION.epub`
 
 V2.4 exists in the active working environment. Its exact SHA-256 is recorded above and in Batch 08. GitHub currently stores audit/change-control records and hashes; the EPUB binary itself is not yet committed as a repository asset.
 
@@ -53,7 +55,15 @@ V2.4 exists in the active working environment. Its exact SHA-256 is recorded abo
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Chapter 7 calibration refinement (Batch 10)
+## Latest batch — Chapter 8 impact evaluation (Batch 11)
+- Added impact-evaluation design: baseline, outcome and harm indicators, suitable comparison, lifecycle cost and uncertainty reporting.
+- Added feasibility/impact decision card with non-compensable legal and safety gates.
+- Added predictive-maintenance example distinguishing test metrics/alerts from measured operational impact.
+- ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/NCX/SVG documents parse.
+- SHA-256: `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9`.
+- Batch record: `BATCH-11-CHAPTER-08-IMPACT-EVALUATION.md`.
+
+## Previous batch — Chapter 7 calibration refinement (Batch 10)
 - Added a worked calibration example (100 predictions at approximately 80% confidence; 60 observed correct) and explains confidence bins/Reliability Diagrams.
 - Adds subgroup calibration caution and explains abstention's error-versus-coverage trade-off.
 - ZIP integrity: PASS; mimetype first and uncompressed: PASS; 15 package XML/OPF/XHTML/SVG/NCX documents parse.
