@@ -179,3 +179,12 @@ No change is considered complete merely because a file was generated. Each batch
 - Added three illustrative scenarios, a personal AI-readiness plan and discussion questions.
 - Source notes reference ILO, OECD, Stanford AI Index, IEA and NIST; projections are clearly labelled uncertain.
 - No canonical manuscript binary edited. Integration and focused editorial review remain pending; release status unchanged.
+
+
+## Batch 27 — Chapter 10 professional AI practice capstone
+**Date:** 2026-12-06  
+**Status:** Development brief saved to GitHub; canonical manuscript integration pending.
+
+Created `BATCH-27-CH10-PROFESSIONAL-AI-PRACTICE-CAPSTONE.md` as the practical culmination of Course 01. The chapter covers choosing tools, a flexible six-part prompt framework, a repeatable professional workflow, fact-checking, privacy and security, least-privilege permissions, human approval for consequential actions, outcome measurement, a 100-point integrated capstone rubric, and a 30-day learner action plan.
+
+The rubric arithmetic is 100 points. Exercises can use simulated or anonymized cases and do not require paid tools. This batch is a saved development brief, not an assertion that the canonical EPUB/PDF has been updated. Release remains **NOT APPROVED FOR SALE** until integration and final production QA.
