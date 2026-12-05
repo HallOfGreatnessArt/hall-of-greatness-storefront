@@ -331,3 +331,12 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Current chapter draft sizes are materially shorter than historical V2.9 lengths; these are reconstructed drafts, not verbatim recovery of the former 58,000-word book.
 - Release status: OPEN / INTERNAL QA ONLY. Canonical source consolidation, item-by-item answer-key validation, claim/source checks, synchronized EPUB/PDF generation, EPUBCheck, reader/device QA, full PDF visual inspection and customer ZIP verification remain unclosed.
 - The report records verified work and does not mark unperformed tests as passed.
+
+
+## Full-book QA closure report — 2026-12-06
+- Report: `FULL-BOOK-QA-CLOSURE-REPORT-2026-12-06.md`
+- Status: structural inventory and diagnostic closure recorded; commercial release gates remain open.
+- Chapter order provisionally confirmed against historical audits: Chapter 3 covers AI/ML/DL relationship; Chapter 4 covers symbolic, data-driven and hybrid AI.
+- Duplicate-numbered file `04-neural-networks-deep-learning-ar.md` retained as a supplemental candidate for selective comparison/merger into Chapter 3; not treated as a separate Chapter 4 and not deleted.
+- Remaining blockers: canonical editable source, full text reconciliation, item-level answer-key QA, claim/reference verification, editorial pass, visual/accessibility QA, EPUBCheck/reader QA, synchronized PDF and customer ZIP.
+- Report commit: `55e53b3e90b1c0cb928f8dceb6fcec32dd9cd4a7`.
