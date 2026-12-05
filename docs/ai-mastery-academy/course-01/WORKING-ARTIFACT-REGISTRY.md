@@ -228,3 +228,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Added three explicitly illustrative future scenarios and a personal AI-readiness exercise.
 - Concise sources: ILO, OECD Employment Outlook, Stanford AI Index, IEA Energy and AI, and NIST AI RMF. Avoids unsupported forecasts and fixed job-loss predictions.
 - Report: `BATCH-26-CH09-FUTURE-OF-AI.md`. Canonical manuscript integration pending; not release approval.
+
+
+## Latest batch — Professional AI practice capstone (Batch 27)
+- Created `BATCH-27-CH10-PROFESSIONAL-AI-PRACTICE-CAPSTONE.md`.
+- Chapter 10 is designed as the practical culmination: tool selection, six-part prompt framework, staged workflow, verification, privacy/security, human approval, productivity measurement, reusable workflows and an integrated capstone.
+- Added a 100-point rubric and a 30-day practice plan.
+- The brief is saved in GitHub; it has not yet been merged into the canonical EPUB/PDF manuscript.
+- Release status remains **WORKING — NOT APPROVED FOR SALE**.
