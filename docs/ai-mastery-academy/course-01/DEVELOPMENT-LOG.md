@@ -155,3 +155,11 @@ No change is considered complete merely because a file was generated. Each batch
 - Added prompt-improvement, claim-verification and multimodal exercises plus a learner mini-project.
 - Source notes reference current OpenAI documentation and NIST AI 600-1; model-specific limits are intentionally not hardcoded.
 - No canonical manuscript binary edited. Integration and one focused editorial pass remain pending. Release status unchanged.
+
+
+## 14. Batch 24 — Chapter 7 AI applications in life and work
+- Created `BATCH-24-CH07-AI-APPLICATIONS-WORK-LIFE.md` as a practical educational chapter brief.
+- Covers education, healthcare, business, industry, media and public services, with clear limits and human-accountability safeguards.
+- Added a six-dimension use-case selection framework, ten-step pilot method, three fictional case studies and exercises.
+- Sources include UNESCO education guidance, WHO health AI ethics, NIST AI 600-1, OECD AI Principles and ILO analysis of generative AI and jobs.
+- Followed streamlined QA policy. No canonical manuscript binary edited; integration remains pending. Release status unchanged.
