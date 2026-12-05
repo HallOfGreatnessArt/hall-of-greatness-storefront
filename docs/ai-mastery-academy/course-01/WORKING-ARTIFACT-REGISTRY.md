@@ -15,13 +15,18 @@
 | V2.7 WORKING Chapter 8 impact evaluation | Superseded working derivative | `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9` |
 | V2.8 WORKING Chapter 9 governance and incident response | Superseded working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
 | V2.9 WORKING Chapter 10 scenario planning | Superseded content baseline | `93a02d1335aa160af2a1b8ab3d485356c66afe5a1f3818e5619cf3002a449089` |
-| V2.10 WORKING EPUB package repair | Current working derivative; internal QA only | `5b98d085953feb5333454e43090d469dc28fce06409d7cb3ffaacaa510bc9eca` |
+| V2.10 WORKING EPUB package repair | Superseded package-repair baseline | `5b98d085953feb5333454e43090d469dc28fce06409d7cb3ffaacaa510bc9eca` |
 | V2.8 WORKING Chapter 9 governance and incident response | Current working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
 
-## Current artifact
+## Current audited artifact
 `AI_MASTERY_ACADEMY_COURSE01_AR_v2.10_WORKING_EPUB_PACKAGE_REPAIR.epub`
 
-This is a package-level repair derivative of V2.9. It removes two missing SVG manifest entries, makes image manifest IDs unique, updates modified metadata, and rebuilds the ZIP with the required mimetype ordering. It does not change chapter prose. V2.9 remains preserved as the content baseline.
+Package-repaired derivative of V2.9; no chapter prose changed. V2.10 passed ZIP/OPF/manifest/spine/XML structural checks in Batch 14 and was re-audited in Batch 15. It remains internal QA only.
+
+## Current quality-closure record
+`BATCH-15-EIGHT-GATE-QUALITY-CLOSURE.md`
+
+Batch 15 records the eight-gate full-book quality closure matrix, chapter semantic heading inventory, cross-format version drift, and release blockers. No claim is made that all eight gates are closed.
 
 ## Local working files
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
@@ -54,7 +59,15 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Full-book QA audit and EPUB package repair (Batch 14)
+## Latest batch — Eight-gate full-book quality closure (Batch 15)
+- Re-audited V2.10: ZIP PASS; mimetype first/stored; 18 manifest entries; unique IDs; no missing targets; spine resolves; 10/10 chapter XHTML parse.
+- Recorded semantic heading counts: Chapter 7 has only 2 total headings (one h1 and one h2), versus 23–34 headings in most other chapters; Chapter 1 and 2 also need heading normalization.
+- Confirmed three generations are not synchronized: TXT v0.1, PDF V2.0, EPUB V2.10.
+- Recorded eight-gate closure matrix and non-negotiable editorial safeguards.
+- Batch record: `BATCH-15-EIGHT-GATE-QUALITY-CLOSURE.md`.
+- All eight gates remain open pending source reconciliation, editorial review, official EPUBCheck, device QA, synchronized PDF and customer ZIP.
+
+## Previous batch — Full-book QA audit and EPUB package repair (Batch 14)
 - Inspected V2.9 EPUB, the complete Arabic TXT manuscript and the older V2.0 346-page PDF.
 - Found two absent SVG manifest targets and duplicate image manifest IDs in V2.9; repaired in V2.10.
 - V2.10 revalidation: ZIP PASS; mimetype first/stored PASS; 18 manifest entries; unique IDs; no missing targets; 12 spine items resolve; XML/XHTML/OPF parsing PASS.
