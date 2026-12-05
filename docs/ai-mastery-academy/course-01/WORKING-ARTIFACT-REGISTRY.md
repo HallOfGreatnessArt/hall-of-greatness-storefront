@@ -348,3 +348,14 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - This is a Markdown-source finding only. The earlier V2.10 EPUB XHTML defect remains historically valid; semantic XHTML headings, EPUB navigation/TOC and reader behavior remain unverified until a canonical EPUB is rebuilt and tested.
 - Decision: mark the two-heading defect addressed in the current Markdown working source; keep EPUB semantic validation open. No release approval.
 - Batch record: `docs/ai-mastery-academy/course-01/BATCH-24-CH07-STRUCTURAL-HEADING-RECHECK.md`.
+
+
+## Batch 25 — Chapter 3 neural-network integration
+- Integrated the useful conceptual and practical material from `source/chapters/04-neural-networks-deep-learning-ar.md` into Chapter 3, after the learning-paradigms section and before the model-building lifecycle.
+- Added concise coverage of the artificial neuron, weights/bias/activation, layered network structure, forward pass, loss, backpropagation versus optimizer updates, deep learning, common architecture families (fully connected, CNN, RNN/LSTM/GRU, Transformers), selection criteria and an applied visual-inspection example.
+- Renumbered the subsequent Chapter 3 sections to preserve sequential numbering. Chapter 3 is now approximately 3,423 whitespace-separated tokens with 34 Markdown headings.
+- The separate file `04-neural-networks-deep-learning-ar.md` remains retained as audit/history input and is **not** a standalone Chapter 4 source. Correct Chapter 4 remains `04-symbolic-data-driven-hybrid-ai-ar.md`.
+- Chapter 6 data foundations remain separate and unchanged; its source file was confirmed present at `06-ai-data-ar.md`.
+- Integration commit: `53f9906885c3ec380b542e2018eb23498f28061a`.
+- Chapter 3: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/03-machine-learning-fundamentals-ar.md
+- This is a working-source integration, not final editorial approval. Check formula rendering, section numbering, assessment alignment and references during the consolidated editorial pass. No commercial release approval.
