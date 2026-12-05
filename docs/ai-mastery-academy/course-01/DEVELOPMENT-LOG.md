@@ -131,3 +131,11 @@ No change is considered complete merely because a file was generated. Each batch
 - Used NASA NTRS, AI Magazine/AAAI, PubMed and institutional archival records to identify source scope and evidence limitations.
 - Recorded the XCON attribution correction: the 1984 R1 and Beyond article is by Stephen Polit; John McDermott is described as developer of R1/XCON. Also documented why MYCIN certainty factors must not be casually equated with calibrated probabilities.
 - No manuscript binary was edited; exact claim mapping remains open pending canonical manuscript access. Status: INTERNAL QA ONLY — NOT APPROVED FOR SALE.
+
+
+## 11. Project decision — streamlined QA and faster delivery
+- On 2026-12-05, the project owner directed that source-to-claim matching be shortened and kept proportionate: this is a professional educational course, not a peer-reviewed academic reference work.
+- New operating rule: verify essential sources and correct obvious factual/date/attribution errors; no exhaustive claim-by-claim citation mapping.
+- Shift effort to learning value, practical application, examples, exercises, assessments, language/editing, consistency, layout, EPUB/PDF integrity and final buyer ZIP.
+- Execute integrated chapter passes and minimize standalone research/report cycles. Keep concise source notes and record meaningful changes.
+- This streamlining does not authorize unsupported claims or waive final content, technical, rendering and package checks.
