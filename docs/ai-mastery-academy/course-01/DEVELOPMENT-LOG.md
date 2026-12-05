@@ -188,3 +188,11 @@ No change is considered complete merely because a file was generated. Each batch
 Created `BATCH-27-CH10-PROFESSIONAL-AI-PRACTICE-CAPSTONE.md` as the practical culmination of Course 01. The chapter covers choosing tools, a flexible six-part prompt framework, a repeatable professional workflow, fact-checking, privacy and security, least-privilege permissions, human approval for consequential actions, outcome measurement, a 100-point integrated capstone rubric, and a 30-day learner action plan.
 
 The rubric arithmetic is 100 points. Exercises can use simulated or anonymized cases and do not require paid tools. This batch is a saved development brief, not an assertion that the canonical EPUB/PDF has been updated. Release remains **NOT APPROVED FOR SALE** until integration and final production QA.
+
+
+## Canonical integration checkpoint — 2026-12-06
+- Rechecked PR #84: open, draft, mergeable; head branch `ai-mastery-course01-v2-planning`; it remains internal development work and must not be merged into the storefront deployment branch.
+- Rechecked the repository registry and PR description: GitHub contains the audit/change-control records and artifact hashes, but the EPUB binary is not committed as a repository asset.
+- Checked the active working filesystem and Library for the named V2.10 EPUB and complete Arabic TXT master; neither was available for this session.
+- Therefore no canonical manuscript merge or EPUB/PDF rebuild is claimed in this checkpoint.
+- Next required input: upload the latest `AI_MASTERY_ACADEMY_COURSE01_AR_v2.10_WORKING_EPUB_PACKAGE_REPAIR.epub` only. Use it as the current working package for controlled integration of the saved chapter briefs, then regenerate and validate synchronized EPUB/PDF outputs. The older PDF is not needed at this stage.
