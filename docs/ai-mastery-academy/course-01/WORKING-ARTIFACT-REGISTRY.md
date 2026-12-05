@@ -273,3 +273,17 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - The file `BATCH-23-CH06-GENERATIVE-AI-LLMS.md` is titled as Chapter 6 but covers generative AI/LLMs, tokens, prompts, hallucinations and multimodal systems.
 - The canonical baseline assigns Chapter 6 to data foundations and already lists generative AI/LLMs within Chapter 3's scope. Therefore Batch 23 is **misnumbered or mis-scoped** relative to the canonical baseline and has not been merged into Chapter 6.
 - Resolve its intended placement during whole-course reconciliation; do not renumber or duplicate its material automatically.
+
+
+### Chapter 7 — saved working source
+- Canonical title confirmed by `CHAPTER-07-CAPABILITIES-LIMITATIONS-AUDIT.md`: **قدرات الذكاء الاصطناعي وحدوده**.
+- Reconstructed source: `source/chapters/07-ai-capabilities-limitations-ar.md`.
+- Covers capability boundaries, ANI/AGI/ASI as conceptual taxonomy, prediction vs recommendation/action, hallucination and other error types, uncertainty/calibration, robustness, adversarial inputs, fairness, human oversight and risk-based decisions.
+- Assessment: 10 MCQs, 8 true/false statements, 5 short-answer prompts and an eight-criterion 100-point project rubric. These are newly reconstructed items; historical audit key alignment is not claimed as inherited.
+- Saved commit: `2cefe54670233806048690545861aea7e185b4d3`.
+- Status: reconstructed educational draft saved; editorial and cross-chapter consistency review pending; not approved for commercial release.
+
+### Chapter 7/8 boundary — recorded
+- Historical EPUB audit confirms Chapter 7 is capabilities/limitations and Chapter 8 is real-world applications.
+- Batch 24 is a practical applications brief labelled Chapter 7, but its content belongs with Chapter 8's established scope. It was not inserted into Chapter 7; reconcile it with Chapter 8 during its reconstruction.
+- Chapter 7 historical assessment inventory: 10 MCQs, 8 true/false, 5 short-answer prompts and a 100-point rubric. Newly reconstructed assessment content in this source is not asserted to be text-identical to the historical items.
