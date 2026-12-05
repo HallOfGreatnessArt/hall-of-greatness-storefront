@@ -33,6 +33,14 @@ The binary exists in the active working environment. The GitHub branch contains 
 - `CROSS-FORMAT-VISUAL-ASSET-AUDIT-BATCH-04.md` — missing figures and PDF layout review.
 - `FIGURE-RESTORATION-ARABIC-SVG-BATCH-05.md` and `ARABIC-FIGURE-RENDERING-REFINEMENT-BATCH-05A.md` — restored and visually checked Arabic figures.
 - `CHAPTER-02-HISTORY-REFERENCES-ASSESSMENT-AUDIT.md` — Chapter 2 historical chronology, source coverage, quiz key and project rubric audit.
+- `CHAPTER-03-TECHNICAL-REFERENCES-ASSESSMENT-AUDIT.md` — Chapter 3 technical, reference and assessment audit.
+- `CHAPTER-04-SYMBOLIC-DATA-DRIVEN-AUDIT.md` — Chapter 4 conceptual, historical and assessment audit.
+- `CHAPTER-05-SYSTEM-ARCHITECTURE-AUDIT.md` — Chapter 5 architecture, security, references and assessment audit.
+- `CHAPTER-06-DATA-QUALITY-AUDIT.md` — Chapter 6 data quality, leakage, references and assessment audit.
+- `CHAPTER-07-CAPABILITIES-LIMITATIONS-AUDIT.md` — Chapter 7 capability claims, uncertainty, evaluation and assessment audit.
+- `CHAPTER-08-REAL-WORLD-APPLICATIONS-AUDIT.md` — Chapter 8 sector evidence, impact measures and assessment audit.
+- `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
+- `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
 ## Validation recorded
 - ZIP integrity: PASS.
@@ -40,17 +48,19 @@ The binary exists in the active working environment. The GitHub branch contains 
 - XML/XHTML package parsing: PASS.
 - Two PNG figures included and referenced in manifest and chapters: PASS.
 - Standalone visual inspection confirms connected Arabic glyphs and readable AI/ML/DL labels.
-- Chapter 1 and Chapter 2 answer-key alignment and rubric arithmetic: PASS (full independent pedagogical approval still pending).
+- Chapter 1–10 assessment checks are recorded in chapter reports where directly inspected; full independent pedagogical approval remains pending.
+- Chapter 1–10 rubric totals are checked in the corresponding audit reports where the complete rubric was available.
 
 ## Outstanding
-- Run EPUBCheck.
+- Run EPUBCheck; it has not yet been run.
 - Test the EPUB in multiple reader applications and device sizes.
-- Complete claim-level source mapping and pedagogical review for all chapters.
-- Add missing primary sources and chronology clarifications identified in Chapter 2.
-- Audit Chapters 3–10 in detail.
-- Restore/verify all missing figures and tables.
+- Complete claim-level source mapping for all ten chapters.
+- Resolve the glossary terminology policy and standardize all chapters.
+- Reconcile the complete TXT manuscript's duplicate draft blocks for Chapters 3–5.
+- Restore/verify all missing figures and tables across the course, not only Chapters 3 and 5.
 - Create one canonical approved source and regenerate synchronized PDF/EPUB.
-- Inspect all 346 PDF pages, including every figure/table/assessment.
+- Inspect the complete 346-page PDF, including every figure/table/assessment.
+- Commit the approved binary build and its hash to GitHub.
 - Build and verify the customer ZIP only after all release gates pass.
 
 **Release status: INTERNAL WORKING ONLY — NOT APPROVED FOR SALE.**
