@@ -206,3 +206,10 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Kept model-specific limits out of static teaching claims; current documentation is referenced for checks at publication time.
 - Followed streamlined QA policy: concise authoritative source notes, no exhaustive claim-by-claim mapping.
 - Report: `BATCH-23-CH06-GENERATIVE-AI-LLMS.md`. Canonical manuscript integration remains pending; not release approval.
+
+
+## Batch 24 — Chapter 7 AI applications in life and work
+- Added practical sector coverage: education, healthcare, business/marketing, industry/logistics, media/creative work and public services.
+- Added a risk-aware use-case selection framework, measurable pilot lifecycle, fictional case studies, learner exercises and assessment checklist.
+- Recorded essential sector guardrails: human oversight, privacy, safety, bias, rights, appeal and verification; avoided unsupported universal productivity or job-replacement claims.
+- Report: `BATCH-24-CH07-AI-APPLICATIONS-WORK-LIFE.md`. Canonical manuscript integration remains pending; not release approval.
