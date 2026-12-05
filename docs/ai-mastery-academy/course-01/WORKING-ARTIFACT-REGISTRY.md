@@ -12,22 +12,15 @@
 | V2.4 WORKING merged Chapters 2–5 | Superseded working derivative | `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc` |
 | V2.5 WORKING Chapter 6 data quality refinement | Superseded working derivative | `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe` |
 | V2.6 WORKING Chapter 7 calibration refinement | Superseded working derivative | `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d` |
-| V2.7 WORKING Chapter 8 impact evaluation | Current working derivative | `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9` |
+| V2.7 WORKING Chapter 8 impact evaluation | Superseded working derivative | `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9` |
+| V2.8 WORKING Chapter 9 governance and incident response | Current working derivative | `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.7_WORKING_CH08_IMPACT_EVALUATION.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.8_WORKING_CH09_GOVERNANCE_INCIDENT_RESPONSE.epub`
 
-Includes all V2.6 work through Chapter 7 plus Chapter 8 impact-evaluation design, feasibility decision card, lifecycle cost accounting and a predictive-maintenance evaluation example. All earlier versions remain preserved as predecessors.
+Includes all V2.7 work through Chapter 8 plus Chapter 9 governance operations: system register, responsibility allocation, incident response, evidence preservation, corrective action and a hypothetical admissions-ranking incident exercise.
 
-Includes:
-- Chapter 1 duplicate OECD warning removed; one remains.
-- Chapter 1 overlapping case-study evaluation text consolidated; baseline comparison and privacy/fairness indicators retained.
-- Separate glossary entries for general Adaptability and OECD-specific Adaptiveness.
-- Chapter 3 Arabic-first AI / ML / DL hierarchy figure.
-- Chapter 5 Arabic-first AI system lifecycle figure.
-- Figure captions, descriptive Arabic alt text, image manifest declarations, and responsive figure styling.
-
-## Local files
+## Local working files
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.2_WORKING_ARABIC_FIGURES.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_CH02_HISTORY_SOURCES.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_PEDAGOGICAL_ENHANCEMENTS.epub`
@@ -35,8 +28,9 @@ Includes:
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.5_WORKING_CH06_DATA_QUALITY_REFINEMENT.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.6_WORKING_CH07_CALIBRATION_REFINEMENT.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.7_WORKING_CH08_IMPACT_EVALUATION.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.8_WORKING_CH09_GOVERNANCE_INCIDENT_RESPONSE.epub`
 
-V2.4 exists in the active working environment. Its exact SHA-256 is recorded above and in Batch 08. GitHub currently stores audit/change-control records and hashes; the EPUB binary itself is not yet committed as a repository asset.
+The V2.8 binary exists in the active working environment and its SHA-256 has been verified. GitHub currently stores the audit/change-control records and hashes; the EPUB binary itself has not yet been committed as a repository asset.
 
 ## Completed audit records
 - `AUDIT-MATRIX-V2-BASELINE-01.md` — ten-chapter baseline matrix.
@@ -55,7 +49,16 @@ V2.4 exists in the active working environment. Its exact SHA-256 is recorded abo
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Chapter 8 impact evaluation (Batch 11)
+## Latest batch — Chapter 9 governance and incident response (Batch 12)
+- Added a minimum AI system register and explicit responsibility/stop-authority allocation.
+- Added a seven-stage incident response sequence: detection, containment, affected-person protection, evidence preservation, analysis/escalation, correction/verification, learning/documentation.
+- Added a hypothetical admissions-ranking incident exercise.
+- Clarifies that the educational sequence does not replace jurisdiction-specific mandatory incident response or reporting rules.
+- ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/NCX/SVG documents parse.
+- SHA-256: `50e75b04e43cdc58104ca0e4cf886bca820eebd713ced7d18e49d3c0f666a754`.
+- Batch record: `BATCH-12-CHAPTER-09-GOVERNANCE-INCIDENT-RESPONSE.md`.
+
+## Previous batch — Chapter 8 impact evaluation (Batch 11)
 - Added impact-evaluation design: baseline, outcome and harm indicators, suitable comparison, lifecycle cost and uncertainty reporting.
 - Added feasibility/impact decision card with non-compensable legal and safety gates.
 - Added predictive-maintenance example distinguishing test metrics/alerts from measured operational impact.
@@ -63,56 +66,30 @@ V2.4 exists in the active working environment. Its exact SHA-256 is recorded abo
 - SHA-256: `48d3e06a0d2a23780efe942f83d9f8b1ddd4431a16e6972283243c694a57d6c9`.
 - Batch record: `BATCH-11-CHAPTER-08-IMPACT-EVALUATION.md`.
 
-## Previous batch — Chapter 7 calibration refinement (Batch 10)
-- Added a worked calibration example (100 predictions at approximately 80% confidence; 60 observed correct) and explains confidence bins/Reliability Diagrams.
-- Adds subgroup calibration caution and explains abstention's error-versus-coverage trade-off.
-- ZIP integrity: PASS; mimetype first and uncompressed: PASS; 15 package XML/OPF/XHTML/SVG/NCX documents parse.
-- SHA-256: `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d`.
-- Batch record: `BATCH-10-CHAPTER-07-CALIBRATION-REFINEMENT.md`.
-
-## Previous batch — Chapter 6 data quality refinement (Batch 09)
-- Added MCAR/MAR/MNAR missingness mechanisms with a caution against inferring mechanism from blank cells alone.
-- Expanded synthetic-data evaluation into utility, privacy leakage and representativeness checks.
-- Added stockout-aware demand forecasting guidance and a baseline comparison requirement.
-- ZIP integrity: PASS; mimetype first and uncompressed: PASS; 15 package XML/OPF/XHTML/SVG/NCX documents parse.
-- SHA-256: `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe`.
-- Batch record: `BATCH-09-CHAPTER-06-DATA-QUALITY-REFINEMENT.md`.
-
-## Previous batch — Merge of pedagogical enhancements (Batch 08)
-- Reconciled the two V2.3 branches: Chapter 2 historical source update plus Chapters 3–5 pedagogical enhancements.
-- Chapter 3 adds a worked confusion matrix and data-splitting/leakage guidance.
-- Chapter 4 adds a worked forward/backward chaining example.
-- Chapter 5 adds validation-set lifecycle explanation and agent security controls.
-- ZIP integrity: PASS; mimetype first and uncompressed: PASS; 15 package XML/OPF/XHTML/SVG/NCX documents parse; 21 archive entries retained.
-- SHA-256: `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc`.
-- Batch record: `BATCH-08-MERGED-PEDAGOGICAL-ENHANCEMENTS-QA.md`.
-
-## Earlier batch — Chapter 2 historical source enhancement (Batch 07)
-- DENDRAL is now dated to the Stanford project start in 1965, distinguishing that date from later technical reports/publications.
-- Added in-text citations and bibliography entries for Feigenbaum (1977) and Lindsay et al. (1993).
-- V2.3 ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/SVG documents parse: PASS.
-- Official EPUBCheck and reader/device QA remain outstanding.
-- Batch record: `CHAPTER-02-HISTORICAL-SOURCE-ENHANCEMENT-BATCH-07.md`.
+## Previous batches
+- Batch 10 — Chapter 7 calibration: worked calibration example, reliability-diagram interpretation, subgroup caution and abstention/error-coverage trade-off. SHA-256: `7fa64bcb3e8672e8e1a088b08936c2d3973d1cec057dc9ec9b4826a2708a794d`.
+- Batch 09 — Chapter 6 data quality: MCAR/MAR/MNAR, synthetic-data evaluation, stockout-aware demand and baseline comparison. SHA-256: `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe`.
+- Batch 08 — Merge of Chapter 2 history and Chapters 3–5 pedagogical enhancements. SHA-256: `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc`.
+- Batch 07 — Chapter 2 DENDRAL historical source enhancement (1965; Feigenbaum 1977; Lindsay et al. 1993). SHA-256: `49555be92028e5b8bae9cc97727c039f86fd750f745a2a4ebdb1cbe167813e87`.
 
 ## Validation recorded
-- ZIP integrity: PASS.
-- EPUB mimetype first and uncompressed: PASS.
-- XML/XHTML package parsing: PASS.
-- Two PNG figures included and referenced in manifest and chapters: PASS.
-- Standalone visual inspection confirms connected Arabic glyphs and readable AI/ML/DL labels.
-- Chapter 1–10 assessment checks are recorded in chapter reports where directly inspected; full independent pedagogical approval remains pending.
-- Chapter 1–10 rubric totals are checked in the corresponding audit reports where the complete rubric was available.
+- ZIP integrity and EPUB mimetype ordering/compression: PASS for V2.8.
+- XML/XHTML/OPF/NCX/SVG parsing: PASS for V2.8.
+- Official EPUBCheck: not yet run.
+- Actual reader/device rendering QA: not yet run.
+- Claim-level source mapping across all ten chapters: pending.
+- Full independent pedagogical approval: pending.
 
-## Outstanding
-- Run EPUBCheck; it has not yet been run.
-- Test the EPUB in multiple reader applications and device sizes.
+## Outstanding release gates
+- Run official EPUBCheck and resolve all errors/warnings appropriately.
+- Test EPUB in multiple reader applications and device sizes.
 - Complete claim-level source mapping for all ten chapters.
-- Resolve the glossary terminology policy and standardize all chapters.
-- Reconcile the complete TXT manuscript's duplicate draft blocks for Chapters 3–5.
-- Restore/verify all missing figures and tables across the course, not only Chapters 3 and 5.
+- Resolve glossary terminology policy and standardize all chapters.
+- Reconcile duplicate draft blocks in the complete TXT manuscript for Chapters 3–5.
+- Restore/verify missing figures and tables across the course.
 - Create one canonical approved source and regenerate synchronized PDF/EPUB.
-- Inspect the complete 346-page PDF, including every figure/table/assessment.
-- Commit the approved binary build and its hash to GitHub (working binaries are currently retained locally; only audit records and hashes are in GitHub).
+- Inspect the complete 346-page PDF, including figures, tables and assessments.
+- Commit the approved binary build and hash to GitHub; current working binaries remain in the active environment, while GitHub stores audit records and hashes.
 - Build and verify the customer ZIP only after all release gates pass.
 
 **Release status: INTERNAL WORKING ONLY — NOT APPROVED FOR SALE.**
