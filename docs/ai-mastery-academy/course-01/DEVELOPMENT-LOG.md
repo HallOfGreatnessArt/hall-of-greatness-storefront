@@ -163,3 +163,11 @@ No change is considered complete merely because a file was generated. Each batch
 - Added a six-dimension use-case selection framework, ten-step pilot method, three fictional case studies and exercises.
 - Sources include UNESCO education guidance, WHO health AI ethics, NIST AI 600-1, OECD AI Principles and ILO analysis of generative AI and jobs.
 - Followed streamlined QA policy. No canonical manuscript binary edited; integration remains pending. Release status unchanged.
+
+
+## 15. Batch 25 — Chapter 8 AI ethics, governance and risk
+- Created `BATCH-25-CH08-AI-ETHICS-GOVERNANCE-RISK.md` as a practical educational chapter brief.
+- Covers privacy, fairness/bias, transparency/explainability, accountability, meaningful human oversight, security and lifecycle risk.
+- Added a seven-step AI governance checklist, fictional recruitment-screening scenario and classroom exercises.
+- Source notes reference NIST AI RMF and GenAI Profile, OECD AI Principles, UNESCO Recommendation and European Commission AI Act page; legal obligations are explicitly jurisdiction- and date-dependent.
+- No canonical manuscript binary edited. Integration and focused editorial review remain pending; release status unchanged.
