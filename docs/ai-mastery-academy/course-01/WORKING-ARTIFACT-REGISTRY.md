@@ -9,12 +9,13 @@
 | V2.1.1 WORKING Chapter 1 refined | Superseded working derivative | `ced79e22dde186ab339feec30dc77d7e9ae4cbcbb1aa6301e238077d7371fcdb` |
 | V2.2 WORKING Arabic figures | Superseded working derivative | `cb4947ac2f4d32d74c1f67896d16085393c8397455943f97b9417d829e0f2b3a` |
 | V2.3 WORKING Chapter 2 historical sources | Superseded working derivative | `49555be92028e5b8bae9cc97727c039f86fd750f745a2a4ebdb1cbe167813e87` |
-| V2.4 WORKING merged Chapters 2–5 | Current working derivative | `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc` |
+| V2.4 WORKING merged Chapters 2–5 | Superseded working derivative | `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc` |
+| V2.5 WORKING Chapter 6 data quality refinement | Current working derivative | `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe` |
 
 ## Current artifact
-`AI_MASTERY_ACADEMY_COURSE01_AR_v2.4_WORKING_MERGED_CH02_CH03_CH04_CH05.epub`
+`AI_MASTERY_ACADEMY_COURSE01_AR_v2.5_WORKING_CH06_DATA_QUALITY_REFINEMENT.epub`
 
-Includes V2.2 baseline refinements, Chapter 2 DENDRAL historical source enhancements, and the pedagogical enhancements for Chapters 3–5. The two V2.3 derivatives are preserved as predecessors; V2.4 is the current merged working source.
+Includes all V2.4 merged work (Chapters 2–5) plus Chapter 6 additions on MCAR/MAR/MNAR missingness, synthetic-data evaluation, stockout-censored demand and baseline forecasting comparison. V2.4 and both V2.3 derivatives remain preserved as predecessors.
 
 Includes:
 - Chapter 1 duplicate OECD warning removed; one remains.
@@ -29,6 +30,7 @@ Includes:
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_CH02_HISTORY_SOURCES.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.3_WORKING_PEDAGOGICAL_ENHANCEMENTS.epub`
 - `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.4_WORKING_MERGED_CH02_CH03_CH04_CH05.epub`
+- `/mnt/data/AI_MASTERY_ACADEMY_COURSE01_AR_v2.5_WORKING_CH06_DATA_QUALITY_REFINEMENT.epub`
 
 V2.4 exists in the active working environment. Its exact SHA-256 is recorded above and in Batch 08. GitHub currently stores audit/change-control records and hashes; the EPUB binary itself is not yet committed as a repository asset.
 
@@ -49,7 +51,15 @@ V2.4 exists in the active working environment. Its exact SHA-256 is recorded abo
 - `CHAPTER-09-ETHICS-GOVERNANCE-ASSESSMENT-AUDIT.md` — Chapter 9 legal scope, ethics, governance and assessment audit.
 - `CHAPTER-10-INTELLIGENT-WORLD-FUTURE-AUDIT.md` — Chapter 10 future scenarios, smart-world systems, sustainability and capstone audit.
 
-## Latest batch — Merge of pedagogical enhancements (Batch 08)
+## Latest batch — Chapter 6 data quality refinement (Batch 09)
+- Added MCAR/MAR/MNAR missingness mechanisms with a caution against inferring mechanism from blank cells alone.
+- Expanded synthetic-data evaluation into utility, privacy leakage and representativeness checks.
+- Added stockout-aware demand forecasting guidance and a baseline comparison requirement.
+- ZIP integrity: PASS; mimetype first and uncompressed: PASS; 15 package XML/OPF/XHTML/SVG/NCX documents parse.
+- SHA-256: `e459e9faa3318e94a00b140f6d7f67cc224a6ab3451322bfe7613e41a93fa2fe`.
+- Batch record: `BATCH-09-CHAPTER-06-DATA-QUALITY-REFINEMENT.md`.
+
+## Previous batch — Merge of pedagogical enhancements (Batch 08)
 - Reconciled the two V2.3 branches: Chapter 2 historical source update plus Chapters 3–5 pedagogical enhancements.
 - Chapter 3 adds a worked confusion matrix and data-splitting/leakage guidance.
 - Chapter 4 adds a worked forward/backward chaining example.
@@ -58,7 +68,7 @@ V2.4 exists in the active working environment. Its exact SHA-256 is recorded abo
 - SHA-256: `0a0d3cd994be3af786b18d7ea9fd12118b1650bd4d400b686e09f88ccd200ffc`.
 - Batch record: `BATCH-08-MERGED-PEDAGOGICAL-ENHANCEMENTS-QA.md`.
 
-## Previous batch — Chapter 2 historical source enhancement (Batch 07)
+## Earlier batch — Chapter 2 historical source enhancement (Batch 07)
 - DENDRAL is now dated to the Stanford project start in 1965, distinguishing that date from later technical reports/publications.
 - Added in-text citations and bibliography entries for Feigenbaum (1977) and Lindsay et al. (1993).
 - V2.3 ZIP integrity: PASS; mimetype first and uncompressed: PASS; all package XML/OPF/XHTML/SVG documents parse: PASS.
