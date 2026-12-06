@@ -284,6 +284,20 @@ for path in pages:
 </section>
 <section class="section digital-delivery" id="course-access"><div class="eyebrow">Course access</div><h2>Enroll, access, make progress</h2><p>Course delivery and access instructions are provided through the product checkout and materials. Review the listed requirements, format, duration, and access terms before purchase. No physical course materials are shipped unless explicitly stated.</p></section>
 """
+            course_source = " ".join([
+                str(product.get("full_description", "")),
+                " ".join(str(value) for value in product.get("product_details", {}).values()),
+            ]).lower()
+            if "epub" in course_source:
+                experience = experience.replace("A guided learning experience", "A guided digital book for self-paced learning")
+                experience = experience.replace("Learn with direction. Put knowledge into practice.", "Build your AI foundations through structured reading.")
+                experience = experience.replace("Explore a structured educational experience designed to help you build understanding and develop practical skills. Review the course scope, learning outcomes, included materials, and access instructions before enrolling.", "This educational product is delivered as one downloadable EPUB digital book for self-paced learning. It is not a video course or a professional certificate.")
+                experience = experience.replace("Understand the topics and learning outcomes covered by this course.", "Explore the ten chapters covering AI foundations, technologies, applications, and responsible use.")
+                experience = experience.replace("Use the supplied lessons and materials according to the access terms stated for this course.", "Read the EPUB at your own pace on a compatible device or reading application.")
+                experience = experience.replace("Connect new knowledge with practical questions, exercises, or projects where provided.", "Use the book as a structured reference while developing your understanding of artificial intelligence.")
+                experience = experience.replace("Course access", "EPUB digital delivery")
+                experience = experience.replace("Enroll, access, make progress", "Purchase, download, and begin reading")
+                experience = experience.replace("Course delivery and access instructions are provided through the product checkout and materials. Review the listed requirements, format, duration, and access terms before purchase. No physical course materials are shipped unless explicitly stated.", "After checkout, download one EPUB digital book through Gumroad. This is a self-paced reading product, not a video course or professional certificate. No physical item will be shipped.")
             page = page.replace('<section class="closing"', experience + '<section class="closing"', 1)
             page = page.replace("An original digital artwork from HALL OF GREATNESS", "A guided learning experience from HALL OF GREATNESS")
             page = page.replace("Explore &amp; Get the Artwork ↗", "Explore the Course ↗")

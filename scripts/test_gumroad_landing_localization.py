@@ -15,7 +15,7 @@ COPY=json.loads((ROOT/"ebook-copy.json").read_text(encoding="utf-8"))
 REG=json.loads((ROOT/"locales/languages.json").read_text(encoding="utf-8"))["languages"]
 REG_BY_CODE={x["code"]:x for x in REG}
 I18N=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
-match=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",I18N)
+match=re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=",I18N)
 if not match: raise SystemExit("Canonical English UI dictionary not found")
 CANONICAL=json.loads(match.group(1))
 EN_UI=CANONICAL.get("en",{})

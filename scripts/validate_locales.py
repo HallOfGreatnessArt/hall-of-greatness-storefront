@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 registry = json.loads((ROOT / "locales/languages.json").read_text(encoding="utf-8"))
 source = (ROOT / "assets/i18n.js").read_text(encoding="utf-8")
 landing_source = (ROOT / "assets/landing-i18n.js").read_text(encoding="utf-8")
-match = re.search(r"const M=(\{[\s\S]*?\});\nconst map=", source)
+match = re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=", source)
 if not match:
     raise SystemExit("ERROR: canonical UI dictionary not found in assets/i18n.js")
 canonical = json.loads(match.group(1))

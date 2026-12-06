@@ -2,9 +2,13 @@
 "use strict";
 const body=document.body, permalink=body.dataset.productPermalink||"";
 const select=document.getElementById("hog-page-language");
-const canonical=document.querySelector('link[rel="canonical"]');
-const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
-const siteRoot=new URL("../../",pageUrl);
+// Resolve locale assets from the script's actual origin and deployment path.
+// This keeps local browser QA on the checked-out branch instead of silently
+// fetching stale translations from the canonical production URL.
+const scriptUrl=document.currentScript&&document.currentScript.src
+ ? new URL(document.currentScript.src)
+ : new URL("assets/landing-i18n.js",location.href);
+const siteRoot=new URL("../",scriptUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
 let registry=[], applyVersion=0;
 async function init(){
@@ -21,6 +25,7 @@ async function init(){
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
   const version=++applyVersion;
+  delete document.documentElement.dataset.hogLanguageReady;
   const lang=code==="auto"?auto():code;let data={};
   if(lang!=="en"){try{const r=await fetch(localeUrl("locales/"+encodeURIComponent(lang)+".json"),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale:",e);}}
   if(version!==applyVersion)return;
@@ -88,6 +93,18 @@ async function init(){
    setText("#course-access .eyebrow","الوصول إلى الدورة");
    setText("#course-access h2","سجّل، ابدأ، وتقدّم");
    setText("#course-access p","تُقدّم تعليمات الوصول إلى الدورة وموادها عبر صفحة المنتج ومواد الشراء. راجع المتطلبات والصيغة والمدة وشروط الوصول قبل الشراء. لا تُشحن مواد تعليمية مادية ما لم يُذكر ذلك صراحة.");
+   const courseSource=[p.full_description||"",...Object.values(p.product_details||{})].join(" ").toLowerCase();
+   if(/epub/.test(courseSource)){
+    const subtitle=document.querySelector("[data-hog-subtitle]");if(subtitle)subtitle.textContent="كتاب تعليمي رقمي بصيغة EPUB من HALL OF GREATNESS";
+    const category=document.querySelector("[data-hog-category]");if(category)category.textContent="كتاب تعليمي رقمي · EPUB";
+    document.querySelectorAll(".hero .btn,.closing .btn").forEach((el,i)=>el.textContent=i===0?"استكشف الكتاب":"ابدأ القراءة");
+    const eyebrow=document.querySelector("#learning-experience .eyebrow");if(eyebrow)eyebrow.textContent="تعلّم ذاتي منظم";
+    const heading=document.querySelector("#learning-experience h2");if(heading)heading.textContent="ابنِ أساسك المعرفي في الذكاء الاصطناعي بالقراءة";
+    const accessEyebrow=document.querySelector("#course-access .eyebrow");if(accessEyebrow)accessEyebrow.textContent="التسليم الرقمي بصيغة EPUB";
+    const accessHeading=document.querySelector("#course-access h2");if(accessHeading)accessHeading.textContent="اشترِ، نزّل، وابدأ القراءة";
+    const accessText=document.querySelector("#course-access p");if(accessText)accessText.textContent="هذا المنتج كتاب رقمي واحد بصيغة EPUB للتعلم الذاتي، وليس دورة فيديو أو شهادة مهنية. بعد الشراء يمكنك تنزيل الكتاب عبر Gumroad وقراءته على جهاز أو تطبيق متوافق. لا يوجد شحن مادي.";
+    const closing=document.querySelector(".closing p");if(closing)closing.textContent="ابدأ رحلتك في فهم الذكاء الاصطناعي من خلال كتاب تعليمي منظم يمكنك قراءته وفق وتيرتك.";
+   }
   }
   document.documentElement.lang=lang;
   const rtl=(registry.find(x=>x.code===lang)||{}).rtl||false;
@@ -98,10 +115,17 @@ async function init(){
   if(p.product_details){const box=document.querySelector("[data-hog-product-details]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());const labels=lang==="ar"?{files_included:"الملفات المرفقة",product_type:"نوع المنتج",delivery:"التسليم",physical_item:"المنتج المادي",printing:"الطباعة",usage:"الاستخدام والترخيص",bundle_item_count:"محتويات المجموعة"}:{};Object.entries(p.product_details).forEach(([k,v])=>{if(!v)return;const el=document.createElement("p"),strong=document.createElement("strong");strong.textContent=(labels[k]||k.replace(/_/g," "))+": ";el.append(strong,document.createTextNode(v));box.appendChild(el);});}}
   if(lang==="ar" && body.dataset.contentType==="ebook"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="كتاب إلكتروني · HALL OF GREATNESS";}
   if(lang==="ar" && body.dataset.contentType==="course"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="دورة تعليمية · HALL OF GREATNESS";}
+  // Re-assert the authoritative product title after all localized page updates.
+  // Product titles are plain text: never pass them through innerHTML or HTML decoding.
+  if(lang==="ar" && p.title_ar){
+   document.querySelectorAll("[data-hog-title]").forEach(el=>{el.textContent=p.title_ar;});
+   document.title=p.title_ar+" | HALL OF GREATNESS";
+  }
   if(select)select.value=code;
+  document.documentElement.dataset.hogLanguageReady=lang;
  }
- const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");await apply(initial);
  if(select)select.addEventListener("change",()=>{const v=select.value;try{if(v==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",v)}catch(e){}apply(v);});
+ const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");await apply(initial);
 }
 if(select)init();
 })();

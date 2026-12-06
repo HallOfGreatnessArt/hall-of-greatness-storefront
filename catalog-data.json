@@ -1,12 +1,12 @@
 {
-  "source": "Public Gumroad product page (no OAuth)",
+  "source": "Gumroad published products (read-only canonical sync)",
   "account": "Emad Alshayeb",
-  "verified_at": "2026-12-02",
-  "product_count": 83,
+  "verified_at": "2026-12-06",
+  "product_count": 86,
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/oubirh",
       "permalink": "oubirh",
       "published": true,
@@ -53,7 +53,7 @@
     },
     {
       "name": "EGYPTIAN & COPTIC HERITAGE",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/hqpird",
       "permalink": "hqpird",
       "published": true,
@@ -95,7 +95,7 @@
     },
     {
       "name": "THE HUMANITY LEGACY",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/wdtvt",
       "permalink": "wdtvt",
       "published": true,
@@ -144,7 +144,7 @@
     },
     {
       "name": "THE ART OF STILLNESS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFSTILLNESS",
       "permalink": "mxrljy",
       "published": true,
@@ -180,7 +180,7 @@
     },
     {
       "name": "GEOMETRY OF ELEGANCE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/GEOMETRYOFELEGANCE",
       "permalink": "gusqyc",
       "published": true,
@@ -216,7 +216,7 @@
     },
     {
       "name": "CITIES OF TOMORROW   Where Innovation Meets Imagination",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/CITIESOFTOMORROW",
       "permalink": "aenwi",
       "published": true,
@@ -252,7 +252,7 @@
     },
     {
       "name": "NATURE'S MAJESTY   The Timeless Beauty of Nature",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/NATURESMAJESTY",
       "permalink": "gynmhv",
       "published": true,
@@ -288,7 +288,7 @@
     },
     {
       "name": "MEDITERRANEAN DREAMS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/MEDITERRANEANDREAMS",
       "permalink": "jrsgce",
       "published": true,
@@ -325,7 +325,7 @@
     },
     {
       "name": "SILENT HORIZONS .",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/SILENTHORIZONS",
       "permalink": "ukxrmq",
       "published": true,
@@ -362,7 +362,7 @@
     },
     {
       "name": "GOLDEN FLOW   The Art of Timeless Luxury",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/GOLDENFLOW",
       "permalink": "yhkokf",
       "published": true,
@@ -399,7 +399,7 @@
     },
     {
       "name": "BEYOND THE UNIVERSE 🌏 ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/nxkxyq",
       "permalink": "nxkxyq",
       "published": true,
@@ -436,7 +436,7 @@
     },
     {
       "name": "A Shelter of Love ♥ ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AShelterofLove",
       "permalink": "mzlqxg",
       "published": true,
@@ -472,7 +472,7 @@
     },
     {
       "name": "The Celestial Garden – A Dance Beneath the Moon",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/etqsav",
       "permalink": "etqsav",
       "published": true,
@@ -508,7 +508,7 @@
     },
     {
       "name": "THE GOLDEN VEIL OF SERENITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheGoldenVeilofSerenity",
       "permalink": "vwrllor",
       "published": true,
@@ -544,7 +544,7 @@
     },
     {
       "name": "THE HAND THAT HOLDS TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/gkwadk",
       "permalink": "gkwadk",
       "published": true,
@@ -581,7 +581,7 @@
     },
     {
       "name": "THE GOLDEN THREAD OF HUMANITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGOLDENTHREADOFHUMANITY",
       "permalink": "rglfun",
       "published": true,
@@ -617,7 +617,7 @@
     },
     {
       "name": "ROOTS OF TENDERNESS ♥ ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ROOTSOFTENDERNESS",
       "permalink": "cotnkm",
       "published": true,
@@ -653,7 +653,7 @@
     },
     {
       "name": "AURELLE 👑 ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AURELLE",
       "permalink": "kaztbw",
       "published": true,
@@ -689,7 +689,7 @@
     },
     {
       "name": "THE ART OF INNER PEACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFINNERPEACE",
       "permalink": "cuitvq",
       "published": true,
@@ -726,7 +726,7 @@
     },
     {
       "name": "SERENITY 🤍",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/SERENITY",
       "permalink": "rabhc",
       "published": true,
@@ -762,7 +762,7 @@
     },
     {
       "name": "THE TREE THAT REFUSED TO DIE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THETREETHATREFUSEDTODIE",
       "permalink": "ycltf",
       "published": true,
@@ -798,7 +798,7 @@
     },
     {
       "name": "THE LIGHT WE LEAVE EACH OTHER 🕯 ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/bctcdz",
       "permalink": "bctcdz",
       "published": true,
@@ -834,7 +834,7 @@
     },
     {
       "name": "A STAIRWAY OF HANDS ✊️",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/msuzc",
       "permalink": "msuzc",
       "published": true,
@@ -871,7 +871,7 @@
     },
     {
       "name": "THE LEGACY OF GENERATIONS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELEGACYOFGENERATIONS",
       "permalink": "tzlsv",
       "published": true,
@@ -907,7 +907,7 @@
     },
     {
       "name": "The Mediterranean Muse",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheMediterraneanMuse",
       "permalink": "bgqxwm",
       "published": true,
@@ -943,7 +943,7 @@
     },
     {
       "name": "Last Cry of Earth 🌏 ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/LastCryofEarth",
       "permalink": "aedllm",
       "published": true,
@@ -980,7 +980,7 @@
     },
     {
       "name": "THE GOLDEN GAZE 👁 ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheGoldenGaze",
       "permalink": "smuewa",
       "published": true,
@@ -1016,7 +1016,7 @@
     },
     {
       "name": "The Queen Of The Nile 👑 ",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheQueenOfTheNile",
       "permalink": "jzjbrg",
       "published": true,
@@ -1052,7 +1052,7 @@
     },
     {
       "name": "The Coptic Soul of Egypt",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheCopticSoulofEgypt",
       "permalink": "csyqhm",
       "published": true,
@@ -1088,7 +1088,7 @@
     },
     {
       "name": "THE NILE'S ETERNAL GRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THENILESETERNALGRACE",
       "permalink": "jvffaq",
       "published": true,
@@ -1123,7 +1123,7 @@
     },
     {
       "name": "A BOND BEYOND WORDS The Beauty of Unconditional Love",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ABONDBEYONDWORDS",
       "permalink": "kjclzu",
       "published": true,
@@ -1160,7 +1160,7 @@
     },
     {
       "name": "GLOBAL ART & IMAGINATION",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/xvccaj",
       "permalink": "xvccaj",
       "published": true,
@@ -1208,7 +1208,7 @@
     },
     {
       "name": "ETERNAL EGYPT The Timeless Spirit of an Ancient Civilization",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/EternalEgypt",
       "permalink": "wjxgxb",
       "published": true,
@@ -1248,7 +1248,7 @@
     },
     {
       "name": "THE CLOCKMAKER'S DREAM",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THECLOCKMAKERSDREAM",
       "permalink": "fgdpqp",
       "published": true,
@@ -1283,7 +1283,7 @@
     },
     {
       "name": "THE FIRST LIGHT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheFirstLight",
       "permalink": "ngqan",
       "published": true,
@@ -1319,7 +1319,7 @@
     },
     {
       "name": "A PRAYER FOR TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/APRAYERFORTOMORROW",
       "permalink": "wgojq",
       "published": true,
@@ -1355,7 +1355,7 @@
     },
     {
       "name": "AHLAN RAMADAN 🌙",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AhlanRamadan",
       "permalink": "gljhyf",
       "published": true,
@@ -1392,7 +1392,7 @@
     },
     {
       "name": "THE COURAGE TO BEGIN AGAIN",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THECOURAGETOBEGINAGAIN",
       "permalink": "dveiqu",
       "published": true,
@@ -1429,7 +1429,7 @@
     },
     {
       "name": "A WORLD BUILT ON KINDNESS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AWORLDBUILTONKINDNESS",
       "permalink": "bqgrph",
       "published": true,
@@ -1466,7 +1466,7 @@
     },
     {
       "name": "THE LAST EMBRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELASTEMBRACE",
       "permalink": "wpottc",
       "published": true,
@@ -1504,7 +1504,7 @@
     },
     {
       "name": "THE TREE OF FAITH",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THETREEOFFAITH",
       "permalink": "lvrxre",
       "published": true,
@@ -1540,7 +1540,7 @@
     },
     {
       "name": "PLANTING TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/PLANTINGTOMORROW",
       "permalink": "csytag",
       "published": true,
@@ -1576,7 +1576,7 @@
     },
     {
       "name": "THE BRIDGE OF HOPE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEBRIDGEOFHOPE",
       "permalink": "dtgnt",
       "published": true,
@@ -1612,7 +1612,7 @@
     },
     {
       "name": "A WORLD BLESSED WITH PEACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AWORLDBLESSEDWITHPEACE",
       "permalink": "mfpenw",
       "published": true,
@@ -1648,7 +1648,7 @@
     },
     {
       "name": "THE DOOR OF MERCY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEDOOROFMERCY",
       "permalink": "oyzmq",
       "published": true,
@@ -1684,7 +1684,7 @@
     },
     {
       "name": "THE GIFT OF ANOTHER DAY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGIFTOFANOTHERDAY",
       "permalink": "ygyyhg",
       "published": true,
@@ -1720,7 +1720,7 @@
     },
     {
       "name": "THE WORLD WE PRAY FOR",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEWORLDWEPRAYFOR",
       "permalink": "dovnhc",
       "published": true,
@@ -1756,7 +1756,7 @@
     },
     {
       "name": "THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/THEAIPOWERGAME",
       "permalink": "isbsay",
       "published": true,
@@ -1766,11 +1766,18 @@
       "category": "Global",
       "landing_slug": "the-ai-power-game-understand-adapt-thrive",
       "cover_url": "https://public-files.gumroad.com/kwb1ouwkd5vj7pscyzr5nz19anrg",
-      "summary": "THE AI POWER GAME UNDERSTAND • ADAPT • THRIVE Your Guide to the New Era of Artificial Intelligence Artificial intelligence is reshaping economies...",
-      "full_description": "Share\n\nTHE AI POWER GAME UNDERSTAND • ADAPT • THRIVE Your Guide to the New Era of Artificial Intelligence Artificial intelligence is reshaping economies, businesses, careers, information, security, and the balance of global influence. But understanding this transformation requires more than headlines, hype, or technical jargon. THE AI POWER GAME is a practical, reader-focused guide to the forces behind the new intelligence age—and to the choices individuals and organizations can make to navigate it wisely. Across 12 carefully structured chapters, the book explores: • The rise of the new intelligence economy • What AI systems are—and what happens inside them • The infrastructure and invisible foundations powering AI • Global competition and the changing balance of influence • Work, skills, business, and the enduring human advantage • Information integrity, security, and trust • The limits behind AI’s promises • Rules, rights, and responsible use • The human future in an AI-shaped world The book concludes with a practical AI Readiness Playbook, helping readers turn understanding into informed action. WHAT YOU WILL RECEIVE Your purchase is delivered as one ZIP package containing these nine customer files: 1. THE_AI_POWER_GAME.pdf — the digital book in PDF format. 2. THE_AI_POWER_GAME.epub — the reflowable EPUB edition for compatible e-readers and reading apps. 3. BUYER_GUIDE.md — guidance for accessing and using your purchase. 4. PERSONAL_USE_LICENSE.md — the personal-use license and permitted use terms. 5. PRODUCT_INFORMATION.md — essential product and edition information. 6. READING_AND_ACTION_GUIDE.md — a companion guide to help you reflect on and apply the book’s ideas. 7. AI_READINESS_CHECKLIST.md — a practical checklist for assessing your readiness for the AI era. 8. WELCOME_AND_THANK_YOU.md — a welcome message and thank-you note from the publisher. 9. SHA256SUMS.txt — file-integrity checksums to help verify the package contents. WHO IS THIS BOOK FOR? Curious readers, students, professionals, entrepreneurs, business leaders, educators, and anyone who wants a clearer understanding of how artificial intelligence is changing the world—and how to respond thoughtfully. A CLEAR, ACCESSIBLE, HUMAN-CENTERED APPROACH You do not need to be a programmer or AI specialist to benefit from this book. The aim is to explain important ideas clearly, connect technology to its economic and social consequences, and give readers a useful framework for thinking and acting. Published by HALL OF GREATNESS Publishing. Author: EMAD ALSHAYEB Language: English Format: Digital download (PDF + EPUB and companion resources) Price: $9.99 USD Please note: This is a digital product. No physical book will be shipped. The ZIP package contains the nine files listed above.",
+      "summary": "A practical 12-chapter introduction to AI, its impact on business, work, security, and society, with an AI Readiness Playbook.",
+      "full_description": "<h2 style=\"font-size:28px\">THE AI POWER GAME</h2><p style=\"font-size:20px\"><strong>UNDERSTAND • ADAPT • THRIVE</strong></p><p style=\"font-size:18px\">An accessible guide to the forces transforming business, work, information, security, society, and global competition in the age of artificial intelligence.</p><h3 style=\"font-size:22px\">INSIDE THE BOOK</h3><ul>\n<li>AI foundations and how modern systems work.</li>\n<li>Data, chips, computing, and global technological competition.</li>\n<li>Business transformation, work, skills, and human contribution.</li>\n<li>Information integrity, security, trust, and responsible use.</li>\n</ul><h3 style=\"font-size:22px\">WHAT YOU WILL GAIN</h3><p style=\"font-size:18px\">A clear introduction to essential AI concepts, a wider view of their consequences, and an actionable AI Readiness Playbook.</p><h3 style=\"font-size:22px\">WHO SHOULD READ IT?</h3><p style=\"font-size:18px\">General readers, students, professionals, entrepreneurs, educators, and decision-makers. No programming background is required.</p><h3 style=\"font-size:22px\">DIGITAL BOOK</h3><p style=\"font-size:18px\">ZIP package with PDF and EPUB editions plus supporting buyer materials. Download through Gumroad after purchase and consult the included guide and personal-use license. No physical book will be shipped.</p><p style=\"font-size:18px\"><strong>Understand the change. Adapt with purpose. Thrive with knowledge.</strong></p><p style=\"font-size:18px\">HALL OF GREATNESS Publishing — Knowledge with Purpose.</p><hr><h3>DEUTSCH</h3><p><strong>THE AI POWER GAME</strong> bietet einen verständlichen Einstieg in künstliche Intelligenz und ihre Auswirkungen auf Wirtschaft, Arbeit, Sicherheit und Gesellschaft. Mit einem praxisorientierten AI Readiness Playbook. Das Buch ist auf Englisch und digital erhältlich.</p><p><strong>Suchbegriffe:</strong> KI für Einsteiger, KI im Unternehmen, KI-Strategie, Zukunft der Arbeit, KI-Kompetenz.</p><h3>हिन्दी</h3><p><strong>THE AI POWER GAME</strong> कृत्रिम बुद्धिमत्ता और व्यवसाय, काम, सुरक्षा तथा समाज पर उसके प्रभावों का व्यावहारिक परिचय देती है। इसमें AI Readiness Playbook भी शामिल है। पुस्तक अंग्रेज़ी में है और डिजिटल रूप में उपलब्ध है।</p><p><strong>खोज शब्द:</strong> एआई की जानकारी, व्यवसाय में एआई, एआई रणनीति, काम का भविष्य।</p><h3>বাংলা</h3><p><strong>THE AI POWER GAME</strong> কৃত্রিম বুদ্ধিমত্তা এবং ব্যবসা, কাজ, নিরাপত্তা ও সমাজে এর প্রভাব সম্পর্কে ব্যবহারিক পরিচিতি দেয়। এতে AI Readiness Playbook রয়েছে। বইটি ইংরেজি ভাষায়; ডিজিটাল ডাউনলোড।</p><p><strong>অনুসন্ধান শব্দ:</strong> এআই পরিচিতি, ব্যবসায় এআই, এআই কৌশল, কাজের ভবিষ্যৎ।</p>",
       "product_details": {
-        "files_included": "2 files · ZIP · 716.1 KB",
-        "delivery": "Instant digital download after purchase License Personal use Price $9.99 USD Add to wishlist Share THE AI POWER GAME UNDERSTAND • ADAPT • THRIVE Your Guide to the New Era of Artificial Intelligence Artificial intelligence is reshaping economies, businesses, careers, information, security, and the balance of global influence. But understanding this transformation requires more than headlines, hype, or technical jargon. THE AI POWER GAME is a practical, reader-focused guide to the forces behind the new intelligence age—and to the choices individuals and organizations can make to navigate it wisely. Across 12 carefully structured chapters, the book explores: • The rise of the new intelligence economy • What AI systems are—and what happens inside them • The infrastructure and invisible foundations powering AI • Global competition and the changing balance of influence • Work, skills, business, and the enduring human advantage • Information integrity, security, and trust • The limits behind AI’s promises • Rules, rights, and responsible use • The human future in an AI-shaped world The book concludes with a practical AI Readiness Playbook, helping readers turn understanding into informed action. WHAT YOU WILL RECEIVE Your purchase is delivered as one ZIP package containing these nine customer files: 1. THE_AI_POWER_GAME.pdf — the digital book in PDF format. 2. THE_AI_POWER_GAME.epub — the reflowable EPUB edition for compatible e-readers and reading apps. 3. BUYER_GUIDE.md — guidance for accessing and using your purchase. 4. PERSONAL_USE_LICENSE.md — the personal-use license and permitted use terms. 5. PRODUCT_INFORMATION.md — essential product and edition information. 6. READING_AND_ACTION_GUIDE.md — a companion guide to help you reflect on and apply the book’s ideas. 7. AI_READINESS_CHECKLIST.md — a practical checklist for assessing your readiness for the AI era. 8. WELCOME_AND_THANK_YOU.md — a welcome message and thank-you note from the publisher. 9. SHA256SUMS.txt — file-integrity checksums to help verify the package contents. WHO IS THIS BOOK FOR? Curious readers, students, professionals, entrepreneurs, business leaders, educators, and anyone who wants a clearer understanding of how artificial intelligence is changing the world—and how to respond thoughtfully. A CLEAR, ACCESSIBLE, HUMAN-CENTERED APPROACH You do not need to be a programmer or AI specialist to benefit from this book. The aim is to explain important ideas clearly, connect technology to its economic and social consequences, and give readers a useful framework for thinking and acting. Published by HALL OF GREATNESS Publishing. Author: EMAD ALSHAYEB Language: English Format: Digital download (PDF + EPUB and companion resources) Price: $9.99 USD Please note: This is a digital product. No physical book will be shipped. The ZIP package contains the nine files listed above. EXPLORE OUR COLLECTION The Coptic Soul of Egypt $7 The Queen Of The Nile 👑 $7 THE GOLDEN GAZE 👁 $5 Last Cry of Earth 🌏 $5 The Mediterranean Muse $5 THE LEGACY OF GENERATIONS $5 A STAIRWAY OF HANDS ✊️ $5 THE LIGHT WE LEAVE EACH OTHER 🕯 $5 THE TREE THAT REFUSED TO DIE $5 EXPLORE OUR COLLECTION The Coptic Soul of Egypt $7 The Queen Of The Nile 👑 $7 THE GOLDEN GAZE 👁 $5 Last Cry of Earth 🌏 $5 The Mediterranean Muse $5 THE LEGACY OF GENERATIONS $5 A STAIRWAY OF HANDS ✊️ $5 THE LIGHT WE LEAVE EACH OTHER 🕯 $5 THE TREE THAT REFUSED TO DIE $5 The Coptic Soul of Egypt $7 The Queen Of The Nile 👑 $7 THE GOLDEN GAZE 👁 $5 Last Cry of Earth 🌏 $5 The Mediterranean Muse $5 THE LEGACY OF GENERATIONS $5 A STAIRWAY OF HANDS ✊️ $5 THE LIGHT WE LEAVE EACH OTHER 🕯 $5 THE TREE THAT REFUSED TO DIE $5 Powered by Gumroad $ (US Dollars) — detected £ (British Pounds) € (Euro) ¥ (Yen) ₹ (Rupees) A$ (Australian Dollars) CAD$ (Canadian Dollars) HK$ (Hong Kong Dollars) SGD$ (Singapore Dollars) NT$ (Taiwanese Dollars) NZ$ (New Zealand Dollars) R$ (Brazilian Real) ZAR (South African Rand) CHF (Swiss Franc) ₪ (Israeli Shekel) ₱ (Philippine Peso) ₩ (Korean Won) zł (Polish Zloty) Kč (Czech Koruna) kr (Swedish Krona) kr (Norwegian Krone) kr (Danish Krone) MX$ (Mexican Peso) SAR (Saudi Riyal) AED (UAE Dirham) ₺ (Turkish Lira) COL$ (Colombian Peso) lei (Romanian Leu) ฿ (Thai Baht) RM (Malaysian Ringgit) ₫ (Vietnamese Dong) Rp (Indonesian Rupiah)"
+        "publisher": "HALL OF GREATNESS Publishing",
+        "author": "EMAD ALSHAYEB",
+        "language": "English",
+        "structure": "12 chapters + AI Readiness Playbook",
+        "reading_formats": "PDF + EPUB",
+        "download_package": "1 ZIP containing 9 customer files",
+        "audience": "General readers; no programming background required",
+        "license": "Personal use; see included license",
+        "delivery": "Digital download through Gumroad after purchase"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -1778,20 +1785,21 @@
         "nonfiction",
         "technology",
         "innovation",
-        "knowledge",
-        "ai",
-        "digital-book",
         "future-of-work",
         "ai-business",
         "ai-strategy",
-        "ebooks"
+        "artificial-intel",
+        "ki-buch",
+        "এআই-বই"
       ],
       "content_type": "ebook",
-      "currency": "usd"
+      "currency": "usd",
+      "pay_what_you_want": false,
+      "gumroad_category": "writing-and-publishing"
     },
     {
       "name": "THE LAST LIBRARY OF HUMANITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELASTLIBRARYOFHUMANITY",
       "permalink": "xqeqaf",
       "published": true,
@@ -1829,7 +1837,7 @@
     },
     {
       "name": "THE ARCHITECTURE OF SILENCE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARCHITECTUREOFSILENCE",
       "permalink": "auccyj",
       "published": true,
@@ -1867,7 +1875,7 @@
     },
     {
       "name": "THE GARDEN OF IMPOSSIBLE FLOWERS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/lgrqvk",
       "permalink": "lgrqvk",
       "published": true,
@@ -1905,7 +1913,7 @@
     },
     {
       "name": "JAZZ AFTER MIDNIGHT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/bdtgaq",
       "permalink": "bdtgaq",
       "published": true,
@@ -1943,7 +1951,7 @@
     },
     {
       "name": "THE HANDS THAT HEAL THE WORLD",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEHANDSTHATHEALTHEWORLD",
       "permalink": "hjheeq",
       "published": true,
@@ -1981,7 +1989,7 @@
     },
     {
       "name": "WHEN HUMANITY BECOMES ONE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/WHENHUMANITYBECOMESONE",
       "permalink": "pfpru",
       "published": true,
@@ -2018,7 +2026,7 @@
     },
     {
       "name": "THE GUARDIANS OF TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGUARDIANSOFTOMORROW",
       "permalink": "frjnal",
       "published": true,
@@ -2056,7 +2064,7 @@
     },
     {
       "name": "A THOUSAND HEARTS, ONE HOPE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ATHOUSANDHEARTSONEHOPE",
       "permalink": "pmfah",
       "published": true,
@@ -2094,7 +2102,7 @@
     },
     {
       "name": "THE SILENT HEROES",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THESILENTHEROES",
       "permalink": "aaiaau",
       "published": true,
@@ -2132,7 +2140,7 @@
     },
     {
       "name": "THE BRIDGE OF A THOUSAND SOULS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEBRIDGEOFATHOUSANDSOULS",
       "permalink": "sngdim",
       "published": true,
@@ -2169,7 +2177,7 @@
     },
     {
       "name": "THE LIGHT BETWEEN GENERATIONS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELIGHTBETWEENGENERATIONS",
       "permalink": "kmnqsqe",
       "published": true,
@@ -2207,7 +2215,7 @@
     },
     {
       "name": "THE GUIDING STAR",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/wcgqob",
       "permalink": "wcgqob",
       "published": true,
@@ -2243,7 +2251,7 @@
     },
     {
       "name": "The AI Black Box",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/Theaiblackbox",
       "permalink": "qsznm",
       "published": true,
@@ -2278,7 +2286,7 @@
     },
     {
       "name": "The Humanity Test",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/TheHumanityTest",
       "permalink": "wdwtbf",
       "published": true,
@@ -2313,7 +2321,7 @@
     },
     {
       "name": "THE ALGORITHM EMPIRE",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/THEALGORITHMEMPIRE",
       "permalink": "ylxtub",
       "published": true,
@@ -2348,7 +2356,7 @@
     },
     {
       "name": "THE LAST JOB ?",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/THELASTJOB",
       "permalink": "qccitx",
       "published": true,
@@ -2383,55 +2391,53 @@
     },
     {
       "name": "THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION",
-      "price_usd": 15.0,
+      "price_usd": 15,
       "url": "https://alshayebemad.gumroad.com/l/THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION",
       "permalink": "wydjxz",
       "published": true,
       "is_bundle": true,
       "category": "E-Book Collection",
       "landing_slug": "the-ai-age-complete-five-book-collection",
-      "cover_url": "https://public-files.gumroad.com/uifloep77rxh0u3z2g2wo4bzjipq",
-      "summary": "Five connected books on AI foundations, hidden systems, humanity, global technological power, and the future of work — together for $20.",
+      "cover_url": "https://public-files.gumroad.com/mo0vhsuzloprgzmmgn82xklv0vww",
+      "summary": "Five digital books exploring AI foundations, hidden systems, human values, technological power, and the future of work.",
       "bundle_contents": [
-        "isbsay",
         "qsznm",
-        "wdwtbf",
+        "qccitx",
         "ylxtub",
-        "qccitx"
+        "wdwtbf",
+        "bfkoa"
       ],
       "product_details": {
         "author": "EMAD ALSHAYEB",
         "publisher": "HALL OF GREATNESS Publishing",
         "collection": "THE AI AGE",
         "books_included": "5 complete English-language books",
-        "topics": "AI foundations, AI systems, human values, digital power, and the future of work",
-        "product_type": "Digital book bundle",
-        "language": "English",
-        "delivery": "Digital access to all five books through your Gumroad purchase library",
-        "price": "$20.00 USD",
-        "physical_item": "No physical books will be shipped"
+        "product_type": "Five-book digital bundle",
+        "themes": "AI foundations, AI systems, human values, digital power, future of work",
+        "audience": "Students, professionals, educators, entrepreneurs, and curious readers",
+        "delivery": "Access to all five included products through Gumroad after purchase"
       },
-      "full_description": "THE AI AGE\nTHE COMPLETE FIVE-BOOK COLLECTION\nFive essential books. One connected journey through the age of artificial intelligence.\n\nArtificial intelligence is changing how we understand the world, how decisions are made, how power is distributed, how people work, and what societies must protect. To navigate this transformation, we need more than technical explanations or predictions. We need a clear view of the systems, the human questions, and the choices shaping what comes next.\n\nTHE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION brings together five complementary books by EMAD ALSHAYEB, published by HALL OF GREATNESS Publishing. Together, they move from understanding AI’s foundations to examining its hidden mechanisms, its implications for humanity, the global structures of technological power, and the future of work.\n\nTHE FIVE BOOKS\n\n1. THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE\nYour guide to the new era of artificial intelligence. Explore the foundations of AI, its economic and social impact, global competition, business, work, security, trust, responsible use, and practical ways to prepare for change.\n\n2. THE AI BLACK BOX\nGo beyond the interface to understand how AI systems learn, why their inner workings can be difficult to inspect, how they are evaluated, where they fail, and why transparency, evidence, accountability, and human oversight matter.\n\n3. THE HUMANITY TEST\nCan humanity remain human in the age of superintelligence? Examine dignity, identity, consciousness, empathy, relationships, privacy, freedom, human agency, and the values that should guide technological progress.\n\n4. THE ALGORITHM EMPIRE\nWho controls the intelligence that increasingly shapes our world? Investigate data, chips, computing infrastructure, platforms, energy, surveillance, cybersecurity, digital sovereignty, geopolitics, and the rules governing technological power.\n\n5. THE LAST JOB\nHow will AI transform work—and what must humans do next? Explore changing tasks and occupations, productivity, skills, AI coworkers and agents, workplace monitoring, worker voice, fair employment, and the choices required for a human-centred transition.\n\nWHY READ THE COLLECTION?\nSee the AI transformation from five connected perspectives: foundations, systems, humanity, power, and work. Build a balanced understanding beyond hype and fear. Connect technical developments with economic, social, ethical, and institutional consequences. Keep human judgment, dignity, responsibility, and agency at the centre of progress.\n\nWHO IS THIS COLLECTION FOR?\nStudents, professionals, educators, entrepreneurs, business leaders, technology practitioners, policymakers, and curious readers who want to understand artificial intelligence and its consequences without needing to be technical specialists.\n\nWHAT YOU RECEIVE\nOne digital bundle containing all five published books and the digital materials attached to their individual Gumroad products. Each book remains a separate title within the collection. Access and download the included products through your Gumroad purchase library.\n\nCOLLECTION DETAILS\nAuthor: EMAD ALSHAYEB\nPublisher: HALL OF GREATNESS Publishing\nCollection: THE AI AGE\nBooks included: 5 complete books\nLanguage: English\nProduct type: Digital book bundle\nDelivery: Digital access through Gumroad after purchase\nPrice: $20.00 USD\n\nThe future of AI is shaped by human choices—by what we build, what we question, what we protect, and who benefits. This collection is an invitation to understand those choices and take part in shaping a more thoughtful future.\n\nThis is a digital product. No physical books will be shipped.",
+      "full_description": "<h2>THE AI AGE</h2>\n<p><strong>The Complete Five-Book Collection</strong></p>\n<p>Five connected books. Five complementary perspectives. One human-centred exploration of artificial intelligence and the forces reshaping technology, work, society, and our shared future.</p>\n<h3>THE FIVE BOOKS INCLUDED</h3>\n<ol>\n<li>\n<strong>THE AI BLACK BOX</strong> — Explore the systems behind artificial intelligence: how AI models learn and are evaluated, why their decisions can be difficult to interpret, where they can fail, and why transparency, accountability, and effective oversight matter.</li>\n<li>\n<strong>THE LAST JOB</strong> — Examine how AI is changing work, occupations, skills, productivity, and the relationship between people and technology, while considering what a fair and responsible transition should look like.</li>\n<li>\n<strong>THE ALGORITHM EMPIRE</strong> — Discover the infrastructure and power shaping the digital age, from data and chips to computing platforms, technological dependence, and global competition.</li>\n<li>\n<strong>THE HUMANITY TEST</strong> — Consider the human questions raised by AI: dignity, identity, privacy, freedom, responsibility, and the protection of human agency.</li>\n<li>\n<strong>THE FINAL FRONTIER</strong> — Look beyond the visible promises of technological progress to examine unseen risks, difficult questions, and the choices that may shape humanity’s future and civilization.</li>\n</ol>\n<h3>WHO IS THIS COLLECTION FOR?</h3>\n<p>For students, professionals, educators, entrepreneurs, leaders, policymakers, and curious readers who want a connected, accessible understanding of the AI age—not only how the technology works, but what it means for people and society.</p>\n<h3>WHAT YOU RECEIVE</h3>\n<ul>\n<li>Five separate digital books in English.</li>\n<li>Access to each included title through your Gumroad library after purchase.</li>\n<li>A collection spanning AI systems, the future of work, digital infrastructure and power, human values, and humanity’s future.</li>\n</ul>\n<p><strong>Please note:</strong> This is a digital bundle containing five separate book products, not one combined book file. No physical books will be shipped.</p>\n<p><strong>Five books. Five perspectives. One essential conversation about the future.</strong></p>\n<p>HALL OF GREATNESS Publishing — Knowledge with Purpose.</p><hr><h3>DEUTSCH</h3><p><strong>THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION</strong> vereint fünf englischsprachige E-Books über KI-Systeme, die Zukunft der Arbeit, digitale Macht, menschliche Werte und die Zukunft der Menschheit. Digitales Paket mit fünf separaten Büchern; keine gedruckten Bücher.</p><p><strong>Suchbegriffe:</strong> KI-Bücher, künstliche Intelligenz, KI-Ethik, Zukunft der Arbeit, digitale Gesellschaft.</p><h3>हिन्दी</h3><p><strong>THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION</strong> पाँच अंग्रेज़ी ई-बुक का संग्रह है। इसमें एआई सिस्टम, काम का भविष्य, डिजिटल शक्ति, मानवीय मूल्य और मानवता के भविष्य पर विचार शामिल हैं। पाँच अलग-अलग डिजिटल पुस्तकें मिलती हैं; कोई मुद्रित पुस्तक नहीं भेजी जाएगी।</p><p><strong>खोज शब्द:</strong> एआई पुस्तकें, कृत्रिम बुद्धिमत्ता, एआई नैतिकता, काम का भविष्य, डिजिटल समाज।</p><h3>বাংলা</h3><p><strong>THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION</strong> পাঁচটি ইংরেজি ই-বুকের সংগ্রহ। এতে এআই সিস্টেম, কাজের ভবিষ্যৎ, ডিজিটাল ক্ষমতা, মানবিক মূল্যবোধ এবং মানবতার ভবিষ্যৎ নিয়ে আলোচনা রয়েছে। পাঁচটি আলাদা ডিজিটাল বই; কোনো মুদ্রিত বই পাঠানো হবে না।</p><p><strong>অনুসন্ধান শব্দ:</strong> এআই বই, কৃত্রিম বুদ্ধিমত্তা, এআই নৈতিকতা, কাজের ভবিষ্যৎ, ডিজিটাল সমাজ।</p>",
       "tags": [
         "ebook",
-        "technology",
-        "ai",
-        "digital-book",
         "future-of-work",
         "ai-governance",
         "ai-safety",
         "ai-ethics",
-        "ai-books",
-        "digital-power",
-        "ebooks"
+        "artificial-intel",
+        "एआई-पुस्तक",
+        "এআই-বই",
+        "book-collection",
+        "ki-buecher"
       ],
       "content_type": "ebook",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "gumroad_category": "writing-and-publishing"
     },
     {
       "name": "ROOTED IN LIGHT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ROOTEDINLIGHT",
       "permalink": "padpwr",
       "published": true,
@@ -2471,7 +2477,7 @@
     },
     {
       "name": "THE PATH OF GRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEPATHOFGRACE",
       "permalink": "uprzbi",
       "published": true,
@@ -2511,7 +2517,7 @@
     },
     {
       "name": "WHERE HOPE TAKES ROOT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/WHEREHOPETAKESROOT",
       "permalink": "kwwilq",
       "published": true,
@@ -2551,7 +2557,7 @@
     },
     {
       "name": "BEYOND THE SILENCE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/BEYONDTHESILENCE",
       "permalink": "qppmkg",
       "published": true,
@@ -2591,7 +2597,7 @@
     },
     {
       "name": "WHERE THE EARTH REMEMBERS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/WHERETHEEARTHREMEMBERS",
       "permalink": "axwtec",
       "published": true,
@@ -2631,7 +2637,7 @@
     },
     {
       "name": "AZURE WHISPER",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AZUREWHISPER",
       "permalink": "mstqgf",
       "published": true,
@@ -2671,7 +2677,7 @@
     },
     {
       "name": "A LEGACY IN OUR HANDS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ALEGACYINOURHANDS",
       "permalink": "yeyujq",
       "published": true,
@@ -2711,7 +2717,7 @@
     },
     {
       "name": "THE QUIET EMBRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEQUIETEMBRACE",
       "permalink": "idekm",
       "published": true,
@@ -2750,7 +2756,7 @@
     },
     {
       "name": "THE GIFT OF LOVE ♥",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGIFTOFLOVE",
       "permalink": "xlyziq",
       "published": true,
@@ -2789,7 +2795,7 @@
     },
     {
       "name": "THE RISE OF KINDNESS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THERISEOFKINDNESS",
       "permalink": "mpjth",
       "published": true,
@@ -2828,7 +2834,7 @@
     },
     {
       "name": "THE SANCTUARY OF LOVE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THESANCTUARYOFLOVE",
       "permalink": "hlwczy",
       "published": true,
@@ -2867,7 +2873,7 @@
     },
     {
       "name": "THE EMBRACE OF ETERNITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEEMBRACEOFETERNITY",
       "permalink": "rlvhbo",
       "published": true,
@@ -2906,7 +2912,7 @@
     },
     {
       "name": "HARMONY IN MOTION",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/HARMONYINMOTION",
       "permalink": "kvdyrb",
       "published": true,
@@ -2945,7 +2951,7 @@
     },
     {
       "name": "THE AWAKENING OF GRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEAWAKENINGOFGRACE",
       "permalink": "utvkva",
       "published": true,
@@ -2984,7 +2990,7 @@
     },
     {
       "name": "THE ART OF LIFTING EACH OTHER",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFLIFTINGEACHOTHER",
       "permalink": "nmewgt",
       "published": true,
@@ -3023,7 +3029,7 @@
     },
     {
       "name": "THE GOLDEN THREAD OF CONNECTION",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGOLDENTHREADOFCONNECTION",
       "permalink": "gadozo",
       "published": true,
@@ -3062,7 +3068,7 @@
     },
     {
       "name": "EMBRACE OF ETERNITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/EMBRACEOFETERNITY",
       "permalink": "dynbtp",
       "published": true,
@@ -3101,7 +3107,7 @@
     },
     {
       "name": "4K Luxury Wallpapers & Custom App Icons",
-      "price_usd": 6.0,
+      "price_usd": 6,
       "url": "https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons",
       "permalink": "qaffby",
       "published": true,
@@ -3134,6 +3140,122 @@
         "digital-lifestyle"
       ],
       "content_type": "digital-lifestyle"
+    },
+    {
+      "name": "THE FINAL FRONTIER | AI & Future of Humanity Ebook",
+      "price_usd": 9.99,
+      "url": "https://alshayebemad.gumroad.com/l/TheFinalFrontier",
+      "permalink": "bfkoa",
+      "published": true,
+      "is_bundle": false,
+      "pay_what_you_want": false,
+      "currency": "usd",
+      "category": "Humanity",
+      "landing_slug": "the-final-frontier-ai-and-future-of-humanity-ebook",
+      "cover_url": "https://public-files.gumroad.com/15p6nvvxtykb7omaccgfg5qiarev",
+      "summary": "A thought-provoking nonfiction ebook on AI risks, human responsibility, and the future of civilization.",
+      "full_description": "<h2>THE FINAL FRONTIER</h2>\n<p><strong>The Unseen Risks, Ultimate Questions, and Future of Human Civilization</strong></p>\n<p><em>By Emad Alshayeb | HALL OF GREATNESS Publishing</em></p>\n<p>Artificial intelligence is changing more than the tools we use. It is reshaping work, power, knowledge, institutions, and the choices that may define humanity’s future.</p>\n<p><strong>THE FINAL FRONTIER</strong> examines the deeper questions behind this transformation: the risks that deserve serious attention, the responsibilities that accompany technological power, and the decisions that will influence the kind of civilization we leave to future generations.</p>\n<h3>Inside the book</h3>\n<ul>\n<li>The less visible risks and wider consequences of advanced AI.</li>\n<li>The human, ethical, social, and institutional questions raised by increasingly capable technologies.</li>\n<li>The relationship between innovation, responsibility, power, and human dignity.</li>\n<li>The choices facing societies as they navigate an uncertain technological future.</li>\n</ul>\n<h3>Who should read it?</h3>\n<p>Readers interested in artificial intelligence, technology and society, AI ethics, the future of work, public policy, philosophy, and the long-term future of human civilization.</p>\n<h3>What you receive</h3>\n<p>A digital book package delivered as a ZIP download through Gumroad after purchase. This is a digital product; no physical book will be shipped.</p>\n<p><strong>Author:</strong> Emad Alshayeb<br><strong>Publisher:</strong> HALL OF GREATNESS Publishing</p>\n<p><em>A book about the choices that remain ours—even as the future changes.</em></p>\n<h3>EXPLORE THE COMPLETE FIVE-BOOK COLLECTION</h3>\n<p>This title is part of <strong>THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION</strong> from HALL OF GREATNESS Publishing. Continue exploring the connected perspectives on AI systems, work, digital power, human values, and humanity’s future. <a href=\"https://alshayebemad.gumroad.com/l/THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION\">Discover the complete five-book collection</a>.</p><hr><h3>DEUTSCH</h3><p><strong>THE FINAL FRONTIER</strong> untersucht die weniger sichtbaren Risiken fortgeschrittener KI, menschliche und gesellschaftliche Verantwortung sowie Entscheidungen, die die Zukunft der Zivilisation prägen können. Sachbuch in englischer Sprache als digitales ZIP-E-Book.</p><p><strong>Suchbegriffe:</strong> KI und Gesellschaft, Risiken künstlicher Intelligenz, KI-Ethik, Zukunft der Menschheit.</p><h3>हिन्दी</h3><p><strong>THE FINAL FRONTIER</strong> उन्नत कृत्रिम बुद्धिमत्ता के कम दिखाई देने वाले जोखिमों, मानवीय और सामाजिक जिम्मेदारी तथा सभ्यता के भविष्य को आकार देने वाले निर्णयों की पड़ताल करती है। यह अंग्रेज़ी भाषा की नॉन-फिक्शन ई-बुक है और ZIP डिजिटल डाउनलोड के रूप में उपलब्ध है।</p><p><strong>खोज शब्द:</strong> एआई और समाज, कृत्रिम बुद्धिमत्ता के जोखिम, एआई नैतिकता, मानवता का भविष्य।</p><h3>বাংলা</h3><p><strong>THE FINAL FRONTIER</strong> উন্নত কৃত্রিম বুদ্ধিমত্তার কম দৃশ্যমান ঝুঁকি, মানবিক ও সামাজিক দায়িত্ব এবং সভ্যতার ভবিষ্যৎ গঠনে প্রভাব ফেলা সিদ্ধান্তগুলো বিশ্লেষণ করে। এটি ইংরেজি ভাষার নন-ফিকশন ই-বুক; ZIP ডিজিটাল ডাউনলোড।</p><p><strong>অনুসন্ধান শব্দ:</strong> এআই ও সমাজ, কৃত্রিম বুদ্ধিমত্তার ঝুঁকি, এআই নৈতিকতা, মানবতার ভবিষ্যৎ।</p>",
+      "product_details": {
+        "product_type": "Digital ebook",
+        "format": "ZIP download",
+        "language": "English",
+        "author": "Emad Alshayeb",
+        "publisher": "HALL OF GREATNESS Publishing",
+        "genre": "Nonfiction · AI, technology, ethics & society"
+      },
+      "tags": [
+        "ebook",
+        "nonfiction",
+        "humanity",
+        "future-of-work",
+        "ai-ethics",
+        "artificial-intel",
+        "ki-buch",
+        "एआई-पुस्तक",
+        "এআই-বই",
+        "zukunft-ki"
+      ],
+      "gumroad_category": "writing-and-publishing"
+    },
+    {
+      "name": "THE ROYAL DIGITAL EXPERIENCE — Signature Collection",
+      "price_usd": 6,
+      "url": "https://alshayebemad.gumroad.com/l/THEROYALDIGITALEXPERIENCE",
+      "permalink": "issoog",
+      "published": true,
+      "is_bundle": false,
+      "category": "Digital Lifestyle",
+      "landing_slug": "the-royal-digital-experience-signature-collection",
+      "cover_url": "https://public-files.gumroad.com/m2r35nx1yo6it0tsgenlmn0mnodq",
+      "summary": "A coordinated luxury smartphone customization collection: 12 wallpapers, 60 PNG/SVG icons, static widget artwork, screen concepts, and bilingual guides.",
+      "full_description": "<hr><h3>DEUTSCH</h3><p><strong>THE ROYAL DIGITAL EXPERIENCE</strong> ist eine abgestimmte Premium-Kollektion zur individuellen Gestaltung des Smartphone-Bildschirms. Enthalten sind 12 Wallpaper, 60 PNG-/SVG-App-Icons, 6 statische Widget-Grafiken, 3 Layout-Konzepttafeln sowie Anleitungen auf Englisch und Arabisch. Die Sammlung bietet drei abgestimmte Stilrichtungen: Royal Gold, Obsidian Gold und Champagne. Digitaler ZIP-Download; die Einrichtung hängt vom Gerät, Betriebssystem und Launcher ab. Die Widget-Grafiken sind statisch und keine interaktiven Widgets.</p><p><strong>Suchbegriffe:</strong> Smartphone Design, Handy Hintergrundbilder, App Icons PNG SVG, luxuriöse Handy Anpassung.</p><h3>हिन्दी</h3><p><strong>THE ROYAL DIGITAL EXPERIENCE</strong> स्मार्टफोन स्क्रीन को एक सुंदर और समन्वित रूप देने वाला प्रीमियम डिजिटल संग्रह है। इसमें 12 वॉलपेपर, 60 PNG/SVG ऐप आइकन, 6 स्थिर विजेट आर्टवर्क, 3 होम-स्क्रीन लेआउट कॉन्सेप्ट और अंग्रेज़ी व अरबी में गाइड शामिल हैं। तीन शैली विकल्प हैं: Royal Gold, Obsidian Gold और Champagne। ZIP डिजिटल डाउनलोड। सेटअप डिवाइस, ऑपरेटिंग सिस्टम और लॉन्चर पर निर्भर करता है। विजेट चित्र स्थिर हैं, इंटरैक्टिव विजेट नहीं।</p><p><strong>खोज शब्द:</strong> स्मार्टफोन थीम, मोबाइल वॉलपेपर, PNG SVG ऐप आइकन, फोन कस्टमाइज़ेशन।</p><h3>বাংলা</h3><p><strong>THE ROYAL DIGITAL EXPERIENCE</strong> স্মার্টফোনের স্ক্রিনকে সমন্বিত ও আভিজাত্যপূর্ণভাবে সাজানোর একটি প্রিমিয়াম ডিজিটাল সংগ্রহ। এতে রয়েছে ১২টি ওয়ালপেপার, ৬০টি PNG/SVG অ্যাপ আইকন, ৬টি স্থির উইজেট আর্টওয়ার্ক, ৩টি হোম-স্ক্রিন লেআউট ধারণা এবং ইংরেজি ও আরবি নির্দেশিকা। তিনটি স্টাইল: Royal Gold, Obsidian Gold ও Champagne। ZIP ডিজিটাল ডাউনলোড। সেটআপ ডিভাইস, অপারেটিং সিস্টেম ও লঞ্চারের ওপর নির্ভরশীল। উইজেটের ছবিগুলো স্থির, ইন্টারঅ্যাকটিভ উইজেট নয়।</p><p><strong>অনুসন্ধান শব্দ:</strong> স্মার্টফোন থিম, মোবাইল ওয়ালপেপার, PNG SVG অ্যাপ আইকন, ফোন কাস্টমাইজেশন।</p>",
+      "product_details": {
+        "wallpapers": "12 designs · PNG + JPG",
+        "app_icons": "60 icons · PNG + SVG",
+        "widget_artwork": "6 static panels",
+        "home_screen_concepts": "3 visual boards",
+        "guides": "English + Arabic",
+        "license": "Personal use"
+      },
+      "tags": [
+        "smartphone",
+        "digital-assets",
+        "phone-wallpapers",
+        "home-screen",
+        "app-icons",
+        "luxury-design",
+        "मोबाइल-वॉलपेपर",
+        "মোবাইল-ওয়ালপেপার",
+        "handy-design",
+        "handy-themes"
+      ],
+      "currency": "usd",
+      "pay_what_you_want": false,
+      "content_type": "digital-lifestyle",
+      "description_source": "Gumroad published product API"
+    },
+    {
+      "name": "AI MASTERY ACADEMY — Course 01 | مدخل إلى الذكاء الاصطناعي والعالم الذكي",
+      "price_usd": 4.99,
+      "url": "https://alshayebemad.gumroad.com/l/AIMASTERYACADEMYCourse01",
+      "permalink": "dcmuye",
+      "published": true,
+      "is_bundle": false,
+      "bundle_contents": [],
+      "bundle_item_names": [],
+      "category": "Global",
+      "landing_slug": "ai-mastery-academy-course-01",
+      "cover_url": "https://public-files.gumroad.com/dw43l9tc06u94ps5z9kdle2lyy8f",
+      "summary": "كتاب تعليمي عربي شامل في أساسيات الذكاء الاصطناعي وتطبيقاته ومستقبله — 10 فصول.",
+      "full_description": "AI MASTERY ACADEMY — Course 01\n\nمدخل إلى الذكاء الاصطناعي والعالم الذكي\n\nFrom AI Fundamentals to Autonomous Intelligent Systems\n\nابدأ رحلتك لفهم الذكاء الاصطناعي من أساسه العلمي إلى تطبيقاته الواقعية وآفاقه المستقبلية. يقدم هذا الكتاب مساراً تعليمياً عربياً منظماً يشرح المفاهيم والتقنيات والبيانات والأنظمة الذكية، مع التوقف عند قدراتها وحدودها والمسؤولية الأخلاقية في استخدامها.\n\nماذا ستتعلم؟\n\n• فهم مفهوم الذكاء الاصطناعي وتطوره التاريخي.\n\n• التمييز بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق.\n\n• التعرف إلى الذكاء الرمزي والذكاء القائم على البيانات وتمثيل المعرفة.\n\n• فهم المكونات الأساسية لأنظمة الذكاء الاصطناعي ودورة عملها.\n\n• معرفة دور البيانات في تدريب الأنظمة الذكية وتقييمها.\n\n• تقييم قدرات الذكاء الاصطناعي وحدوده.\n\n• استكشاف تطبيقاته في قطاعات الحياة والعمل.\n\n• فهم قضايا الثقة والمسؤولية والأخلاقيات.\n\n• استشراف مسارات تطور الذكاء الاصطناعي والعالم الذكي.\n\nمحتويات الكتاب — 10 فصول\n\n• ما الذكاء الاصطناعي؟\n\n• رحلة تطور الذكاء الاصطناعي.\n\n• العلاقة بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق.\n\n• الذكاء الرمزي والذكاء القائم على البيانات.\n\n• كيف تعمل أنظمة الذكاء الاصطناعي؟\n\n• البيانات ودورها في بناء الذكاء الاصطناعي.\n\n• قدرات الذكاء الاصطناعي وحدوده.\n\n• تطبيقات الذكاء الاصطناعي في العالم الحقيقي.\n\n• الإنسان والذكاء الاصطناعي: المسؤولية والثقة والأخلاق.\n\n• نحو العالم الذكي ومستقبل الذكاء الاصطناعي.\n\nمعلومات المنتج\n\n• اللغة: العربية.\n\n• التسليم الرقمي: ملف EPUB واحد قابل للتنزيل.\n\n• الإصدار: v3.1 — Scientific & Editorial Review.\n\n• المؤلف: EMAD ALSHAYEB.\n\n• الناشر: HALL OF GREATNESS.\n\nمناسب للقراءة الذاتية والتعلم المنظم لكل من يريد بناء فهم تأسيسي للذكاء الاصطناعي وتطبيقاته وتحدياته.\n\nهذا المنتج كتاب رقمي بصيغة EPUB، وليس دورة فيديو أو شهادة مهنية. لا يوجد شحن مادي.",
+      "product_details": {
+        "author": "EMAD ALSHAYEB",
+        "publisher": "HALL OF GREATNESS",
+        "language": "Arabic",
+        "structure": "10 chapters",
+        "reading_formats": "One EPUB digital book",
+        "files_included": "1 downloadable EPUB file",
+        "delivery": "Instant digital download through Gumroad after purchase",
+        "product_type": "Educational digital book for self-paced learning",
+        "usage": "Personal self-paced reading and learning",
+        "physical_item": "No physical item will be shipped"
+      },
+      "description_source": "Gumroad published product metadata and description; read-only sync",
+      "tags": [
+        "technology",
+        "machine-learning",
+        "digital-book",
+        "ai-education",
+        "ai-course",
+        "arabic-ebook",
+        "deep-learning",
+        "ai-ethics",
+        "ai-basics",
+        "smart-world"
+      ],
+      "currency": "usd",
+      "pay_what_you_want": false,
+      "gumroad_category": "education"
     }
   ],
   "metadata_updated_at": "2026-11-09"

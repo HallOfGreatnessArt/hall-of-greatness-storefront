@@ -27,12 +27,15 @@ TAG_TYPES = {
     "digital-ebook": "ebook",
     "digital-book": "ebook",
     "courses": "course",
+    "digital-lifestyle": "digital-lifestyle",
+    "digital-assets": "digital-lifestyle",
     "course": "course",
     "online-course": "course",
     "educational-course": "course",
     "training": "course",
+    "ai-course": "course",
 }
-CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses"}
+CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses", "digital-lifestyle": "digital-lifestyle"}
 VALID_TYPES = set(CANONICAL_TAG)
 
 
@@ -52,6 +55,10 @@ def normalize_tags(value: object) -> list[str]:
 
 def type_from_tags(tags: list[str]) -> str | None:
     found = {TAG_TYPES[tag] for tag in tags if tag in TAG_TYPES}
+    # Gumroad's "digital-book" tag describes the delivery format, while
+    # "ai-course" explicitly selects the Educational Courses storefront section.
+    if found == {"course", "ebook"} and "ai-course" in tags:
+        return "course"
     if len(found) > 1:
         raise ValueError("Conflicting section tags: " + ", ".join(sorted(found)))
     return next(iter(found), None)
