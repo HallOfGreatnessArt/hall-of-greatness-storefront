@@ -103,15 +103,22 @@ def extract_cover(product: dict) -> str:
 
 
 def extract_permalink(product: dict) -> str:
-    # Prefer Gumroad's public product URL; custom_permalink is only a fallback.
+    # Gumroad's canonical permalink is the stable product identity used by
+    # catalogue records and locale files. A public /l/ URL may contain a
+    # custom checkout alias, so use it only when the canonical field is absent.
+    value = product.get("permalink")
+    if value:
+        return str(value).strip().strip("/")
+    value = product.get("custom_permalink")
+    if value:
+        return str(value).strip().strip("/")
     for key in ("short_url", "url"):
         value = product.get(key)
         if isinstance(value, str):
             path = urlparse(value).path.rstrip("/")
             if "/l/" in path:
                 return path.split("/l/", 1)[1]
-    value = product.get("permalink") or product.get("custom_permalink")
-    return str(value).strip().strip("/") if value else ""
+    return ""
 
 
 def product_url(product: dict, permalink: str) -> str:
