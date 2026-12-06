@@ -6,7 +6,7 @@
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/oubirh",
       "permalink": "oubirh",
       "published": true,
@@ -54,7 +54,7 @@
     },
     {
       "name": "EGYPTIAN & COPTIC HERITAGE",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/hqpird",
       "permalink": "hqpird",
       "published": true,
@@ -97,7 +97,7 @@
     },
     {
       "name": "THE HUMANITY LEGACY",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/wdtvt",
       "permalink": "wdtvt",
       "published": true,
@@ -147,9 +147,9 @@
     },
     {
       "name": "THE ART OF STILLNESS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFSTILLNESS",
-      "permalink": "THEARTOFSTILLNESS",
+      "permalink": "mxrljy",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -183,14 +183,14 @@
       "currency": "usd",
       "product_id": "wj4gNMirvXquIeWmECmiMw==",
       "permalink_aliases": [
-        "mxrljy"
+        "THEARTOFSTILLNESS"
       ]
     },
     {
       "name": "GEOMETRY OF ELEGANCE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/GEOMETRYOFELEGANCE",
-      "permalink": "GEOMETRYOFELEGANCE",
+      "permalink": "gusqyc",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -224,14 +224,14 @@
       "currency": "usd",
       "product_id": "glzkebBPKZiPgtHCIA9v3w==",
       "permalink_aliases": [
-        "gusqyc"
+        "GEOMETRYOFELEGANCE"
       ]
     },
     {
       "name": "CITIES OF TOMORROW Where Innovation Meets Imagination",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/CITIESOFTOMORROW",
-      "permalink": "CITIESOFTOMORROW",
+      "permalink": "aenwi",
       "published": true,
       "is_bundle": false,
       "category": "Global",
@@ -265,14 +265,14 @@
       "currency": "usd",
       "product_id": "dAdzbPqi4OgYp668dj-_yg==",
       "permalink_aliases": [
-        "aenwi"
+        "CITIESOFTOMORROW"
       ]
     },
     {
       "name": "NATURE'S MAJESTY The Timeless Beauty of Nature",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/NATURESMAJESTY",
-      "permalink": "NATURESMAJESTY",
+      "permalink": "gynmhv",
       "published": true,
       "is_bundle": false,
       "category": "Global",
@@ -306,14 +306,14 @@
       "currency": "usd",
       "product_id": "p2ThfN_ui21j0HR5yrnw1Q==",
       "permalink_aliases": [
-        "gynmhv"
+        "NATURESMAJESTY"
       ]
     },
     {
       "name": "MEDITERRANEAN DREAMS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/MEDITERRANEANDREAMS",
-      "permalink": "MEDITERRANEANDREAMS",
+      "permalink": "jrsgce",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -347,14 +347,14 @@
       "currency": "usd",
       "product_id": "4bf8N8pNQcYCO-2uSaQLNQ==",
       "permalink_aliases": [
-        "jrsgce"
+        "MEDITERRANEANDREAMS"
       ]
     },
     {
       "name": "SILENT HORIZONS .",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/SILENTHORIZONS",
-      "permalink": "SILENTHORIZONS",
+      "permalink": "ukxrmq",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -388,14 +388,14 @@
       "currency": "usd",
       "product_id": "htNNjnS6pehD2h3lcvjO7Q==",
       "permalink_aliases": [
-        "ukxrmq"
+        "SILENTHORIZONS"
       ]
     },
     {
       "name": "GOLDEN FLOW The Art of Timeless Luxury",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/GOLDENFLOW",
-      "permalink": "GOLDENFLOW",
+      "permalink": "yhkokf",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -429,12 +429,12 @@
       "currency": "usd",
       "product_id": "alDU8UF_hssFazdYlbc2Kw==",
       "permalink_aliases": [
-        "yhkokf"
+        "GOLDENFLOW"
       ]
     },
     {
       "name": "BEYOND THE UNIVERSE 🌏",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/nxkxyq",
       "permalink": "nxkxyq",
       "published": true,
@@ -472,9 +472,9 @@
     },
     {
       "name": "A Shelter of Love ♥",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AShelterofLove",
-      "permalink": "AShelterofLove",
+      "permalink": "mzlqxg",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -508,12 +508,12 @@
       "currency": "usd",
       "product_id": "kRR9KVvKUe0GCeC8zyd-zg==",
       "permalink_aliases": [
-        "mzlqxg"
+        "AShelterofLove"
       ]
     },
     {
       "name": "The Celestial Garden – A Dance Beneath the Moon",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/etqsav",
       "permalink": "etqsav",
       "published": true,
@@ -551,9 +551,9 @@
     },
     {
       "name": "THE GOLDEN VEIL OF SERENITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheGoldenVeilofSerenity",
-      "permalink": "TheGoldenVeilofSerenity",
+      "permalink": "vwrllor",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -587,12 +587,12 @@
       "currency": "usd",
       "product_id": "c7I8MRNqlxK9bKAdOGZ47w==",
       "permalink_aliases": [
-        "vwrllor"
+        "TheGoldenVeilofSerenity"
       ]
     },
     {
       "name": "THE HAND THAT HOLDS TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/gkwadk",
       "permalink": "gkwadk",
       "published": true,
@@ -630,9 +630,9 @@
     },
     {
       "name": "THE GOLDEN THREAD OF HUMANITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGOLDENTHREADOFHUMANITY",
-      "permalink": "THEGOLDENTHREADOFHUMANITY",
+      "permalink": "rglfun",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -665,14 +665,14 @@
       "currency": "usd",
       "product_id": "EI7LwXyNx3_Xb0Fl2yJCnw==",
       "permalink_aliases": [
-        "rglfun"
+        "THEGOLDENTHREADOFHUMANITY"
       ]
     },
     {
       "name": "ROOTS OF TENDERNESS ♥",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ROOTSOFTENDERNESS",
-      "permalink": "ROOTSOFTENDERNESS",
+      "permalink": "cotnkm",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -706,14 +706,14 @@
       "currency": "usd",
       "product_id": "wszyWpOMZIUnzacb9V2K_A==",
       "permalink_aliases": [
-        "cotnkm"
+        "ROOTSOFTENDERNESS"
       ]
     },
     {
       "name": "AURELLE 👑",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AURELLE",
-      "permalink": "AURELLE",
+      "permalink": "kaztbw",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -747,14 +747,14 @@
       "currency": "usd",
       "product_id": "CXlTJ6bSWMMJHX665xjwmg==",
       "permalink_aliases": [
-        "kaztbw"
+        "AURELLE"
       ]
     },
     {
       "name": "THE ART OF INNER PEACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFINNERPEACE",
-      "permalink": "THEARTOFINNERPEACE",
+      "permalink": "cuitvq",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -788,14 +788,14 @@
       "currency": "usd",
       "product_id": "qyeKXlkfLUTNezu_rcHZ0Q==",
       "permalink_aliases": [
-        "cuitvq"
+        "THEARTOFINNERPEACE"
       ]
     },
     {
       "name": "SERENITY 🤍",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/SERENITY",
-      "permalink": "SERENITY",
+      "permalink": "rabhc",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -829,14 +829,14 @@
       "currency": "usd",
       "product_id": "pcBbcoq0oPSBIWJw1HrrzA==",
       "permalink_aliases": [
-        "rabhc"
+        "SERENITY"
       ]
     },
     {
       "name": "THE TREE THAT REFUSED TO DIE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THETREETHATREFUSEDTODIE",
-      "permalink": "THETREETHATREFUSEDTODIE",
+      "permalink": "ycltf",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -870,12 +870,12 @@
       "currency": "usd",
       "product_id": "ZQuipQZetGbc4T9ftvsbMA==",
       "permalink_aliases": [
-        "ycltf"
+        "THETREETHATREFUSEDTODIE"
       ]
     },
     {
       "name": "THE LIGHT WE LEAVE EACH OTHER 🕯",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/bctcdz",
       "permalink": "bctcdz",
       "published": true,
@@ -913,7 +913,7 @@
     },
     {
       "name": "A STAIRWAY OF HANDS ✊️",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/msuzc",
       "permalink": "msuzc",
       "published": true,
@@ -951,9 +951,9 @@
     },
     {
       "name": "THE LEGACY OF GENERATIONS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELEGACYOFGENERATIONS",
-      "permalink": "THELEGACYOFGENERATIONS",
+      "permalink": "tzlsv",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -987,14 +987,14 @@
       "currency": "usd",
       "product_id": "X9viRl9Kq20gr5UqjLbkIA==",
       "permalink_aliases": [
-        "tzlsv"
+        "THELEGACYOFGENERATIONS"
       ]
     },
     {
       "name": "The Mediterranean Muse",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheMediterraneanMuse",
-      "permalink": "TheMediterraneanMuse",
+      "permalink": "bgqxwm",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -1028,14 +1028,14 @@
       "currency": "usd",
       "product_id": "ZreM3dQaZTStkTIjpaRG_A==",
       "permalink_aliases": [
-        "bgqxwm"
+        "TheMediterraneanMuse"
       ]
     },
     {
       "name": "Last Cry of Earth 🌏",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/LastCryofEarth",
-      "permalink": "LastCryofEarth",
+      "permalink": "aedllm",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -1069,14 +1069,14 @@
       "currency": "usd",
       "product_id": "XZOtlFanKB9RH2zBN8kx7A==",
       "permalink_aliases": [
-        "aedllm"
+        "LastCryofEarth"
       ]
     },
     {
       "name": "THE GOLDEN GAZE 👁",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheGoldenGaze",
-      "permalink": "TheGoldenGaze",
+      "permalink": "smuewa",
       "published": true,
       "is_bundle": false,
       "category": "Heritage",
@@ -1110,14 +1110,14 @@
       "currency": "usd",
       "product_id": "X3c9WPiB7UiVpRjdQ1O0VA==",
       "permalink_aliases": [
-        "smuewa"
+        "TheGoldenGaze"
       ]
     },
     {
       "name": "The Queen Of The Nile 👑",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheQueenOfTheNile",
-      "permalink": "TheQueenOfTheNile",
+      "permalink": "jzjbrg",
       "published": true,
       "is_bundle": false,
       "category": "Heritage",
@@ -1151,14 +1151,14 @@
       "currency": "usd",
       "product_id": "DiQpi27TChh1ASqbU-3wGw==",
       "permalink_aliases": [
-        "jzjbrg"
+        "TheQueenOfTheNile"
       ]
     },
     {
       "name": "The Coptic Soul of Egypt",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheCopticSoulofEgypt",
-      "permalink": "TheCopticSoulofEgypt",
+      "permalink": "csyqhm",
       "published": true,
       "is_bundle": false,
       "category": "Heritage",
@@ -1192,14 +1192,14 @@
       "currency": "usd",
       "product_id": "51-86X1lLViB3_2q8JUKRg==",
       "permalink_aliases": [
-        "csyqhm"
+        "TheCopticSoulofEgypt"
       ]
     },
     {
       "name": "THE NILE'S ETERNAL GRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THENILESETERNALGRACE",
-      "permalink": "THENILESETERNALGRACE",
+      "permalink": "jvffaq",
       "published": true,
       "is_bundle": false,
       "category": "Heritage",
@@ -1231,14 +1231,14 @@
       "currency": "usd",
       "product_id": "vSJUBqBSsD7-3Ia7JsXlNA==",
       "permalink_aliases": [
-        "jvffaq"
+        "THENILESETERNALGRACE"
       ]
     },
     {
       "name": "A BOND BEYOND WORDS The Beauty of Unconditional Love",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ABONDBEYONDWORDS",
-      "permalink": "ABONDBEYONDWORDS",
+      "permalink": "kjclzu",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -1273,12 +1273,12 @@
       "currency": "usd",
       "product_id": "fXSmNhJYvm4UPQVlg5WWpQ==",
       "permalink_aliases": [
-        "kjclzu"
+        "ABONDBEYONDWORDS"
       ]
     },
     {
       "name": "GLOBAL ART & IMAGINATION | Six-Work Digital Art Bundle",
-      "price_usd": 10.0,
+      "price_usd": 10,
       "url": "https://alshayebemad.gumroad.com/l/xvccaj",
       "permalink": "xvccaj",
       "published": true,
@@ -1327,9 +1327,9 @@
     },
     {
       "name": "ETERNAL EGYPT The Timeless Spirit of an Ancient Civilization",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/EternalEgypt",
-      "permalink": "EternalEgypt",
+      "permalink": "wjxgxb",
       "published": true,
       "is_bundle": false,
       "category": "Heritage",
@@ -1366,14 +1366,14 @@
       "currency": "usd",
       "product_id": "oWtmV8IRL3RmX4ATGhIEPA==",
       "permalink_aliases": [
-        "wjxgxb"
+        "EternalEgypt"
       ]
     },
     {
       "name": "THE CLOCKMAKER'S DREAM",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THECLOCKMAKERSDREAM",
-      "permalink": "THECLOCKMAKERSDREAM",
+      "permalink": "fgdpqp",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -1405,14 +1405,14 @@
       "currency": "usd",
       "product_id": "UP5kD2tlmbDZWELdIixVLA==",
       "permalink_aliases": [
-        "fgdpqp"
+        "THECLOCKMAKERSDREAM"
       ]
     },
     {
       "name": "THE FIRST LIGHT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/TheFirstLight",
-      "permalink": "TheFirstLight",
+      "permalink": "ngqan",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1446,14 +1446,14 @@
       "currency": "usd",
       "product_id": "Ji6GsAAcE69Jd3vheuZJJQ==",
       "permalink_aliases": [
-        "ngqan"
+        "TheFirstLight"
       ]
     },
     {
       "name": "A PRAYER FOR TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/APRAYERFORTOMORROW",
-      "permalink": "APRAYERFORTOMORROW",
+      "permalink": "wgojq",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1487,14 +1487,14 @@
       "currency": "usd",
       "product_id": "5YC4oGUduoeuEdPkEidUtw==",
       "permalink_aliases": [
-        "wgojq"
+        "APRAYERFORTOMORROW"
       ]
     },
     {
       "name": "AHLAN RAMADAN 🌙",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AhlanRamadan",
-      "permalink": "AhlanRamadan",
+      "permalink": "gljhyf",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1529,14 +1529,14 @@
       "currency": "usd",
       "product_id": "hJC1i7ftv4cppNrHhVpdGg==",
       "permalink_aliases": [
-        "gljhyf"
+        "AhlanRamadan"
       ]
     },
     {
       "name": "THE COURAGE TO BEGIN AGAIN",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THECOURAGETOBEGINAGAIN",
-      "permalink": "THECOURAGETOBEGINAGAIN",
+      "permalink": "dveiqu",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1570,14 +1570,14 @@
       "currency": "usd",
       "product_id": "py_ng-K7AGDR8p2vaQR4JQ==",
       "permalink_aliases": [
-        "dveiqu"
+        "THECOURAGETOBEGINAGAIN"
       ]
     },
     {
       "name": "A WORLD BUILT ON KINDNESS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AWORLDBUILTONKINDNESS",
-      "permalink": "AWORLDBUILTONKINDNESS",
+      "permalink": "bqgrph",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1611,14 +1611,14 @@
       "currency": "usd",
       "product_id": "ZFKZikpYwHDkBSRfKrm-kw==",
       "permalink_aliases": [
-        "bqgrph"
+        "AWORLDBUILTONKINDNESS"
       ]
     },
     {
       "name": "THE LAST EMBRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELASTEMBRACE",
-      "permalink": "THELASTEMBRACE",
+      "permalink": "wpottc",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1653,14 +1653,14 @@
       "currency": "usd",
       "product_id": "MH7UC2d0lIa7cwOKbLpjXg==",
       "permalink_aliases": [
-        "wpottc"
+        "THELASTEMBRACE"
       ]
     },
     {
       "name": "THE TREE OF FAITH",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THETREEOFFAITH",
-      "permalink": "THETREEOFFAITH",
+      "permalink": "lvrxre",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1694,14 +1694,14 @@
       "currency": "usd",
       "product_id": "c7DR3I7dj5Yffv3zHS2uLw==",
       "permalink_aliases": [
-        "lvrxre"
+        "THETREEOFFAITH"
       ]
     },
     {
       "name": "PLANTING TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/PLANTINGTOMORROW",
-      "permalink": "PLANTINGTOMORROW",
+      "permalink": "csytag",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1735,14 +1735,14 @@
       "currency": "usd",
       "product_id": "xTUw41Rot6lzAdjvODRSoA==",
       "permalink_aliases": [
-        "csytag"
+        "PLANTINGTOMORROW"
       ]
     },
     {
       "name": "THE BRIDGE OF HOPE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEBRIDGEOFHOPE",
-      "permalink": "THEBRIDGEOFHOPE",
+      "permalink": "dtgnt",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1776,14 +1776,14 @@
       "currency": "usd",
       "product_id": "Vw6lduPsgOnLEwrLFDPVeg==",
       "permalink_aliases": [
-        "dtgnt"
+        "THEBRIDGEOFHOPE"
       ]
     },
     {
       "name": "A WORLD BLESSED WITH PEACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AWORLDBLESSEDWITHPEACE",
-      "permalink": "AWORLDBLESSEDWITHPEACE",
+      "permalink": "mfpenw",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1817,14 +1817,14 @@
       "currency": "usd",
       "product_id": "C-_RRU76WuCzt8SREtwOnA==",
       "permalink_aliases": [
-        "mfpenw"
+        "AWORLDBLESSEDWITHPEACE"
       ]
     },
     {
       "name": "THE DOOR OF MERCY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEDOOROFMERCY",
-      "permalink": "THEDOOROFMERCY",
+      "permalink": "oyzmq",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1858,14 +1858,14 @@
       "currency": "usd",
       "product_id": "MVYBez97Llpof3ZGd1EjVw==",
       "permalink_aliases": [
-        "oyzmq"
+        "THEDOOROFMERCY"
       ]
     },
     {
       "name": "THE GIFT OF ANOTHER DAY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGIFTOFANOTHERDAY",
-      "permalink": "THEGIFTOFANOTHERDAY",
+      "permalink": "ygyyhg",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1899,14 +1899,14 @@
       "currency": "usd",
       "product_id": "Wp7kE0QUXCNlJKHv-vFIvg==",
       "permalink_aliases": [
-        "ygyyhg"
+        "THEGIFTOFANOTHERDAY"
       ]
     },
     {
       "name": "THE WORLD WE PRAY FOR",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEWORLDWEPRAYFOR",
-      "permalink": "THEWORLDWEPRAYFOR",
+      "permalink": "dovnhc",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1940,14 +1940,14 @@
       "currency": "usd",
       "product_id": "ppDMg6oIWGSDbh2yze0d9g==",
       "permalink_aliases": [
-        "dovnhc"
+        "THEWORLDWEPRAYFOR"
       ]
     },
     {
       "name": "THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/THEAIPOWERGAME",
-      "permalink": "THEAIPOWERGAME",
+      "permalink": "isbsay",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -1979,14 +1979,14 @@
       "currency": "usd",
       "product_id": "rY4PnUT0tfE7HwMU1-PUhw==",
       "permalink_aliases": [
-        "isbsay"
+        "THEAIPOWERGAME"
       ]
     },
     {
       "name": "THE LAST LIBRARY OF HUMANITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELASTLIBRARYOFHUMANITY",
-      "permalink": "THELASTLIBRARYOFHUMANITY",
+      "permalink": "xqeqaf",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2021,14 +2021,14 @@
       "currency": "usd",
       "product_id": "TvPbqKqeDhf8G3KuvezZNQ==",
       "permalink_aliases": [
-        "xqeqaf"
+        "THELASTLIBRARYOFHUMANITY"
       ]
     },
     {
       "name": "THE ARCHITECTURE OF SILENCE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARCHITECTUREOFSILENCE",
-      "permalink": "THEARCHITECTUREOFSILENCE",
+      "permalink": "auccyj",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2063,12 +2063,12 @@
       "currency": "usd",
       "product_id": "znpBmyO_LAA17_O_7Xwt9A==",
       "permalink_aliases": [
-        "auccyj"
+        "THEARCHITECTUREOFSILENCE"
       ]
     },
     {
       "name": "THE GARDEN OF IMPOSSIBLE FLOWERS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/lgrqvk",
       "permalink": "lgrqvk",
       "published": true,
@@ -2107,7 +2107,7 @@
     },
     {
       "name": "JAZZ AFTER MIDNIGHT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/bdtgaq",
       "permalink": "bdtgaq",
       "published": true,
@@ -2146,9 +2146,9 @@
     },
     {
       "name": "THE HANDS THAT HEAL THE WORLD",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEHANDSTHATHEALTHEWORLD",
-      "permalink": "THEHANDSTHATHEALTHEWORLD",
+      "permalink": "hjheeq",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2183,14 +2183,14 @@
       "currency": "usd",
       "product_id": "1yOEBcLX-Ratm_GaEQGMag==",
       "permalink_aliases": [
-        "hjheeq"
+        "THEHANDSTHATHEALTHEWORLD"
       ]
     },
     {
       "name": "WHEN HUMANITY BECOMES ONE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/WHENHUMANITYBECOMESONE",
-      "permalink": "WHENHUMANITYBECOMESONE",
+      "permalink": "pfpru",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2224,14 +2224,14 @@
       "currency": "usd",
       "product_id": "tL0b1hVIiAIKgOFXKMurRw==",
       "permalink_aliases": [
-        "pfpru"
+        "WHENHUMANITYBECOMESONE"
       ]
     },
     {
       "name": "THE GUARDIANS OF TOMORROW",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGUARDIANSOFTOMORROW",
-      "permalink": "THEGUARDIANSOFTOMORROW",
+      "permalink": "frjnal",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2266,14 +2266,14 @@
       "currency": "usd",
       "product_id": "gQ-_zj1LLnZrvpgRVDLDGg==",
       "permalink_aliases": [
-        "frjnal"
+        "THEGUARDIANSOFTOMORROW"
       ]
     },
     {
       "name": "A THOUSAND HEARTS, ONE HOPE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ATHOUSANDHEARTSONEHOPE",
-      "permalink": "ATHOUSANDHEARTSONEHOPE",
+      "permalink": "pmfah",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2308,14 +2308,14 @@
       "currency": "usd",
       "product_id": "c2v4t2POJfTDZJXlxPchfg==",
       "permalink_aliases": [
-        "pmfah"
+        "ATHOUSANDHEARTSONEHOPE"
       ]
     },
     {
       "name": "THE SILENT HEROES",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THESILENTHEROES",
-      "permalink": "THESILENTHEROES",
+      "permalink": "aaiaau",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2350,14 +2350,14 @@
       "currency": "usd",
       "product_id": "U4_ji0oY8-0ecz1LbY11QA==",
       "permalink_aliases": [
-        "aaiaau"
+        "THESILENTHEROES"
       ]
     },
     {
       "name": "THE BRIDGE OF A THOUSAND SOULS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEBRIDGEOFATHOUSANDSOULS",
-      "permalink": "THEBRIDGEOFATHOUSANDSOULS",
+      "permalink": "sngdim",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2391,14 +2391,14 @@
       "currency": "usd",
       "product_id": "1DwG1iurYcuK1GgKI73cfg==",
       "permalink_aliases": [
-        "sngdim"
+        "THEBRIDGEOFATHOUSANDSOULS"
       ]
     },
     {
       "name": "THE LIGHT BETWEEN GENERATIONS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THELIGHTBETWEENGENERATIONS",
-      "permalink": "THELIGHTBETWEENGENERATIONS",
+      "permalink": "kmnqsqe",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2433,12 +2433,12 @@
       "currency": "usd",
       "product_id": "etRn_hlHhUHnAZpajCNCCg==",
       "permalink_aliases": [
-        "kmnqsqe"
+        "THELIGHTBETWEENGENERATIONS"
       ]
     },
     {
       "name": "THE GUIDING STAR",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/wcgqob",
       "permalink": "wcgqob",
       "published": true,
@@ -2476,9 +2476,9 @@
     },
     {
       "name": "THE AI BLACK BOX",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/Theaiblackbox",
-      "permalink": "Theaiblackbox",
+      "permalink": "qsznm",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2510,14 +2510,14 @@
       "currency": "usd",
       "product_id": "79yd7jyexODACUFlHMtYzg==",
       "permalink_aliases": [
-        "qsznm"
+        "Theaiblackbox"
       ]
     },
     {
       "name": "THE HUMANITY TEST",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/TheHumanityTest",
-      "permalink": "TheHumanityTest",
+      "permalink": "wdwtbf",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2549,14 +2549,14 @@
       "currency": "usd",
       "product_id": "lercTJf7VOGMGJBFzBY5sw==",
       "permalink_aliases": [
-        "wdwtbf"
+        "TheHumanityTest"
       ]
     },
     {
       "name": "THE ALGORITHM EMPIRE",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/THEALGORITHMEMPIRE",
-      "permalink": "THEALGORITHMEMPIRE",
+      "permalink": "ylxtub",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2588,14 +2588,14 @@
       "currency": "usd",
       "product_id": "YUeb8io0HAxxwyJyGJcj_w==",
       "permalink_aliases": [
-        "ylxtub"
+        "THEALGORITHMEMPIRE"
       ]
     },
     {
       "name": "THE LAST JOB",
-      "price_usd": 7.0,
+      "price_usd": 7,
       "url": "https://alshayebemad.gumroad.com/l/THELASTJOB",
-      "permalink": "THELASTJOB",
+      "permalink": "qccitx",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -2627,14 +2627,14 @@
       "currency": "usd",
       "product_id": "K6DM7xWtceYKQMShd7D07A==",
       "permalink_aliases": [
-        "qccitx"
+        "THELASTJOB"
       ]
     },
     {
       "name": "THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION",
-      "price_usd": 15.0,
+      "price_usd": 15,
       "url": "https://alshayebemad.gumroad.com/l/THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION",
-      "permalink": "THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION",
+      "permalink": "wydjxz",
       "published": true,
       "is_bundle": true,
       "category": "E-Book Collection",
@@ -2679,14 +2679,14 @@
       "currency": "usd",
       "product_id": "qWtAJywZX6nv0urFCKus2Q==",
       "permalink_aliases": [
-        "wydjxz"
+        "THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION"
       ]
     },
     {
       "name": "ROOTED IN LIGHT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ROOTEDINLIGHT",
-      "permalink": "ROOTEDINLIGHT",
+      "permalink": "padpwr",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -2723,14 +2723,14 @@
       "currency": "usd",
       "product_id": "nsFWGc7CRoKwtBrRiVm2bw==",
       "permalink_aliases": [
-        "padpwr"
+        "ROOTEDINLIGHT"
       ]
     },
     {
       "name": "THE PATH OF GRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEPATHOFGRACE",
-      "permalink": "THEPATHOFGRACE",
+      "permalink": "uprzbi",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -2767,14 +2767,14 @@
       "currency": "usd",
       "product_id": "UvVuEEmFe7XfszZCpCrMXA==",
       "permalink_aliases": [
-        "uprzbi"
+        "THEPATHOFGRACE"
       ]
     },
     {
       "name": "WHERE HOPE TAKES ROOT",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/WHEREHOPETAKESROOT",
-      "permalink": "WHEREHOPETAKESROOT",
+      "permalink": "kwwilq",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -2811,14 +2811,14 @@
       "currency": "usd",
       "product_id": "7mqLkqMNV2Df8un_Q3bKqA==",
       "permalink_aliases": [
-        "kwwilq"
+        "WHEREHOPETAKESROOT"
       ]
     },
     {
       "name": "BEYOND THE SILENCE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/BEYONDTHESILENCE",
-      "permalink": "BEYONDTHESILENCE",
+      "permalink": "qppmkg",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -2855,14 +2855,14 @@
       "currency": "usd",
       "product_id": "tyC25t_lV8I5yFL-7FZ_gw==",
       "permalink_aliases": [
-        "qppmkg"
+        "BEYONDTHESILENCE"
       ]
     },
     {
       "name": "WHERE THE EARTH REMEMBERS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/WHERETHEEARTHREMEMBERS",
-      "permalink": "WHERETHEEARTHREMEMBERS",
+      "permalink": "axwtec",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -2899,14 +2899,14 @@
       "currency": "usd",
       "product_id": "zntUmxdgQdnYA3-CidffCg==",
       "permalink_aliases": [
-        "axwtec"
+        "WHERETHEEARTHREMEMBERS"
       ]
     },
     {
       "name": "AZURE WHISPER | Blue Printable Wall Art",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/AZUREWHISPER",
-      "permalink": "AZUREWHISPER",
+      "permalink": "mstqgf",
       "published": true,
       "is_bundle": false,
       "category": "Elegance",
@@ -2943,14 +2943,14 @@
       "currency": "usd",
       "product_id": "wt4eexFQlbtiyRv4TqGsVg==",
       "permalink_aliases": [
-        "mstqgf"
+        "AZUREWHISPER"
       ]
     },
     {
       "name": "A LEGACY IN OUR HANDS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/ALEGACYINOURHANDS",
-      "permalink": "ALEGACYINOURHANDS",
+      "permalink": "yeyujq",
       "published": true,
       "is_bundle": false,
       "category": "Humanity",
@@ -2987,14 +2987,14 @@
       "currency": "usd",
       "product_id": "tMJUDMjef_iLnwXphBr9Wg==",
       "permalink_aliases": [
-        "yeyujq"
+        "ALEGACYINOURHANDS"
       ]
     },
     {
       "name": "THE QUIET EMBRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEQUIETEMBRACE",
-      "permalink": "THEQUIETEMBRACE",
+      "permalink": "idekm",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3030,14 +3030,14 @@
       "currency": "usd",
       "product_id": "tyBdaXvCJB4SrxGkuPbVzA==",
       "permalink_aliases": [
-        "idekm"
+        "THEQUIETEMBRACE"
       ]
     },
     {
       "name": "THE GIFT OF LOVE ♥",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGIFTOFLOVE",
-      "permalink": "THEGIFTOFLOVE",
+      "permalink": "xlyziq",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3073,14 +3073,14 @@
       "currency": "usd",
       "product_id": "PjRWJt0Y9T29_406fTh2UQ==",
       "permalink_aliases": [
-        "xlyziq"
+        "THEGIFTOFLOVE"
       ]
     },
     {
       "name": "THE RISE OF KINDNESS",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THERISEOFKINDNESS",
-      "permalink": "THERISEOFKINDNESS",
+      "permalink": "mpjth",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3116,14 +3116,14 @@
       "currency": "usd",
       "product_id": "Yp3XJ3R9XAdl_VWJfZpN1A==",
       "permalink_aliases": [
-        "mpjth"
+        "THERISEOFKINDNESS"
       ]
     },
     {
       "name": "THE SANCTUARY OF LOVE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THESANCTUARYOFLOVE",
-      "permalink": "THESANCTUARYOFLOVE",
+      "permalink": "hlwczy",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3159,14 +3159,14 @@
       "currency": "usd",
       "product_id": "Fut-ItGom9k2E5J0L2B4vw==",
       "permalink_aliases": [
-        "hlwczy"
+        "THESANCTUARYOFLOVE"
       ]
     },
     {
       "name": "THE EMBRACE OF ETERNITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEEMBRACEOFETERNITY",
-      "permalink": "THEEMBRACEOFETERNITY",
+      "permalink": "rlvhbo",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3202,14 +3202,14 @@
       "currency": "usd",
       "product_id": "JGwoTRpp7PqTAszJ4AX9Xg==",
       "permalink_aliases": [
-        "rlvhbo"
+        "THEEMBRACEOFETERNITY"
       ]
     },
     {
       "name": "HARMONY IN MOTION",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/HARMONYINMOTION",
-      "permalink": "HARMONYINMOTION",
+      "permalink": "kvdyrb",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3245,14 +3245,14 @@
       "currency": "usd",
       "product_id": "dDBpphdL4yEGau2yn_THPQ==",
       "permalink_aliases": [
-        "kvdyrb"
+        "HARMONYINMOTION"
       ]
     },
     {
       "name": "THE AWAKENING OF GRACE",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEAWAKENINGOFGRACE",
-      "permalink": "THEAWAKENINGOFGRACE",
+      "permalink": "utvkva",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3288,14 +3288,14 @@
       "currency": "usd",
       "product_id": "c2fVRABANak-VJcu-hTg9g==",
       "permalink_aliases": [
-        "utvkva"
+        "THEAWAKENINGOFGRACE"
       ]
     },
     {
       "name": "THE ART OF LIFTING EACH OTHER",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEARTOFLIFTINGEACHOTHER",
-      "permalink": "THEARTOFLIFTINGEACHOTHER",
+      "permalink": "nmewgt",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3331,14 +3331,14 @@
       "currency": "usd",
       "product_id": "oqhGDvJDWf35cTOIqE3sfA==",
       "permalink_aliases": [
-        "nmewgt"
+        "THEARTOFLIFTINGEACHOTHER"
       ]
     },
     {
       "name": "THE GOLDEN THREAD OF CONNECTION",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/THEGOLDENTHREADOFCONNECTION",
-      "permalink": "THEGOLDENTHREADOFCONNECTION",
+      "permalink": "gadozo",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3374,14 +3374,14 @@
       "currency": "usd",
       "product_id": "mrz65Wkuhn0OsIzB-TLP0g==",
       "permalink_aliases": [
-        "gadozo"
+        "THEGOLDENTHREADOFCONNECTION"
       ]
     },
     {
       "name": "EMBRACE OF ETERNITY",
-      "price_usd": 2.0,
+      "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/EMBRACEOFETERNITY",
-      "permalink": "EMBRACEOFETERNITY",
+      "permalink": "dynbtp",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3417,14 +3417,14 @@
       "currency": "usd",
       "product_id": "SDXFpRj0T42cF8bdFR9nMA==",
       "permalink_aliases": [
-        "dynbtp"
+        "EMBRACEOFETERNITY"
       ]
     },
     {
       "name": "THE FINAL FRONTIER | AI & Future of Humanity Ebook",
       "price_usd": 9.99,
       "url": "https://alshayebemad.gumroad.com/l/TheFinalFrontier",
-      "permalink": "TheFinalFrontier",
+      "permalink": "bfkoa",
       "published": true,
       "is_bundle": false,
       "bundle_contents": [],
@@ -3456,12 +3456,12 @@
       "content_type": "ebook",
       "product_id": "S7wn5G9P1QdkWzdHSEMXeg==",
       "permalink_aliases": [
-        "bfkoa"
+        "TheFinalFrontier"
       ]
     },
     {
       "name": "Luxury Phone Wallpapers & Custom App Icons",
-      "price_usd": 6.0,
+      "price_usd": 6,
       "url": "https://alshayebemad.gumroad.com/l/4KLuxuryWallpapersCustomAppIcons",
       "permalink": "4KLuxuryWallpapersCustomAppIcons",
       "published": true,
@@ -3492,7 +3492,7 @@
     {
       "name": "THE ROYAL DIGITAL EXPERIENCE — Signature Collection",
       "product_id": "VR1tq-7u_v1j9TTH5pDT_w==",
-      "price_usd": 6.0,
+      "price_usd": 6,
       "url": "https://alshayebemad.gumroad.com/l/THEROYALDIGITALEXPERIENCE",
       "permalink": "THEROYALDIGITALEXPERIENCE",
       "published": true,
