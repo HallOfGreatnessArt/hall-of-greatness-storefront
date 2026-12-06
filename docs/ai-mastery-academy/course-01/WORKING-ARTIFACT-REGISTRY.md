@@ -440,3 +440,14 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Publication blocker: bibliography entries remain partly generic report families/placeholders; exact editions, dates, URLs and page/table evidence must be added and verified before publication. Numerical/time-bound claims also require dated, scoped sources.
 - Batch record: `BATCH-33-CH10-FUTURE-SCENARIOS-AND-CAPSTONE-AUDIT.md`.
 - Item-level answer-key validation, whole-book alignment, Arabic copyedit, and semantic EPUB/navigation/reader QA remain open. No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
+
+## Batch 34 — Unified editable Arabic master assembled
+- Retrieved the ten numbered chapter source files from `source/chapters/` on branch `ai-mastery-course01-v2-planning` and assembled their complete current contents, in chapter order, into:
+  `source/AI_MASTERY_ACADEMY_COURSE01_AR_MASTER_WORKING.md`.
+- Master manuscript commit: `f487dd606891b8c9f476fae5c9567c3fd08323f1`.
+- Approximate source word count (whitespace-delimited, summed per chapter): 33,610 words.
+- Chapter counts at assembly: C1 2,406; C2 2,166; C3 3,557; C4 3,083; C5 3,895; C6 4,001; C7 3,699; C8 3,635; C9 3,959; C10 3,209.
+- The master includes provenance comments with the source blob SHA for each chapter. The source chapter files remain separately preserved and are not replaced by the master.
+- This is a first editable assembly, not a fully integrated/revised edition: no comprehensive deduplication, reflow, front/back matter completion, answer-key audit, exact reference validation, or typography/RTL QA is certified.
+- The standalone neural-networks/deep-learning source remains preserved as a supplementary source; its selected content had previously been integrated into Chapter 3 and it is not counted as an eleventh chapter.
+- No EPUB/PDF/customer ZIP generated. No release gate closed. Commercial status remains NOT APPROVED FOR SALE.
