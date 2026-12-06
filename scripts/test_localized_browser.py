@@ -226,12 +226,16 @@ def test_published_site(browser):
         )
         english_title = page.locator("[data-hog-title]").inner_text().strip()
         assert english_title, f"{slug}: published English title is empty"
-        page.select_option("#hog-page-language", "ar")
-        wait_language(page, "ar", "rtl")
         locale_product = ARABIC["products"].get(slug)
         if not locale_product:
+            # Do not switch the shared browser context to Arabic for a product
+            # that has no genuine Arabic product content. The saved preference
+            # persists across navigations and would otherwise make the next
+            # product load in Arabic before its English-baseline assertion.
             print(f"NO ARABIC PRODUCT LOCALE: {slug}; verified the published English page without inventing translated content.")
             continue
+        page.select_option("#hog-page-language", "ar")
+        wait_language(page, "ar", "rtl")
         expected_title = locale_product["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
         assert actual_title == expected_title, f"{slug}: expected Arabic title {expected_title!r}, got {actual_title!r}"
