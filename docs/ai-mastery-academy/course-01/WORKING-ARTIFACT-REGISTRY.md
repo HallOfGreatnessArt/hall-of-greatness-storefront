@@ -412,3 +412,13 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Chapter 7 Markdown heading structure does not prove semantic XHTML/EPUB heading correctness. The prior EPUB semantic-heading issue remains open for canonical EPUB rebuild and reader/package validation.
 - Batch record: `BATCH-30-CH05-CH07-SCOPE-AND-COHERENCE-AUDIT.md`.
 - No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
+
+## Batch 31 — Chapter 8 applications and impact audit
+- Re-read the current Chapter 8 Markdown source: approximately 3,635 whitespace-delimited words and 12 numbered instructional sections.
+- Confirmed coverage of education, health, business/customer service, industry/logistics, media/creativity and public services; use-case selection; pilot design; measurement; three explicitly educational case studies; one-page pilot template; and transition to operation.
+- Confirmed the chapter distinguishes assistance, recommendation, bounded action and broader autonomy; it includes baseline measures, quality/time/error/cost indicators, human review, edge cases, stop conditions and post-deployment monitoring.
+- The sector examples identify relevant safeguards, including student and health-data privacy, clinical oversight, product-fact verification, industrial safety, media rights and public-service review/appeal.
+- The three case studies are educational examples, not evidence of measured outcomes at real institutions. This qualification must remain in the final copy.
+- Chapter 8 retains sector applications and impact evaluation; Chapter 9 remains responsible for deeper governance, accountability and incident response. No deletion or renumbering was warranted.
+- Batch record: `BATCH-31-CH08-APPLICATIONS-AND-IMPACT-AUDIT.md`.
+- Bibliography/link validation, item-level assessment verification, full Arabic edit, and semantic EPUB heading/navigation QA remain open. No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
