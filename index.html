@@ -802,7 +802,8 @@ const SECTION_TYPES=new Set(["art-decor","ebook","course","digital-lifestyle"]);
 function productCard(p,kind){
  const T=window.HOG_T||((k)=>k),x=window.HOG_PRODUCT?window.HOG_PRODUCT(p):p;
  const label=kind==="ebook"?T("ebookProductType"):kind==="course"?T("courseProductType"):kind==="digital-lifestyle"?T("digitalLifestyleProductType"):T("artProductType");
- const format=kind==="ebook"?T("ebookFormat"):kind==="course"?T("courseFormat"):kind==="digital-lifestyle"?T("digitalLifestyleFormat"):T("artFormat");
+ const isEpubCourse=kind==="course"&&/epub/i.test([p.full_description||"",...Object.values(p.product_details||{})].join(" "));
+ const format=isEpubCourse?T("ebookFormat"):kind==="ebook"?T("ebookFormat"):kind==="course"?T("courseFormat"):kind==="digital-lifestyle"?T("digitalLifestyleFormat"):T("artFormat");
  const action=kind==="ebook"?T("getEbook"):kind==="course"?T("enrollCourse"):kind==="digital-lifestyle"?T("getDigitalLifestyle"):T("buyDownload");
  const detailLabel=T("viewDetails");
  const detail=p.landing_slug?"./landing/"+encodeURIComponent(p.landing_slug)+"/":p.url;
