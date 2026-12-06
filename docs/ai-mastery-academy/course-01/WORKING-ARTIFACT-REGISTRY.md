@@ -392,3 +392,14 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Commit: `8a007f450c9f8f3f36c6e892383227d2258b6783`.
 - Chapter 5: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/05-how-ai-systems-work-ar.md
 - Remaining work: inspect assessment alignment, validate every reference/link, run full Arabic language and terminology pass, and verify the final EPUB's headings/navigation and rendered equations. No commercial release approval.
+
+
+## Batch 29 — Chapter 6 data foundations and governance pass
+- Re-read the Chapter 6 source and confirmed the coverage: data types and sources; quality dimensions; preparation and documentation; labels; train/validation/test splits; leakage; representation and bias; privacy; usage rights; post-deployment data monitoring; delivery-delay case study; applied activity; 10-question assessment with explained key; dataset-governance project; glossary and references.
+- Removed an internal process note about a prior batch-label conflict from the learner-facing chapter. Replaced it with a concise scope note explaining the chapter's relationship to Chapters 3 and 5.
+- Strengthened the test-set independence explanation: repeated use of the test set for model selection or iterative tuning compromises its role as an independent final estimate.
+- Added practical provenance/version record guidance for datasets: source, acquisition date, applicable license and modifications, supporting traceability and appropriate correction/deletion requests where applicable.
+- Chapter 6 is approximately 4,001 whitespace-separated tokens and has 14 numbered major sections. This is a structural count, not final completeness approval.
+- Commit: `9b7a8c15a6ee56be707fbf4cf2758fc864c0d84c`.
+- Chapter 6: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/06-data-in-ai-ar.md
+- Remaining work: validate legal references and licensing statements for intended publication markets; review the assessment against the chapter; run terminology and Arabic editorial pass; verify final EPUB headings/navigation. No commercial release approval.
