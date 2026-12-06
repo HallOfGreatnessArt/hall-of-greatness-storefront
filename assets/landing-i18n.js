@@ -89,6 +89,18 @@ async function init(){
    setText("#course-access .eyebrow","الوصول إلى الدورة");
    setText("#course-access h2","سجّل، ابدأ، وتقدّم");
    setText("#course-access p","تُقدّم تعليمات الوصول إلى الدورة وموادها عبر صفحة المنتج ومواد الشراء. راجع المتطلبات والصيغة والمدة وشروط الوصول قبل الشراء. لا تُشحن مواد تعليمية مادية ما لم يُذكر ذلك صراحة.");
+   const courseSource=[p.full_description||"",...Object.values(p.product_details||{})].join(" ").toLowerCase();
+   if(/epub/.test(courseSource)){
+    const subtitle=document.querySelector("[data-hog-subtitle]");if(subtitle)subtitle.textContent="كتاب تعليمي رقمي بصيغة EPUB من HALL OF GREATNESS";
+    const category=document.querySelector("[data-hog-category]");if(category)category.textContent="كتاب تعليمي رقمي · EPUB";
+    document.querySelectorAll(".hero .btn,.closing .btn").forEach((el,i)=>el.textContent=i===0?"استكشف الكتاب":"ابدأ القراءة");
+    const eyebrow=document.querySelector("#learning-experience .eyebrow");if(eyebrow)eyebrow.textContent="تعلّم ذاتي منظم";
+    const heading=document.querySelector("#learning-experience h2");if(heading)heading.textContent="ابنِ أساسك المعرفي في الذكاء الاصطناعي بالقراءة";
+    const accessEyebrow=document.querySelector("#course-access .eyebrow");if(accessEyebrow)accessEyebrow.textContent="التسليم الرقمي بصيغة EPUB";
+    const accessHeading=document.querySelector("#course-access h2");if(accessHeading)accessHeading.textContent="اشترِ، نزّل، وابدأ القراءة";
+    const accessText=document.querySelector("#course-access p");if(accessText)accessText.textContent="هذا المنتج كتاب رقمي واحد بصيغة EPUB للتعلم الذاتي، وليس دورة فيديو أو شهادة مهنية. بعد الشراء يمكنك تنزيل الكتاب عبر Gumroad وقراءته على جهاز أو تطبيق متوافق. لا يوجد شحن مادي.";
+    const closing=document.querySelector(".closing p");if(closing)closing.textContent="ابدأ رحلتك في فهم الذكاء الاصطناعي من خلال كتاب تعليمي منظم يمكنك قراءته وفق وتيرتك.";
+   }
   }
   document.documentElement.lang=lang;
   const rtl=(registry.find(x=>x.code===lang)||{}).rtl||false;
