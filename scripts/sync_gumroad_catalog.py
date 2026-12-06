@@ -320,12 +320,18 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
                 current["product_id"] = incoming_id
                 changed = True
             if permalink and current.get("permalink") != permalink:
-                previous_permalink = str(current.get("permalink") or "").strip()
+                # Once a product is known, its storefront permalink is a stable
+                # identity shared by landing-page HTML and locale JSON keys.
+                # Gumroad may expose a custom checkout alias as its API permalink;
+                # retain the existing identity and record the incoming value only
+                # as an alias instead of breaking localization references.
                 aliases = current.setdefault("permalink_aliases", [])
-                if previous_permalink and previous_permalink != permalink and previous_permalink not in aliases:
-                    aliases.append(previous_permalink)
-                current["permalink"] = permalink
-                changed = True
+                if permalink not in aliases:
+                    aliases.append(permalink)
+                    changed = True
+                if not current.get("permalink"):
+                    current["permalink"] = permalink
+                    changed = True
             incoming_name = clean_text(product.get("name"))
             if incoming_name and current.get("name") != incoming_name:
                 current["name"] = incoming_name
