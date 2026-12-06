@@ -86,6 +86,19 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(catalog["products"][0]["content_type"], "course")
         self.assertIn("courses", catalog["products"][0]["tags"])
 
+    def test_ai_course_tag_overrides_epub_delivery_format_tag(self):
+        catalog = {"products": [{
+            "permalink": "dcmuye",
+            "published": True,
+            "tags": ["technology", "digital-book", "ai-education", "ai-course", "arabic-ebook"],
+        }]}
+        manifest = {"products": {"dcmuye": {"content_type": "course", "tags": ["courses"]}}}
+        apply_classifications(catalog, manifest)
+        product = catalog["products"][0]
+        self.assertEqual(product["content_type"], "course")
+        self.assertIn("courses", product["tags"])
+        self.assertIn("digital-book", product["tags"])
+
     def test_gumroad_ebook_aliases_are_supported(self):
         for tag in ("ebooks", "digital-ebook", "digital-book"):
             catalog = {"products": [{"permalink": "book-1", "published": True, "tags": [tag]}]}
