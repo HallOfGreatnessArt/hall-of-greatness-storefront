@@ -380,3 +380,15 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Commit: `c65f0637d8e2776151819ddc99a9895aec83251e`.
 - Chapter 4: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/04-symbolic-data-driven-hybrid-ai-ar.md
 - Remaining work: verify every citation and link in the consolidated reference pass; review assessment keys and project rubric; check cross-chapter terminology and editorial consistency. No commercial release approval.
+
+
+## Batch 28 — Chapter 5 system lifecycle and cross-chapter scope review
+- Re-read Chapter 5 and compared its stated scope with Chapters 3, 6, 7, 8 and 9.
+- Refined the section 4 heading to make clear it presents the model-preparation lifecycle inside a complete system, not a second detailed treatment of machine-learning algorithms. Added explicit cross-references to Chapter 3 for learning/neural-network principles and Chapter 6 for data preparation, quality and rights.
+- Clarified that updating a RAG knowledge source does not itself update model weights, and distinguished retrieval from separate training/fine-tuning.
+- Qualified the term “agent”: describe actual autonomy, tools and human intervention rather than treating every single tool call as an autonomous agent. Added explicit approval/confirmation requirements for consequential external actions under application policy.
+- Clarified chapter boundaries: Chapter 5 covers operational monitoring and technical controls; Chapter 7 treats model capability/failure/calibration; Chapter 9 treats wider responsibility, governance and impact assessment.
+- Chapter 5 is approximately 3,895 whitespace-separated tokens, with 12 numbered major sections, a customer-service case study, applied activity, 10-question assessment with explained answer key, project, glossary and references. This is a structural observation, not final approval.
+- Commit: `8a007f450c9f8f3f36c6e892383227d2258b6783`.
+- Chapter 5: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/05-how-ai-systems-work-ar.md
+- Remaining work: inspect assessment alignment, validate every reference/link, run full Arabic language and terminology pass, and verify the final EPUB's headings/navigation and rendered equations. No commercial release approval.
