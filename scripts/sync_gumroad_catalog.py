@@ -291,6 +291,12 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
         str(p.get("permalink", "")).strip().lower(): p
         for p in existing if p.get("permalink")
     }
+    by_alias = {
+        str(alias).strip().lower(): p
+        for p in existing
+        for alias in (p.get("permalink_aliases") or [])
+        if alias
+    }
     by_url = {
         product_identity_url(p.get("url")): p
         for p in existing if product_identity_url(p.get("url"))
@@ -305,6 +311,8 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
         permalink = extract_permalink(product)
         incoming_url = product_identity_url(product_url(product, permalink)) if permalink else ""
         current = by_permalink.get(permalink.strip().lower()) if permalink else None
+        if current is None and permalink:
+            current = by_alias.get(permalink.strip().lower())
         incoming_id = str(product.get("id") or "")
         if current is None and incoming_id:
             current = next((p for p in existing if str(p.get("product_id") or "") == incoming_id), None)
@@ -329,6 +337,7 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
                 if permalink not in aliases:
                     aliases.append(permalink)
                     changed = True
+                by_alias[permalink.strip().lower()] = current
                 if not current.get("permalink"):
                     current["permalink"] = permalink
                     changed = True
@@ -383,6 +392,8 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             continue
         existing.append(record)
         by_permalink[permalink.strip().lower()] = record
+        for alias in record.get("permalink_aliases") or []:
+            by_alias[str(alias).strip().lower()] = record
         record_url_identity = product_identity_url(record.get("url"))
         if record_url_identity:
             by_url[record_url_identity] = record

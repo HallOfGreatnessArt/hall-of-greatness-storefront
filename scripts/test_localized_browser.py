@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -185,8 +186,21 @@ def test_published_site(browser):
     for product in PRODUCTS:
         slug = product["permalink"]
         landing_slug = product["landing_slug"]
-        page.goto(LIVE_BASE + "landing/" + landing_slug + "/", wait_until="domcontentloaded", timeout=60000)
-        page.locator(f"body[data-product-permalink='{slug}']").wait_for(timeout=30000)
+        qa_token = os.environ.get("GITHUB_SHA", "workflow-qa")
+        product_url = LIVE_BASE + "landing/" + landing_slug + "/?hog_qa=" + qa_token
+        page.goto(product_url, wait_until="domcontentloaded", timeout=60000)
+        try:
+            page.wait_for_function(
+                "(expected) => document.body?.dataset.productPermalink === expected",
+                arg=slug,
+                timeout=90000,
+            )
+        except PlaywrightTimeoutError as exc:
+            actual = page.locator("body").get_attribute("data-product-permalink")
+            raise AssertionError(
+                f"{slug}: published landing page did not expose its canonical product permalink "
+                f"after cache-busted reload; actual={actual!r}, url={page.url}"
+            ) from exc
         page.wait_for_function("document.documentElement.lang === 'en'", timeout=20000)
         selector = page.locator("#hog-page-language")
         selector.wait_for(timeout=15000)

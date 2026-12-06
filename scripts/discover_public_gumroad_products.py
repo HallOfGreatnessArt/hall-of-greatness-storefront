@@ -141,12 +141,13 @@ def main():
     public_products, public_total = discover_public_products()
 
     def matching_catalog_product(discovered):
-        permalink = discovered.get("permalink")
+        permalink = str(discovered.get("permalink") or "").strip().lower()
         discovered_path = urlparse(discovered.get("url", "")).path.rstrip("/").lower()
         return next(
             (
                 product for product in catalog_products
-                if product.get("permalink") == permalink
+                if str(product.get("permalink") or "").strip().lower() == permalink
+                or permalink in {str(alias).strip().lower() for alias in (product.get("permalink_aliases") or [])}
                 or urlparse(product.get("url", "")).path.rstrip("/").lower() == discovered_path
             ),
             None,
@@ -185,6 +186,7 @@ def main():
             (
                 product for product in catalog_after_products
                 if product.get("permalink") == item.get("permalink")
+                or item.get("permalink") in (product.get("permalink_aliases") or [])
                 or urlparse(product.get("url", "")).path.rstrip("/").lower() == item_path
             ),
             None,
@@ -206,6 +208,9 @@ def main():
         item.get("permalink")
         for item in public_products
         if str(item.get("permalink", "")).strip().lower() not in catalog_after_permalinks
+        and not any(str(item.get("permalink", "")).strip().lower() in {
+            str(alias).strip().lower() for alias in (product.get("permalink_aliases") or [])
+        } for product in catalog_after_products)
         and urlparse(item.get("url", "")).path.rstrip("/").lower() not in catalog_after_paths
     ]
     discovery_complete = public_total <= len(public_products) or public_total == 0

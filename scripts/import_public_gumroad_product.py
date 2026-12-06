@@ -283,6 +283,7 @@ def main():
         (
             product for product in data["products"]
             if product.get("permalink") == permalink
+            or permalink in (product.get("permalink_aliases") or [])
             or urlparse(product.get("url", "")).path.rstrip("/").lower() == requested_path
         ),
         None,
@@ -299,7 +300,6 @@ def main():
             "full_description": full_description,
             "price_usd": float(raw_price),
             "url": final_url,
-            "permalink": permalink,
             "category": category_for(name, full_description),
             "is_bundle": is_bundle,
         }
@@ -307,6 +307,17 @@ def main():
             if (existing.get(key) is None or existing.get(key) == "" or existing.get(key) == []) and value not in (None, ""):
                 existing[key] = value
                 changed = True
+
+        # The public /l/ slug may be a checkout alias, not the catalogue's
+        # stable permalink used by landing pages and locale keys.
+        if permalink and existing.get("permalink") and permalink != existing["permalink"]:
+            aliases = existing.setdefault("permalink_aliases", [])
+            if permalink not in aliases:
+                aliases.append(permalink)
+                changed = True
+        elif permalink and not existing.get("permalink"):
+            existing["permalink"] = permalink
+            changed = True
 
         current_details = existing.setdefault("product_details", {})
         for key, value in product_details.items():
