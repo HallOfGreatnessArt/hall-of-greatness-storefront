@@ -517,6 +517,12 @@
       "tags": [
         "art-decor"
       ]
+    },
+    "dcmuye": {
+      "content_type": "course",
+      "tags": [
+        "courses"
+      ]
     }
   }
 }
