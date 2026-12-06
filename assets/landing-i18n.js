@@ -2,9 +2,13 @@
 "use strict";
 const body=document.body, permalink=body.dataset.productPermalink||"";
 const select=document.getElementById("hog-page-language");
-const canonical=document.querySelector('link[rel="canonical"]');
-const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
-const siteRoot=new URL("../../",pageUrl);
+// Resolve locale assets from the script's actual origin and deployment path.
+// This keeps local browser QA on the checked-out branch instead of silently
+// fetching stale translations from the canonical production URL.
+const scriptUrl=document.currentScript&&document.currentScript.src
+ ? new URL(document.currentScript.src)
+ : new URL("assets/landing-i18n.js",location.href);
+const siteRoot=new URL("../",scriptUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
 let registry=[], applyVersion=0;
 async function init(){
