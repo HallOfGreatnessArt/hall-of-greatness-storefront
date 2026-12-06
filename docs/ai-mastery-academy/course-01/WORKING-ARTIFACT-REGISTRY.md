@@ -430,3 +430,13 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - No section deletion or renumbering was warranted in this pass.
 - Batch record: `BATCH-32-CH09-RESPONSIBILITY-GOVERNANCE-AUDIT.md`.
 - Legal/standards version and jurisdiction validation, possible Egypt-specific legal references, item-level answer-key review, complete Arabic copyedit and final EPUB semantic-heading/navigation checks remain open. No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
+
+## Batch 33 — Chapter 10 future scenarios and capstone audit
+- Re-read Chapter 10: approximately 3,209 whitespace-delimited words and 17 numbered sections, plus learning outcomes, glossary and proposed references.
+- Confirmed coverage of smart-world systems, IoT, cloud/edge, robotics, digital twins, multimodal and multi-agent systems, work/economic/social impacts, sustainability, scenario planning, an explicitly hypothetical smart-water/energy case, practical labs, final assessment and course capstone.
+- Confirmed the four future paths are clearly illustrative rather than ranked predictions; task exposure is distinguished from claims that entire occupations will disappear.
+- Confirmed the sustainability treatment includes lifecycle impacts and warns that resource savings must not come at the expense of service quality or equitable access.
+- No structural deletion or renumbering was warranted.
+- Publication blocker: bibliography entries remain partly generic report families/placeholders; exact editions, dates, URLs and page/table evidence must be added and verified before publication. Numerical/time-bound claims also require dated, scoped sources.
+- Batch record: `BATCH-33-CH10-FUTURE-SCENARIOS-AND-CAPSTONE-AUDIT.md`.
+- Item-level answer-key validation, whole-book alignment, Arabic copyedit, and semantic EPUB/navigation/reader QA remain open. No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
