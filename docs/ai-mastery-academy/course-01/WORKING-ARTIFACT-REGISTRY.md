@@ -422,3 +422,11 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Chapter 8 retains sector applications and impact evaluation; Chapter 9 remains responsible for deeper governance, accountability and incident response. No deletion or renumbering was warranted.
 - Batch record: `BATCH-31-CH08-APPLICATIONS-AND-IMPACT-AUDIT.md`.
 - Bibliography/link validation, item-level assessment verification, full Arabic edit, and semantic EPUB heading/navigation QA remain open. No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
+
+## Batch 32 — Chapter 9 responsibility, trust and governance audit
+- Re-read Chapter 9: approximately 3,959 whitespace-delimited words and 16 numbered sections, covering ethics/rights, law-policy-standards distinctions, lifecycle accountability, privacy, fairness, transparency, safety/security, human oversight, synthetic media/work, governance, incident response, applied case, assessment and project.
+- Clarified five instances of the Arabic term previously rendered as `الاستعارة المستعارة` to `استبدال المعرّفات` for the technical concept `Pseudonymization`; the explanatory text continues to warn that re-linkage may remain possible and the data is not automatically anonymous.
+- Preserved the chapter boundary: Chapter 8 handles sector-specific applications and pilot impact; Chapter 9 handles cross-sector rights, accountability, privacy, fairness, oversight, governance and incident response.
+- No section deletion or renumbering was warranted in this pass.
+- Batch record: `BATCH-32-CH09-RESPONSIBILITY-GOVERNANCE-AUDIT.md`.
+- Legal/standards version and jurisdiction validation, possible Egypt-specific legal references, item-level answer-key review, complete Arabic copyedit and final EPUB semantic-heading/navigation checks remain open. No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
