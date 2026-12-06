@@ -186,16 +186,7 @@ def test_published_site(browser):
         slug = product["permalink"]
         landing_slug = product["landing_slug"]
         page.goto(LIVE_BASE + "landing/" + landing_slug + "/", wait_until="domcontentloaded", timeout=60000)
-        # Gumroad's checkout URL slug can differ from its stable product permalink
-        # (for example, THEARTOFSTILLNESS vs mxrljy). Accept either identifier,
-        # but still require the published page to expose a matching product marker.
-        page.locator("body").wait_for(state="visible", timeout=30000)
-        published_permalink = page.locator("body").get_attribute("data-product-permalink")
-        checkout_slug = product.get("url", "").rstrip("/").split("/")[-1]
-        assert published_permalink in {slug, checkout_slug}, (
-            f"{slug}: published page product marker {published_permalink!r} "
-            f"matches neither Gumroad permalink nor checkout URL slug {checkout_slug!r}"
-        )
+        page.locator(f"body[data-product-permalink='{slug}']").wait_for(timeout=30000)
         page.wait_for_function("document.documentElement.lang === 'en'", timeout=20000)
         selector = page.locator("#hog-page-language")
         selector.wait_for(timeout=15000)
