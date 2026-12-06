@@ -213,6 +213,17 @@ def test_published_site(browser):
         )
         options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
         assert "ar" in options, f"{slug}: Arabic missing from published product selector: {options}"
+
+        # Establish a deterministic English baseline before capturing the title.
+        # The static HTML lang="en" can be visible before the saved-language
+        # initialization has completed, so never treat that initial attribute
+        # alone as proof that the English content has finished rendering.
+        page.select_option("#hog-page-language", "en")
+        wait_language(page, "en", "ltr")
+        page.wait_for_function(
+            "document.querySelector('#hog-page-language')?.value === 'en'",
+            timeout=15000,
+        )
         english_title = page.locator("[data-hog-title]").inner_text().strip()
         assert english_title, f"{slug}: published English title is empty"
         page.select_option("#hog-page-language", "ar")
