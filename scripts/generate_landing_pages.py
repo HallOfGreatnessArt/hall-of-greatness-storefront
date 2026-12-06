@@ -75,8 +75,16 @@ def render(product):
   <p>{bundle_intro}</p>
   <ul class="contents">{''.join(items)}</ul>
 </section>"""
-    subtitle = ("The complete five-book collection on artificial intelligence" if product.get("content_type") == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if product.get("content_type") == "ebook" else "An original digital artwork from HALL OF GREATNESS")
-    digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection." if product.get("content_type") == "ebook" else "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+    content_type = product.get("content_type")
+    subtitle = ("The complete five-book collection on artificial intelligence" if content_type == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if content_type == "ebook" else "A guided educational learning product from HALL OF GREATNESS" if content_type == "course" else "An original digital artwork from HALL OF GREATNESS")
+    if is_bundle:
+        digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection."
+    elif content_type == "ebook":
+        digital_note = "This is a digital book. No physical book will be shipped. Review the supplied file formats and usage terms before purchase."
+    elif content_type == "course":
+        digital_note = "This educational product is delivered as the digital files listed in its product specifications. Review the delivery format before purchase. No physical item will be shipped."
+    else:
+        digital_note = "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
     return f'''<!doctype html>
 <html lang="en">
 <head>
