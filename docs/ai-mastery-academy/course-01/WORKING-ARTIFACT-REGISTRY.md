@@ -403,3 +403,12 @@ The V2.8 binary exists in the active working environment and its SHA-256 has bee
 - Commit: `9b7a8c15a6ee56be707fbf4cf2758fc864c0d84c`.
 - Chapter 6: https://github.com/HallOfGreatnessArt/hall-of-greatness-storefront/blob/ai-mastery-course01-v2-planning/docs/ai-mastery-academy/course-01/source/chapters/06-data-in-ai-ar.md
 - Remaining work: validate legal references and licensing statements for intended publication markets; review the assessment against the chapter; run terminology and Arabic editorial pass; verify final EPUB headings/navigation. No commercial release approval.
+
+## Batch 30 — Chapter 5 / Chapter 7 scope and coherence audit
+- Compared the current Markdown chapter structures and defined a clear teaching boundary: Chapter 5 covers architecture, request flow, RAG/tool integration, deployment and operational controls; Chapter 7 covers capabilities, limitations, error types, uncertainty, calibration, robustness, bias, oversight decisions and response thresholds.
+- Chapter 5 inspected at 3,895 approximate whitespace-delimited words; Chapter 7 at 3,699.
+- Chapter 5 has 12 numbered instructional sections; Chapter 7 has 14 numbered instructional sections.
+- No chapter deletion or renumbering was warranted; limited conceptual overlap is retained where it supports continuity, with repeated explanatory paragraphs reserved for final full-text comparison.
+- Chapter 7 Markdown heading structure does not prove semantic XHTML/EPUB heading correctness. The prior EPUB semantic-heading issue remains open for canonical EPUB rebuild and reader/package validation.
+- Batch record: `BATCH-30-CH05-CH07-SCOPE-AND-COHERENCE-AUDIT.md`.
+- No EPUB/PDF/ZIP generated; no release gate closed. Commercial status remains NOT APPROVED FOR SALE.
