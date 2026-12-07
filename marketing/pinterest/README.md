@@ -10,8 +10,14 @@ Use Pinterest as an evergreen discovery and referral channel for original digita
 - Do not assume Pinterest shopping/catalog eligibility for downloadable digital goods. Verify current merchant eligibility and product policies before attempting a catalog feed or shopping ads.
 - Never buy followers, automate engagement, duplicate Pins at scale, or use misleading product imagery.
 
-## Official account setup
-Create a new Pinterest Business account from a desktop browser at https://www.pinterest.com/business/create/ (Pinterest currently documents new business-account creation as desktop-only). Use the business identity:
+## Existing Pinterest Business account — use, do not duplicate
+The owner has confirmed an existing Pinterest Business account and supplied a shortened profile URL: https://pin.it/5pl2p58sr. Treat this account as the primary brand account. Do not create a second account.
+
+First verify that the owner can sign in and administer the account, then inspect the existing profile, boards, Pins, followers, website claim, and analytics. Preserve useful existing content and history; recommend edits before making changes. The shortened URL could not be inspected by the assistant, so request the full pinterest.com profile URL or a profile screenshot for the audit.
+
+If the owner later confirms the account is inaccessible or unsuitable, discuss recovery or migration before creating anything new.
+
+Use the following proposed identity settings, subject to reviewing the existing profile and username availability:
 - Display name: HALL OF GREATNESS
 - Suggested username: hallofgreatnessart (availability must be checked in Pinterest)
 - Website: https://hallofgreatnessart.github.io/hall-of-greatness-storefront/
@@ -91,7 +97,7 @@ Potential automation after account authorization:
 A social management connector may be used if it explicitly supports Pinterest publishing and analytics for the connected plan/account. Verify Pinterest channel support before relying on it. Do not share account passwords in chat. Use the provider's official OAuth connection flow.
 
 ## Launch checklist
-- [ ] Owner creates or confirms the Pinterest Business account
+- [ ] Owner confirms access to the existing Pinterest Business account
 - [ ] Profile name, username, bio, and website reviewed
 - [ ] Storefront website claimed successfully
 - [ ] Six public boards created and descriptions checked
