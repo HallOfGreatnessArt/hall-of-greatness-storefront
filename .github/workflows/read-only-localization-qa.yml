@@ -40,7 +40,7 @@ on:
         description: "Product permalink for targeted landing QA"
         required: false
         type: string
-        default: mxrljy
+        default: oubirh
       language:
         description: "Language code for targeted landing QA"
         required: false
