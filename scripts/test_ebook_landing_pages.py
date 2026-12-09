@@ -67,7 +67,10 @@ def main() -> None:
             check(package_visible == bool(english["package"]), f"{key}: package visibility does not match documented files")
             collection_visible = page.locator("#collectionSection").evaluate("(el) => !el.hidden")
             check(collection_visible == (key == "wydjxz"), f"{key}: collection section visibility mismatch")
-            bundle = next(p for p in CATALOG["products"] if p.get("permalink") == "wydjxz")
+            bundle_product_id = GUMROAD_IDS["wydjxz"]
+            bundle = PRODUCTS_BY_ID.get(bundle_product_id)
+            check(bundle is not None, "Verified five-book collection is missing from the published catalogue")
+            check(bundle.get("is_bundle") is True, "Verified five-book collection is no longer marked as a bundle")
             included = list(bundle["bundle_contents"])
             if key in included:
                 included.remove(key)
