@@ -107,7 +107,8 @@ def main():
             page.close()
         if not args.product and not args.language:
             auto=browser.new_page(locale="ar-EG")
-            auto.goto(f"{BASE}/the-art-of-stillness/landing.html",wait_until="networkidle")
+            auto.goto(f"{BASE}/{slug}/landing.html",wait_until="networkidle")
+            auto.locator("#lang").wait_for(state="attached")
             auto_options=auto.locator("#lang option").evaluate_all("(nodes)=>nodes.map(x=>x.value)")
             expected_auto="ar" if "ar" in auto_options else "en"
             expected_dir="rtl" if expected_auto=="ar" else "ltr"
