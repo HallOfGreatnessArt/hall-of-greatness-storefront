@@ -47,7 +47,7 @@ def main():
     parser.add_argument("--language", help="Optional single language code; omit to test every available language")
     args=parser.parse_args()
     products=[]
-    permalinks=[args.product] if args.product else ["mxrljy","qsznm"]
+    permalinks=[args.product] if args.product else ["oubirh"]
     for permalink in permalinks:
         product=next(x for x in CAT["products"] if x.get("permalink")==permalink)
         products.append(product)
