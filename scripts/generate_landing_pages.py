@@ -3,6 +3,7 @@
 
 Existing hand-crafted landing pages are intentionally preserved.
 """
+import hashlib
 import html
 import json
 import re
@@ -172,3 +173,58 @@ for product in CATALOG["products"]:
     target.write_text(render(product), encoding="utf-8")
     created += 1
 print(f"Generated {created} new landing pages; existing custom pages were preserved.")
+# Build a compact per-product locale manifest from existing, source-matched copy.
+# This prevents product pages from offering a language that has no translation.
+LANGUAGES = json.loads((ROOT / "locales" / "languages.json").read_text(encoding="utf-8"))["languages"]
+UI_SOURCE = (ROOT / "assets" / "i18n.js").read_text(encoding="utf-8")
+ui_match = re.search(r"const M=(\{[\s\S]*?\});\nconst map=", UI_SOURCE)
+if not ui_match:
+    raise SystemExit("Cannot read existing gallery UI locale strings.")
+ENGLISH_UI = json.loads(ui_match.group(1)).get("en", {})
+REQUIRED_UI = [key for key in ENGLISH_UI if key.startswith("landing")]
+locale_cache = {}
+availability = {}
+for product in PRODUCTS.values():
+    fields = {key: product.get(key) for key in ("summary", "full_description", "category") if product.get(key)}
+    fields["product_details"] = product.get("product_details") or {}
+    expected_hash = hashlib.sha256(
+        json.dumps(fields, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    ).hexdigest()
+    codes = ["en"]
+    for language in LANGUAGES:
+        code = language.get("code")
+        if not code or code == "en" or language.get("available") is False:
+            continue
+        if code not in locale_cache:
+            locale_path = ROOT / "locales" / f"{code}.json"
+            try:
+                locale_cache[code] = json.loads(locale_path.read_text(encoding="utf-8")) if locale_path.exists() else {}
+            except (OSError, json.JSONDecodeError):
+                locale_cache[code] = {}
+        locale_data = locale_cache[code]
+        item = (locale_data.get("products") or {}).get(product["permalink"], {})
+        summary_copy = item.get("summary")
+        full_copy = item.get("full_description")
+        localized_ui = locale_data.get("ui") or {}
+        ui_complete = bool(REQUIRED_UI) and all(
+            isinstance(localized_ui.get(key), str)
+            and localized_ui[key].strip()
+            and localized_ui[key] != ENGLISH_UI.get(key)
+            for key in REQUIRED_UI
+        )
+        product_copy_complete = (
+            item.get("_source_hash") == expected_hash
+            and isinstance(summary_copy, str) and len(summary_copy.strip()) >= 20
+            and isinstance(full_copy, str) and len(full_copy.strip()) >= 40
+        )
+        if ui_complete and product_copy_complete:
+            codes.append(code)
+    availability[product["permalink"]] = codes
+
+manifest_path = ROOT / "locales" / "product-language-availability.json"
+manifest_path.write_text(
+    json.dumps({"version": 1, "products": availability}, ensure_ascii=False, indent=2) + "\n",
+    encoding="utf-8",
+)
+print(f"Generated product language availability for {len(availability)} published products.")
+

@@ -29,7 +29,7 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
               const labelsReady = label === null || (
-                gumroadLinks.length === 3 &&
+                gumroadLinks.length === 4 &&
                 gumroadLinks.every(link => link.textContent.trim() === label)
               );
               return document.documentElement.lang === lang &&
@@ -69,8 +69,9 @@ def test_local_homepage(browser):
     assert page.locator("#art-decor .head h2").inner_text() == "Art & Decor"
     assert page.locator("#ebooks .head h2").inner_text() == "E-Books"
     assert page.locator("#courses .head h2").inner_text() == "Educational Courses"
-    section_descriptions = [page.locator(f"#{section} .head p").inner_text() for section in ("art-decor", "ebooks", "courses")]
-    assert len(set(section_descriptions)) == 3, "Each storefront section must have its own description"
+    assert page.locator("#lifestyle .head h2").inner_text() == "Lifestyle"
+    section_descriptions = [page.locator(f"#{section} .head p").inner_text() for section in ("ebooks", "courses", "lifestyle", "art-decor")]
+    assert len(set(section_descriptions)) == 4, "Each storefront section must have its own description"
 
     page.select_option("#language-select", "ar")
     wait_language(page, "ar", "rtl", "تفضل بزيارة متجر Gumroad ↗", require_ready=True)
@@ -79,9 +80,11 @@ def test_local_homepage(browser):
     assert page.locator("#art-decor .head h2").inner_text() == "الفن والديكور"
     assert page.locator("#ebooks .head h2").inner_text() == "الكتب الإلكترونية"
     assert page.locator("#courses .head h2").inner_text() == "الكورسات التعليمية"
+    assert page.locator("#lifestyle .head h2").inner_text() == "Lifestyle"
+    assert page.locator("#lifestyle-search").get_attribute("placeholder") == "ابحث في منتجات Lifestyle..."
     assert page.locator("#ebook-search").get_attribute("placeholder") == "ابحث في الكتب الإلكترونية..."
     assert page.locator("#course-search").get_attribute("placeholder") == "ابحث في الكورسات التعليمية..."
-    for unit in ("art", "ebooks", "courses"):
+    for unit in ("ebooks", "courses", "lifestyle", "art"):
         actual_label = normalized(page.locator(f'[data-gallery-unit="{unit}"] .section-links a[href="https://alshayebemad.gumroad.com/"]').inner_text())
         assert actual_label.casefold() == "تفضل بزيارة متجر Gumroad ↗".casefold(), f"Arabic Gumroad label mismatch in {unit}: {actual_label!r}"
     assert page.locator("#artist").count() == 1
@@ -111,9 +114,9 @@ def test_all_product_pages(browser):
         page.goto(LOCAL_BASE + "landing/" + landing_slug + "/", wait_until="domcontentloaded")
         selector = page.locator("#hog-page-language")
         selector.wait_for()
-        page.wait_for_function("document.querySelector('#hog-page-language').options.length > 1")
+        page.wait_for_function("Array.from(document.querySelector('#hog-page-language').options).some(option => option.value === 'en')")
         product_options = page.locator("#hog-page-language").evaluate("(el) => Array.from(el.options).map(option => option.value)")
-        assert "ar" in product_options, f"{slug}: Arabic option missing from test registry: {product_options}"
+        assert "en" in product_options, f"{slug}: English option missing from product selector: {product_options}"
         wait_language(page, "en", "ltr")
         original_title = page.locator("[data-hog-title]").inner_text().strip()
         assert original_title, f"{slug}: empty English product title"
@@ -124,9 +127,18 @@ def test_all_product_pages(browser):
             module = "#reading-experience.ebook-experience" if content_type == "ebook" else "#learning-experience.course-experience"
             assert page.locator(module).count() == 1, f"{slug}: dedicated {content_type} module missing"
 
+        # The generated selector is the source of truth for languages genuinely
+        # available to this product. Never require or fabricate a missing locale.
+        locale_product = (ARABIC.get("products") or {}).get(slug) or (ARABIC.get("ebooks") or {}).get(slug)
+        if "ar" not in product_options:
+            print(f"NO ARABIC PRODUCT LOCALE: {slug}; verified the English page only.")
+            tested += 1
+            continue
+        assert locale_product, f"{slug}: Arabic is offered by the selector but no matching locale entry exists"
+        expected_title = locale_product.get("title_ar") or locale_product.get("title")
+        assert expected_title, f"{slug}: Arabic selector is enabled but the locale has no approved title field"
         page.select_option("#hog-page-language", "ar")
         wait_language(page, "ar", "rtl")
-        expected_title = ARABIC["products"][slug]["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
         assert actual_title == expected_title, f"{slug}: expected {expected_title!r}, got {actual_title!r}"
         assert page.locator("[data-hog-full-description]").count() == 1

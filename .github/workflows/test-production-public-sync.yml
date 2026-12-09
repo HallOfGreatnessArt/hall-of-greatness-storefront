@@ -76,7 +76,7 @@ jobs:
           products = data["products"]
           published = [p for p in products if p.get("published")]
           assert products and len(products) == len(published), "Catalogue contains drafts or is empty"
-          valid_types = {"art-decor", "ebook", "course"}
+          valid_types = {"art-decor", "ebook", "course", "lifestyle"}
           assert all(p.get("content_type") in valid_types for p in published), "Every published product must map to exactly one storefront section"
           assert len({p["permalink"] for p in published}) == len(published), "Duplicate product permalinks"
           assert len({p["landing_slug"] for p in published}) == len(published), "Duplicate landing slugs"
@@ -101,6 +101,9 @@ jobs:
               elif content_type == "course":
                   assert 'id="learning-experience"' in page and 'id="course-access"' in page, f"Course learning experience missing: {product['name']}"
                   assert 'id="printing"' not in page and 'id="room-showcase"' not in page, f"Art-only modules leaked into course: {product['name']}"
+              elif content_type == "lifestyle":
+                  assert 'id="lifestyle-experience"' in page, f"Lifestyle experience missing: {path}"
+                  assert 'id="printing"' not in page and 'id="room-showcase"' not in page, f"Art-only copy leaked into Lifestyle: {path}"
               else:
                   raise AssertionError(f"Unknown content type {content_type!r}: {product['name']}")
           sitemap = ET.parse("sitemap.xml").getroot()

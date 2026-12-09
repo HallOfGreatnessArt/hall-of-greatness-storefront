@@ -147,7 +147,8 @@ for path in pages:
     is_art = content_type == "art-decor"
     is_ebook = content_type == "ebook"
     is_course = content_type == "course"
-    if content_type not in {"art-decor", "ebook", "course"}:
+    is_lifestyle = content_type == "lifestyle"
+    if content_type not in {"art-decor", "ebook", "course", "lifestyle"}:
         raise SystemExit(f"Unknown content_type for {path}: {content_type!r}")
     permalink = str(product.get("permalink", ""))
     if permalink:
@@ -280,6 +281,20 @@ for path in pages:
             page = page.replace("Let your space tell a story.", "Take the next step in your learning.")
             page = page.replace("Choose art that reflects what you value—and let its meaning live with you.", "Choose a learning experience that supports your goals and start building new skills.")
             page = page.replace("Get " + str(product.get("name", "")) + " ↗", "Explore the course ↗")
+        elif is_lifestyle:
+            experience = """<section class="section product-experience lifestyle-experience" id="lifestyle-experience">
+  <div class="eyebrow">Personal style for everyday technology</div><h2>Make your everyday digital experience your own.</h2>
+  <p>Explore coordinated digital accessories designed to personalize compatible devices and everyday screens. Review the included files, supported setup options, and personal-use terms before purchase.</p>
+  <div class="experience-points"><div><strong>Personalize your screens</strong><p>Discover wallpapers, visual themes, and screen concepts for a coordinated look.</p></div><div><strong>Make icons your own</strong><p>Use the supplied icon artwork and setup guidance where supported by your device and launcher.</p></div><div><strong>Digital delivery</strong><p>Download the files included with your purchase through Gumroad. No physical item will be shipped.</p></div></div>
+</section>
+"""
+            if 'id="lifestyle-experience"' not in page:
+                page = page.replace('<section class="closing"', experience + '<section class="closing"', 1)
+            page = page.replace("An original digital artwork from HALL OF GREATNESS", "A digital lifestyle collection from HALL OF GREATNESS")
+            page = page.replace("Explore &amp; Get the Artwork ↗", "Explore the Collection ↗")
+            page = page.replace("Let your space tell a story.", "Make your digital space your own.")
+            page = page.replace("Choose art that reflects what you value—and let its meaning live with you.", "Choose digital details that reflect your personal style.")
+            page = page.replace("Get " + str(product.get("name", "")) + " ↗", "Explore the collection ↗")
         page = page.replace("Art with a Soul. A Message Without Borders.", "Knowledge. Ideas. Discovery.")
         page = page.replace("Digital artwork · Instant download through Gumroad", "Digital product · Access through Gumroad")
         page = page.replace("Digital art", "Digital product")

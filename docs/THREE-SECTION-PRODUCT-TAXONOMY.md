@@ -1,12 +1,19 @@
-# HALL OF GREATNESS — Three-section product taxonomy
+# HALL OF GREATNESS — Four-section product taxonomy
 
-The public storefront has three mutually exclusive product sections:
+The public storefront has four mutually exclusive product sections, in display order:
 
 | Storefront section | Canonical Gumroad tag | Catalogue `content_type` |
 | --- | --- | --- |
-| Art & Decor | `art-decor` | `art-decor` |
 | E-Books | `ebooks` | `ebook` |
 | Educational Courses | `courses` | `course` |
+| Lifestyle | `lifestyle` | `lifestyle` |
+| Art & Decor | `art-decor` | `art-decor` |
+
+## Lifestyle product placement
+
+The two smartphone-personalization products assigned to Lifestyle are `THEROYALDIGITALEXPERIENCE` (THE ROYAL DIGITAL EXPERIENCE — Signature Collection) and `4KLuxuryWallpapersCustomAppIcons` (Luxury Phone Wallpapers & Custom App Icons). Exact-permalink overrides keep these products in Lifestyle despite their legacy Art & Decor tags. The classifier removes conflicting section tags from the storefront catalogue and reapplies the canonical `lifestyle` tag on every sync; Gumroad product settings, prices, files, covers, purchase URLs, and publication status are not modified.
+
+New Lifestyle products should use the canonical `lifestyle` tag.
 
 ## Required GitHub Actions connection
 

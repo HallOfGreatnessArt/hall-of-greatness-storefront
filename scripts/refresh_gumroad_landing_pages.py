@@ -11,7 +11,7 @@ m=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",I18N)
 if not m: raise SystemExit("Cannot read UI translations.")
 UI=json.loads(m.group(1))
 LOCAL_ONLY="--local-only" in __import__("sys").argv[1:]
-PREVIEW_PERMALINK=os.environ.get("PREVIEW_PERMALINK","mxrljy").strip()
+PREVIEW_PERMALINK=os.environ.get("PREVIEW_PERMALINK","oubirh").strip()
 TOKEN=os.environ.get("GUMROAD_ACCESS_TOKEN","").strip()
 if not LOCAL_ONLY and not TOKEN: raise SystemExit("GUMROAD_ACCESS_TOKEN is required.")
 ENV=os.environ.copy()

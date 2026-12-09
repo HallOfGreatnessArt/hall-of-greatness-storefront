@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for the three-section Gumroad product taxonomy."""
+"""Regression tests for the four-section Gumroad product taxonomy."""
 import json
 import sys
 import unittest
@@ -39,14 +39,14 @@ class ProductClassificationTests(unittest.TestCase):
                     "tags": [],
                 })
 
-    def test_existing_catalogue_is_classified_into_exactly_three_sections(self):
+    def test_existing_catalogue_is_classified_into_four_sections(self):
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
-        self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course"} for p in published))
+        self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course", "lifestyle"} for p in published))
         # One legacy ebook plus six additional published books, including the latest
         # public Gumroad discovery (THE FINAL FRONTIER).
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 8)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx", "bfkoa"}
         classified_new_books = {
             permalink
@@ -85,6 +85,15 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(applied, 1)
         self.assertEqual(catalog["products"][0]["content_type"], "art-decor")
         self.assertIn("art-decor", catalog["products"][0]["tags"])
+
+    def test_explicit_lifestyle_overrides_move_two_phone_products(self):
+        products = [{"permalink": k, "published": True, "tags": ["phone-wallpapers", "art-decor"]} for k in ("THEROYALDIGITALEXPERIENCE", "4KLuxuryWallpapersCustomAppIcons")]
+        manifest = {"products": {p["permalink"]: {"content_type": "lifestyle", "tags": ["lifestyle"], "override": True} for p in products}}
+        apply_classifications({"products": products}, manifest)
+        for product in products:
+            self.assertEqual(product["content_type"], "lifestyle")
+            self.assertIn("lifestyle", product["tags"])
+            self.assertNotIn("art-decor", product["tags"])
 
     def test_gumroad_course_tag_overrides_legacy_art_fallback(self):
         catalog = {"products": [{"permalink": "course-1", "published": True, "tags": ["courses"]}]}

@@ -6,22 +6,31 @@ const canonical=document.querySelector('link[rel="canonical"]');
 const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
 const siteRoot=new URL("../../",pageUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
-let registry=[], applyVersion=0;
+let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0;
 async function init(){
  try{
-  const r=await fetch(localeUrl("locales/languages.json"),{cache:"no-store"});
-  if(!r.ok)throw new Error("Language registry HTTP "+r.status);
-  registry=((await r.json()).languages||[]).filter(x=>x.code==="en"||x.available!==false);
+  const [languageResponse, availabilityResponse]=await Promise.all([
+   fetch(localeUrl("locales/languages.json"),{cache:"no-store"}),
+   fetch(localeUrl("locales/product-language-availability.json"),{cache:"no-store"})
+  ]);
+  if(!languageResponse.ok)throw new Error("Language registry HTTP "+languageResponse.status);
+  if(!availabilityResponse.ok)throw new Error("Product language availability HTTP "+availabilityResponse.status);
+  const allLanguages=(await languageResponse.json()).languages||[];
+  const manifest=await availabilityResponse.json();
+  const availableCodes=new Set((manifest.products||{})[permalink]||["en"]);
+  availableCodes.add("en");
+  registry=allLanguages.filter(x=>x.code==="en"||x.available!==false&&availableCodes.has(x.code));
+  if(!registry.some(x=>x.code==="en"))registry.unshift({code:"en",name:"English",rtl:false,available:true});
  }catch(e){
-  console.warn("HALL OF GREATNESS language registry unavailable; using the guaranteed English/Arabic fallback.",e);
-  registry=[{code:"en",name:"English",rtl:false,available:true},{code:"ar",name:"العربية",rtl:true,available:true}];
+  console.warn("HALL OF GREATNESS product locale manifest unavailable; exposing English only to avoid unsupported translations.",e);
+  registry=[{code:"en",name:"English",rtl:false,available:true}];
  }
  if(select)select.innerHTML='<option value="auto">🌐 Auto</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
   const version=++applyVersion;
-  const lang=code==="auto"?auto():code;let data={};
+  const lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");let data={};
   if(lang!=="en"){try{const r=await fetch(localeUrl("locales/"+encodeURIComponent(lang)+".json"),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale:",e);}}
   if(version!==applyVersion)return;
   const restoreSelectors=[".eyebrow",".section h2",".section p","[data-hog-full-description]","[data-hog-product-details]","[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];

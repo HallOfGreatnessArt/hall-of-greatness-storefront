@@ -5,13 +5,17 @@ Only language pairs present in the upstream Argos package index are translated.
 Other registered languages safely retain English fallback until a model exists.
 New/changed products are translated automatically during storefront builds.
 """
-import hashlib, json, re
+import argparse, hashlib, json, re
 from pathlib import Path
 
 import argostranslate.package
 import argostranslate.translate
 
 ROOT=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description="Translate storefront catalogue and UI copy with Argos Translate.")
+parser.add_argument("--ui-only",action="store_true",help="Only fill missing UI keys; do not reprocess products or e-book copy.")
+parser.add_argument("--retry-fallback-ui",action="store_true",help="Retry previously stored English-fallback UI keys.")
+ARGS=parser.parse_args()
 REGISTRY_PATH=ROOT/"locales/languages.json"
 REGISTRY_DATA=json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
 REG=REGISTRY_DATA["languages"]
@@ -28,9 +32,10 @@ CODE_MAP={"zh-CN":"zh","pt":"pt","fa":"fa","he":"he","ar":"ar"}
 def digest(obj):
     return hashlib.sha256(json.dumps(obj,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 
-print("Refreshing the free Argos Translate model index...")
+print("Refreshing the free Argos Translate model index...",flush=True)
 argostranslate.package.update_package_index()
 available=argostranslate.package.get_available_packages()
+print(f"Argos model index ready: {len(available)} package(s).",flush=True)
 installed_codes={x.code for x in argostranslate.translate.get_installed_languages()}
 translation_cache={}
 
@@ -67,18 +72,22 @@ def translate_many(values, target):
     translator=get_translator(target)
     if translator is None: return None
     result=[]
-    for value in values:
+    for index,value in enumerate(values,1):
         # Argos splits longer content into sentence-sized segments internally.
-        try: result.append(translator.translate(str(value)))
+        try:
+            result.append(translator.translate(str(value)))
+            if index==1 or index%10==0 or index==len(values):
+                print(f"  {target}: translated {index}/{len(values)} strings",flush=True)
         except Exception as exc:
             print(f"Translation failed for {target}: {exc}")
             return None
     return result
 
-for lang in REG:
+for lang_index,lang in enumerate(REG,1):
     code=lang["code"]
     if code=="en": continue
     target=CODE_MAP.get(code,code)
+    print(f"[{lang_index}/{len(REG)}] Processing locale {code} ({target})...",flush=True)
     path=ROOT/"locales"/(code+".json")
     old=json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     ui_hash=digest(ui)
@@ -110,9 +119,12 @@ for lang in REG:
         print(f"REVIEW REQUIRED: {code} source UI changed; preserving reviewed translation.")
     needs_ui=not bool(existing_ui)
     fallback_ui_keys=set(old.get("_ui_fallback_keys",[]))
-    missing_ui_keys=[key for key in ui if key not in existing_ui or key in fallback_ui_keys]
+    missing_ui_keys=[key for key in ui if key not in existing_ui or (ARGS.retry_fallback_ui and key in fallback_ui_keys)]
+    if ARGS.ui_only and not needs_ui and not missing_ui_keys:
+        print(f"UI up to date: {code}; skipping catalogue and e-book translation.",flush=True)
+        continue
     needs_missing_ui=bool(missing_ui_keys)
-    needs_ebooks = any(
+    needs_ebooks = False if ARGS.ui_only else any(
         not isinstance(old.get("ebooks",{}).get(book_key),dict)
         or old.get("ebooks",{}).get(book_key,{}).get("_source_hash") != digest(copy.get("en",{}))
         or not isinstance(old.get("ebooks",{}).get(book_key,{}).get("title"),str)
@@ -132,12 +144,12 @@ for lang in REG:
         )
         for book_key,copy in EBOOK_COPY.items()
     )
-    needs_ar_titles = code=="ar" and any(
+    needs_ar_titles = (not ARGS.ui_only) and code=="ar" and any(
         p.get("published") and p.get("permalink") and
         not str(products.get(p["permalink"],{}).get("title_ar","")).strip()
         for p in CAT["products"]
     )
-    if code=="ar":
+    if code=="ar" and not ARGS.ui_only:
         # Persist the already-curated Arabic e-book copy even if the Argos
         # model index is unavailable; this content does not require machine translation.
         ebook_translations=old.setdefault("ebooks",{})
@@ -200,7 +212,7 @@ for lang in REG:
             old["_ui_translation_status"]="english-fallback-incomplete"
     if reviewed_ui and not needs_missing_ui:
         old["_ui_translation_status"]="editorially-reviewed"
-    for p,key,fields in pending:
+    for p,key,fields in ([] if ARGS.ui_only else pending):
         source_hash=digest(fields)
         flat=[]; flat_keys=[]
         for k,v in fields.items():
@@ -222,7 +234,7 @@ for lang in REG:
     # editorial text: only fill missing/unsafe fields, preserving every approved
     # string and list item even when the source hash has changed.
     ebook_translations=old.setdefault("ebooks",{})
-    for book_key, source_copy in EBOOK_COPY.items():
+    for book_key, source_copy in ([] if ARGS.ui_only else EBOOK_COPY.items()):
         source_english=source_copy.get("en",{})
         if not source_english:
             continue
@@ -289,7 +301,7 @@ for lang in REG:
     # Arabic product cards require a localized display title in addition to
     # the translated description. Generate missing titles for newly imported
     # products while preserving any existing editorially prepared title.
-    if code=="ar":
+    if code=="ar" and not ARGS.ui_only:
         for p in CAT["products"]:
             if not p.get("published") or not p.get("permalink"):
                 continue
@@ -303,7 +315,7 @@ for lang in REG:
 
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(old,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(f"Localized {code}: {len(products)} products")
+    print(f"Localized {code}: {len(products)} products; UI keys={len(old.get('ui',{}))}",flush=True)
 
 
 
@@ -312,4 +324,4 @@ for lang in REG:
 # is the canonical PUBLIC GALLERY registry. A single incomplete/scraped Gumroad
 # product (or an ebook whose authoritative copy lives in ebook-copy.json) must
 # never disable a language across the main gallery.
-print("Preserved canonical gallery language availability; product pages apply per-product content safety checks.")
+print("Preserved canonical gallery language availability; product pages apply per-product content safety checks.",flush=True)
