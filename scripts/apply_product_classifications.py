@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Classify published Gumroad catalogue products into the three storefront sections.
+"""Classify published Gumroad catalogue products into the four storefront sections.
 
 Gumroad API tags are authoritative when they identify a section. The exact-
 permalink manifest is a compatibility fallback for the already-published
@@ -16,6 +16,7 @@ CLASSIFICATIONS_PATH = ROOT / "product-classifications.json"
 
 TAG_TYPES = {
     "art-decor": "art-decor",
+    "lifestyle": "lifestyle",
     "art": "art-decor",
     "decor": "art-decor",
     "decoration": "art-decor",
@@ -36,7 +37,7 @@ TAG_TYPES = {
     "educational-course": "course",
     "training": "course",
 }
-CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses"}
+CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses", "lifestyle": "lifestyle"}
 VALID_TYPES = set(CANONICAL_TAG)
 
 
@@ -91,7 +92,6 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
             continue
         permalink = str(product.get("permalink", "")).strip()
         tags = normalize_tags(product.get("tags", []))
-        tagged_type = type_from_tags(tags)
         fallback = classifications.get(permalink)
         if fallback is None:
             # A source permalink can change while the curated classification
@@ -102,6 +102,10 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
                 if alias in classifications:
                     fallback = classifications[alias]
                     break
+        override = bool(fallback and fallback.get("override") is True)
+        if override:
+            tags = [tag for tag in tags if tag not in TAG_TYPES]
+        tagged_type = type_from_tags(tags)
         fallback_type = None
         fallback_tags = []
         if fallback is not None:
@@ -123,7 +127,7 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
         fallback_type = fallback_type or stored_type or None
 
         # Real Gumroad tags take precedence over the legacy curated fallback.
-        content_type = tagged_type or fallback_type
+        content_type = fallback_type if override else (tagged_type or fallback_type)
         if content_type is None:
             product.pop("content_type", None)
             continue
