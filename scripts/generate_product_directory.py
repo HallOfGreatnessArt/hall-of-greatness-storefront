@@ -12,6 +12,7 @@ GROUPS = [
     ("art-decor", "Art &amp; Decor", "Curated digital artworks and collections."),
     ("ebook", "E-Books", "Ideas, knowledge, and perspectives for curious minds."),
     ("course", "Courses", "Structured learning experiences from HALL OF GREATNESS."),
+    ("lifestyle", "Lifestyle", "Digital products for personalizing devices and everyday experiences."),
 ]
 
 def esc(value):
@@ -59,7 +60,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All Products | HALL OF GREATNESS</title>
-<meta name="description" content="Browse all {total} published digital artworks, e-books, and courses from HALL OF GREATNESS. Explore each product page and its story.">
+<meta name="description" content="Browse all {total} published digital artworks, e-books, courses, and lifestyle products from HALL OF GREATNESS. Explore each product page and its story.">
 <link rel="canonical" href="{directory_url}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="All Products | HALL OF GREATNESS">
@@ -103,7 +104,7 @@ h2 span{{font:14px Arial;color:var(--gold)}}
 <main>
 <div class="eyebrow">Discover the collection</div>
 <h1>Explore Every Product</h1>
-<p class="lead">A complete directory of {total} published products from HALL OF GREATNESS. Follow the direct links to discover each artwork, collection, e-book, or course.</p>
+<p class="lead">A complete directory of {total} published products from HALL OF GREATNESS. Follow the direct links to discover each artwork, collection, e-book, course, or lifestyle product.</p>
 {group_html}
 </main>
 <footer>
