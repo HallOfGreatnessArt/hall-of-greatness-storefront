@@ -61,7 +61,10 @@ def main():
             page.goto(f"{BASE}/{slug}/landing.html",wait_until="networkidle")
             page.locator("#lang").wait_for()
             options=page.locator("#lang option").evaluate_all("(nodes)=>nodes.map(x=>x.value)")
-            check("en" in options and "ar" in options,f"{product['permalink']}: English/Arabic missing: {options}")
+            available_data_codes=page.evaluate("()=>Object.keys(DATA.translations||{})")
+            offered_codes=[code for code in options if code!="auto"]
+            check("en" in offered_codes,f"{product['permalink']}: English missing: {options}")
+            check(set(offered_codes)==set(available_data_codes),f"{product['permalink']}: language selector does not match available product translations: options={offered_codes}, data={available_data_codes}")
             selected_codes=[args.language] if args.language else [code for code in options if code!="auto"]
             for code in selected_codes:
                 check(code in options, f"{product['permalink']}: requested language {code} is not offered; options={options}")
@@ -105,12 +108,15 @@ def main():
         if not args.product and not args.language:
             auto=browser.new_page(locale="ar-EG")
             auto.goto(f"{BASE}/the-art-of-stillness/landing.html",wait_until="networkidle")
-            auto.wait_for_function("document.documentElement.lang==='ar'&&document.documentElement.dir==='rtl'")
-            check(auto.locator("#lang").input_value()=="ar","Browser-language auto detection did not select Arabic")
-            auto.select_option("#lang","ar")
+            auto_options=auto.locator("#lang option").evaluate_all("(nodes)=>nodes.map(x=>x.value)")
+            expected_auto="ar" if "ar" in auto_options else "en"
+            expected_dir="rtl" if expected_auto=="ar" else "ltr"
+            auto.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]",arg=[expected_auto,expected_dir])
+            check(auto.locator("#lang").input_value()==expected_auto,f"Browser-language auto detection did not respect available product locales: expected={expected_auto}, options={auto_options}")
+            auto.select_option("#lang",expected_auto)
             auto.reload(wait_until="networkidle")
-            auto.wait_for_function("document.documentElement.lang==='ar'&&document.documentElement.dir==='rtl'")
-            print("PASS browser-language detection and saved language preference")
+            auto.wait_for_function("(x)=>document.documentElement.lang===x[0]&&document.documentElement.dir===x[1]",arg=[expected_auto,expected_dir])
+            print(f"PASS browser-language detection and saved preference: {expected_auto}")
         browser.close()
 
 if __name__=="__main__":
