@@ -1,8 +1,8 @@
 {
   "source": "Public Gumroad product page (no OAuth)",
   "account": "Emad Alshayeb",
-  "verified_at": "2026-12-06",
-  "product_count": 85,
+  "verified_at": "2026-12-09",
+  "product_count": 86,
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
@@ -3586,6 +3586,36 @@
         "lifestyle"
       ],
       "content_type": "lifestyle"
+    },
+    {
+      "name": "AI MASTERY ACADEMY — Course 01 | مدخل إلى الذكاء الاصطناعي والعالم الذكي",
+      "product_id": "AvNmF1ggghEbAgNpGLwP7A==",
+      "price_usd": 4.99,
+      "url": "https://alshayebemad.gumroad.com/l/AIMASTERYACADEMYCourse01",
+      "permalink": "AIMASTERYACADEMYCourse01",
+      "published": true,
+      "is_bundle": false,
+      "pay_what_you_want": null,
+      "currency": "usd",
+      "category": "Global",
+      "landing_slug": "ai-mastery-academy-course-01",
+      "cover_url": "https://public-files.gumroad.com/py25z0tb8d0980nt8i8j9652rxmp",
+      "summary": "كتاب تعليمي عربي شامل في أساسيات الذكاء الاصطناعي وتطبيقاته ومستقبله — 10 فصول.",
+      "full_description": "AI MASTERY ACADEMY — Course 01\n\nمدخل إلى الذكاء الاصطناعي والعالم الذكي\n\nFrom AI Fundamentals to Autonomous Intelligent Systems\n\nابدأ رحلتك لفهم الذكاء الاصطناعي من أساسه العلمي إلى تطبيقاته الواقعية وآفاقه المستقبلية. يقدم هذا الكتاب مساراً تعليمياً عربياً منظماً يشرح المفاهيم والتقنيات والبيانات والأنظمة الذكية، مع التوقف عند قدراتها وحدودها والمسؤولية الأخلاقية في استخدامها.\n\nماذا ستتعلم؟\n\nفهم مفهوم الذكاء الاصطناعي وتطوره التاريخي.\n\nالتمييز بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق.\n\nالتعرف إلى الذكاء الرمزي والذكاء القائم على البيانات وتمثيل المعرفة.\n\nفهم المكونات الأساسية لأنظمة الذكاء الاصطناعي ودورة عملها.\n\nمعرفة دور البيانات في تدريب الأنظمة الذكية وتقييمها.\n\nتقييم قدرات الذكاء الاصطناعي وحدوده.\n\nاستكشاف تطبيقاته في قطاعات الحياة والعمل.\n\nفهم قضايا الثقة والمسؤولية والأخلاقيات.\n\nاستشراف مسارات تطور الذكاء الاصطناعي والعالم الذكي.\n\nمحتويات الكتاب — 10 فصول\n\nما الذكاء الاصطناعي؟\n\nرحلة تطور الذكاء الاصطناعي.\n\nالعلاقة بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق.\n\nالذكاء الرمزي والذكاء القائم على البيانات.\n\nكيف تعمل أنظمة الذكاء الاصطناعي؟\n\nالبيانات ودورها في بناء الذكاء الاصطناعي.\n\nقدرات الذكاء الاصطناعي وحدوده.\n\nتطبيقات الذكاء الاصطناعي في العالم الحقيقي.\n\nالإنسان والذكاء الاصطناعي: المسؤولية والثقة والأخلاق.\n\nنحو العالم الذكي ومستقبل الذكاء الاصطناعي.\n\nمعلومات المنتج\n\nاللغة: العربية.\n\nالتسليم الرقمي: ملف EPUB واحد قابل للتنزيل.\n\nالإصدار: v3.1 — Scientific & Editorial Review.\n\nالمؤلف: EMAD ALSHAYEB.\n\nالناشر: HALL OF GREATNESS.\n\nمناسب للقراءة الذاتية والتعلم المنظم لكل من يريد بناء فهم تأسيسي للذكاء الاصطناعي وتطبيقاته وتحدياته.\n\nهذا المنتج كتاب رقمي بصيغة EPUB، وليس دورة فيديو أو شهادة مهنية. لا يوجد شحن مادي.",
+      "tags": [
+        "technology",
+        "machine-learning",
+        "digital-book",
+        "ai-education",
+        "ai-course",
+        "arabic-ebook",
+        "deep-learning",
+        "ai-ethics",
+        "ai-basics",
+        "smart-world",
+        "ebooks"
+      ],
+      "content_type": "ebook"
     }
   ],
   "metadata_updated_at": "2026-11-09"
