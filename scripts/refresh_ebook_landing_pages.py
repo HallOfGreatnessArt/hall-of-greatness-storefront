@@ -21,11 +21,12 @@ TOKEN=os.environ.get("GUMROAD_ACCESS_TOKEN","").strip()
 if not LOCAL_ONLY and not TOKEN: raise SystemExit("GUMROAD_ACCESS_TOKEN is required.")
 ENV=os.environ.copy()
 OUT=ROOT/"ebook-landing-refresh-evidence"; OUT.mkdir(exist_ok=True)
-PRODUCTS={p["permalink"]:p for p in CAT.get("products",[]) if p.get("published")}
+PRODUCTS_BY_ID={p.get("product_id"):p for p in CAT.get("products",[]) if p.get("published") is True}
 EXPECTED=set(COPY)
 # Verified Gumroad product IDs; permalinks are not accepted by the page-preview API.
 GUMROAD_IDS={"isbsay":"rY4PnUT0tfE7HwMU1-PUhw==","qsznm":"79yd7jyexODACUFlHMtYzg==","wdwtbf":"lercTJf7VOGMGJBFzBY5sw==","ylxtub":"YUeb8io0HAxxwyJyGJcj_w==","qccitx":"K6DM7xWtceYKQMShd7D07A==","wydjxz":"qWtAJywZX6nv0urFCKus2Q=="}
-missing=[k for k in EXPECTED if k not in PRODUCTS or k not in GUMROAD_IDS or not PRODUCTS[k].get("url","").startswith("https://") or not PRODUCTS[k].get("cover_url","").startswith("https://")]
+PRODUCTS={key:PRODUCTS_BY_ID.get(product_id) for key,product_id in GUMROAD_IDS.items()}
+missing=[k for k in EXPECTED if not PRODUCTS.get(k) or k not in GUMROAD_IDS or not PRODUCTS[k].get("url","").startswith("https://") or not PRODUCTS[k].get("cover_url","").startswith("https://")]
 if missing: raise SystemExit("Missing published ebook metadata or verified cover/URL: "+", ".join(sorted(missing)))
 def esc(v): return html.escape(str(v or ""),quote=True)
 def js(v): return json.dumps(v,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
