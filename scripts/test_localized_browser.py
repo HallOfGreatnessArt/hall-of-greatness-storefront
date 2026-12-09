@@ -114,7 +114,7 @@ def test_all_product_pages(browser):
         page.goto(LOCAL_BASE + "landing/" + landing_slug + "/", wait_until="domcontentloaded")
         selector = page.locator("#hog-page-language")
         selector.wait_for()
-        page.wait_for_function("document.querySelector('#hog-page-language').options.length > 1")
+        page.wait_for_function("Array.from(document.querySelector('#hog-page-language').options).some(option => option.value === 'en')")
         product_options = page.locator("#hog-page-language").evaluate("(el) => Array.from(el.options).map(option => option.value)")
         assert "en" in product_options, f"{slug}: English option missing from product selector: {product_options}"
         wait_language(page, "en", "ltr")
