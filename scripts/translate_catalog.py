@@ -149,7 +149,7 @@ for lang_index,lang in enumerate(REG,1):
         not str(products.get(p["permalink"],{}).get("title_ar","")).strip()
         for p in CAT["products"]
     )
-    if code=="ar":
+    if code=="ar" and not ARGS.ui_only:
         # Persist the already-curated Arabic e-book copy even if the Argos
         # model index is unavailable; this content does not require machine translation.
         ebook_translations=old.setdefault("ebooks",{})
