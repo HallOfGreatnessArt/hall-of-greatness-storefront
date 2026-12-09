@@ -1,10 +1,11 @@
 {
   "schema_version": 2,
-  "description": "Three-section product taxonomy for HALL OF GREATNESS. Gumroad tags are authoritative when present; this exact-permalink registry preserves the classification of the existing published catalogue.",
+  "description": "Four-section product taxonomy. Gumroad tags are authoritative except for explicit product-level Lifestyle overrides.",
   "tag_taxonomy": {
     "art-decor": "art-decor",
     "ebooks": "ebook",
-    "courses": "course"
+    "courses": "course",
+    "lifestyle": "lifestyle"
   },
   "products": {
     "oubirh": {
@@ -432,6 +433,20 @@
       "tags": [
         "art-decor"
       ]
+    },
+    "THEROYALDIGITALEXPERIENCE": {
+      "content_type": "lifestyle",
+      "tags": [
+        "lifestyle"
+      ],
+      "override": true
+    },
+    "4KLuxuryWallpapersCustomAppIcons": {
+      "content_type": "lifestyle",
+      "tags": [
+        "lifestyle"
+      ],
+      "override": true
     }
   }
 }
