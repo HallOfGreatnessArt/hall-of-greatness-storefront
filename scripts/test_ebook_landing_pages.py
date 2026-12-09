@@ -13,7 +13,9 @@ BASE = "http://127.0.0.1:8000/gumroad-ebook-landings"
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 COPY = json.loads((ROOT / "ebook-copy.json").read_text(encoding="utf-8"))
 LANGUAGES = json.loads((ROOT / "locales/languages.json").read_text(encoding="utf-8"))
-PRODUCTS = {p["permalink"]: p for p in CATALOG["products"] if p.get("permalink") in COPY}
+GUMROAD_IDS = {"isbsay": "rY4PnUT0tfE7HwMU1-PUhw==", "qsznm": "79yd7jyexODACUFlHMtYzg==", "wdwtbf": "lercTJf7VOGMGJBFzBY5sw==", "ylxtub": "YUeb8io0HAxxwyJyGJcj_w==", "qccitx": "K6DM7xWtceYKQMShd7D07A==", "wydjxz": "qWtAJywZX6nv0urFCKus2Q=="}
+PRODUCTS_BY_ID = {p.get("product_id"): p for p in CATALOG["products"] if p.get("published") is True}
+PRODUCTS = {key: PRODUCTS_BY_ID.get(product_id) for key, product_id in GUMROAD_IDS.items()}
 EVIDENCE = ROOT / "ebook-landing-refresh-evidence" / "screenshots"
 EVIDENCE.mkdir(parents=True, exist_ok=True)
 
