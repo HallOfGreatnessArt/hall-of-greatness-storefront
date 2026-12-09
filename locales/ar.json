@@ -1410,7 +1410,17 @@
     "landingCollectionHeading": "اكتشف المجموعة الكاملة",
     "landingContinue": "تابع رحلتك المعرفية",
     "landingTrust": "دفع آمن عبر Gumroad · تسليم رقمي",
-    "landingDetailStructure": "بنية الكتاب"
+    "landingDetailStructure": "بنية الكتاب",
+    "navLifestyle": "Lifestyle",
+    "lifestyleEyebrow": "أسلوب رقمي يواكب حياتك اليومية",
+    "lifestyleTitle": "Lifestyle",
+    "lifestyleText": "اكتشف منتجات رقمية مصممة بعناية لإضفاء طابعك الشخصي على تجربتك اليومية، من تخصيص الهواتف الذكية والخلفيات الأنيقة إلى أيقونات التطبيقات والإضافات الرقمية العملية.",
+    "lifestyleItems": "منتجات Lifestyle",
+    "noLifestyleProducts": "لا توجد منتجات Lifestyle تطابق بحثك.",
+    "searchLifestyle": "ابحث في منتجات Lifestyle...",
+    "lifestyleProductType": "منتج أسلوب حياة رقمي",
+    "lifestyleFormat": "ملفات تخصيص رقمية · تنزيل فوري",
+    "exploreLifestyle": "استكشف المجموعة ↗"
   },
   "_ui_source_hash": "bbad7351c9110285e3569056ca611c98da8f61b9dbd12442aae4c59748c7358f",
   "_ui_reviewed": true,
