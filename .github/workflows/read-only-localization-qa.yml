@@ -97,7 +97,7 @@ jobs:
       - name: Generate one artwork product page locally (no Gumroad API or token)
         if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
         env:
-          PREVIEW_PERMALINK: mxrljy
+          PREVIEW_PERMALINK: oubirh
         run: python scripts/refresh_gumroad_landing_pages.py --local-only
 
       - name: Generate one curated e-book product page locally (no Gumroad API or token)
