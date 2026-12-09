@@ -166,7 +166,7 @@ def main():
 
             # No product may leak into a different section after all batches are expanded.
             for product in PUBLISHED:
-                expected_grid = {"art-decor": "art-products", "ebook": "ebook-products", "course": "course-products"}[product["content_type"]]
+                expected_grid = {"ebook": "ebook-products", "course": "course-products", "lifestyle": "lifestyle-products", "art-decor": "art-products"}[product["content_type"]]
                 for _, grid_id, _, _, _ in section_specs:
                     count = page.locator(f'#{grid_id} .product-card[data-permalink="{product["permalink"]}"]').count()
                     record(count == (1 if grid_id == expected_grid else 0),
