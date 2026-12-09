@@ -41,14 +41,7 @@ jobs:
       - name: Validate HTML, SEO metadata, robots.txt and sitemap XML
         run: python scripts/validate_seo.py
 
-      - name: Install offline translation engine
-        run: python -m pip install --disable-pip-version-check argostranslate
-
-      - name: Generate missing multilingual section UI keys
-        timeout-minutes: 10
-        run: python scripts/translate_catalog.py --ui-only
-
-      - name: Validate locale coverage and Arabic content
+      - name: Validate existing locale files and Arabic content
         run: python scripts/validate_locales.py
 
       - name: Install Chromium for localized browser checks
