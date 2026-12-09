@@ -177,7 +177,7 @@ print(f"Generated {created} new landing pages; existing custom pages were preser
 # This prevents product pages from offering a language that has no translation.
 LANGUAGES = json.loads((ROOT / "locales" / "languages.json").read_text(encoding="utf-8"))["languages"]
 UI_SOURCE = (ROOT / "assets" / "i18n.js").read_text(encoding="utf-8")
-ui_match = re.search(r"const M=(\\{[\\s\\S]*?\\});\\nconst map=", UI_SOURCE)
+ui_match = re.search(r"const M=(\{[\s\S]*?\});\nconst map=", UI_SOURCE)
 if not ui_match:
     raise SystemExit("Cannot read existing gallery UI locale strings.")
 ENGLISH_UI = json.loads(ui_match.group(1)).get("en", {})
