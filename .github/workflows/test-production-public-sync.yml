@@ -76,7 +76,7 @@ jobs:
           products = data["products"]
           published = [p for p in products if p.get("published")]
           assert products and len(products) == len(published), "Catalogue contains drafts or is empty"
-          valid_types = {"art-decor", "ebook", "course"}
+          valid_types = {"art-decor", "ebook", "course", "lifestyle"}
           assert all(p.get("content_type") in valid_types for p in published), "Every published product must map to exactly one storefront section"
           assert len({p["permalink"] for p in published}) == len(published), "Duplicate product permalinks"
           assert len({p["landing_slug"] for p in published}) == len(published), "Duplicate landing slugs"
