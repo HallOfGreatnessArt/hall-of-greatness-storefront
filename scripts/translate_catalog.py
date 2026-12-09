@@ -8,6 +8,8 @@ New/changed products are translated automatically during storefront builds.
 import hashlib, json, re
 from pathlib import Path
 
+from product_title_safety import resolve_arabic_title
+
 import argostranslate.package
 import argostranslate.translate
 
@@ -294,9 +296,20 @@ for lang in REG:
             if not p.get("published") or not p.get("permalink"):
                 continue
             item=products.setdefault(p["permalink"],{})
-            if str(item.get("title_ar","")).strip():
+            source_title=str(p.get("name","")).strip()
+            existing_title=str(item.get("title_ar","")).strip()
+            resolved_title, title_action=resolve_arabic_title(source_title, existing_title)
+            if title_action == "repaired":
+                item["title_ar"]=resolved_title
+                item["_title_translation_status"]="source-title-entity-repaired"
                 continue
-            title_values=translate_many([p.get("name","")],code)
+            if title_action == "preserved":
+                continue
+            if title_action == "source-preserved":
+                item["title_ar"]=resolved_title
+                item["_title_translation_status"]="source-title-preserved"
+                continue
+            title_values=translate_many([source_title],code)
             if title_values and title_values[0].strip():
                 item["title_ar"]=title_values[0].strip()
                 item["_title_translation_status"]="machine-generated-unreviewed"

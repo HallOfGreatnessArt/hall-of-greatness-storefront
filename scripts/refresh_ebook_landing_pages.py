@@ -42,6 +42,12 @@ def render(key):
    locale_path=ROOT/"locales"/"ar.json"
    locale=json.loads(locale_path.read_text(encoding="utf-8")) if locale_path.exists() else {}
    localized_ui=locale.get("ui") or {}
+   # The e-book editorial copy is authoritative for body content, while the
+   # curated product-card title is the shared display title across the gallery
+   # and its dedicated landing page.
+   product_title=((locale.get("products") or {}).get(key) or {}).get("title_ar")
+   if isinstance(product_title,str) and safe_copy(product_title,1) and not re.search(r"&(?:quot|apos|amp|lt|gt);",product_title,re.I):
+    localized["title"]=product_title.strip()
    required_ui=[k for k in UI.get("en",{}) if k.startswith("landing")]
    required_fields=("title","subtitle","strapline","overview","audience","cta","format","structure","delivery")
    minimums={"title":1,"subtitle":8,"strapline":8,"overview":80,"audience":30,"cta":8,"format":8,"structure":3,"delivery":8}
