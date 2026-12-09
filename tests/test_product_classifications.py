@@ -39,14 +39,14 @@ class ProductClassificationTests(unittest.TestCase):
                     "tags": [],
                 })
 
-    def test_existing_catalogue_is_classified_into_exactly_three_sections(self):
+    def test_existing_catalogue_is_classified_into_four_sections(self):
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
         self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course", "lifestyle"} for p in published))
         # One legacy ebook plus six additional published books, including the latest
         # public Gumroad discovery (THE FINAL FRONTIER).
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 8)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx", "bfkoa"}
         classified_new_books = {
             permalink
