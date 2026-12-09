@@ -19,7 +19,7 @@ async function init(){
   const manifest=await availabilityResponse.json();
   const availableCodes=new Set((manifest.products||{})[permalink]||["en"]);
   availableCodes.add("en");
-  registry=allLanguages.filter(x=>availableCodes.has(x.code));
+  registry=allLanguages.filter(x=>x.code==="en"||x.available!==false&&availableCodes.has(x.code));
   if(!registry.some(x=>x.code==="en"))registry.unshift({code:"en",name:"English",rtl:false,available:true});
  }catch(e){
   console.warn("HALL OF GREATNESS product locale manifest unavailable; exposing English only to avoid unsupported translations.",e);
