@@ -84,7 +84,7 @@ jobs:
           }
           python scripts/sync_gumroad_catalog.py
 
-      - name: Classify products into Art & Decor, E-Books and Courses
+      - name: Classify products into E-Books, Courses, Lifestyle and Art & Decor
         run: |
           set -euo pipefail
           python scripts/apply_product_classifications.py
@@ -101,7 +101,7 @@ jobs:
           products = data["products"]
           published = [p for p in products if p.get("published")]
           bundles = [p for p in published if p.get("is_bundle")]
-          valid_types = {"art-decor", "ebook", "course"}
+          valid_types = {"art-decor", "ebook", "course", "lifestyle"}
           unclassified = [p.get("permalink") for p in published if p.get("content_type") not in valid_types]
           assert not unclassified, f"Published products require one valid Gumroad section tag: {unclassified}"
           assert len(products) == len(published), "Catalogue must contain published products only"
