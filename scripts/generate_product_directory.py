@@ -9,10 +9,10 @@ BASE = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 PUBLISHED = [p for p in CATALOG["products"] if p.get("published") and p.get("landing_slug")]
 GROUPS = [
-    ("art-decor", "Art &amp; Decor", "Curated digital artworks and collections."),
     ("ebook", "E-Books", "Ideas, knowledge, and perspectives for curious minds."),
     ("course", "Courses", "Structured learning experiences from HALL OF GREATNESS."),
     ("lifestyle", "Lifestyle", "Digital products for personalizing devices and everyday experiences."),
+    ("art-decor", "Art &amp; Decor", "Curated digital artworks and collections."),
 ]
 
 def esc(value):
