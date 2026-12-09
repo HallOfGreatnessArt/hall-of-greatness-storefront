@@ -119,7 +119,7 @@ def main():
             for unit_name in ("ebooks", "courses", "lifestyle", "art", "about"):
                 record(page.locator(f'[data-gallery-unit="{unit_name}"]').count() == 1,
                        f"Missing or duplicated {unit_name} gallery unit")
-            for grid_id in ("art-products", "ebook-products", "course-products"):
+            for grid_id in ("art-products", "ebook-products", "course-products", "lifestyle-products"):
                 columns = page.locator(f"#{grid_id}").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
                 record(columns == 2, f"{grid_id}: expected two columns at desktop, found {columns}")
             for unit in page.locator("[data-gallery-unit]").all():
