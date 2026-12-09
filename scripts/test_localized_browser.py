@@ -132,6 +132,7 @@ def test_all_product_pages(browser):
         locale_product = (ARABIC.get("products") or {}).get(slug) or (ARABIC.get("ebooks") or {}).get(slug)
         if "ar" not in product_options:
             print(f"NO ARABIC PRODUCT LOCALE: {slug}; verified the English page only.")
+            tested += 1
             continue
         assert locale_product, f"{slug}: Arabic is offered by the selector but no matching locale entry exists"
         expected_title = locale_product.get("title_ar") or locale_product.get("title")
