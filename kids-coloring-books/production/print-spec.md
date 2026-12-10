@@ -22,8 +22,8 @@ An illustrated story-led coloring book. Each story illustration page carries one
 ## Page architecture (planning target)
 - Pages 1–4: title, copyright, “This Book Belongs To”, and coloring guidance.
 - Pages 5–52: 24 story art pages on odd-numbered pages with intentionally blank reverse pages.
-- Pages 53–60: four bonus activity art pages, each followed by an intentionally blank reverse page.
-- A completion certificate may replace one activity only after editorial approval. Reconcile activity count and pagination before final imposition.
+- Pages 53–58: three bonus activity pages on pages 53, 55, and 57, each followed by an intentionally blank reverse page.
+- Page 59: completion certificate; page 60: intentionally blank reverse. This resolves the activity/certificate count while retaining the 60-page target.
 
 ## Typography and footer
 - Story copy must be live text, not baked into generated art.
