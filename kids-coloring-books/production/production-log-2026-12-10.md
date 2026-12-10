@@ -15,8 +15,10 @@
 - Re-opened and reviewed the live PR, branch head, manuscript, character bible, print specification, front matter, and prototype record.
 - Generated a four-view black-and-white Tilly turnaround concept (front, three-quarter, profile, and back) to support identity continuity. It remains a concept, not an approved production model sheet.
 - Generated the first story-scene art concept for **Scene 01 — Tilly's Little Cottage**. It follows the locked identity anchors and contains no embedded story text, page number, or copyright footer.
-- The Scene 01 source image is 1102 × 1427 px. It is a visual concept only: it does **not** meet the 2550 × 3300 px full-page 300-DPI raster target and must not be represented as print-ready or native 4K.
-- The Scene 01 image has not yet been committed to the repository. The generated source is retained in the current conversation workspace; repository artwork ingestion remains outstanding.
+- The Scene 01 source image is 1102 × 1427 px. It is a visual concept only and must not be represented as native 4K.
+- Built a one-page layout proof for story scene 1 (interior page 5): the exact approved manuscript paragraph is live, bold text; the illustration is separately placed; `@emadalshayeb2026` is bottom-left and page number `5` bottom-right.
+- Traced the scene concept into an SVG path master and rasterized the line art to 2550 × 3300 px at 300 DPI. The final raster is strictly two-tone black/white (no gray pixels). This improves scalability and print sharpness, but it does not restore detail absent from the 1102 × 1427 px generated source; the art remains a proof pending visual/owner approval, not a claim of native 4K generation.
+- The one-page PDF proof is 8.5 × 11 in, has extractable story text, and embeds the DejaVu Sans Bold font. The proof is retained in the current conversation workspace; binary artwork/PDF files have not yet been committed to the GitHub repository.
 
 ## Rules for the production art batch
 1. Produce all 24 story illustrations against the existing manuscript scene order; do not rewrite or reorder scenes during illustration production.
@@ -29,7 +31,7 @@
 8. Keep the cover separate. Calculate the final wrap and spine only after final page count, paper, and current KDP template are confirmed.
 
 ## Next production batch
-- Finalize and owner-approve the Tilly turnaround from the concept reference.
+- Review and owner-approve the Scene 01 page proof and finalize the Tilly turnaround from the concept reference.
 - Produce the 24 scene illustrations as one coordinated batch with consistent character proportions and simple compositions.
 - Inspect every generated scene against its story paragraph and character bible before replacing any placeholder art.
 - Ingest approved high-resolution source assets into the isolated feature branch; keep original masters and print-prepared derivatives clearly separated.
