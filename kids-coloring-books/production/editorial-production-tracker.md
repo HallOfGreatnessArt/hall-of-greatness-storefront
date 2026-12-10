@@ -1,6 +1,6 @@
 # Editorial and Production Tracker — HOG-KIDS-001
 ## Current state
-**Development / layout-proof stage.** A 60-page interior PDF prototype has been generated. It validates the page sequence and text/footer placement only; its simple vector drawings are placeholders, not final retail artwork. Cover PDF and KDP preflight are not complete.
+**Development / editorial revision stage.** A 60-page interior PDF prototype has been generated. It validates the page sequence and text/footer placement only; its simple vector drawings are placeholders, not final retail artwork. Cover PDF and KDP preflight are not complete.
 
 ## Locked product decisions
 - English-only edition for Amazon KDP.
@@ -32,7 +32,7 @@
 | 60 | Intentionally blank reverse | No |
 
 ## Editorial checks
-- [ ] Story grammar, punctuation, read-aloud rhythm, and age-level vocabulary reviewed.
+- [x] First editorial rewrite of all 24 story passages and scene briefs completed; final native-English proofread and owner approval remain pending.
 - [ ] Continuity checked across all 24 scenes.
 - [ ] Every page passage is short, self-contained, and connected to its illustration.
 - [ ] Character names and visual traits remain consistent.
@@ -40,8 +40,9 @@
 - [ ] No child personal data is requested.
 
 ## Art and layout checks
-- [ ] Approved model sheet for Tilly, Pip, Moss, and Glow.
-- [ ] 24 final story illustrations accepted.
+- [ ] Owner-approved production turnaround for Tilly, based on the generated color concept sheet and locked character bible.
+- [ ] Supporting-character model references for Pip, Moss, and Glow.
+- [ ] 24 final story illustrations accepted; the generated scene sample is a concept only and is not yet approved for print.
 - [ ] 3 activity illustrations accepted and puzzle solutions verified.
 - [ ] Certificate page completed.
 - [ ] Text remains live/editable and is not embedded in generated images.
