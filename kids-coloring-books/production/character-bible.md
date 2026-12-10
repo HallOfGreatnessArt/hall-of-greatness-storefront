@@ -3,7 +3,7 @@
 **Version:** 2.1 — approved series direction and Tilly visual anchors, 10 December 2026  
 **Applies to:** Every book in the Hall of Greatness children's story-coloring series  
 **Audience:** Ages 4–8  
-**Status:** Design direction locked; final production model sheet still requires owner visual approval.
+**Status:** Identity anchors locked; color concept sheet generated for review; production turnaround and print-line-art reference still require owner approval.
 
 ## Series rule — Tilly never changes
 Tilly is the permanent lead heroine across the entire series. Her identity, species, face, proportions, signature flower crown, ear silhouette, and overall visual appeal must remain recognizable in every book, cover, interior scene, activity, and promotional illustration.
@@ -24,7 +24,7 @@ The first generated concept establishes the intended child appeal and signature 
 - **Silhouette:** compact cuddly body, large rounded head, soft cheeks, short arms and legs, and a small rounded tail.
 - **Ears:** two long, upright rabbit ears with softly rounded tips and simple inner-ear contours. Their relative length, width, spacing, and attachment points must remain consistent. The ears may tilt naturally with pose, but their anatomy must not change.
 - **Eyes:** large, glossy-looking oval eyes represented with simple black outlines and clear white coloring spaces; friendly pupils and expressive brows. Do not render the eyes as large solid black blobs.
-- **Face:** broad rounded cheeks and muzzle, tiny softly triangular/heart-like nose (choose one final shape on the approved turnaround and keep it fixed), a small friendly mouth that can open for expressions, and minimal whisker/cheek marks.
+- **Face:** broad rounded cheeks and muzzle, tiny heart-shaped nose, matching the approved visual concept, a small friendly mouth that can open for expressions, and minimal whisker/cheek marks.
 - **Signature crown:** a floral crown resting across the forehead and between the ears. It is Tilly's permanent signature accessory. Use a consistent recognizable arrangement of a central flower, smaller flowers, and leaves. The flowers may be simplified for small scenes, but the crown must remain identifiable and in the same position.
 - **Clothing:** a simple childlike pinafore dress with a stable neckline, puff-sleeve blouse, heart-shaped front pocket, scalloped hem, and a recognizable bow at the back. Simple shoes may carry a small flower detail. Keep these signature shapes consistent; do not add busy patterns or change the base silhouette.
 - **Expression and pose:** vary naturally with the story—wonder, delight, concern, courage, kindness, surprise—while retaining the same face and anatomy.
