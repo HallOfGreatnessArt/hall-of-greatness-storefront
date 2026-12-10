@@ -1,6 +1,6 @@
 # Series Character Bible — HOG KIDS
 ## Permanent heroine: Tilly the Bunny
-**Version:** 2.0 — owner-approved visual direction, 10 December 2026  
+**Version:** 2.1 — approved series direction and Tilly visual anchors, 10 December 2026  
 **Applies to:** Every book in the Hall of Greatness children's story-coloring series  
 **Audience:** Ages 4–8  
 **Status:** Design direction locked; final production model sheet still requires owner visual approval.
@@ -16,14 +16,17 @@ Use the owner's supplied rabbit coloring-page reference as the visual-direction 
 Create original artwork for this series. Match the broad appeal, finish, scene richness, and child-friendly presentation—not another creator's exact character, page composition, or distinctive artwork.
 
 ## Tilly — locked identity and appearance
+
+### Approved visual direction from the first concept sheet
+The first generated concept establishes the intended child appeal and signature look: a cuddly rabbit with a large rounded head, very large expressive oval eyes, a tiny nose, a cheerful open smile, a floral crown spanning the forehead, a sweet pinafore dress with a heart-shaped front pocket, a large back bow, and simple flower-accented shoes. This is a **visual direction concept**, not yet the final turnaround/model sheet. Preserve these identity anchors while refining proportions and details into a consistent production-ready model.
 - **Species:** young female-presenting rabbit; the same character in every title.
 - **Overall appeal:** adorable, gentle, curious, brave, kind, welcoming, and emotionally expressive.
 - **Silhouette:** compact cuddly body, large rounded head, soft cheeks, short arms and legs, and a small rounded tail.
-- **Ears:** two long rabbit ears with a consistent recognizable silhouette; one ear may angle outward slightly while the other rises higher. Keep their relative shape and placement consistent from scene to scene. Pose may change naturally, but do not change their anatomy.
+- **Ears:** two long, upright rabbit ears with softly rounded tips and simple inner-ear contours. Their relative length, width, spacing, and attachment points must remain consistent. The ears may tilt naturally with pose, but their anatomy must not change.
 - **Eyes:** large, glossy-looking oval eyes represented with simple black outlines and clear white coloring spaces; friendly pupils and expressive brows. Do not render the eyes as large solid black blobs.
-- **Face:** rounded muzzle and cheeks, tiny nose (heart-like or softly triangular, consistently drawn), small friendly mouth, and minimal whisker/cheek marks.
+- **Face:** broad rounded cheeks and muzzle, tiny softly triangular/heart-like nose (choose one final shape on the approved turnaround and keep it fixed), a small friendly mouth that can open for expressions, and minimal whisker/cheek marks.
 - **Signature crown:** a floral crown resting across the forehead and between the ears. It is Tilly's permanent signature accessory. Use a consistent recognizable arrangement of a central flower, smaller flowers, and leaves. The flowers may be simplified for small scenes, but the crown must remain identifiable and in the same position.
-- **Clothing:** a simple, modest, childlike pinafore/dress with a recognizable neckline and a small recurring decorative detail. Keep the base silhouette consistent; scene-appropriate outer items may be added only when the story requires them and must not obscure her identity.
+- **Clothing:** a simple childlike pinafore dress with a stable neckline, puff-sleeve blouse, heart-shaped front pocket, scalloped hem, and a recognizable bow at the back. Simple shoes may carry a small flower detail. Keep these signature shapes consistent; do not add busy patterns or change the base silhouette.
 - **Expression and pose:** vary naturally with the story—wonder, delight, concern, courage, kindness, surprise—while retaining the same face and anatomy.
 
 ### Non-negotiable identity anchors
@@ -57,11 +60,11 @@ The current story's companions are:
 These characters belong to Book 1 unless deliberately brought back in a later story. Their presence is not a requirement for future titles.
 
 ## Continuity and production workflow
-- Create one approved Tilly model sheet showing front, side, and three-quarter views plus a small set of expressions and poses.
+- Develop the production model sheet from the first concept: front, side, and three-quarter full-body views; consistent ear and crown construction; dress front and back (including bow); and a compact expression set (happy, curious, surprised, brave, kind).
 - Use the approved model sheet as the reference for every subsequent Tilly illustration and every future book.
 - Before approving a page, compare Tilly's eyes, muzzle, ears, crown placement/flower arrangement, body proportions, and dress silhouette against the model sheet.
 - If an image-generation pass drifts from the model sheet, regenerate or correct it; do not accept visual drift as a new design.
 - Inspect every illustration at actual print size for clean outlines, closed coloring regions, readable details, and adequate white space.
 
 ## Approval gates
-This document locks the series direction and Tilly's identity. It does **not** mean the final production model sheet or all final illustrations have already been completed or approved. Final artwork must be inspected at print size and explicitly accepted by the owner before the book is declared KDP-ready.
+This document locks the series direction and Tilly's visual identity anchors. The first concept sheet is a draft visual reference, not a final approved turnaround. The production model sheet and all final illustrations must still be inspected at print size and explicitly accepted by the owner before the book is declared KDP-ready. Final artwork must be inspected at print size and explicitly accepted by the owner before the book is declared KDP-ready.
