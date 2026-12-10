@@ -114,11 +114,11 @@
 1. **Find the Five Little Stars:** a search-and-count scene with exactly five small stars hidden among large flowers and trees.
 2. **Help Tilly Reach the Hill:** one clear age-appropriate maze with wide paths and one valid route.
 3. **Match the Forest Friends:** four large character silhouettes to match with Tilly, Pip, Moss, and Glow.
-4. **My Kindness Star:** a large blank star frame with prompts: “I helped someone when I…” and “A kind thing I can do is…”
+3. **My Kindness Star:** a large blank star frame with prompts: “I helped someone when I…” and “A kind thing I can do is…”
 
-## Back matter
-- Completion certificate: “I Finished THE SECRET OF THE LOST STAR!”
-- Small series teaser: “More gentle adventures are coming.”
+## Back matter and final activity page
+- Use the fourth activity-page slot for a completion certificate: “I Finished THE SECRET OF THE LOST STAR!” with a name line and date line.
+- Small series teaser: “More gentle adventures are coming.” may appear on the certificate page in small, readable type.
 - No external links, QR codes, or requests for a child’s personal information.
 
 ## Editorial and illustration safeguards
