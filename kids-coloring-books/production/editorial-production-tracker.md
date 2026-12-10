@@ -42,10 +42,12 @@
 ## Art and layout checks
 - [ ] Owner-approved production turnaround for Tilly, based on the generated color concept sheet and locked character bible.
 - [ ] Supporting-character model references for Pip, Moss, and Glow.
-- [ ] 24 final story illustrations accepted; the generated scene sample is a concept only and is not yet approved for print.
+- [ ] Scene 01 page proof created (interior page 5): 8.5 × 11 in, exact live bold story text, footer/page number, 2550 × 3300 px two-tone art derivative, and embedded bold font verified; owner visual approval is pending. The generated source was 1102 × 1427 px, so this is not native 4K artwork.
+- [ ] Remaining 23 story illustrations accepted; final artwork approval remains pending.
 - [ ] 3 activity illustrations accepted and puzzle solutions verified.
 - [ ] Certificate page completed.
-- [ ] Text remains live/editable and is not embedded in generated images.
+- [x] Scene 01 story text remains live/extractable and is not embedded in the generated image.
+- [ ] Live/editable text verified across all remaining pages.
 - [ ] All pages are single-page portrait layouts, not spreads.
 - [ ] Text, art, and footer remain inside KDP safe margins.
 - [ ] Blank reverse pages are truly blank.
@@ -54,7 +56,8 @@
 ## Technical preflight
 - [ ] Confirm current KDP trim, paper, ink, bleed, margin, and page-count requirements.
 - [ ] Use final page count to obtain the correct cover template and spine width.
-- [ ] Embedded fonts and successful text extraction.
+- [x] Scene 01 proof: DejaVu Sans Bold embedded and story text successfully extracted.
+- [ ] Embedded fonts and successful text extraction across the complete interior.
 - [ ] PDF page size and page count verified.
 - [ ] Black/white artwork inspected for unintended gray pixels.
 - [ ] Effective resolution at final placed size is at least 300 DPI.
