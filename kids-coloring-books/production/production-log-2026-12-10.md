@@ -55,3 +55,11 @@ Keep PR #87 in draft. Do not merge, deploy, upload to KDP, or publish until the 
 - Prepared a strict two-tone black/white derivative and an 8.5 × 11 in PDF layout proof with the exact story passage typeset live in bold, footer `@emadalshayeb2026` bottom-left, and page number `11` bottom-right.
 - Generated source is 1102 × 1427 px. The 2550 × 3300 px page canvas is not native 4K and does not make the placed artwork 300 effective DPI. This is a layout/editorial candidate only.
 - Binary art and PDF remain in the conversation workspace; the repository contains the review record and tracker/log updates, not binary page assets.
+
+
+## Additional work — Scene 04 / interior page 11
+- Generated an original black-and-white candidate for **Scene 04 — Tilly Makes a Promise**, showing Tilly warmly offering her paws to Glow beside the cottage.
+- Checked the visible recurring Tilly anchors: large rounded face and eyes, upright ears, floral crown, puff sleeves, heart-pocket pinafore with scalloped hem, back bow, and flower-detail shoes.
+- Prepared a strict two-tone black/white derivative and an 8.5 × 11 in PDF page proof with the exact live bold manuscript passage, `@emadalshayeb2026` bottom-left, and page number `11` bottom-right.
+- Source artwork is 1102 × 1427 px. The 2550 × 3300 px page raster is a 300-DPI page canvas; it does not make the source native 4K or restore missing source detail. Effective placed art resolution remains below 300 DPI. This is an editorial/layout candidate only.
+- Proof files are available in the current conversation workspace; binary art/PDF assets have not been committed to GitHub.
