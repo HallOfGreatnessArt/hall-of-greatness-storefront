@@ -1,6 +1,6 @@
 # Editorial and Production Tracker — HOG-KIDS-001
 ## Current state
-**Development only.** Story manuscript and production specifications exist. Final illustration assets, composed interior PDF, cover PDF, and KDP preflight are not complete.
+**Development / layout-proof stage.** A 60-page interior PDF prototype has been generated. It validates the page sequence and text/footer placement only; its simple vector drawings are placeholders, not final retail artwork. Cover PDF and KDP preflight are not complete.
 
 ## Locked product decisions
 - English-only edition for Amazon KDP.
