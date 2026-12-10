@@ -1,130 +1,160 @@
 # THE SECRET OF THE LOST STAR
 ## A Magical Forest Coloring Adventure
 **By EMAD ALSHAYEB**  
-**Ages 4–8 | English Edition | Revised story draft v0.2**
+**Ages 4–8 | English Edition | Editorial draft v1.0**
 
-> Editorial status: REVISED STORY DRAFT v0.2 — language and story flow improved; still requires native-English editorial review and owner approval before print.
+> Status: Revised for read-aloud flow, simple international English, story continuity, and page-by-page illustration production. Final native-English proofread and owner approval are still required.
 
-## Character continuity guide
-- **Tilly:** a small young rabbit with a rounded face, two long upright ears (left ear bends slightly at the tip), a tiny heart-shaped nose, and a simple flower beside her left ear. She wears a plain pinafore dress. Keep her design identical on every page.
-- **Pip:** a small hedgehog with a round body, short simple quills, a tiny scarf, and a cheerful expression.
-- **Moss:** a friendly little turtle with a round shell divided into a few large panels.
-- **Glow:** a tiny star with five rounded points and a friendly face.
-- **World:** inviting woodland, oversized flowers, rounded trees, simple mushrooms, a winding path, uncluttered backgrounds.
+## Story promise
+A kind little bunny helps a lost star find its family. Along the way, Tilly and her new woodland friends discover that courage grows when friends help one another.
 
-## Page-by-page story and illustration direction
+## Locked character continuity
+- **Tilly:** the permanent series heroine. Use the approved Tilly character bible and model reference. She has a cuddly rounded face, large expressive eyes, two long upright ears, a floral crown across her forehead, a puff-sleeve blouse, a pinafore dress with a heart-shaped pocket and scalloped hem, a large back bow, and flower-detail shoes. Never substitute the earlier draft description of a single flower beside one ear or a plain dress.
+- **Pip:** a small, friendly hedgehog with a rounded body, soft simple quills, and a short scarf.
+- **Moss:** a gentle little turtle with a rounded shell and kind eyes.
+- **Glow:** a small five-pointed star with rounded points and a friendly expressive face.
+- **World:** a magical but welcoming woodland with rounded trees, broad leaves, large flowers, simple mushrooms, stepping-stones, a little stream, and a gentle hill.
 
-### Story page 1 — A Quiet Little Home
-**Story text:** Tilly lived in a small cottage beside the Whispering Woods. Each evening, she sat outside and watched the stars shine above the tall trees.  
-**Illustration:** Tilly outside her rounded cottage at dusk, looking at a simple starry sky; large open coloring shapes.
+## Page-by-page story and original illustration briefs
 
-### Story page 2 — A Strange Little Twinkle
-**Story text:** One night, a bright light moved across the sky. It came down slowly and landed in the soft grass near Tilly's feet.  
-**Illustration:** Tilly looking up as a small friendly star comes down toward the grass; a few clear motion lines.
+### Story page 1 — Tilly's Little Cottage
+**Story text:** Tilly lived in a cozy cottage beside the Whispering Woods. Every evening, she sat by her garden gate and watched the first stars appear above the trees.
 
-### Story page 3 — Meet Glow
-**Story text:** Tilly looked closer. It was a little star with five round points. “Hello,” said the star. “My name is Glow. I cannot find my way home.”  
-**Illustration:** Tilly kneeling beside Glow, the five-point star; both faces clearly visible.
+**Illustration brief:** Establish Tilly's home and the story world. Show Tilly outside a rounded cottage, looking up at a wide evening sky. Include a garden gate, a few large flowers, rounded trees, and several open star shapes. Tilly is the clear focal character.
 
-### Story page 4 — A Promise to Help
-**Story text:** “I will help you,” said Tilly with a kind smile. She gently picked up Glow. “We will find your family in the sky.”  
-**Illustration:** Tilly gently holding Glow with both paws; cottage and one large flower behind them.
+### Story page 2 — A Light in the Sky
+**Story text:** One evening, a tiny light streaked across the sky. It drifted down, down, down, until it landed softly in the grass near Tilly's garden.
+
+**Illustration brief:** Tilly looks up in surprise as a small star descends toward a soft patch of grass. Use a sweeping but simple motion trail, a few clouds, and a clear view of Tilly's face.
+
+### Story page 3 — A Star Named Glow
+**Story text:** Tilly found a little star with five round points. “Hello,” it whispered. “I am Glow, and I cannot find my way home.”
+
+**Illustration brief:** Tilly kneels beside Glow, who sits safely on a flat garden stone. Both faces must be large and readable. Keep the five rounded star points unmistakable.
+
+### Story page 4 — Tilly Makes a Promise
+**Story text:** “You are not alone,” said Tilly. “I will help you find your family.” Glow smiled a little, and Tilly gently held out her paws.
+
+**Illustration brief:** Show Tilly offering both paws to Glow. The cottage doorway and one large flower frame the scene. The mood is warm, reassuring, and uncluttered.
 
 ### Story page 5 — Into the Whispering Woods
-**Story text:** Tilly followed the path into the woods. Glow floated beside her and gave a small light whenever the path turned.  
-**Illustration:** Tilly walking on a winding woodland path with Glow floating beside her; rounded trees and open spaces.
+**Story text:** Tilly and Glow followed a winding path into the woods. Glow floated beside her, lighting the way beneath the tall, friendly trees.
+
+**Illustration brief:** A clear full-body walking pose for Tilly, with Glow floating at her side. Use a winding path, rounded tree trunks, large leaves, and open spaces for coloring.
 
 ### Story page 6 — A Rustle in the Leaves
-**Story text:** “Who is there?” asked Tilly. A pile of leaves moved. A small hedgehog came out and gave a friendly wave.  
-**Illustration:** Pip peeking from a simple leaf pile while Tilly and Glow look on; friendly expressions.
+**Story text:** Suddenly, the leaves went rustle, rustle! Tilly stopped and listened. A small nose appeared, then two bright eyes, from a pile of leaves.
 
-### Story page 7 — Pip Joins the Team
-**Story text:** “I am Pip,” said the hedgehog. “I know the way to the high hill. May I come with you?” Tilly was happy to have a new friend.  
-**Illustration:** Pip standing beside Tilly and Glow, asking to join; three characters clearly separated.
+**Illustration brief:** A playful reveal. Pip peeks out of a large leaf pile while Tilly and Glow turn toward the sound. Keep Pip's face and soft quills clearly visible.
+
+### Story page 7 — Pip Joins the Journey
+**Story text:** “I am Pip,” said the little hedgehog. “I know a path to the high hill. May I come with you?” Tilly welcomed her new friend.
+
+**Illustration brief:** Tilly, Pip, and Glow stand together on the path. Pip gestures toward the distant hill. Give each character a distinct silhouette and enough white space.
 
 ### Story page 8 — The Wobbly Bridge
-**Story text:** Soon, the friends reached a little wooden bridge over a shallow stream. When Pip stepped on it, the bridge moved from side to side.  
-**Illustration:** A small safe footbridge over a shallow stream; Pip pauses as the bridge gently wobbles.
+**Story text:** Soon, they reached a wooden bridge over a shallow stream. Pip took one step. The bridge wobbled gently, and he held the rail.
 
-### Story page 9 — One Step at a Time
-**Story text:** “Let us cross slowly,” said Tilly. She and Pip held the bridge rails and took small steps. Glow floated above them and lit the way.  
-**Illustration:** Tilly and Pip crossing carefully while Glow floats above and lights the way.
+**Illustration brief:** Show a small, sturdy-looking bridge over a shallow stream. Pip pauses safely at the center while Tilly offers encouragement from nearby and Glow lights the bridge.
 
-### Story page 10 — A Friend in the Ferns
-**Story text:** On the other side, they met Moss, a little turtle. He stood beside a large branch that was blocking the path.  
-**Illustration:** Moss beside a branch across the path; Tilly, Pip, and Glow approach.
+### Story page 9 — Slow and Steady
+**Story text:** “One small step at a time,” said Tilly. Pip crossed slowly, holding the rail. Glow floated above them like a tiny guiding lamp.
 
-### Story page 11 — Friends Work Together
-**Story text:** “We can move it together,” said Tilly. Pip pushed beside her, and Moss helped too. Soon, the branch rolled away from the path.  
-**Illustration:** Tilly, Pip, and Moss working together to move one branch; clear, safe teamwork pose.
+**Illustration brief:** Tilly and Pip cross the bridge carefully. Make the bridge rails and stepping surface easy to understand. Glow floats above the pair.
 
-### Story page 12 — The Hill in the Distance
-**Story text:** Moss pointed to a hill beyond the trees. “You can see more of the sky from the top,” he said. The friends continued together.  
-**Illustration:** Moss pointing toward a broad, gentle hill visible between the trees; all friends look toward it.
+### Story page 10 — Moss by the Ferns
+**Story text:** Beyond the bridge, they met Moss, a gentle little turtle. He stood beside a fallen branch that blocked the path to the hill.
 
-### Story page 13 — A Trail of Tiny Lights
-**Story text:** As evening grew darker, small fireflies appeared above the flowers. Their gentle lights made the path easy for the friends to see.  
-**Illustration:** A few large, simple fireflies above flowers along the path; friends follow their lights.
+**Illustration brief:** Introduce Moss beside a single large fallen branch. Tilly and Pip approach with Glow nearby. Show Moss's rounded shell and kind face.
 
-### Story page 14 — The Windy Clearing
-**Story text:** The friends reached an open space. A soft wind blew across the grass, and Glow began to wobble. Tilly held out her paws to help.  
-**Illustration:** An open clearing with soft curved wind lines; Tilly reaches out to steady Glow.
+### Story page 11 — A Team Can Do More
+**Story text:** “We can move it together,” said Tilly. Pip pushed, Moss leaned in, and Tilly helped. At last, the branch rolled clear of the path.
 
-### Story page 15 — Glow Feels Worried
-**Story text:** “My light is getting dim,” said Glow. “What if I cannot find my family?” Tilly, Pip, and Moss sat close beside the little star.  
-**Illustration:** Glow looking worried while Tilly, Pip, and Moss sit close in a reassuring circle.
+**Illustration brief:** A safe, friendly teamwork scene. The three woodland friends work together to move one branch. Glow watches from a safe spot. Avoid strained or frightening expressions.
 
-### Story page 16 — Pip Has an Idea
-**Story text:** Pip looked at the fireflies. “They can help us see the sky,” he said. “Let us follow their lights to the top of the hill.”  
-**Illustration:** Pip pointing toward a few fireflies; the other friends listen with hopeful faces.
+### Story page 12 — The Hill Ahead
+**Story text:** Moss pointed through the trees. “The sky is easy to see from the top of that hill,” he said. The friends set off together.
 
-### Story page 17 — The Fireflies Show the Way
-**Story text:** The fireflies flew ahead in a bright, gentle line. Glow watched them and began to shine a little more brightly.  
-**Illustration:** Fireflies forming a broad, simple line toward the hill; Glow shines a little brighter.
+**Illustration brief:** Moss points toward a broad, gentle hill in the distance. Show all three friends and Glow looking in the same direction. Use layered trees to create depth.
 
-### Story page 18 — The Climb to the Hill
-**Story text:** The path went up the hill. Moss showed his friends a smooth way to climb. They walked slowly and helped one another.  
-**Illustration:** The three friends climbing a gentle path up a rounded hill; Glow floats above them.
+### Story page 13 — Tiny Lights in the Grass
+**Story text:** As the sky grew darker, fireflies appeared above the flowers. Their tiny lights twinkled along the path and made the friends smile.
+
+**Illustration brief:** Introduce a small group of friendly fireflies above large flowers. Tilly, Pip, Moss, and Glow watch them. Keep the fireflies large enough to color.
+
+### Story page 14 — A Gust of Wind
+**Story text:** A soft gust swept across the clearing. Glow wobbled in the air, and its light grew faint. Tilly reached out to help.
+
+**Illustration brief:** Show a breezy open clearing with a few curved wind lines. Glow tilts gently; Tilly reaches out. Friends remain close and calm.
+
+### Story page 15 — Glow Feels Afraid
+**Story text:** “What if I never find my family?” Glow asked. Tilly, Pip, and Moss gathered close. “We will stay with you,” Tilly promised.
+
+**Illustration brief:** An intimate friendship moment. The three friends sit in a supportive semicircle around Glow. Use gentle expressions and a simple clearing background.
+
+### Story page 16 — Pip's Bright Idea
+**Story text:** Pip looked up at the fireflies. “They know the way through the dark,” he said. “Let us follow their lights to the hill!”
+
+**Illustration brief:** Pip points toward the fireflies with an excited but gentle expression. Tilly and Moss look hopeful; Glow begins to look brighter.
+
+### Story page 17 — Follow the Fireflies
+**Story text:** The fireflies floated ahead in a winding line. The friends followed together. With every little light, Glow began to shine more brightly.
+
+**Illustration brief:** A sweeping path of large, spaced fireflies leads toward the hill. Show the four friends moving together, with Glow visibly brighter through simple radiating outline marks.
+
+### Story page 18 — The Gentle Climb
+**Story text:** The path climbed up the hill. Moss showed everyone the smoothest way. Tilly, Pip, and Glow stayed close, helping one another along.
+
+**Illustration brief:** All four friends climb a broad, gentle path. Moss leads, Tilly helps Pip, and Glow floats nearby. Keep the slope safe and friendly.
 
 ### Story page 19 — A Sky Full of Stars
-**Story text:** At the top, the friends looked up. Glow searched the sky. “I see many stars,” Glow said. “Which ones are my family?”  
-**Illustration:** All four friends on the hilltop looking at a simple sky with large, spaced stars.
+**Story text:** At the top, the friends looked up. Stars filled the wide night sky. Glow searched carefully, hoping to spot a familiar sign.
 
-### Story page 20 — The Star Family's Sign
-**Story text:** Then Glow saw three stars in a small triangle. “That is the sign my family makes!” Glow smiled. “They are waiting for me!”  
-**Illustration:** Glow pointing toward three large stars arranged in a clear triangle.
+**Illustration brief:** Place the four friends along the lower edge of a wide open hilltop. Above them, show a spacious sky with several large, simple stars.
 
-### Story page 21 — A Brave Little Star
-**Story text:** Glow floated above the hill, but then stopped. “I feel a little afraid,” Glow said. “We are here,” Tilly replied. “You can do it!”  
-**Illustration:** Glow floating just above the friends; Tilly, Pip, and Moss cheer gently.
+### Story page 20 — The Family Sign
+**Story text:** “There!” cried Glow. Three stars shone together in a little triangle. “That is the sign my family makes. They are waiting for me!”
 
-### Story page 22 — A Happy Goodbye
-**Story text:** “Thank you for helping me,” said Glow. Tilly waved, Pip smiled, and Moss nodded. Glow rose slowly into the night sky.  
-**Illustration:** Glow rising into the sky as the three friends wave from the hill.
+**Illustration brief:** Glow points toward three large stars arranged in a clear triangle. Tilly, Pip, and Moss share Glow's excitement. Keep the triangle visually unmistakable.
 
-### Story page 23 — Back with the Star Family
-**Story text:** Glow reached the three stars and joined them. They shone together above the woods. The friends below waved up at their new friend.  
-**Illustration:** Glow joining three friendly family stars; the friends wave from the hill below.
+### Story page 21 — A Brave Little Glow
+**Story text:** Glow floated up, then paused. “I feel scared,” it said. “You are brave, and we are cheering for you,” Tilly called.
+
+**Illustration brief:** Glow floats just above the hill while the friends cheer gently below. Tilly is prominent, with a warm encouraging expression.
+
+### Story page 22 — The Bright Goodbye
+**Story text:** “Thank you for helping me,” said Glow. Tilly waved, Pip smiled, and Moss nodded. Glow rose slowly toward the waiting stars.
+
+**Illustration brief:** Glow rises into the open sky. The three friends wave from the hill. Leave generous white space around Glow's upward path.
+
+### Story page 23 — Home Among the Stars
+**Story text:** Glow reached the three stars and joined them. Together, they shone brightly. Far below, Tilly and her friends waved at their happy new friend.
+
+**Illustration brief:** Show Glow joining the three-star family in the sky, with Tilly, Pip, and Moss small but recognizable on the hill below. Balance sky and foreground.
 
 ### Story page 24 — A Wish for Tomorrow
-**Story text:** Back at her cottage, Tilly saw Glow shining in the sky. She smiled and made a wish: “May every friend find help and kindness.”  
-**Illustration:** Tilly outside her cottage at night, looking up at Glow among the stars; peaceful ending.
+**Story text:** Back at her cottage, Tilly saw Glow twinkling above the woods. She smiled and made a wish: “May every friend find kindness and help.”
+
+**Illustration brief:** Return to the opening cottage setting for a satisfying visual ending. Tilly looks up at Glow among the stars. Repeat a few visual details from page 1 to create a storybook circle.
 
 ## Bonus activity concepts
-1. **Find the Five Little Stars:** a search-and-count scene with exactly five small stars hidden among large flowers and trees.
-2. **Help Tilly Reach the Hill:** one clear age-appropriate maze with wide paths and one valid route.
-3. **Match the Forest Friends:** four large character silhouettes to match with Tilly, Pip, Moss, and Glow.
-4. **My Kindness Star:** a large blank star frame with prompts: “I helped someone when I…” and “A kind thing I can do is…”
+1. **Find the Five Little Stars:** one search-and-count scene with exactly five small stars hidden among large flowers and trees. Include a clear instruction and an answer key in the production notes, not on the puzzle page.
+2. **Help Tilly Reach the Hill:** one simple maze with broad paths, a clear start and finish, and exactly one valid route. Verify the solution before layout.
+3. **Match the Forest Friends:** four large character silhouettes to match with Tilly, Pip, Moss, and Glow. Keep silhouettes distinct and avoid ambiguous overlaps.
+4. **My Kindness Star:** a large blank star frame with two short prompts: “I helped someone when I…” and “A kind thing I can do is…”
 
-## Back matter and final activity page
-- Use the fourth activity-page slot for a completion certificate: “I Finished THE SECRET OF THE LOST STAR!” with a name line and date line.
-- Small series teaser: “More gentle adventures are coming.” may appear on the certificate page in small, readable type.
-- No external links, QR codes, or requests for a child’s personal information.
+## Back matter and completion page
+- Completion certificate headline: “I Finished THE SECRET OF THE LOST STAR!”
+- Include simple name and date lines; do not request contact details or other personal information.
+- Optional series teaser: “More Tilly adventures are coming!”
+- No external links or QR codes in the children's interior.
 
-## Editorial and illustration safeguards
-- Keep each story passage short (target 20–35 words; age-appropriate vocabulary).
-- Do not put text inside illustration artwork. Add story text as live typeset text during page composition.
-- No gray, gradients, hatching, shadows, color, or solid black background areas in coloring artwork.
-- Keep faces, paws, ears, and character proportions consistent.
-- Every scene must be original and must not imitate a named artist, franchise, or existing character.
-- Keep important line art and text inside the safe area; avoid critical details near the gutter.
+## Editorial and artwork safeguards
+- Aim for 20–35 words per story passage. Use short sentences, familiar words, clear dialogue, and read-aloud rhythm.
+- Keep the story text as live typeset text during page composition; do not bake it into generated illustration files.
+- Each page must show the moment described by its passage, in the correct story order.
+- Pure black outlines on white only for coloring artwork. No gray, gradients, hatching, shadows, color fills, or large solid-black regions.
+- Keep generous coloring spaces, strong outer contours, and simple readable details for ages 4–8.
+- Match Tilly to the approved character bible/model sheet on every page. Never revert to the superseded early draft description.
+- Every scene must be original and must not reproduce another creator's character or exact page composition.
+- Keep text, art, and footer inside the verified KDP safe area. Keep the gutter clear.
