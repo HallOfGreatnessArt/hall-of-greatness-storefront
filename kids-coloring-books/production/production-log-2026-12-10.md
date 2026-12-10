@@ -39,3 +39,11 @@
 
 ## Release gate
 Keep PR #87 in draft. Do not merge, deploy, upload to KDP, or publish until the complete interior, cover, preflight report, and owner approval are all present.
+
+
+## Additional work — Scene 03 / interior page 9
+- Generated a new original black-and-white candidate for **Scene 03 — A Star Named Glow**, aligned with the manuscript passage: Tilly kneels beside Glow, a friendly five-pointed star resting on a garden stone.
+- Checked Tilly's visible identity anchors: upright ears, floral crown, large expressive eyes, puff sleeves, pinafore with heart pocket and scalloped hem, back bow, and flower-detail shoes. Character-model consistency is still pending a final approved turnaround.
+- Prepared a strict two-tone black/white derivative and composed a one-page 8.5 × 11 in PDF proof with live bold story text, `@emadalshayeb2026` bottom-left, and page number `9` bottom-right.
+- Source artwork is 1102 × 1427 px. The 2550 × 3300 px page raster is a 300-DPI page canvas, not native 4K artwork; effective placed artwork resolution remains below 300 DPI. This is an editorial/layout candidate only.
+- The PDF and preview are available in the current conversation workspace. The binary image/PDF have not been committed to GitHub; the review record and production tracker are the repository record.
