@@ -56,6 +56,7 @@
 - [ ] Footer and page-number sequence checked page by page.
 - [x] Scene 02 page 7 proof composed at 8.5 × 11 in with live bold story text, footer, and page number; art source remains below effective 300-DPI target and is not final.
 - [x] Scene 03 candidate and page 9 layout proof created; exact manuscript passage is live bold text, with footer and page number. Source remains 1102 × 1427 px and is not final print artwork; see `production/scene-03-artwork-review.md`.
+- [x] Scene 04 candidate and page 11 layout proof created; exact manuscript passage is live bold text, with footer and page number. Source remains 1102 × 1427 px and is not final print artwork; see `production/scene-04-artwork-review.md`.
 - [x] Scene 04 candidate and page 11 layout proof created; live bold story text, footer, and page number included. Source remains 1102 × 1427 px and is not final print artwork; see `production/scene-04-artwork-review.md`.
 
 ## Technical preflight
