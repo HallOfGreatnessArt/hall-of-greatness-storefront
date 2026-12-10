@@ -1,9 +1,9 @@
 # THE SECRET OF THE LOST STAR
 ## A Magical Forest Coloring Adventure
 **By EMAD ALSHAYEB**  
-**Ages 4–8 | English Edition | Development manuscript v0.1**
+**Ages 4–8 | English Edition | Revised story draft v0.2**
 
-> Editorial status: FIRST STORY DRAFT — NOT YET APPROVED FOR PRINT.
+> Editorial status: REVISED STORY DRAFT v0.2 — language and story flow improved; still requires native-English editorial review and owner approval before print.
 
 ## Character continuity guide
 - **Tilly:** a small young rabbit with a rounded face, two long upright ears (left ear bends slightly at the tip), a tiny heart-shaped nose, and a simple flower beside her left ear. She wears a plain pinafore dress. Keep her design identical on every page.
@@ -15,100 +15,100 @@
 ## Page-by-page story and illustration direction
 
 ### Story page 1 — A Quiet Little Home
-**Story text:** Tilly lived in a cozy cottage beside the Whispering Woods. Every evening, she watched the stars sparkle above the trees.  
-**Illustration:** Tilly outside her rounded cottage at dusk; simple moon and stars; large open shapes; no gray shading.
+**Story text:** Tilly lived in a small cottage beside the Whispering Woods. Each evening, she sat outside and watched the stars shine above the tall trees.  
+**Illustration:** Tilly outside her rounded cottage at dusk, looking at a simple starry sky; large open coloring shapes.
 
 ### Story page 2 — A Strange Little Twinkle
-**Story text:** One night, a bright twinkle zipped across the sky. Then—plip!—something tiny landed in the soft grass.  
-**Illustration:** Tilly looking toward a small friendly five-point star resting in grass; a few clean curved motion lines.
+**Story text:** One night, a bright light moved across the sky. It came down slowly and landed in the soft grass near Tilly's feet.  
+**Illustration:** Tilly looking up as a small friendly star comes down toward the grass; a few clear motion lines.
 
 ### Story page 3 — Meet Glow
-**Story text:** It was a little star! “My name is Glow,” it whispered. “I have lost my way home.”  
-**Illustration:** Tilly kneeling beside friendly Glow; clear faces and simple foreground.
+**Story text:** Tilly looked closer. It was a little star with five round points. “Hello,” said the star. “My name is Glow. I cannot find my way home.”  
+**Illustration:** Tilly kneeling beside Glow, the five-point star; both faces clearly visible.
 
 ### Story page 4 — A Promise to Help
-**Story text:** “You are not alone,” said Tilly. “I will help you find your way back to the sky!”  
-**Illustration:** Tilly gently holding Glow in both paws; cottage and one large flower behind them.
+**Story text:** “I will help you,” said Tilly with a kind smile. She gently picked up Glow. “We will find your family in the sky.”  
+**Illustration:** Tilly gently holding Glow with both paws; cottage and one large flower behind them.
 
 ### Story page 5 — Into the Whispering Woods
-**Story text:** Tilly followed the winding path into the woods. Glow gave a tiny twinkle whenever the path turned.  
-**Illustration:** Tilly walking on a curved path beneath oversized rounded trees; Glow floating beside her.
+**Story text:** Tilly followed the path into the woods. Glow floated beside her and gave a small light whenever the path turned.  
+**Illustration:** Tilly walking on a winding woodland path with Glow floating beside her; rounded trees and open spaces.
 
 ### Story page 6 — A Rustle in the Leaves
-**Story text:** Rustle, rustle! Tilly stopped. A little hedgehog peeked out from a pile of leaves.  
-**Illustration:** Pip peeking from a leaf pile; Tilly and Glow nearby; friendly, not frightening.
+**Story text:** “Who is there?” asked Tilly. A pile of leaves moved. A small hedgehog came out and gave a friendly wave.  
+**Illustration:** Pip peeking from a simple leaf pile while Tilly and Glow look on; friendly expressions.
 
 ### Story page 7 — Pip Joins the Team
-**Story text:** “I am Pip,” said the hedgehog. “I know a shortcut to the hill. May I come too?”  
-**Illustration:** Pip standing proudly beside Tilly; three characters clearly separated.
+**Story text:** “I am Pip,” said the hedgehog. “I know the way to the high hill. May I come with you?” Tilly was happy to have a new friend.  
+**Illustration:** Pip standing beside Tilly and Glow, asking to join; three characters clearly separated.
 
 ### Story page 8 — The Wobbly Bridge
-**Story text:** Soon they reached a tiny wooden bridge over a bubbling stream. The bridge wobbled when Pip stepped on it.  
-**Illustration:** Small safe-looking footbridge over a shallow stream; Pip pausing; no dangerous drop.
+**Story text:** Soon, the friends reached a little wooden bridge over a shallow stream. When Pip stepped on it, the bridge moved from side to side.  
+**Illustration:** A small safe footbridge over a shallow stream; Pip pauses as the bridge gently wobbles.
 
 ### Story page 9 — One Step at a Time
-**Story text:** Tilly held one side, and Pip held the other. Together, they crossed slowly and carefully.  
-**Illustration:** Tilly and Pip helping each other across the bridge; Glow hovering above.
+**Story text:** “Let us cross slowly,” said Tilly. She and Pip held the bridge rails and took small steps. Glow floated above them and lit the way.  
+**Illustration:** Tilly and Pip crossing carefully while Glow floats above and lights the way.
 
 ### Story page 10 — A Friend in the Ferns
-**Story text:** On the other side, they met Moss the turtle. He was trying to move a big branch from the path.  
-**Illustration:** Moss beside a branch on a woodland path; Tilly and Pip approach.
+**Story text:** On the other side, they met Moss, a little turtle. He stood beside a large branch that was blocking the path.  
+**Illustration:** Moss beside a branch across the path; Tilly, Pip, and Glow approach.
 
-### Story page 11 — Many Paws Make Light Work
-**Story text:** “We can help!” said Tilly. The friends pushed together until the branch rolled safely aside.  
-**Illustration:** Tilly, Pip, and Moss cooperating to move a small branch; joyful teamwork.
+### Story page 11 — Friends Work Together
+**Story text:** “We can move it together,” said Tilly. Pip pushed beside her, and Moss helped too. Soon, the branch rolled away from the path.  
+**Illustration:** Tilly, Pip, and Moss working together to move one branch; clear, safe teamwork pose.
 
 ### Story page 12 — The Hill in the Distance
-**Story text:** Moss pointed to the tallest hill. “The sky looks closest from there,” he said.  
-**Illustration:** Moss pointing toward a rounded hill visible through trees; all friends look toward it.
+**Story text:** Moss pointed to a hill beyond the trees. “You can see more of the sky from the top,” he said. The friends continued together.  
+**Illustration:** Moss pointing toward a broad, gentle hill visible between the trees; all friends look toward it.
 
 ### Story page 13 — A Trail of Tiny Lights
-**Story text:** Glow shimmered softly. Tiny fireflies appeared and made a sparkling trail between the flowers.  
-**Illustration:** A few large, simple fireflies leading along a flower-lined path; avoid dense tiny details.
+**Story text:** As evening grew darker, small fireflies appeared above the flowers. Their gentle lights made the path easy for the friends to see.  
+**Illustration:** A few large, simple fireflies above flowers along the path; friends follow their lights.
 
 ### Story page 14 — The Windy Clearing
-**Story text:** At the clearing, a playful wind blew. Glow wobbled in the air, and Tilly reached out to steady the little star.  
-**Illustration:** Open clearing with curved wind lines; Tilly protecting Glow; friends nearby.
+**Story text:** The friends reached an open space. A soft wind blew across the grass, and Glow began to wobble. Tilly held out her paws to help.  
+**Illustration:** An open clearing with soft curved wind lines; Tilly reaches out to steady Glow.
 
-### Story page 15 — The Missing Spark
-**Story text:** “Oh dear,” said Glow. “My light is getting smaller.” The friends gathered close to make a warm, safe circle.  
-**Illustration:** Four friends in a supportive circle around Glow; no dark fills or gradients.
+### Story page 15 — Glow Feels Worried
+**Story text:** “My light is getting dim,” said Glow. “What if I cannot find my family?” Tilly, Pip, and Moss sat close beside the little star.  
+**Illustration:** Glow looking worried while Tilly, Pip, and Moss sit close in a reassuring circle.
 
-### Story page 16 — Pip’s Bright Idea
-**Story text:** Pip remembered the fireflies. “Perhaps their little lights can show Glow the way!”  
-**Illustration:** Pip smiling with an idea; one large thought bubble showing fireflies and a star.
+### Story page 16 — Pip Has an Idea
+**Story text:** Pip looked at the fireflies. “They can help us see the sky,” he said. “Let us follow their lights to the top of the hill.”  
+**Illustration:** Pip pointing toward a few fireflies; the other friends listen with hopeful faces.
 
-### Story page 17 — The Firefly Helpers
-**Story text:** The fireflies danced in a gentle spiral. Glow began to shine a little brighter with every happy twinkle.  
-**Illustration:** Fireflies circling Glow in a broad open spiral; easy-to-color linework.
+### Story page 17 — The Fireflies Show the Way
+**Story text:** The fireflies flew ahead in a bright, gentle line. Glow watched them and began to shine a little more brightly.  
+**Illustration:** Fireflies forming a broad, simple line toward the hill; Glow shines a little brighter.
 
-### Story page 18 — The Last Climb
-**Story text:** The hill was steep, but Moss showed them the smoothest path. They climbed together, step by step.  
-**Illustration:** Tilly, Pip, and Moss climbing a gentle zigzag trail; Glow floating above.
+### Story page 18 — The Climb to the Hill
+**Story text:** The path went up the hill. Moss showed his friends a smooth way to climb. They walked slowly and helped one another.  
+**Illustration:** The three friends climbing a gentle path up a rounded hill; Glow floats above them.
 
-### Story page 19 — A Sky Full of Questions
-**Story text:** At the top, Glow looked up. “Which star is my family?” Tilly smiled. “Let us look carefully.”  
-**Illustration:** Friends on hilltop looking at a sky with a few large star shapes; broad open sky areas.
+### Story page 19 — A Sky Full of Stars
+**Story text:** At the top, the friends looked up. Glow searched the sky. “I see many stars,” Glow said. “Which ones are my family?”  
+**Illustration:** All four friends on the hilltop looking at a simple sky with large, spaced stars.
 
-### Story page 20 — The Star Pattern
-**Story text:** Glow spotted three stars making a tiny triangle. “That is our signal!” Glow called with joy.  
-**Illustration:** Glow pointing toward three large stars arranged as a triangle; simple constellation.
+### Story page 20 — The Star Family's Sign
+**Story text:** Then Glow saw three stars in a small triangle. “That is the sign my family makes!” Glow smiled. “They are waiting for me!”  
+**Illustration:** Glow pointing toward three large stars arranged in a clear triangle.
 
-### Story page 21 — A Little More Courage
-**Story text:** Glow floated higher, then paused. “I am still a little scared.” “We will cheer for you,” said Tilly.  
-**Illustration:** Glow rising just above the friends; Tilly, Pip, and Moss cheering gently.
+### Story page 21 — A Brave Little Star
+**Story text:** Glow floated above the hill, but then stopped. “I feel a little afraid,” Glow said. “We are here,” Tilly replied. “You can do it!”  
+**Illustration:** Glow floating just above the friends; Tilly, Pip, and Moss cheer gently.
 
-### Story page 22 — The Big Goodbye
-**Story text:** “Thank you for helping me,” said Glow. Tilly waved, Pip smiled, and Moss gave a happy little nod.  
-**Illustration:** Warm farewell on hilltop; Glow floating upward; all three friends visible.
+### Story page 22 — A Happy Goodbye
+**Story text:** “Thank you for helping me,” said Glow. Tilly waved, Pip smiled, and Moss nodded. Glow rose slowly into the night sky.  
+**Illustration:** Glow rising into the sky as the three friends wave from the hill.
 
-### Story page 23 — Home Among the Stars
-**Story text:** Glow reached the star family. The whole sky seemed to sparkle brighter than before.  
-**Illustration:** Glow joining a small family of friendly stars; forest hill below; open composition.
+### Story page 23 — Back with the Star Family
+**Story text:** Glow reached the three stars and joined them. They shone together above the woods. The friends below waved up at their new friend.  
+**Illustration:** Glow joining three friendly family stars; the friends wave from the hill below.
 
 ### Story page 24 — A Wish for Tomorrow
-**Story text:** Back at the cottage, Tilly looked up and saw Glow twinkling. She made a wish: “May every friend find a helping paw.”  
-**Illustration:** Tilly outside her cottage under the starry sky; Glow recognizable among the stars; peaceful ending.
+**Story text:** Back at her cottage, Tilly saw Glow shining in the sky. She smiled and made a wish: “May every friend find help and kindness.”  
+**Illustration:** Tilly outside her cottage at night, looking up at Glow among the stars; peaceful ending.
 
 ## Bonus activity concepts
 1. **Find the Five Little Stars:** a search-and-count scene with exactly five small stars hidden among large flowers and trees.
