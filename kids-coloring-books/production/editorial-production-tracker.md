@@ -1,0 +1,64 @@
+# Editorial and Production Tracker — HOG-KIDS-001
+## Current state
+**Development only.** Story manuscript and production specifications exist. Final illustration assets, composed interior PDF, cover PDF, and KDP preflight are not complete.
+
+## Locked product decisions
+- English-only edition for Amazon KDP.
+- Intended reading/coloring age: 4–8.
+- Story-led coloring format: each illustrated story page includes its own short story passage.
+- Target paperback trim: 8.5 × 11 in, subject to KDP's current setup and template.
+- One-sided coloring artwork with blank reverse pages.
+- Printed content-page footer: `@emadalshayeb2026` bottom-left; page number bottom-right.
+- Interior artwork: pure black outlines on white; no grayscale or shading.
+- Effective placed image resolution target: at least 300 DPI.
+- No merge, production deployment, KDP upload, or publication without owner approval.
+
+## Page map — 60-page planning target
+| Page(s) | Content | Footer |
+|---|---|---|
+| 1 | Title page | Yes |
+| 2 | Copyright / imprint | Yes |
+| 3 | This Book Belongs To | Yes |
+| 4 | How to Color / gentle safety note | Yes |
+| 5, 7, …, 51 | 24 story scenes, one passage and one illustration per page | Yes |
+| 6, 8, …, 52 | Intentionally blank reverse pages | No |
+| 53 | Find the Five Little Stars | Yes |
+| 54 | Intentionally blank reverse | No |
+| 55 | Help Tilly Reach the Hill (maze) | Yes |
+| 56 | Intentionally blank reverse | No |
+| 57 | Match the Forest Friends + My Kindness Star mini-prompt | Yes |
+| 58 | Intentionally blank reverse | No |
+| 59 | Completion certificate | Yes |
+| 60 | Intentionally blank reverse | No |
+
+## Editorial checks
+- [ ] Story grammar, punctuation, read-aloud rhythm, and age-level vocabulary reviewed.
+- [ ] Continuity checked across all 24 scenes.
+- [ ] Every page passage is short, self-contained, and connected to its illustration.
+- [ ] Character names and visual traits remain consistent.
+- [ ] Activity instructions are simple and independently understandable.
+- [ ] No child personal data is requested.
+
+## Art and layout checks
+- [ ] Approved model sheet for Tilly, Pip, Moss, and Glow.
+- [ ] 24 final story illustrations accepted.
+- [ ] 3 activity illustrations accepted and puzzle solutions verified.
+- [ ] Certificate page completed.
+- [ ] Text remains live/editable and is not embedded in generated images.
+- [ ] All pages are single-page portrait layouts, not spreads.
+- [ ] Text, art, and footer remain inside KDP safe margins.
+- [ ] Blank reverse pages are truly blank.
+- [ ] Footer and page-number sequence checked page by page.
+
+## Technical preflight
+- [ ] Confirm current KDP trim, paper, ink, bleed, margin, and page-count requirements.
+- [ ] Use final page count to obtain the correct cover template and spine width.
+- [ ] Embedded fonts and successful text extraction.
+- [ ] PDF page size and page count verified.
+- [ ] Black/white artwork inspected for unintended gray pixels.
+- [ ] Effective resolution at final placed size is at least 300 DPI.
+- [ ] No crop marks, printer marks, or trim guides.
+- [ ] Interior and cover PDFs pass visual inspection and upload preview.
+
+## Release gate
+Only after all checks pass and the owner approves the final proof may the book be considered ready for KDP upload. A successful GitHub commit or pull request is not evidence of KDP compliance.
