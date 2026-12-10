@@ -44,7 +44,8 @@
 - [x] Scene 01 candidate illustration generated and reviewed against the opening story beat; visual direction only, not print-approved. Source is 1102 × 1427 px and must be regenerated at adequate production resolution. See `production/scene-01-artwork-review.md`.
 - [ ] Supporting-character model references for Pip, Moss, and Glow.
 - [ ] Scene 01 page proof created (interior page 5): 8.5 × 11 in, exact live bold story text, footer/page number, 2550 × 3300 px two-tone art derivative, and embedded bold font verified; owner visual approval is pending. The generated source was 1102 × 1427 px, so this is not native 4K artwork.
-- [ ] Remaining 23 story illustrations accepted; final artwork approval remains pending.
+- [x] Scene 02 candidate generated and reviewed against story page 2; visual/layout proof only, not print-approved. Source is 1102 × 1427 px; see `production/scene-02-artwork-review.md`.
+- [ ] Remaining 22 story illustrations accepted; final artwork approval remains pending.
 - [ ] 3 activity illustrations accepted and puzzle solutions verified.
 - [ ] Certificate page completed.
 - [x] Scene 01 story text remains live/extractable and is not embedded in the generated image.
@@ -53,6 +54,7 @@
 - [ ] Text, art, and footer remain inside KDP safe margins.
 - [ ] Blank reverse pages are truly blank.
 - [ ] Footer and page-number sequence checked page by page.
+- [x] Scene 02 page 7 proof composed at 8.5 × 11 in with live bold story text, footer, and page number; art source remains below effective 300-DPI target and is not final.
 
 ## Technical preflight
 - [ ] Confirm current KDP trim, paper, ink, bleed, margin, and page-count requirements.
