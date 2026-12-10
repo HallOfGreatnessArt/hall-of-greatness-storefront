@@ -55,6 +55,7 @@
 - [ ] Blank reverse pages are truly blank.
 - [ ] Footer and page-number sequence checked page by page.
 - [x] Scene 02 page 7 proof composed at 8.5 × 11 in with live bold story text, footer, and page number; art source remains below effective 300-DPI target and is not final.
+- [x] Scene 03 candidate and page 9 layout proof created; exact manuscript passage is live bold text, with footer and page number. Source remains 1102 × 1427 px and is not final print artwork; see `production/scene-03-artwork-review.md`.
 
 ## Technical preflight
 - [ ] Confirm current KDP trim, paper, ink, bleed, margin, and page-count requirements.
