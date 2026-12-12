@@ -9,7 +9,7 @@ A review-first video build for the HALL OF GREATNESS identity.
 - Rendered by GitHub Actions; output is a downloadable workflow artifact.
 
 ## Add source assets
-1. Upload the approved portrait as `video-assets/portrait.jpg`.
+1. Upload the approved portrait into `video-assets/` (any JPG, JPEG, PNG or WebP filename is accepted; `portrait.jpg` takes priority if present).
 2. Optionally add 2–4 selected artwork/book-cover images to `video-assets/gallery/` (JPG or PNG). These are used in the middle scene. If none are added, the middle scene uses a restrained typographic brand treatment rather than inventing portfolio images.
 3. Open Actions → **Build Emad Alshayeb Intro Video** → Run workflow.
 4. Download the artifact `emad-alshayeb-intro-15s` and review it before publishing.
