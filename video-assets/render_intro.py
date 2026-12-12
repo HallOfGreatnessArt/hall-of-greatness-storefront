@@ -58,17 +58,16 @@ def gallery_scene(files):
     text_center(d,320,"ART  ·  BOOKS  ·  HUMAN STORIES",font(30,True),GOLD)
     if files:
         selected=files[:3]
-        widths=[min(850, 760 if len(selected)==1 else 500) for _ in selected]
-        y=520
+        card_w, card_h = 286, 820
+        gap = 32
+        total = len(selected)*card_w + (len(selected)-1)*gap
+        start_x = (W-total)//2
         for i,p in enumerate(selected):
             im=Image.open(p).convert("RGB")
-            im.thumbnail((widths[i],760),Image.Resampling.LANCZOS)
-            frame=Image.new("RGB",(widths[i]+24,im.height+24),(190,150,75))
-            frame.paste(im,(12,12))
-            x=(W-frame.width)//2
-            canvas.paste(frame,(x,y))
-            y += frame.height + 34
-            if y>1460: break
+            im=cover_fill(im,(card_w,card_h))
+            frame=Image.new("RGB",(card_w+12,card_h+12),(190,150,75))
+            frame.paste(im,(6,6))
+            canvas.paste(frame,(start_x+i*(card_w+gap),560))
     else:
         text_center(d,850,"CREATIVITY WITH A HUMAN PURPOSE",font(42,True),IVORY)
         text_center(d,940,"A journey through art, thought and storytelling.",font(27),GOLD)
@@ -97,16 +96,16 @@ def main():
     paths=[]
     for i,im in enumerate(scenes):
         p=OUT/f"scene_{i+1}.png"; im.save(p,optimize=True); paths.append(p)
-    # 5-second scenes with brief crossfades; final duration is exactly 15 seconds.
+    # Three five-second scenes; total duration is exactly 15 seconds.
     cmd=["ffmpeg","-y"]
     for p in paths: cmd += ["-loop","1","-framerate","30","-t","5","-i",str(p)]
-    cmd += ["-f","lavfi","-i","anullsrc=channel_layout=stereo:sample_rate=48000",
+    cmd += ["-f","lavfi","-i","aevalsrc=0.025*sin(2*PI*110*t)+0.018*sin(2*PI*164.81*t)+0.012*sin(2*PI*220*t):s=48000:d=15",
       "-filter_complex",
       "[0:v]zoompan=z='min(zoom+0.00035,1.06)':d=150:s=1080x1920:fps=30,format=yuv420p,fade=t=in:st=0:d=0.5[v0];"
       "[1:v]zoompan=z='min(zoom+0.00025,1.04)':d=150:s=1080x1920:fps=30,format=yuv420p,fade=t=in:st=0:d=0.5[v1];"
       "[2:v]zoompan=z='min(zoom+0.0002,1.03)':d=150:s=1080x1920:fps=30,format=yuv420p,fade=t=in:st=0:d=0.5,fade=t=out:st=4.5:d=0.5[v2];"
       "[v0][v1][v2]concat=n=3:v=1:a=0[v];"
-      "[3:a]atrim=duration=15,asetpts=PTS-STARTPTS[a]",
+      "[3:a]atrim=duration=15,afade=t=in:st=0:d=1,afade=t=out:st=13.5:d=1.5,asetpts=PTS-STARTPTS[a]",
       "-map","[v]","-map","[a]","-t","15","-r","30","-c:v","libx264","-preset","medium",
       "-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-movflags","+faststart",
       str(OUT/"EMAD_ALSHAYEB_15s_INTRO.mp4")]
