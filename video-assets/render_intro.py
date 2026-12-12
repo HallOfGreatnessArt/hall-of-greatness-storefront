@@ -105,8 +105,7 @@ def main():
       "[0:v]zoompan=z='min(zoom+0.00035,1.06)':d=150:s=1080x1920:fps=30,format=yuv420p,fade=t=in:st=0:d=0.5[v0];"
       "[1:v]zoompan=z='min(zoom+0.00025,1.04)':d=150:s=1080x1920:fps=30,format=yuv420p,fade=t=in:st=0:d=0.5[v1];"
       "[2:v]zoompan=z='min(zoom+0.0002,1.03)':d=150:s=1080x1920:fps=30,format=yuv420p,fade=t=in:st=0:d=0.5,fade=t=out:st=4.5:d=0.5[v2];"
-      "[v0][v1]xfade=transition=fade:duration=0.35:offset=4.65[x1];"
-      "[x1][v2]xfade=transition=fade:duration=0.35:offset=9.65[v];"
+      "[v0][v1][v2]concat=n=3:v=1:a=0[v];"
       "[3:a]atrim=duration=15,asetpts=PTS-STARTPTS[a]",
       "-map","[v]","-map","[a]","-t","15","-r","30","-c:v","libx264","-preset","medium",
       "-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-movflags","+faststart",
