@@ -1,0 +1,1 @@
+Optional: upload 2–3 selected artwork images or book covers here (JPG/PNG/WebP). They will be used in the 4–11 second portfolio montage.
