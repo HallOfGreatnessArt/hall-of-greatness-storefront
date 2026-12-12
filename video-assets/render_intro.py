@@ -90,7 +90,10 @@ def end_scene():
 def main():
     portrait=ROOT/"portrait.jpg"
     if not portrait.exists():
-        raise SystemExit("Missing video-assets/portrait.jpg")
+        candidates=sorted([p for p in ROOT.iterdir() if p.is_file() and p.suffix.lower() in {".jpg",".jpeg",".png",".webp"}])
+        if not candidates:
+            raise SystemExit("Upload your portrait image into video-assets/ (JPG, PNG or WebP).")
+        portrait=candidates[0]
     gallery=sorted([p for p in (ROOT/"gallery").glob("*") if p.suffix.lower() in {".jpg",".jpeg",".png",".webp"}]) if (ROOT/"gallery").exists() else []
     scenes=[portrait_scene(portrait),gallery_scene(gallery),end_scene()]
     paths=[]
