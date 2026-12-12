@@ -1,0 +1,31 @@
+name: Build Emad Alshayeb Intro Video
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install rendering tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          pip install pillow
+      - name: Validate portrait and render video
+        run: |
+          test -f video-assets/portrait.jpg || (echo "Add your portrait at video-assets/portrait.jpg, then rerun this workflow." && exit 1)
+          python video-assets/render_intro.py
+      - name: Upload MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: emad-alshayeb-intro-15s
+          path: dist/EMAD_ALSHAYEB_15s_INTRO.mp4
+          if-no-files-found: error
+          retention-days: 14
