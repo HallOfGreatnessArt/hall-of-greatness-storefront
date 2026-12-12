@@ -20,7 +20,7 @@ jobs:
           pip install pillow
       - name: Validate portrait and render video
         run: |
-          test -f video-assets/portrait.jpg || (echo "Add your portrait at video-assets/portrait.jpg, then rerun this workflow." && exit 1)
+          find video-assets -maxdepth 1 -type f \\( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.webp" \\) | grep -q . || (echo "Upload your portrait image into video-assets/, then rerun this workflow." && exit 1)
           python video-assets/render_intro.py
       - name: Upload MP4
         uses: actions/upload-artifact@v4
