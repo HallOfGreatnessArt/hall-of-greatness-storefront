@@ -108,6 +108,22 @@ class ProductClassificationTests(unittest.TestCase):
             apply_classifications(catalog, {"products": {}})
             self.assertEqual(catalog["products"][0]["content_type"], "ebook")
 
+    def test_ai_course_tag_classifies_standalone_course_but_not_an_ebook(self):
+        course = {"products": [{"permalink": "ai-course-1", "published": True, "tags": ["ai-course"]}]}
+        apply_classifications(course, {"products": {}})
+        self.assertEqual(course["products"][0]["content_type"], "course")
+        self.assertIn("courses", course["products"][0]["tags"])
+
+        ebook = {"products": [{"permalink": "ai-ebook-1", "published": True, "tags": ["ai-course", "ebooks"]}]}
+        apply_classifications(ebook, {"products": {}})
+        self.assertEqual(ebook["products"][0]["content_type"], "ebook")
+        self.assertIn("ebooks", ebook["products"][0]["tags"])
+
+    def test_ai_mastery_course_01_remains_an_ebook(self):
+        apply_classifications(self.catalog, self.manifest)
+        product = next(p for p in self.catalog["products"] if p.get("permalink") == "AIMASTERYACADEMYCourse01")
+        self.assertEqual(product["content_type"], "ebook")
+
     def test_unknown_tags_fail_closed_and_do_not_guess_a_section(self):
         catalog = {"products": [{"permalink": "unknown-1", "published": True, "tags": ["miscellaneous"]}]}
         apply_classifications(catalog, {"products": {}})
