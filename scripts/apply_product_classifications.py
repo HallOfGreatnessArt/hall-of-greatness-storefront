@@ -37,6 +37,7 @@ TAG_TYPES = {
     "educational-course": "course",
     "training": "course",
     "ai-course": "course",
+    "كورسات": "course",
 }
 CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses", "lifestyle": "lifestyle"}
 VALID_TYPES = set(CANONICAL_TAG)
