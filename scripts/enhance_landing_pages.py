@@ -275,7 +275,20 @@ for path in pages:
 </section>
 <section class="section digital-delivery" id="course-access"><div class="eyebrow">Course access</div><h2>Enroll, access, make progress</h2><p>Course delivery and access instructions are provided through the product checkout and materials. Review the listed requirements, format, duration, and access terms before purchase. No physical course materials are shipped unless explicitly stated.</p></section>
 """
-            page = page.replace('<section class="closing"', experience + '<section class="closing"', 1)
+            # Scheduled enhancement must be idempotent: preserve any hand-crafted
+            # course modules and add only the missing section independently.
+            if 'id="learning-experience"' not in page:
+                learning_section, access_section = experience.split(
+                    '<section class="section digital-delivery" id="course-access">', 1
+                )
+                page = page.replace('<section class="closing"', learning_section + '<section class="closing"', 1)
+            else:
+                access_section = experience.split(
+                    '<section class="section digital-delivery" id="course-access">', 1
+                )[1]
+            if 'id="course-access"' not in page:
+                access_html = '<section class="section digital-delivery" id="course-access">' + access_section
+                page = page.replace('<section class="closing"', access_html + '<section class="closing"', 1)
             page = page.replace("An original digital artwork from HALL OF GREATNESS", "A guided learning experience from HALL OF GREATNESS")
             page = page.replace("Explore &amp; Get the Artwork ↗", "Explore the Course ↗")
             page = page.replace("Let your space tell a story.", "Take the next step in your learning.")
