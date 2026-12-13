@@ -108,6 +108,16 @@ class ProductClassificationTests(unittest.TestCase):
             apply_classifications(catalog, {"products": {}})
             self.assertEqual(catalog["products"][0]["content_type"], "ebook")
 
+    def test_arabic_gumroad_course_tag_is_classified_as_course(self):
+        catalog = {"products": [{
+            "permalink": "AIMASTERYACADEMY", "published": True,
+            "tags": ["تعلم-الآلة", "كورسات", "ذكاء-اصطناعي", "تعليم-عربي"],
+        }]}
+        applied = apply_classifications(catalog, {"products": {}})
+        self.assertEqual(applied, 1)
+        self.assertEqual(catalog["products"][0]["content_type"], "course")
+        self.assertIn("courses", catalog["products"][0]["tags"])
+
     def test_ai_course_tag_classifies_standalone_course_but_not_an_ebook(self):
         course = {"products": [{"permalink": "ai-course-1", "published": True, "tags": ["ai-course"]}]}
         apply_classifications(course, {"products": {}})
