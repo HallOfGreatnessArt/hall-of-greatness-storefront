@@ -421,6 +421,17 @@ def main() -> int:
             encoding="utf-8",
         )
     print(f"Added {len(added)} newly published Gumroad product(s).")
+    # Public-safe diagnostics help classify newly discovered products without
+    # guessing from a permalink or exposing account credentials.
+    for name in added:
+        record = next((p for p in catalog["products"] if p.get("name") == name), {})
+        print("NEW_PRODUCT_DIAGNOSTIC: " + json.dumps({
+            "name": record.get("name"),
+            "permalink": record.get("permalink"),
+            "tags": record.get("tags", []),
+            "summary": str(record.get("summary") or "")[:500],
+            "full_description": str(record.get("full_description") or "")[:1200],
+        }, ensure_ascii=False))
     print(f"Refreshed Gumroad tag metadata for {len(tag_updates)} existing product(s).")
     print(f"Updated source-owned product content for {len(content_updates)} existing product(s).")
     print(f"Updated verified USD prices for {len(price_updates)} existing product(s).")

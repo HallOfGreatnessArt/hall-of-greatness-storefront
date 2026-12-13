@@ -36,6 +36,8 @@ TAG_TYPES = {
     "online-course": "course",
     "educational-course": "course",
     "training": "course",
+    "ai-course": "course",
+    "كورسات": "course",
 }
 CANONICAL_TAG = {"art-decor": "art-decor", "ebook": "ebooks", "course": "courses", "lifestyle": "lifestyle"}
 VALID_TYPES = set(CANONICAL_TAG)
@@ -57,6 +59,13 @@ def normalize_tags(value: object) -> list[str]:
 
 def type_from_tags(tags: list[str]) -> str | None:
     found = {TAG_TYPES[tag] for tag in tags if tag in TAG_TYPES}
+    # "ai-course" is descriptive, not an authoritative section tag. Keep an
+    # EPUB carrying both "ai-course" and "ebooks" in E-Books; a standalone
+    # "ai-course" tag identifies a course.
+    explicit_course_tags = {"courses", "course", "online-course", "educational-course", "training"}
+    ebook_tags = {"ebooks", "ebook", "e-book", "digital-ebook", "digital-book"}
+    if "ai-course" in tags and not (set(tags) & explicit_course_tags) and (set(tags) & ebook_tags):
+        found.discard("course")
     if len(found) > 1:
         raise ValueError("Conflicting section tags: " + ", ".join(sorted(found)))
     return next(iter(found), None)
