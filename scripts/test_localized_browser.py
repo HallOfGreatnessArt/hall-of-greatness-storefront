@@ -224,7 +224,6 @@ def test_published_site(browser):
             timeout=15000,
         )
         options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
-        assert "ar" in options, f"{slug}: Arabic missing from published product selector: {options}"
 
         # Establish a deterministic English baseline before capturing the title.
         # The static HTML lang="en" can be visible before the saved-language
@@ -239,13 +238,13 @@ def test_published_site(browser):
         english_title = page.locator("[data-hog-title]").inner_text().strip()
         assert english_title, f"{slug}: published English title is empty"
         locale_product = ARABIC["products"].get(slug)
-        if not locale_product:
-            # Do not switch the shared browser context to Arabic for a product
-            # that has no genuine Arabic product content. The saved preference
-            # persists across navigations and would otherwise make the next
-            # product load in Arabic before its English-baseline assertion.
-            print(f"NO ARABIC PRODUCT LOCALE: {slug}; verified the published English page without inventing translated content.")
+        if "ar" not in options:
+            # Product pages expose only source-matched locales from the generated
+            # availability manifest. A translation record may exist but be stale
+            # after its Gumroad source changes; keep it unavailable until refreshed.
+            print(f"NO SOURCE-MATCHED ARABIC LOCALE: {slug}; verified the published English page only.")
             continue
+        assert locale_product, f"{slug}: Arabic is offered by the published selector but no matching locale entry exists"
         page.select_option("#hog-page-language", "ar")
         wait_language(page, "ar", "rtl")
         expected_title = locale_product["title_ar"]
