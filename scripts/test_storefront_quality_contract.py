@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Permanent contract tests for all current and future published storefront products."""
 from __future__ import annotations
-import json, subprocess, sys
+import difflib, json, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,6 +53,18 @@ def main():
     second = snapshot()
     assert first.keys() == second.keys(), "Repeated generation changed the landing-page set"
     changed = [p for p in first if first[p] != second[p]]
+    if changed:
+        print(f"IDEMPOTENCY DIAGNOSTIC: {len(changed)} page(s) changed on the repeated pass.")
+        for path in changed[:3]:
+            before = first[path].decode("utf-8", errors="replace").splitlines()
+            after = second[path].decode("utf-8", errors="replace").splitlines()
+            diff = list(difflib.unified_diff(
+                before, after, fromfile=f"first-pass/{path}",
+                tofile=f"second-pass/{path}", lineterm=""
+            ))
+            print("\\n".join(diff[:100]))
+        if len(changed) > 3:
+            print(f"Additional changed pages omitted from diff: {len(changed) - 3}")
     assert not changed, f"Generation is not idempotent; changed pages: {changed}"
     assert len(second) == len(products), f"Expected {len(products)} pages, found {len(second)}"
     print(f"PRODUCTION QUALITY CONTRACT PASSED: {len(products)} products; taxonomy, localization registry, and idempotent generation.")
