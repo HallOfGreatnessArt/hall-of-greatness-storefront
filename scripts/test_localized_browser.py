@@ -16,6 +16,7 @@ LOCAL_BASE = "http://127.0.0.1:8000/"
 LIVE_BASE = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 ARABIC = json.loads((ROOT / "locales/ar.json").read_text(encoding="utf-8"))
+PRODUCT_LANGUAGES = json.loads((ROOT / "locales/product-language-availability.json").read_text(encoding="utf-8"))["products"]
 LANGUAGES = json.loads((ROOT / "locales/languages.json").read_text(encoding="utf-8"))
 ARABIC_ENTRY = next(item for item in LANGUAGES["languages"] if item["code"] == "ar")
 assert ARABIC_ENTRY["available"] is True, "Arabic must be genuinely enabled in locales/languages.json"
@@ -224,7 +225,16 @@ def test_published_site(browser):
             timeout=15000,
         )
         options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
-        assert "ar" in options, f"{slug}: Arabic missing from published product selector: {options}"
+        available_languages = PRODUCT_LANGUAGES.get(slug, ["en"])
+        assert "en" in options, f"{slug}: English missing from published product selector: {options}"
+        assert "en" in available_languages, f"{slug}: English must remain available in the product language registry"
+
+        locale_product = ARABIC["products"].get(slug)
+        if "ar" in available_languages:
+            assert locale_product, f"{slug}: Arabic is enabled in the product registry but no Arabic product content exists"
+            assert "ar" in options, f"{slug}: Arabic is enabled but missing from published product selector: {options}"
+        else:
+            assert "ar" not in options, f"{slug}: Arabic is exposed although the product registry does not enable it: {options}"
 
         # Establish a deterministic English baseline before capturing the title.
         # The static HTML lang="en" can be visible before the saved-language
@@ -238,13 +248,11 @@ def test_published_site(browser):
         )
         english_title = page.locator("[data-hog-title]").inner_text().strip()
         assert english_title, f"{slug}: published English title is empty"
-        locale_product = ARABIC["products"].get(slug)
-        if not locale_product:
-            # Do not switch the shared browser context to Arabic for a product
-            # that has no genuine Arabic product content. The saved preference
-            # persists across navigations and would otherwise make the next
-            # product load in Arabic before its English-baseline assertion.
-            print(f"NO ARABIC PRODUCT LOCALE: {slug}; verified the published English page without inventing translated content.")
+        if "ar" not in available_languages:
+            # Product-level Arabic is intentionally unavailable until its
+            # translation is approved and explicitly enabled in the registry.
+            # Keep the shared browser context in English for subsequent pages.
+            print(f"ARABIC NOT ENABLED FOR PRODUCT: {slug}; verified the published English page.")
             continue
         page.select_option("#hog-page-language", "ar")
         wait_language(page, "ar", "rtl")
