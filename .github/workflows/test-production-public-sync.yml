@@ -24,6 +24,7 @@ on:
       - "scripts/generate_sitemap.py"
       - "scripts/validate_landing_pages.py"
       - "scripts/test_responsive_storefront.py"
+      - "scripts/test_storefront_quality_contract.py"
 
 permissions:
   contents: read
@@ -64,6 +65,7 @@ jobs:
           python scripts/generate_sitemap.py
           python scripts/validate_landing_pages.py
           python scripts/test_responsive_storefront.py
+          python scripts/test_storefront_quality_contract.py
       - name: Validate discovery, catalogue, and storefront build
         run: |
           set -euo pipefail

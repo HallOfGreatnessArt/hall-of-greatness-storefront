@@ -29,6 +29,7 @@ on:
       - "scripts/generate_sitemap.py"
       - "scripts/validate_landing_pages.py"
       - "scripts/test_localized_browser.py"
+      - "scripts/test_storefront_quality_contract.py"
       - "scripts/test_live_sitemap.py"
       - "locales/**"
       - "assets/i18n.js"
@@ -119,6 +120,7 @@ jobs:
           python scripts/generate_sitemap.py
           python scripts/validate_seo.py
           python scripts/validate_landing_pages.py
+          python scripts/test_storefront_quality_contract.py
 
       - name: Validate all product landing pages
         run: |
