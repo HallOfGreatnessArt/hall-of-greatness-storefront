@@ -35,12 +35,14 @@ jobs:
           set -euo pipefail
           git fetch --no-tags origin "$BASE_BRANCH" "$HEAD_BRANCH"
           git checkout -B "$HEAD_BRANCH" "origin/$HEAD_BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           EXPECTED_HEAD="$(git rev-parse HEAD)"
           echo "expected_head=$EXPECTED_HEAD" >> "$GITHUB_OUTPUT"
           echo "PR head before sync: $EXPECTED_HEAD"
           echo "Merging origin/$BASE_BRANCH into $HEAD_BRANCH"
           if ! git merge --no-edit --no-ff "origin/$BASE_BRANCH"; then
-            echo "::error::Merge stopped. Resolve conflicts manually; no branch was pushed."
+            echo "::error::Merge failed. Inspect the Git output and resolve any reported issue; no branch was pushed."
             git status --short
             exit 1
           fi
