@@ -1,4 +1,5 @@
 name: SEO and sitemap validation
+# Read-only validation for the isolated PR #79 merge candidate.
 
 on:
   push:
