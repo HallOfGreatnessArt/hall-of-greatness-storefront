@@ -7,7 +7,7 @@ CAT=json.loads((ROOT/"catalog-data.json").read_text(encoding="utf-8"))
 COPY=json.loads((ROOT/"ebook-copy.json").read_text(encoding="utf-8"))
 REG=json.loads((ROOT/"locales/languages.json").read_text(encoding="utf-8"))["languages"]
 I18N=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
-match=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",I18N)
+match=re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=",I18N)
 if not match: raise SystemExit("Cannot read gallery language dictionary.")
 UI=json.loads(match.group(1))
 def digest(obj): return __import__("hashlib").sha256(json.dumps(obj,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
@@ -98,11 +98,11 @@ a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-off
 <script>
 const DATA=__DATA__;
 const BOOKS=[
-["isbsay","THE AI POWER GAME — UNDERSTAND • ADAPT • THRIVE","https://alshayebemad.gumroad.com/l/THEAIPOWERGAME"],
 ["qsznm","THE AI BLACK BOX","https://alshayebemad.gumroad.com/l/Theaiblackbox"],
-["wdwtbf","THE HUMANITY TEST","https://alshayebemad.gumroad.com/l/TheHumanityTest"],
+["qccitx","THE LAST JOB","https://alshayebemad.gumroad.com/l/THELASTJOB"],
 ["ylxtub","THE ALGORITHM EMPIRE","https://alshayebemad.gumroad.com/l/THEALGORITHMEMPIRE"],
-["qccitx","THE LAST JOB","https://alshayebemad.gumroad.com/l/THELASTJOB"]
+["wdwtbf","THE HUMANITY TEST","https://alshayebemad.gumroad.com/l/TheHumanityTest"],
+["bfkoa","THE FINAL FRONTIER","https://alshayebemad.gumroad.com/l/TheFinalFrontier"]
 ];
 const el=id=>document.getElementById(id);
 function list(id,items){const box=el(id);box.replaceChildren();(items||[]).forEach(x=>{const li=document.createElement("li");li.textContent=x;box.append(li)})}

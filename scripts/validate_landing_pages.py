@@ -157,9 +157,22 @@ for product in published:
         leaked = [phrase for phrase in forbidden if phrase in page]
         if leaked:
             fail(f"{path}: art-only presentation leaked into {content_type} page: {leaked}")
-        expected = {"ebook": "ebook-experience", "course": "course-experience", "digital-lifestyle": "digital-lifestyle-experience"}[content_type]
+        expected = {
+            "ebook": "ebook-experience",
+            "course": "course-experience",
+            "digital-lifestyle": "digital-lifestyle-experience",
+        }[content_type]
         if expected not in page:
             fail(f"{path}: missing dedicated {content_type} experience module")
+        if content_type == "course":
+            source_text = " ".join([
+                str(product.get("full_description", "")),
+                " ".join(str(value) for value in product.get("product_details", {}).values()),
+            ]).lower()
+            if "epub" in source_text:
+                for disclosure in ("EPUB digital book", "not a video course", "professional certificate"):
+                    if disclosure.lower() not in page.lower():
+                        fail(f"{path}: missing clear EPUB delivery disclosure: {disclosure}")
     else:
         fail(f"{path}: unknown product content_type {content_type!r}")
     for script_src in parser.local_scripts:

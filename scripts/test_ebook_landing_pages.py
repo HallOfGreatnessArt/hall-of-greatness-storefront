@@ -13,7 +13,8 @@ BASE = "http://127.0.0.1:8000/gumroad-ebook-landings"
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 COPY = json.loads((ROOT / "ebook-copy.json").read_text(encoding="utf-8"))
 LANGUAGES = json.loads((ROOT / "locales/languages.json").read_text(encoding="utf-8"))
-PRODUCTS = {p["permalink"]: p for p in CATALOG["products"] if p.get("permalink") in COPY}
+CATALOG_PRODUCTS = {p["permalink"]: p for p in CATALOG["products"] if p.get("permalink")}
+PRODUCTS = {key: CATALOG_PRODUCTS[key] for key in COPY if key in CATALOG_PRODUCTS}
 EVIDENCE = ROOT / "ebook-landing-refresh-evidence" / "screenshots"
 EVIDENCE.mkdir(parents=True, exist_ok=True)
 
@@ -69,7 +70,11 @@ def main() -> None:
             included = list(bundle["bundle_contents"])
             if key in included:
                 included.remove(key)
-            expected_urls = sorted(PRODUCTS[item]["url"] for item in included)
+            # Related-book links are sourced from the canonical Gumroad catalogue.
+            # A collection may include a published title without a dedicated editorial preview.
+            missing_related = [item for item in included if item not in CATALOG_PRODUCTS]
+            check(not missing_related, f"{key}: bundle contains unknown catalogue products: {missing_related}")
+            expected_urls = sorted(CATALOG_PRODUCTS[item]["url"] for item in included)
             actual_urls = sorted(page.locator("#bookLinks a").evaluate_all("(nodes) => nodes.map(a => a.href)"))
             check(actual_urls == expected_urls, f"{key}: related-book links do not match the verified five-book bundle")
 

@@ -24,6 +24,7 @@ SEED_PRODUCT_URLS = [
     "https://alshayebemad.gumroad.com/l/THECLOCKMAKERSDREAM",
     "https://alshayebemad.gumroad.com/l/APRAYERFORTOMORROW",
     "https://alshayebemad.gumroad.com/l/TheFirstLight",
+    "https://alshayebemad.gumroad.com/l/AIMASTERYACADEMYCourse01",
 ]
 CATALOG_PATH = Path("catalog-data.json")
 REPORT_PATH = Path("public-gumroad-discovery-report.json")

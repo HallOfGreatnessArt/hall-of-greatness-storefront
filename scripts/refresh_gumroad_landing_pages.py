@@ -7,7 +7,7 @@ CAT=json.loads((ROOT/"catalog-data.json").read_text(encoding="utf-8"))
 EBOOK_COPY=json.loads((ROOT/"ebook-copy.json").read_text(encoding="utf-8"))
 REG=json.loads((ROOT/"locales/languages.json").read_text(encoding="utf-8"))["languages"]
 I18N=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
-m=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",I18N)
+m=re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=",I18N)
 if not m: raise SystemExit("Cannot read UI translations.")
 UI=json.loads(m.group(1))
 LOCAL_ONLY="--local-only" in __import__("sys").argv[1:]

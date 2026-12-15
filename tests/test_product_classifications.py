@@ -35,13 +35,13 @@ class ProductClassificationTests(unittest.TestCase):
                     "tags": [],
                 })
 
-    def test_existing_catalogue_is_classified_into_four_sections(self):
+    def test_existing_catalogue_is_classified_into_all_four_sections(self):
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
         self.assertTrue(all(p.get("content_type") in {"art-decor", "ebook", "course", "digital-lifestyle"} for p in published))
-        # One legacy ebook plus the four newly imported books.
-        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 6)
+        # One legacy ebook, four newly imported books, the collection, and THE FINAL FRONTIER.
+        self.assertEqual(sum(p["content_type"] == "ebook" for p in published), 7)
         new_book_permalinks = {"qsznm", "wdwtbf", "ylxtub", "qccitx"}
         classified_new_books = {
             p["permalink"] for p in published if p["content_type"] == "ebook"
@@ -82,11 +82,38 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(catalog["products"][0]["content_type"], "course")
         self.assertIn("courses", catalog["products"][0]["tags"])
 
+    def test_ai_course_tag_overrides_epub_delivery_format_tag(self):
+        catalog = {"products": [{
+            "permalink": "dcmuye",
+            "published": True,
+            "tags": ["technology", "digital-book", "ai-education", "ai-course", "arabic-ebook"],
+        }]}
+        manifest = {"products": {"dcmuye": {"content_type": "course", "tags": ["courses"]}}}
+        apply_classifications(catalog, manifest)
+        product = catalog["products"][0]
+        self.assertEqual(product["content_type"], "course")
+        self.assertIn("courses", product["tags"])
+        self.assertIn("digital-book", product["tags"])
+
     def test_gumroad_ebook_aliases_are_supported(self):
         for tag in ("ebooks", "digital-ebook", "digital-book"):
             catalog = {"products": [{"permalink": "book-1", "published": True, "tags": [tag]}]}
             apply_classifications(catalog, {"products": {}})
             self.assertEqual(catalog["products"][0]["content_type"], "ebook")
+
+
+    def test_digital_lifestyle_manifest_fallback_and_gumroad_tag(self):
+        catalog = {"products": [
+            {"permalink": "legacy-phone-kit", "published": True, "tags": ["phone-wallpapers"]},
+            {"permalink": "new-phone-kit", "published": True, "tags": ["digital-assets", "smartphone"]},
+        ]}
+        manifest = {"products": {
+            "legacy-phone-kit": {"content_type": "digital-lifestyle", "tags": ["digital-lifestyle"]},
+            "new-phone-kit": {"content_type": "digital-lifestyle", "tags": ["digital-lifestyle"]},
+        }}
+        apply_classifications(catalog, manifest)
+        self.assertTrue(all(p["content_type"] == "digital-lifestyle" for p in catalog["products"]))
+        self.assertTrue(all("digital-lifestyle" in p["tags"] for p in catalog["products"]))
 
     def test_unknown_tags_fail_closed_and_do_not_guess_a_section(self):
         catalog = {"products": [{"permalink": "unknown-1", "published": True, "tags": ["miscellaneous"]}]}

@@ -164,6 +164,11 @@ def main():
                 record(page.locator(f'[data-gallery-unit="{unit_id}"] .section-links a[href="https://alshayebemad.gumroad.com/"]').count() == 1,
                        f"{section_id}: Gumroad store referral link is missing")
 
+            record(page.locator('[data-section-ribbon="digital-lifestyle"]').count() == 1,
+                   "Digital Lifestyle section ribbon is missing")
+            record(page.locator('#digital-lifestyle a[href="#art-decor"]').count() == 1,
+                   "Digital Lifestyle cross-section navigation is missing")
+
             # No product may leak into a different section after all batches are expanded.
             for product in PUBLISHED:
                 expected_grid = {"art-decor": "art-products", "ebook": "ebook-products", "course": "course-products", "digital-lifestyle": "digital-lifestyle-products"}[product["content_type"]]
