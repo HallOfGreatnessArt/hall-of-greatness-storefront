@@ -61,7 +61,7 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(course["content_type"], "course")
         self.assertEqual(course["price_usd"], 4.99)
         self.assertEqual(course["product_details"]["reading_formats"], "One EPUB digital book")
-        self.assertIn("not a video course", course["full_description"].lower())
+        self.assertIn("ليس دورة فيديو", course["full_description"])
         self.assertEqual(sum(p["content_type"] == "course" for p in published), 1)
         self.assertEqual(sum(p["content_type"] == "digital-lifestyle" for p in published), 2)
 

@@ -259,6 +259,7 @@ for path in pages:
                 page = page.replace('<section class="closing"', digital_delivery + '<section class="closing"', 1)
             page = page.replace("An original digital artwork from HALL OF GREATNESS", "A digital book from HALL OF GREATNESS")
             page = page.replace("Explore &amp; Get the Artwork ↗", "Explore the E-Book ↗")
+            page = page.replace("More than decoration. A feeling that stays.", "Ideas worth understanding. Knowledge worth keeping.")
             page = page.replace("Let your space tell a story.", "Make room for new ideas.")
             page = page.replace("Choose art that reflects what you value—and let its meaning live with you.", "Choose a subject worth exploring and begin your next reading journey.")
             page = page.replace("Get " + str(product.get("name", "")) + " ↗", "Get the e-book ↗")
