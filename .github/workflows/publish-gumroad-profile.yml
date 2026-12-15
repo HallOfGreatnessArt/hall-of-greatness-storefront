@@ -126,7 +126,7 @@ jobs:
           if "<script" not in rendered or "function render()" not in rendered:
               raise SystemExit("Gumroad preview omitted the catalogue rendering script.")
           Path("gumroad-profile-evidence/sanitized-preview.html").write_text(rendered,encoding="utf-8")
-          Path("gumroad-profile-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          Path("gumroad-profile-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
           print(f"PASS: Gumroad preview retained functional markup; only expected metadata tags were removed ({len(removed)}).")
           PY
 
