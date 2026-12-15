@@ -36,6 +36,11 @@ class ProductClassificationTests(unittest.TestCase):
                 })
 
     def test_existing_catalogue_is_classified_into_all_four_sections(self):
+        source_tags_by_permalink = {
+            p["permalink"]: list(p.get("tags", []))
+            for p in self.catalog["products"]
+            if p.get("permalink")
+        }
         apply_classifications(self.catalog, self.manifest)
         published = [p for p in self.catalog["products"] if p.get("published") is True]
         self.assertTrue(published)
@@ -49,7 +54,8 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(classified_new_books, new_book_permalinks)
         book = next(p for p in published if p["permalink"] == "isbsay")
         self.assertEqual(book["content_type"], "ebook")
-        self.assertIn("ebooks", book["tags"])
+        self.assertEqual(book["tags"], source_tags_by_permalink["isbsay"])
+        self.assertNotIn("ebooks", book["tags"])
         bundle = next(p for p in published if p["permalink"] == "wydjxz")
         self.assertEqual(bundle["content_type"], "ebook")
         self.assertTrue(bundle["is_bundle"])
@@ -137,10 +143,16 @@ class ProductClassificationTests(unittest.TestCase):
             apply_classifications(catalog, {"products": {}})
 
     def test_application_is_idempotent(self):
+        source_tags_by_permalink = {
+            p["permalink"]: list(p.get("tags", []))
+            for p in self.catalog["products"]
+            if p.get("permalink")
+        }
         apply_classifications(self.catalog, self.manifest)
         apply_classifications(self.catalog, self.manifest)
         book = next(p for p in self.catalog["products"] if p["permalink"] == "isbsay")
-        self.assertEqual(book["tags"].count("ebooks"), 1)
+        self.assertEqual(book["content_type"], "ebook")
+        self.assertEqual(book["tags"], source_tags_by_permalink["isbsay"])
 
     def test_unknown_manifest_permalink_fails_closed(self):
         with self.assertRaisesRegex(ValueError, "unknown catalogue permalinks"):
