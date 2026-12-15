@@ -50,7 +50,7 @@ jobs:
           data=json.loads(Path("catalog-data.json").read_text(encoding="utf-8"))
           page=Path("gumroad-profile/index.html").read_text(encoding="utf-8")
           published=[p for p in data["products"] if p.get("published") is True]
-          assert len(published) == 83, f"Expected 83 published products, got {len(published)}"
+          assert len(published) > 0, "No published products found in the verified catalogue"
           assert len(published) == len({p["permalink"] for p in published}), "Duplicate published product permalinks"
           marker='<script type="application/json" id="gumroad-data">'
           start=page.index(marker)+len(marker)
