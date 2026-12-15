@@ -57,6 +57,13 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(len(bundle["bundle_contents"]), 5)
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
+        course = next(p for p in published if p["permalink"] == "dcmuye")
+        self.assertEqual(course["content_type"], "course")
+        self.assertEqual(course["price_usd"], 4.99)
+        self.assertEqual(course["product_details"]["reading_formats"], "One EPUB digital book")
+        self.assertIn("not a video course", course["full_description"].lower())
+        self.assertEqual(sum(p["content_type"] == "course" for p in published), 1)
+        self.assertEqual(sum(p["content_type"] == "digital-lifestyle" for p in published), 2)
 
 
     def test_all_new_catalogue_artwork_products_have_manifest_fallbacks(self):

@@ -21,15 +21,7 @@ def esc(value):
 def render_group(kind, heading, intro):
     products = [p for p in PUBLISHED if p.get("content_type") == kind]
     if not products:
-        if kind != "course":
-            return ""
-        return (
-            '<section class="directory-section" id="courses">'
-            f'<h2>{heading} <span>(Coming soon)</span></h2>'
-            f'<p class="section-intro">{intro}</p>'
-            '<p class="empty-state">This space is reserved for upcoming HALL OF GREATNESS courses. New learning experiences will appear here when published.</p>'
-            '</section>'
-        )
+        return ""
     items = []
     for product in sorted(products, key=lambda p: p["name"].casefold()):
         slug = product["landing_slug"].strip("/")
@@ -68,7 +60,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All Products | HALL OF GREATNESS</title>
-<meta name="description" content="Browse all {total} published books, original art, digital lifestyle products, and upcoming courses from HALL OF GREATNESS. Explore each product page and its story.">
+<meta name="description" content="Browse all {total} published books, original art, digital lifestyle products, and learning resources from HALL OF GREATNESS. Explore each product page and its story.">
 <link rel="canonical" href="{directory_url}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="All Products | HALL OF GREATNESS">
@@ -76,7 +68,7 @@ def main():
 <meta property="og:url" content="{directory_url}">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="All Products | HALL OF GREATNESS">
-<meta name="twitter:description" content="Browse all {total} published digital artworks, e-books, and courses from HALL OF GREATNESS.">
+<meta name="twitter:description" content="Browse all {total} published books, digital artworks, digital lifestyle products, and learning resources from HALL OF GREATNESS.">
 <script type="application/ld+json">{structured_data}</script>
 <style>
 :root{{--bg:#11110f;--panel:#1c1a16;--ink:#f4efe4;--muted:#b9af9c;--gold:#d8b66b;--line:#40382b}}
@@ -112,7 +104,7 @@ h2 span{{font:14px Arial;color:var(--gold)}}
 <main>
 <div class="eyebrow">Discover the collection</div>
 <h1>Explore Every Product</h1>
-<p class="lead">A complete directory of {total} published products from HALL OF GREATNESS. Follow the direct links to discover each artwork, collection, e-book, or course.</p>
+<p class="lead">A complete directory of {total} published products from HALL OF GREATNESS. Follow the direct links to discover each book, artwork, collection, digital lifestyle product, or learning resource.</p>
 {group_html}
 </main>
 <footer>
