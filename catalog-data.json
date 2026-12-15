@@ -2473,7 +2473,8 @@
       ],
       "content_type": "art-decor",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "art_featured_rank": 1
     },
     {
       "name": "THE PATH OF GRACE",
@@ -2553,7 +2554,8 @@
       ],
       "content_type": "art-decor",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "art_featured_rank": 3
     },
     {
       "name": "BEYOND THE SILENCE",
@@ -2673,7 +2675,8 @@
       ],
       "content_type": "art-decor",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "art_featured_rank": 2
     },
     {
       "name": "A LEGACY IN OUR HANDS",
@@ -2752,7 +2755,8 @@
       ],
       "content_type": "art-decor",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "art_featured_rank": 4
     },
     {
       "name": "THE GIFT OF LOVE ♥",
@@ -2791,7 +2795,8 @@
       ],
       "content_type": "art-decor",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "art_featured_rank": 5
     },
     {
       "name": "THE RISE OF KINDNESS",
@@ -2830,7 +2835,8 @@
       ],
       "content_type": "art-decor",
       "pay_what_you_want": false,
-      "currency": "usd"
+      "currency": "usd",
+      "art_featured_rank": 6
     },
     {
       "name": "THE SANCTUARY OF LOVE",
