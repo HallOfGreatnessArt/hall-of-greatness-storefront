@@ -8,6 +8,7 @@ New/changed products are translated automatically during storefront builds.
 import hashlib, json, re
 from pathlib import Path
 
+from product_title_safety import resolve_arabic_title
 import argostranslate.package
 import argostranslate.translate
 
@@ -18,7 +19,7 @@ REG=REGISTRY_DATA["languages"]
 CAT=json.loads((ROOT/"catalog-data.json").read_text(encoding="utf-8"))
 EBOOK_COPY=json.loads((ROOT/"ebook-copy.json").read_text(encoding="utf-8"))
 source=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
-match=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",source)
+match=re.search(r"const M=(\{[\s\S]*?\})\s*;?\s*const map=",source)
 if not match: raise SystemExit("Could not locate canonical UI dictionary.")
 UI_DICTIONARY=json.loads(match.group(1))
 ui=UI_DICTIONARY["en"]
@@ -69,7 +70,15 @@ def translate_many(values, target):
     result=[]
     for value in values:
         # Argos splits longer content into sentence-sized segments internally.
-        try: result.append(translator.translate(str(value)))
+        try:
+            translated=translator.translate(str(value))
+            # Never persist Argos output containing Unicode's replacement
+            # character: it indicates a decoding/model corruption. Reject the
+            # whole batch so callers preserve the last verified locale copy.
+            if "\ufffd" in translated:
+                print(f"UNSAFE TRANSLATION {target}: Unicode replacement character detected; preserving existing locale content.")
+                return None
+            result.append(translated)
         except Exception as exc:
             print(f"Translation failed for {target}: {exc}")
             return None
@@ -294,9 +303,21 @@ for lang in REG:
             if not p.get("published") or not p.get("permalink"):
                 continue
             item=products.setdefault(p["permalink"],{})
-            if str(item.get("title_ar","")).strip():
+            source_title=str(p.get("name","")).strip()
+            title_status=item.get("_title_translation_status","")
+            existing_title=str(item.get("title_ar","")).strip()
+            resolved_title, title_action=resolve_arabic_title(source_title, existing_title)
+            if title_action == "repaired":
+                item["title_ar"]=resolved_title
+                item["_title_translation_status"]="source-title-entity-repaired"
                 continue
-            title_values=translate_many([p.get("name","")],code)
+            if title_action == "preserved":
+                continue
+            if title_action == "source-preserved":
+                item["title_ar"]=resolved_title
+                item["_title_translation_status"]="source-title-preserved"
+                continue
+            title_values=translate_many([source_title],code)
             if title_values and title_values[0].strip():
                 item["title_ar"]=title_values[0].strip()
                 item["_title_translation_status"]="machine-generated-unreviewed"

@@ -75,8 +75,16 @@ def render(product):
   <p>{bundle_intro}</p>
   <ul class="contents">{''.join(items)}</ul>
 </section>"""
-    subtitle = ("The complete five-book collection on artificial intelligence" if product.get("content_type") == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if product.get("content_type") == "ebook" else "An original digital artwork from HALL OF GREATNESS")
-    digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection." if product.get("content_type") == "ebook" else "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+    content_type = product.get("content_type")
+    subtitle = ("The complete five-book collection on artificial intelligence" if content_type == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if content_type == "ebook" else "A guided educational learning product from HALL OF GREATNESS" if content_type == "course" else "An original digital artwork from HALL OF GREATNESS")
+    if is_bundle:
+        digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection."
+    elif content_type == "ebook":
+        digital_note = "This is a digital book. No physical book will be shipped. Review the supplied file formats and usage terms before purchase."
+    elif content_type == "course":
+        digital_note = "This educational product is delivered as the digital files listed in its product specifications. Review the delivery format before purchase. No physical item will be shipped."
+    else:
+        digital_note = "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -97,7 +105,7 @@ def render(product):
 .hero h1{{font:clamp(38px,5vw,64px)/1.08 Georgia;margin:18px 0}}.sub{{font:italic 21px/1.5 Georgia;color:#efd99e}}.desc{{color:var(--muted);font:18px/1.85 Georgia}}
 .art{{border:1px solid var(--line);padding:10px;background:var(--panel);box-shadow:0 22px 70px #0008}}.art img{{width:100%;display:block;max-height:650px;object-fit:contain}}
 .price{{font:28px Georgia;color:var(--gold);margin:18px 0}}.btn{{display:inline-block;padding:15px 23px;background:var(--gold);color:#17140e;text-decoration:none;text-transform:uppercase;letter-spacing:1.2px;font-size:11px;font-weight:bold}}
-.note{{font-size:12px;color:var(--muted);margin-top:12px}}.section{{padding:42px 0;border-top:1px solid var(--line)}}.section h2{{font:34px Georgia;font-weight:400;margin:8px 0 16px}}.section p{{max-width:820px;color:var(--muted);font:18px/1.85 Georgia}}
+.note{{font-size:12px;color:var(--muted);margin-top:12px}}.section{{padding:42px 0;border-top:1px solid var(--line)}}.section h2{{font:34px Georgia;font-weight:400;margin:8px 0 16px}}.section p{{max-width:820px;color:var(--muted);font:18px/1.85 Georgia;overflow-wrap:anywhere;word-break:normal}}\n/* Product descriptions may contain long checkout URLs and multilingual text. */\n.desc,.contents li,.contents a{{overflow-wrap:anywhere;word-break:normal}}
 .contents{{columns:2;max-width:850px;padding-left:22px;color:var(--muted)}}.contents li{{padding:5px 0;break-inside:avoid}}.contents a{{color:#efd99e;text-decoration:none}}.closing{{text-align:center;padding:54px 12px 68px}}.closing h2{{font:clamp(30px,4vw,46px) Georgia;font-weight:400}}.closing p{{color:var(--muted);font:18px Georgia;max-width:650px;margin:0 auto 24px}}
 footer{{padding:24px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12px}}
 @media(max-width:760px){{.hero{{grid-template-columns:1fr;gap:24px;padding:42px 0}}.art{{max-width:620px;margin:auto}}.hero h1{{font-size:44px}}.sub{{font-size:19px}}.contents{{columns:1}}}}\n

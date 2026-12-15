@@ -20,24 +20,25 @@ ARABIC_ENTRY = next(item for item in LANGUAGES["languages"] if item["code"] == "
 assert ARABIC_ENTRY["available"] is True, "Arabic must be genuinely enabled in locales/languages.json"
 PRODUCTS = [p for p in CATALOG["products"] if p.get("published") is True]
 
-def wait_language(page, code: str, direction: str, gumroad_label: str | None = None, require_ready: bool = False):
+def wait_language(page, code: str, direction: str, gumroad_label: str | None = None, require_ready: bool = False, product_ready: bool = False):
     try:
         page.wait_for_function(
-            """([lang, dir, label, requireReady]) => {
+            """([lang, dir, label, requireReady, productReady]) => {
               const gumroadLinks = Array.from(document.querySelectorAll(
                 '[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]'
               ));
               const labelsReady = label === null || (
-                gumroadLinks.length === 3 &&
+                gumroadLinks.length === 4 &&
                 gumroadLinks.every(link => link.textContent.trim() === label)
               );
               return document.documentElement.lang === lang &&
                 document.documentElement.dir === dir &&
                 (!document.querySelector("#language-select") || document.documentElement.dataset.languageSelectorReady === "true") &&
                 (!requireReady || document.documentElement.dataset.languageReady === lang) &&
+                (!productReady || document.documentElement.dataset.hogLanguageReady === lang) &&
                 labelsReady;
             }""",
-            arg=[code, direction, gumroad_label, require_ready],
+            arg=[code, direction, gumroad_label, require_ready, product_ready],
             timeout=15000,
         )
     except PlaywrightTimeoutError:
@@ -48,7 +49,8 @@ def wait_language(page, code: str, direction: str, gumroad_label: str | None = N
           ready: document.documentElement.dataset.languageReady,
           selectorReady: document.documentElement.dataset.languageSelectorReady,
           selected: document.querySelector('#language-select')?.value,
-          options: Array.from(document.querySelectorAll('#language-select option')).map(x => x.value)
+          options: Array.from(document.querySelectorAll('#language-select option')).map(x => x.value),
+          gumroadLinks: Array.from(document.querySelectorAll('[data-gallery-unit] .section-links a[href="https://alshayebemad.gumroad.com/"]')).map(x => x.textContent.trim())
         })""")
         print(f"LANGUAGE WAIT FAILED: expected {code}/{direction}; actual state={state}")
         raise
@@ -113,7 +115,7 @@ def test_all_product_pages(browser):
         page.wait_for_function("document.querySelector('#hog-page-language').options.length > 1")
         product_options = page.locator("#hog-page-language").evaluate("(el) => Array.from(el.options).map(option => option.value)")
         assert "ar" in product_options, f"{slug}: Arabic option missing from test registry: {product_options}"
-        wait_language(page, "en", "ltr")
+        wait_language(page, "en", "ltr", product_ready=True)
         original_title = page.locator("[data-hog-title]").inner_text().strip()
         assert original_title, f"{slug}: empty English product title"
         content_type = product.get("content_type", "art-decor")
@@ -124,10 +126,32 @@ def test_all_product_pages(browser):
             assert page.locator(module).count() == 1, f"{slug}: dedicated {content_type} module missing"
 
         page.select_option("#hog-page-language", "ar")
-        wait_language(page, "ar", "rtl")
+        wait_language(page, "ar", "rtl", product_ready=True)
         expected_title = ARABIC["products"][slug]["title_ar"]
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
-        assert actual_title == expected_title, f"{slug}: expected {expected_title!r}, got {actual_title!r}"
+        if actual_title != expected_title:
+            browser_locale = page.evaluate("""async (slug) => {
+              const script = Array.from(document.scripts).find(item => item.src.includes("landing-i18n.js"));
+              const scriptUrl = script ? script.src : null;
+              const siteRoot = scriptUrl ? new URL("../../", scriptUrl).href : null;
+              const localeUrl = siteRoot ? new URL("locales/ar.json", siteRoot).href : null;
+              let payload = null, status = null, fetchError = null;
+              try {
+                const response = await fetch(localeUrl, {cache: "no-store"});
+                status = response.status;
+                payload = await response.json();
+              } catch (error) { fetchError = String(error); }
+              return {
+                pageUrl: location.href, scriptUrl, localeUrl, status, fetchError,
+                bodyPermalink: document.body.dataset.productPermalink,
+                fetchedTitle: payload && payload.products && payload.products[slug] ? payload.products[slug].title_ar : null,
+                renderedTitle: document.querySelector("[data-hog-title]")?.textContent || null
+              };
+            }""", slug)
+            raise AssertionError(
+                f"{slug}: expected {expected_title!r}, got {actual_title!r}; "
+                f"browser locale diagnostics={browser_locale!r}"
+            )
         assert page.locator("[data-hog-full-description]").count() == 1
         assert page.locator("[data-hog-full-description]").inner_text().strip()
         if content_type == "ebook":
@@ -138,7 +162,7 @@ def test_all_product_pages(browser):
             assert "خطوتك التالية" in page.locator(".closing h2").inner_text(), f"{slug}: Arabic course call to action missing"
 
         page.select_option("#hog-page-language", "en")
-        wait_language(page, "en", "ltr")
+        wait_language(page, "en", "ltr", product_ready=True)
         restored_title = page.locator("[data-hog-title]").inner_text().strip()
         assert restored_title == original_title, f"{slug}: English title did not restore"
         tested += 1

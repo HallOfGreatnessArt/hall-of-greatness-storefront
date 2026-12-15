@@ -46,10 +46,10 @@ class GumroadPriceSyncTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "unexpected Gumroad pagination URL"):
                 fetch_products("test-token")
 
-    def test_existing_product_price_refreshes_without_overwriting_curated_fields(self):
+    def test_existing_product_refreshes_gumroad_canonical_fields_and_preserves_storefront_slug(self):
         product = {
             "name": "Artwork", "permalink": "artwork", "price_cents": 299,
-            "currency": "usd", "published": True, "tags": ["art-decor"],
+            "currency": "usd", "published": True, "tags": ["art-decor"], "summary": "Artwork",
         }
         catalog = {"products": [{
             "name": "Curated Artwork", "permalink": "artwork", "url": "https://gumroad.com/l/artwork",
@@ -59,14 +59,30 @@ class GumroadPriceSyncTests(unittest.TestCase):
         added, tag_updates, price_updates = sync([product], catalog)
         saved = catalog["products"][0]
         self.assertEqual(saved["price_usd"], 2.99)
-        self.assertEqual(saved["summary"], "Curated copy")
+        self.assertEqual(saved["summary"], "Artwork")
         self.assertEqual(saved["cover_url"], "https://example.com/cover.jpg")
         self.assertEqual(saved["landing_slug"], "curated-artwork")
-        self.assertEqual(saved["name"], "Curated Artwork")
+        self.assertEqual(saved["name"], "Artwork")
         self.assertEqual(added, [])
         self.assertEqual(tag_updates, [])
-        self.assertEqual(price_updates, ["Curated Artwork"])
+        self.assertEqual(price_updates, ["Artwork"])
 
+    def test_video_cover_is_never_used_as_an_image(self):
+        from scripts.sync_gumroad_catalog import extract_cover
+        self.assertEqual(extract_cover({
+            "covers": [{"type": "video", "url": "https://example.com/video.mp4"}]
+        }), "")
+
+    def test_bundle_members_are_resolved_from_gumroad_names(self):
+        products = [
+            {"name": "Five Book Bundle", "permalink": "bundle", "price_cents": 1500, "currency": "usd", "published": True, "is_bundle": True, "summary": "A complete five book collection", "covers": [{"type": "image", "url": "https://example.com/bundle.jpg"}], "bundle_products": [{"name": "Book One"}, {"name": "Book Two"}]},
+            {"name": "Book One", "permalink": "book-one", "price_cents": 500, "currency": "usd", "published": True, "summary": "First book", "covers": [{"type": "image", "url": "https://example.com/one.jpg"}]},
+            {"name": "Book Two", "permalink": "book-two", "price_cents": 500, "currency": "usd", "published": True, "summary": "Second book", "covers": [{"type": "image", "url": "https://example.com/two.jpg"}]},
+        ]
+        catalog = {"products": []}
+        sync(products, catalog)
+        bundle = next(p for p in catalog["products"] if p["permalink"] == "bundle")
+        self.assertEqual(bundle["bundle_contents"], ["book-one", "book-two"])
     def test_unchanged_price_is_not_reported_as_update(self):
         catalog = {"products": [{"name": "Artwork", "permalink": "artwork",
                                   "url": "https://gumroad.com/l/artwork", "price_usd": 2.99}]}

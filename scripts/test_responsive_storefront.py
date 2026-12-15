@@ -107,7 +107,7 @@ def main():
             inspect_page(page, "index.html", HOME_WIDTHS, expected_product=False)
             for width in (320, 360, 390, 520):
                 page.set_viewport_size({"width": width, "height": 844})
-                for grid_id in ("art-products", "ebook-products", "course-products"):
+                for grid_id in ("art-products", "ebook-products", "course-products", "digital-lifestyle-products"):
                     columns = page.locator(f"#{grid_id}").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
                     record(columns == 2, f"{grid_id}: expected two columns at {width}px, found {columns}")
             page.set_viewport_size({"width": 1440, "height": 900})
@@ -115,11 +115,11 @@ def main():
             record(page.locator(".wrap > header").count() == 1,
                    "The protected sticky header must remain a direct child of the main wrapper")
             units = page.locator("[data-gallery-unit]")
-            record(units.count() == 4, f"Expected 4 lower-page units (three product units plus artist/footer), found {units.count()}")
-            for unit_name in ("art", "ebooks", "courses", "about"):
+            record(units.count() == 5, f"Expected 5 lower-page units (four product units plus artist/footer), found {units.count()}")
+            for unit_name in ("art", "ebooks", "courses", "digital-lifestyle", "about"):
                 record(page.locator(f'[data-gallery-unit="{unit_name}"]').count() == 1,
                        f"Missing or duplicated {unit_name} gallery unit")
-            for grid_id in ("art-products", "ebook-products", "course-products"):
+            for grid_id in ("art-products", "ebook-products", "course-products", "digital-lifestyle-products"):
                 columns = page.locator(f"#{grid_id}").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
                 record(columns == 2, f"{grid_id}: expected two columns at desktop, found {columns}")
             for unit in page.locator("[data-gallery-unit]").all():
@@ -130,6 +130,7 @@ def main():
                 ("art-decor", "art-products", "art-decor", "art-load-more-wrap", "art"),
                 ("ebooks", "ebook-products", "ebook", "ebook-load-more-wrap", "ebooks"),
                 ("courses", "course-products", "course", "course-load-more-wrap", "courses"),
+                ("digital-lifestyle", "digital-lifestyle-products", "digital-lifestyle", "digital-lifestyle-load-more-wrap", "digital-lifestyle"),
             ]
             for section_id, grid_id, content_type, more_id, unit_id in section_specs:
                 expected = [p for p in PUBLISHED if p.get("content_type") == content_type]
@@ -163,9 +164,14 @@ def main():
                 record(page.locator(f'[data-gallery-unit="{unit_id}"] .section-links a[href="https://alshayebemad.gumroad.com/"]').count() == 1,
                        f"{section_id}: Gumroad store referral link is missing")
 
+            record(page.locator('[data-section-ribbon="digital-lifestyle"]').count() == 1,
+                   "Digital Lifestyle section ribbon is missing")
+            record(page.locator('#digital-lifestyle a[href="#art-decor"]').count() == 1,
+                   "Digital Lifestyle cross-section navigation is missing")
+
             # No product may leak into a different section after all batches are expanded.
             for product in PUBLISHED:
-                expected_grid = {"art-decor": "art-products", "ebook": "ebook-products", "course": "course-products"}[product["content_type"]]
+                expected_grid = {"art-decor": "art-products", "ebook": "ebook-products", "course": "course-products", "digital-lifestyle": "digital-lifestyle-products"}[product["content_type"]]
                 for _, grid_id, _, _, _ in section_specs:
                     count = page.locator(f'#{grid_id} .product-card[data-permalink="{product["permalink"]}"]').count()
                     record(count == (1 if grid_id == expected_grid else 0),
@@ -185,6 +191,7 @@ def main():
             for content_type, search_id, grid_id in (
                 ("ebook", "ebook-search", "ebook-products"),
                 ("course", "course-search", "course-products"),
+                ("digital-lifestyle", "digital-lifestyle-search", "digital-lifestyle-products"),
             ):
                 matching = [p for p in PUBLISHED if p.get("content_type") == content_type]
                 if matching:
