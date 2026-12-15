@@ -61,6 +61,10 @@ class ProductClassificationTests(unittest.TestCase):
         self.assertEqual(lifestyle["content_type"], "digital-lifestyle")
         self.assertEqual(lifestyle["category"], "Digital Lifestyle")
         self.assertIn("digital-lifestyle", lifestyle["tags"])
+        course = next(p for p in published if p["permalink"] == "dcmuye")
+        self.assertEqual(course["content_type"], "course")
+        self.assertEqual(len(course["tags"]), 10)
+        self.assertNotIn("courses", course["tags"])
         self.assertTrue(book["cover_url"].startswith("https://"))
         self.assertTrue(book["url"].startswith("https://alshayebemad.gumroad.com/l/"))
 
@@ -68,7 +72,7 @@ class ProductClassificationTests(unittest.TestCase):
         catalog = {"products": [{"permalink": "device-kit", "published": True, "tags": ["phone-wallpapers", "app-icons"]}]}
         apply_classifications(catalog, {"products": {}})
         self.assertEqual(catalog["products"][0]["content_type"], "digital-lifestyle")
-        self.assertIn("digital-lifestyle", catalog["products"][0]["tags"])
+        self.assertEqual(catalog["products"][0]["tags"], ["phone-wallpapers", "app-icons"])
 
     def test_digital_lifestyle_tag_is_supported(self):
         catalog = {"products": [{"permalink": "phone-kit", "published": True, "tags": ["digital-lifestyle"]}]}
@@ -80,7 +84,7 @@ class ProductClassificationTests(unittest.TestCase):
         applied = apply_classifications(catalog, {"products": {"course-1": {"content_type": "art-decor", "tags": ["art-decor"]}}})
         self.assertEqual(applied, 1)
         self.assertEqual(catalog["products"][0]["content_type"], "course")
-        self.assertIn("courses", catalog["products"][0]["tags"])
+        self.assertEqual(catalog["products"][0]["tags"], ["courses"])
 
     def test_ai_course_tag_overrides_epub_delivery_format_tag(self):
         catalog = {"products": [{
@@ -92,8 +96,15 @@ class ProductClassificationTests(unittest.TestCase):
         apply_classifications(catalog, manifest)
         product = catalog["products"][0]
         self.assertEqual(product["content_type"], "course")
-        self.assertIn("courses", product["tags"])
+        self.assertEqual(product["tags"], ["technology", "digital-book", "ai-education", "ai-course", "arabic-ebook"])
         self.assertIn("digital-book", product["tags"])
+
+    def test_source_tags_are_preserved_without_synthetic_taxonomy_tags(self):
+        source_tags = ["technology", "digital-book", "ai-course"]
+        catalog = {"products": [{"permalink": "course-1", "published": True, "tags": list(source_tags)}]}
+        apply_classifications(catalog, {"products": {}})
+        self.assertEqual(catalog["products"][0]["tags"], source_tags)
+        self.assertEqual(catalog["products"][0]["content_type"], "course")
 
     def test_gumroad_ebook_aliases_are_supported(self):
         for tag in ("ebooks", "digital-ebook", "digital-book"):
@@ -113,7 +124,7 @@ class ProductClassificationTests(unittest.TestCase):
         }}
         apply_classifications(catalog, manifest)
         self.assertTrue(all(p["content_type"] == "digital-lifestyle" for p in catalog["products"]))
-        self.assertTrue(all("digital-lifestyle" in p["tags"] for p in catalog["products"]))
+        self.assertEqual([p["tags"] for p in catalog["products"]], [["phone-wallpapers"], ["digital-assets", "smartphone"]])
 
     def test_unknown_tags_fail_closed_and_do_not_guess_a_section(self):
         catalog = {"products": [{"permalink": "unknown-1", "published": True, "tags": ["miscellaneous"]}]}
