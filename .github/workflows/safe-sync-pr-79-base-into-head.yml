@@ -1,0 +1,153 @@
+name: Safe sync PR 79 base into head
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: safe-sync-pr-79
+  cancel-in-progress: false
+
+jobs:
+  sync-and-verify:
+    name: Merge base into PR 79 head, then run read-only QA
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    env:
+      BASE_BRANCH: feat/digital-lifestyle-section-2026-12-02
+      HEAD_BRANCH: feat/gumroad-profile-books-art-separation-2026-12-03
+
+    steps:
+      - name: Check out the PR head with full history
+        uses: actions/checkout@v4
+        with:
+          ref: feat/gumroad-profile-books-art-separation-2026-12-03
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Fetch and merge the exact PR base branch
+        id: merge
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "$BASE_BRANCH" "$HEAD_BRANCH"
+          git checkout -B "$HEAD_BRANCH" "origin/$HEAD_BRANCH"
+          EXPECTED_HEAD="$(git rev-parse HEAD)"
+          echo "expected_head=$EXPECTED_HEAD" >> "$GITHUB_OUTPUT"
+          echo "PR head before sync: $EXPECTED_HEAD"
+          echo "Merging origin/$BASE_BRANCH into $HEAD_BRANCH"
+          if ! git merge --no-edit --no-ff "origin/$BASE_BRANCH"; then
+            echo "::error::Merge stopped. Resolve conflicts manually; no branch was pushed."
+            git status --short
+            exit 1
+          fi
+          echo "Merge commit prepared: $(git rev-parse HEAD)"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python script syntax
+        run: python -m compileall -q scripts
+
+      - name: Test Gumroad product-detail extraction boundaries
+        run: python tests/test_gumroad_product_detail_extraction.py
+
+      - name: Validate locale files and Arabic editorial checks
+        run: python scripts/validate_locales.py
+
+      - name: Generate product landing pages locally
+        run: |
+          python scripts/generate_landing_pages.py
+          python scripts/enhance_landing_pages.py
+          python scripts/generate_sitemap.py
+
+      - name: Validate product pages, localization markers, RTL, and SEO
+        run: python scripts/validate_landing_pages.py
+
+      - name: Install Playwright and Chromium
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+
+      - name: Generate six e-book pages locally
+        run: python scripts/refresh_ebook_landing_pages.py --local-only
+
+      - name: Generate one artwork product page locally
+        env:
+          PREVIEW_PERMALINK: oubirh
+        run: python scripts/refresh_gumroad_landing_pages.py --local-only
+
+      - name: Start local storefront preview
+        run: |
+          nohup python -m http.server 8000 --bind 127.0.0.1 >/tmp/hog-local-preview.log 2>&1 &
+          echo $! >/tmp/hog-local-preview.pid
+
+      - name: Test language switching, refresh, RTL, product pages, and published-site integration
+        run: python scripts/test_localized_browser.py --local-only
+
+      - name: Test Gumroad landing translations against gallery locale files
+        run: python scripts/test_gumroad_landing_localization.py
+
+      - name: Test responsive gallery layout, pagination, Gumroad links, and mobile grids
+        run: python scripts/test_responsive_storefront.py
+
+      - name: Test all six e-book pages in Chromium
+        run: python scripts/test_ebook_landing_pages.py
+
+      - name: Prepare independent artwork and e-book desktop/mobile evidence
+        run: |
+          mkdir -p sync-evidence/artwork sync-evidence/ebook
+          cp gumroad-landings/the-art-of-stillness/landing.html sync-evidence/artwork/index.html
+          cp gumroad-landings/the-ai-black-box/landing.html sync-evidence/ebook/index.html
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          base = "http://127.0.0.1:8000"
+          pages = [
+              ("artwork", "/gumroad-landings/the-art-of-stillness/landing.html", "sync-evidence/artwork"),
+              ("ebook", "/gumroad-landings/the-ai-black-box/landing.html", "sync-evidence/ebook"),
+          ]
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for kind, path, output in pages:
+                  for device, viewport in [
+                      ("desktop", {"width": 1440, "height": 1000}),
+                      ("mobile", {"width": 390, "height": 844}),
+                  ]:
+                      page = browser.new_page(viewport=viewport, device_scale_factor=1)
+                      errors = []
+                      page.on("pageerror", lambda exc: errors.append(str(exc)))
+                      response = page.goto(base + path, wait_until="networkidle", timeout=30000)
+                      assert response and response.status == 200, f"{kind} {device}: page failed to load"
+                      assert page.locator("body").inner_text().strip(), f"{kind} {device}: empty page"
+                      page.screenshot(path=f"{output}/{device}.png", full_page=True)
+                      assert not errors, f"{kind} {device}: JavaScript errors: {errors}"
+                      print(f"PASS {kind} {device}: {page.title()}")
+                      page.close()
+              browser.close()
+          PY
+
+      - name: Upload sync QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-79-safe-sync-qa-evidence
+          path: sync-evidence/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Push verified merge commit to PR head only
+        if: success()
+        shell: bash
+        env:
+          EXPECTED_HEAD: ${{ steps.merge.outputs.expected_head }}
+        run: |
+          set -euo pipefail
+          test -n "$EXPECTED_HEAD"
+          git push --force-with-lease="refs/heads/$HEAD_BRANCH:$EXPECTED_HEAD" origin "HEAD:refs/heads/$HEAD_BRANCH"
+          echo "Verified sync pushed to $HEAD_BRANCH."
+          echo "No PR merge or deployment was performed."
