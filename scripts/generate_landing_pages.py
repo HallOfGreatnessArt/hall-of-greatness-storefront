@@ -76,15 +76,23 @@ def render(product):
   <ul class="contents">{''.join(items)}</ul>
 </section>"""
     content_type = product.get("content_type")
-    subtitle = ("The complete five-book collection on artificial intelligence" if content_type == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if content_type == "ebook" else "A guided educational learning product from HALL OF GREATNESS" if content_type == "course" else "An original digital artwork from HALL OF GREATNESS")
+    lifestyle = content_type == "digital-lifestyle"
+    subtitle = ("The complete five-book collection on artificial intelligence" if content_type == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if content_type == "ebook" else "A guided educational learning product from HALL OF GREATNESS" if content_type == "course" else "A digital lifestyle collection for personal device customization" if lifestyle else "An original digital artwork from HALL OF GREATNESS")
     if is_bundle:
         digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection."
     elif content_type == "ebook":
         digital_note = "This is a digital book. No physical book will be shipped. Review the supplied file formats and usage terms before purchase."
     elif content_type == "course":
         digital_note = "This educational product is delivered as the digital files listed in its product specifications. Review the delivery format before purchase. No physical item will be shipped."
+    elif lifestyle:
+        digital_note = "This is a digital device-customization product. No physical item will be shipped. After purchase, download the supplied wallpaper and icon files and follow the included setup guide. Compatibility and customization steps may vary by device and operating system; review the product specifications and personal-use license before purchase."
     else:
         digital_note = "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+    story_heading = "A more personal digital experience." if lifestyle else "More than decoration. A feeling that stays."
+    story_copy = "Created for people who want their everyday devices to reflect their taste and personality. Bring a coordinated visual identity to the screens you use every day." if lifestyle else "Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty. Let this work become part of the atmosphere you create and the feeling you want your space to hold."
+    closing_heading = "Make every screen feel like yours." if lifestyle else "Let your space tell a story."
+    closing_copy = "Choose a coordinated look for your phone and make everyday digital moments feel more personal." if lifestyle else "Choose art that reflects what you value—and let its meaning live with you."
+    cta_text = "Explore & Get the Digital Set" if lifestyle else "Explore & Get the Artwork"
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -153,17 +161,17 @@ html[dir="rtl"] .closing{{text-align:center}}
 <main>
 <section class="hero"><div><div class="eyebrow">{esc(category)} · HALL OF GREATNESS</div><h1>{esc(title)}</h1><div class="sub">{esc(subtitle)}</div><p class="desc">{esc(summary)}</p>
 <div class="price">{money(product["price_usd"])} <span style="font:12px Arial;color:var(--muted)">· Digital download</span></div>
-<a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Explore &amp; Get the Artwork ↗</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
+<a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(cta_text)} ↗</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
 <div class="art"><img src="{esc(cover)}" alt="{esc(title)} digital artwork" loading="eager" fetchpriority="high"></div></section>
-<section class="section"><div class="eyebrow">The meaning behind the artwork</div><h2>More than decoration. A feeling that stays.</h2><p>{esc(summary)}</p><p>Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty. Let this work become part of the atmosphere you create and the feeling you want your space to hold.</p></section>
+<section class="section"><div class="eyebrow">The experience</div><h2>{esc(story_heading)}</h2><p>{esc(summary)}</p><p>{esc(story_copy)}</p></section>
 {f"""<section class="section" id="full-description"><div class="eyebrow">Complete artwork story</div><h2>Full product description</h2>{full_description_html}</section>""" if full_description_html else ""}
 {f"""<section class="section" id="product-details"><div class="eyebrow">What is included</div><h2>Product specifications</h2>{details_html}</section>""" if details_html else ""}
 {contents_html}
 <section class="section"><div class="eyebrow">Where it belongs</div><h2>Art that finds its place</h2><p>{esc(USAGE.get(category, USAGE["Global"]))}</p></section>
 <section class="section"><div class="eyebrow">Before you purchase</div><h2>Digital download details</h2><p>{esc(digital_note)}</p></section>
-<section class="closing"><h2>Let your space tell a story.</h2><p>Choose art that reflects what you value—and let its meaning live with you.</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Get {esc(title)} ↗</a></section>
+<section class="closing"><h2>{esc(closing_heading)}</h2><p>{esc(closing_copy)}</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Get {esc(title)} ↗</a></section>
 </main>
-<footer><span><strong>HALL OF GREATNESS</strong><br>Art with a Soul. A Message Without Borders.</span><span>Digital artwork · Instant download through Gumroad</span></footer>
+<footer><span><strong>HALL OF GREATNESS</strong><br>Art with a Soul. A Message Without Borders.</span><span>Digital product · Instant delivery through Gumroad</span></footer>
 </div></body></html>'''
 
 created = 0

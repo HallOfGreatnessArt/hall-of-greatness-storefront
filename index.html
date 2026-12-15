@@ -602,6 +602,18 @@ section[id]{scroll-margin-top:104px}
   .product-grid .product-card .actions a{font-size:8px;padding:6px 4px}
 }
 
+
+/* Preserve the four-section navigation on narrow screens without widening the page. */
+@media(max-width:900px){
+ .wrap>header nav{
+  min-width:0!important;max-width:100%!important;width:100%!important;
+  overflow-x:auto!important;overflow-y:hidden!important;
+  overscroll-behavior-x:contain;scrollbar-width:none;
+  justify-content:flex-start!important;flex-wrap:nowrap!important;
+ }
+ .wrap>header nav::-webkit-scrollbar{display:none}
+ .wrap>header nav a{flex:0 0 auto!important;white-space:nowrap}
+}
 </style><link rel="stylesheet" href="./assets/world-emblem.css"><style>
 /* Permanent compact header: one fixed layout at every scroll position. */
 .wrap>header{
