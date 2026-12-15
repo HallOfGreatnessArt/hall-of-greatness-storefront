@@ -164,6 +164,30 @@ def main():
                 record(page.locator(f'[data-gallery-unit="{unit_id}"] .section-links a[href="https://alshayebemad.gumroad.com/"]').count() == 1,
                        f"{section_id}: Gumroad store referral link is missing")
 
+            featured_art = sorted(
+                [p for p in PUBLISHED if p.get("content_type") == "art-decor" and p.get("art_featured_rank")],
+                key=lambda p: p["art_featured_rank"],
+            )
+            rendered_art = page.locator("#art-products .product-card").evaluate_all(
+                "(cards) => cards.map(card => card.dataset.permalink)"
+            )
+            record(
+                rendered_art[:len(featured_art)] == [p["permalink"] for p in featured_art],
+                "Art & Decor featured pilot products are not ordered by their approved merchandising rank",
+            )
+            for product in [p for p in PUBLISHED if p.get("content_type") == "art-decor"]:
+                card = page.locator(f'#art-products .product-card[data-permalink="{product["permalink"]}"]')
+                gumroad_cta = card.locator('[data-checkout-provider="gumroad"]')
+                record(gumroad_cta.count() == 1, f'{product["permalink"]}: primary Gumroad checkout CTA is missing')
+                record(
+                    gumroad_cta.get_attribute("href") == product["url"],
+                    f'{product["permalink"]}: primary Gumroad CTA does not use the canonical product URL',
+                )
+                record(
+                    card.locator('[data-checkout-provider="independent"]').count() == 0,
+                    f'{product["permalink"]}: independent checkout must remain hidden until a verified link is configured',
+                )
+
             record(page.locator('[data-section-ribbon="digital-lifestyle"]').count() == 1,
                    "Digital Lifestyle section ribbon is missing")
             record(page.locator('#digital-lifestyle a[href="#art-decor"]').count() == 1,
@@ -225,6 +249,28 @@ def main():
             keyboard_popup = keyboard_popup_info.value
             record(keyboard_popup.url == expected_detail, "Keyboard activation did not open the exact gallery detail page")
             keyboard_popup.close()
+            # A configured independent provider is additive: Gumroad remains primary.
+            checkout_probe = browser.new_page(viewport={"width": 1280, "height": 900})
+            checkout_probe.add_init_script("""window.HOG_ART_DIRECT_CHECKOUTS = {
+              padpwr: {url: "https://buy.stripe.com/test_art_decor_checkout", label: "Independent checkout"}
+            };""")
+            checkout_probe.goto("http://127.0.0.1:8765/index.html", wait_until="domcontentloaded")
+            checkout_probe.wait_for_selector('#art-products .product-card[data-permalink="padpwr"]')
+            probe_card = checkout_probe.locator('#art-products .product-card[data-permalink="padpwr"]')
+            record(
+                probe_card.locator('[data-checkout-provider="gumroad"]').get_attribute("href")
+                == "https://alshayebemad.gumroad.com/l/ROOTEDINLIGHT",
+                "Configuring an independent checkout must not replace the primary Gumroad checkout",
+            )
+            independent_cta = probe_card.locator('[data-checkout-provider="independent"]')
+            record(independent_cta.count() == 1, "Configured independent checkout CTA was not rendered")
+            if independent_cta.count() == 1:
+                record(
+                    independent_cta.get_attribute("href") == "https://buy.stripe.com/test_art_decor_checkout",
+                    "Independent checkout CTA does not use the configured HTTPS URL",
+                )
+            checkout_probe.close()
+
             for product in PUBLISHED:
                 path = f"landing/{product['landing_slug']}/index.html"
                 inspect_page(page, path, PRODUCT_WIDTHS, expected_product=True)
