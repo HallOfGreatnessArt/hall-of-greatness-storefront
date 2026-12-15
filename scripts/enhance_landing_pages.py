@@ -262,7 +262,7 @@ for path in pages:
             page = page.replace("Let your space tell a story.", "Make room for new ideas.")
             page = page.replace("Choose art that reflects what you value—and let its meaning live with you.", "Choose a subject worth exploring and begin your next reading journey.")
             page = page.replace("Get " + str(product.get("name", "")) + " ↗", "Get the e-book ↗")
-        elif is_digital_lifestyle:
+        elif is_lifestyle:
             experience = """<section class="section product-experience digital-lifestyle-experience" id="digital-lifestyle-experience">
   <div class="eyebrow">Make your digital world your own</div><h2>Thoughtful details for the screens you use every day.</h2>
   <p>Discover digital lifestyle products created for compatible devices and everyday personalization. Review the included files, supported formats, dimensions, and compatibility details before purchase.</p>
