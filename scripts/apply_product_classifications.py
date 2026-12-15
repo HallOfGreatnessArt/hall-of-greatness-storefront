@@ -118,10 +118,8 @@ def apply_classifications(catalog: dict, manifest: dict) -> int:
             product.pop("content_type", None)
             continue
 
-        canonical = CANONICAL_TAG[content_type]
-        if canonical not in tags:
-            tags.append(canonical)
-        product["tags"] = tags
+        # Keep Gumroad's source tags unchanged. Storefront classification is
+        # represented by content_type and must not append synthetic tags.
         product["content_type"] = content_type
         if fallback and fallback.get("category"):
             product["category"] = str(fallback["category"])
