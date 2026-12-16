@@ -166,13 +166,13 @@ def refresh_landing_html(page: str, product: dict) -> str:
             for key, value in details.items() if str(value or "").strip()
         )
         section = re.search(
-            r'(<section\\b[^>]*\\bid=["\\']product-details["\\'][^>]*>)(.*?)(</section\\s*>)',
+            r'(<section\b[^>]*\bid=["\\']product-details["\\'][^>]*>)(.*?)(</section\s*>)',
             page, flags=re.I | re.S,
         )
         if rows:
             if section:
                 body = section.group(2)
-                heading = re.search(r'<h2\\b[^>]*>.*?</h2\\s*>', body, flags=re.I | re.S)
+                heading = re.search(r'<h2\b[^>]*>.*?</h2\s*>', body, flags=re.I | re.S)
                 heading_end = heading.end() if heading else 0
                 body = body[:heading_end] + rows
                 page = page[:section.start()] + section.group(1) + body + section.group(3) + page[section.end():]
