@@ -137,28 +137,26 @@ jobs:
 
               # Force lazy-loaded covers to load and verify their decoded image data
               # before capturing evidence. A rendered card alone does not prove its cover is visible.
-              async def verify_product_covers(viewport_name):
+              def verify_product_covers(viewport_name):
                   images = page.locator(".card img")
-                  image_count = await images.count()
+                  image_count = images.count()
                   failures = []
                   for index in range(image_count):
                       image = images.nth(index)
-                      await image.scroll_into_view_if_needed()
+                      image.scroll_into_view_if_needed()
                       try:
-                          await image.evaluate("""img => img.decode()""")
+                          image.evaluate("img => img.decode()")
                       except Exception as error:
                           failures.append(f"image {index + 1}: decode failed ({error})")
                           continue
-                      dimensions = await image.evaluate("""img => ({width: img.naturalWidth, height: img.naturalHeight, src: img.currentSrc || img.src})""")
+                      dimensions = image.evaluate("img => ({width: img.naturalWidth, height: img.naturalHeight, src: img.currentSrc || img.src})")
                       if dimensions["width"] <= 0 or dimensions["height"] <= 0:
                           failures.append(f"image {index + 1}: no decoded pixels ({dimensions['src']})")
                   assert not failures, f"{viewport_name}: {len(failures)}/{image_count} product covers failed to load: " + "; ".join(failures[:10])
                   assert image_count > 0, f"{viewport_name}: no product cover images were rendered"
                   print(f"PASS: {viewport_name}: all {image_count} rendered product covers decoded successfully.")
 
-              awaitable = None
-              import asyncio
-              asyncio.run(verify_product_covers("Desktop"))
+              verify_product_covers("Desktop")
               page.locator("#art").scroll_into_view_if_needed()
               page.screenshot(path="gumroad-profile-evidence/desktop-art-section.png")
               desktop_width = page.evaluate("document.documentElement.scrollWidth")
