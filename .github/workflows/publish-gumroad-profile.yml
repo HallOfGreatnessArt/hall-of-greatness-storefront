@@ -103,6 +103,22 @@ jobs:
               total = page.locator(".card").count()
               assert total == expected, f"Expected {expected} visible product cards, found {total}"
 
+              # Verify the Gumroad-only international header and all 12 language choices.
+              language = page.locator("#hog-language")
+              choices = language.locator("option").evaluate_all("(items) => items.map(item => item.value)")
+              expected_languages = ["auto", "en", "ar", "fr", "hi", "bn", "zh-Hans", "es", "de", "pt", "ru", "ja", "it"]
+              assert choices == expected_languages, f"Unexpected language selector choices: {choices}"
+              assert page.locator(".hog-crown-tile").count() == 1, "Golden crown header is missing"
+              assert page.locator("[data-hog-world-emblem]").count() == 1, "Animated country-flag emblem is missing"
+              for code in expected_languages[1:]:
+                  language.select_option(code)
+                  expected_dir = "rtl" if code == "ar" else "ltr"
+                  assert page.locator("html").get_attribute("dir") == expected_dir, f"Wrong text direction for {code}"
+                  assert page.locator(".card").count() == expected, f"Language {code} changed the product count"
+                  assert page.locator(".card a.view").first.inner_text().strip(), f"Product action label missing for {code}"
+              language.select_option("en")
+              assert page.locator("html").get_attribute("dir") == "ltr", "English did not restore LTR direction"
+
               section_counts = {}
               for section in ("ebook", "art-decor", "lifestyle", "course"):
                   count = page.locator(f'[data-section="{section}"] .card').count()
