@@ -166,7 +166,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
             for key, value in details.items() if str(value or "").strip()
         )
         section = re.search(
-            r'(<section\b[^>]*\bid=["\\']product-details["\\'][^>]*>)(.*?)(</section\s*>)',
+            r"(<section\\b[^>]*\\bid=\"product-details\"[^>]*>)(.*?)(</section\\s*>)",
             page, flags=re.I | re.S,
         )
         if rows:
