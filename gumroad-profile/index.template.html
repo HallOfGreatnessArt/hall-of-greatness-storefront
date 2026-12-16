@@ -68,12 +68,12 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 </main>
 <footer><div class="brand">HALL OF <span>GREATNESS</span></div><p>Meaningful ideas. Original art. A legacy of imagination.</p><p>Every product opens its existing Gumroad page and checkout.</p></footer>
 </div>
-<script type="application/json" id="gumroad-data">__GUMROAD_PRODUCTS__</script>
+<script type="application/json" id="hog-catalogue-data">__GUMROAD_PRODUCTS__</script>
 <script>
 (function(){
 "use strict";
 const sectionMap = __SECTION_MAP__;
-const dataNode = document.getElementById("gumroad-data");
+const dataNode = document.getElementById("hog-catalogue-data");
 const search = document.getElementById("search");
 const targets = Array.from(document.querySelectorAll("[data-section]"));
 let products = [];
