@@ -51,7 +51,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 .hog-emblem:before{border:3px solid #e9b93f;box-shadow:inset 0 0 0 2px #6f4810,0 0 0 2px #fff0a0,0 0 12px 3px #f4b82d77}
 .hog-emblem:after{inset:8px;border:2px solid #9b6b20}
 .hog-orbit{position:absolute;inset:0;border-radius:50%;z-index:2}
-.hog-orbit-flag{position:absolute;width:17px;height:12px;object-fit:cover;border:1px solid #f8d778;border-radius:2px;box-shadow:0 1px 5px #000;transform:translate(-50%,-50%);background:#111}
+.hog-orbit-flag{position:absolute;display:grid;place-items:center;width:20px;height:16px;font:14px/1 Arial,sans-serif;white-space:nowrap;border:1px solid #f8d778;border-radius:2px;box-shadow:0 1px 5px #000;transform:translate(-50%,-50%);background:#111}
 .hog-core{position:absolute;left:50%;top:50%;width:76px;height:76px;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:#030303;border:2px solid #d5a43b;box-shadow:0 0 0 3px #120d05;z-index:3}
 .hog-active-flag{position:absolute;left:50%;top:50%;width:76px;height:76px;display:grid;place-items:center;object-fit:contain;border-radius:50%;border:2px solid #ffe28a;background:#080705;font:46px/1 Arial,sans-serif;box-shadow:0 0 0 3px #a87920,0 0 18px 6px #ffc43e88;z-index:5;opacity:0;transform:translate(calc(-50% + var(--hog-from-x,0px)),calc(-50% + var(--hog-from-y,0px))) scale(.16);transition:transform .58s cubic-bezier(.18,.82,.2,1),opacity .28s ease;pointer-events:none}
 .hog-active-flag.is-center{opacity:1;transform:translate(-50%,-50%) scale(1)}
@@ -62,8 +62,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 .hog-store-header nav a{font-size:12px}
 [dir="rtl"] .hog-store-header nav{direction:rtl}
 [dir="rtl"] .header-tools{justify-content:flex-start}
-@media(max-width:620px){.hog-header-identity{grid-template-columns:76px minmax(0,1fr) 88px;gap:8px}.hog-emblem{--hog-size:88px}.hog-crown-tile{border-radius:10px}.hog-active-flag,.hog-core{width:58px;height:58px;font-size:36px}.hog-orbit-flag{width:14px;height:11px;font-size:11px}.hog-wordmark{font-size:clamp(14px,4vw,20px);letter-spacing:1px}.hog-brand-subtitle{font-size:9px;letter-spacing:1px}.hog-store-header nav{gap:10px 14px}.hog-store-header nav a{font-size:10px}}
-@media(max-width:360px){.hog-header-identity{grid-template-columns:64px minmax(0,1fr) 76px;gap:5px}.hog-emblem{--hog-size:76px}.hog-active-flag,.hog-core{width:50px;height:50px;font-size:31px}.hog-orbit-flag{width:12px;height:10px;font-size:10px}}
+@media(max-width:620px){.hog-header-identity{grid-template-columns:76px minmax(0,1fr) 88px;gap:8px}.hog-emblem{--hog-size:88px}.hog-crown-tile{border-radius:10px}.hog-active-flag,.hog-core{width:58px;height:58px;font-size:36px}.hog-orbit-flag{width:16px;height:13px;font-size:12px}.hog-wordmark{font-size:clamp(14px,4vw,20px);letter-spacing:1px}.hog-brand-subtitle{font-size:9px;letter-spacing:1px}.hog-store-header nav{gap:10px 14px}.hog-store-header nav a{font-size:10px}}
+@media(max-width:360px){.hog-header-identity{grid-template-columns:64px minmax(0,1fr) 76px;gap:5px}.hog-emblem{--hog-size:76px}.hog-active-flag,.hog-core{width:50px;height:50px;font-size:31px}.hog-orbit-flag{width:14px;height:12px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.hog-emblem-glint{animation:none}.hog-active-flag{transition:none}}
 
 </style>
