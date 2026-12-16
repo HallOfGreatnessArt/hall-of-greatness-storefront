@@ -73,6 +73,68 @@ jobs:
           print(f"PASS: all {len(cards)} published products are embedded with their original Gumroad URLs, catalogue prices, and four section destinations.")
           PY
 
+      - name: Verify rendered catalogue in desktop and mobile browsers
+        run: |
+          set -euo pipefail
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          mkdir -p gumroad-profile-evidence
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+
+          root = Path.cwd()
+          page_file = root / "gumroad-profile" / "index.html"
+          catalogue = json.loads((root / "catalog-data.json").read_text(encoding="utf-8"))
+          published = [p for p in catalogue["products"] if p.get("published") is True]
+          expected = len(published)
+          errors = []
+
+          with sync_playwright() as playwright:
+              browser = playwright.chromium.launch()
+              page = browser.new_page(viewport={"width": 1440, "height": 1000}, device_scale_factor=1)
+              page.on("pageerror", lambda error: errors.append(str(error)))
+              page.goto(page_file.as_uri(), wait_until="load")
+              page.locator(".card").first.wait_for()
+              total = page.locator(".card").count()
+              assert total == expected, f"Expected {expected} visible product cards, found {total}"
+
+              section_counts = {}
+              for section in ("ebook", "art-decor", "lifestyle", "course"):
+                  count = page.locator(f'[data-section="{section}"] .card').count()
+                  section_counts[section] = count
+                  assert count > 0, f"No rendered product cards in {section}"
+
+              first_link = page.locator(".card a.view").first.get_attribute("href")
+              assert first_link and first_link.startswith("https://alshayebemad.gumroad.com/l/"), first_link
+              assert page.locator(".card .price").count() == expected, "One or more cards are missing a price"
+
+              search = page.locator("#search")
+              search.fill("THE AI POWER GAME")
+              assert page.locator(".card").count() == 1, "Search did not filter the catalogue to the matching product"
+              search.fill("")
+              assert page.locator(".card").count() == expected, "Clearing search did not restore all products"
+
+              page.locator("#art").scroll_into_view_if_needed()
+              page.screenshot(path="gumroad-profile-evidence/desktop-art-section.png")
+              desktop_width = page.evaluate("document.documentElement.scrollWidth")
+              assert desktop_width <= 1440, f"Desktop horizontal overflow: {desktop_width}px"
+
+              page.set_viewport_size({"width": 390, "height": 844})
+              page.reload(wait_until="load")
+              page.locator(".card").first.wait_for()
+              assert page.locator(".card").count() == expected, "Mobile viewport lost product cards"
+              mobile_width = page.evaluate("document.documentElement.scrollWidth")
+              assert mobile_width <= 390, f"Mobile horizontal overflow: {mobile_width}px"
+              page.locator("#art").scroll_into_view_if_needed()
+              page.screenshot(path="gumroad-profile-evidence/mobile-art-section.png")
+
+              assert not errors, "Browser JavaScript errors: " + "; ".join(errors)
+              print(f"PASS: {total} products rendered; section counts={section_counts}; search, links, prices, desktop/mobile layout and browser console all verified.")
+              browser.close()
+          PY
+
       - name: Install Gumroad CLI
         run: |
           set -euo pipefail
