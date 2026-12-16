@@ -39,21 +39,21 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 .hog-store-header{display:flex;flex-direction:column;gap:14px;padding:14px 0 18px}
 .header-tools{display:flex;justify-content:flex-end}
 #hog-language{max-width:210px;width:100%;min-height:42px;padding:9px 12px;background:#191713;color:var(--ink);border:1px solid var(--gold);border-radius:8px;font:14px Arial,sans-serif}
-.hog-header-identity{display:grid;grid-template-columns:112px minmax(0,1fr) 112px;align-items:center;gap:16px}
+.hog-header-identity{display:grid;grid-template-columns:112px minmax(0,1fr) 124px;align-items:center;gap:16px}
 .hog-crown-tile{width:100%;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--gold);border-radius:13px;background:radial-gradient(circle at 50% 38%,#4a391f,#11110f 75%);box-shadow:inset 0 0 0 4px #8e6b32,0 0 18px #d8b66b22}
 .hog-crown-tile svg{width:78%;height:78%;filter:drop-shadow(0 5px 7px #000b)}
 .hog-store-brand{text-align:center}
 .hog-wordmark{font:700 clamp(20px,3.4vw,34px)/1.2 Georgia,serif;letter-spacing:clamp(1px,.4vw,4px);color:#f4e5b8;text-shadow:0 2px 12px #d99d3277}
 .hog-wordmark span{color:#e6c77f}
 .hog-brand-subtitle{margin-top:8px;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
-.hog-emblem{--hog-size:112px;position:relative;width:var(--hog-size);height:var(--hog-size);isolation:isolate;border-radius:50%;background:radial-gradient(circle,#050505 0 47%,transparent 48%);filter:drop-shadow(0 0 8px #e9ad3588)}
+.hog-emblem{--hog-size:124px;position:relative;width:var(--hog-size);height:var(--hog-size);isolation:isolate;border-radius:50%;background:radial-gradient(circle,#050505 0 47%,transparent 48%);filter:drop-shadow(0 0 8px #e9ad3588)}
 .hog-emblem:before,.hog-emblem:after{content:"";position:absolute;inset:3px;border-radius:50%;pointer-events:none}
 .hog-emblem:before{border:3px solid #e9b93f;box-shadow:inset 0 0 0 2px #6f4810,0 0 0 2px #fff0a0,0 0 12px 3px #f4b82d77}
 .hog-emblem:after{inset:8px;border:2px solid #9b6b20}
 .hog-orbit{position:absolute;inset:0;border-radius:50%;z-index:2}
-.hog-orbit-flag{position:absolute;width:17px;height:12px;object-fit:cover;border:1px solid #f8d778;border-radius:2px;box-shadow:0 1px 5px #000;transform:translate(-50%,-50%);background:#111}
-.hog-core{position:absolute;left:50%;top:50%;width:58px;height:58px;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:#030303;border:2px solid #d5a43b;box-shadow:0 0 0 3px #120d05;z-index:3}
-.hog-active-flag{position:absolute;left:50%;top:50%;width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid #ffe28a;box-shadow:0 0 0 3px #a87920,0 0 18px 6px #ffc43e88;z-index:5;opacity:0;transform:translate(calc(-50% + var(--hog-from-x,0px)),calc(-50% + var(--hog-from-y,0px))) scale(.16);transition:transform .58s cubic-bezier(.18,.82,.2,1),opacity .28s ease;pointer-events:none}
+.hog-orbit-flag{position:absolute;display:grid;place-items:center;width:20px;height:16px;font:14px/1 Arial,sans-serif;white-space:nowrap;border:1px solid #f8d778;border-radius:2px;box-shadow:0 1px 5px #000;transform:translate(-50%,-50%);background:#111}
+.hog-core{position:absolute;left:50%;top:50%;width:76px;height:76px;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:#030303;border:2px solid #d5a43b;box-shadow:0 0 0 3px #120d05;z-index:3}
+.hog-active-flag{position:absolute;left:50%;top:50%;width:76px;height:76px;display:grid;place-items:center;object-fit:contain;border-radius:50%;border:2px solid #ffe28a;background:#080705;font:46px/1 Arial,sans-serif;box-shadow:0 0 0 3px #a87920,0 0 18px 6px #ffc43e88;z-index:5;opacity:0;transform:translate(calc(-50% + var(--hog-from-x,0px)),calc(-50% + var(--hog-from-y,0px))) scale(.16);transition:transform .58s cubic-bezier(.18,.82,.2,1),opacity .28s ease;pointer-events:none}
 .hog-active-flag.is-center{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .hog-active-flag.is-returning{opacity:0;transform:translate(calc(-50% + var(--hog-from-x,0px)),calc(-50% + var(--hog-from-y,0px))) scale(.16)}
 .hog-emblem-glint{position:absolute;inset:-4px;border-radius:50%;z-index:6;pointer-events:none;background:conic-gradient(from 20deg,transparent 0 18%,#fff7b833 19%,transparent 21% 62%,#fff4b544 64%,transparent 66%);mask:radial-gradient(circle,transparent 69%,#000 72% 76%,transparent 79%);animation:hog-store-glint 8s linear infinite}
@@ -62,8 +62,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);t
 .hog-store-header nav a{font-size:12px}
 [dir="rtl"] .hog-store-header nav{direction:rtl}
 [dir="rtl"] .header-tools{justify-content:flex-start}
-@media(max-width:620px){.hog-header-identity{grid-template-columns:76px minmax(0,1fr) 76px;gap:8px}.hog-emblem{--hog-size:76px}.hog-crown-tile{border-radius:10px}.hog-active-flag,.hog-core{width:42px;height:42px}.hog-orbit-flag{width:13px;height:9px}.hog-wordmark{font-size:clamp(14px,4vw,20px);letter-spacing:1px}.hog-brand-subtitle{font-size:9px;letter-spacing:1px}.hog-store-header nav{gap:10px 14px}.hog-store-header nav a{font-size:10px}}
-@media(max-width:360px){.hog-header-identity{grid-template-columns:64px minmax(0,1fr) 64px;gap:5px}.hog-emblem{--hog-size:64px}.hog-active-flag,.hog-core{width:36px;height:36px}}
+@media(max-width:620px){.hog-header-identity{grid-template-columns:76px minmax(0,1fr) 88px;gap:8px}.hog-emblem{--hog-size:88px}.hog-crown-tile{border-radius:10px}.hog-active-flag,.hog-core{width:58px;height:58px;font-size:36px}.hog-orbit-flag{width:16px;height:13px;font-size:12px}.hog-wordmark{font-size:clamp(14px,4vw,20px);letter-spacing:1px}.hog-brand-subtitle{font-size:9px;letter-spacing:1px}.hog-store-header nav{gap:10px 14px}.hog-store-header nav a{font-size:10px}}
+@media(max-width:360px){.hog-header-identity{grid-template-columns:64px minmax(0,1fr) 76px;gap:5px}.hog-emblem{--hog-size:76px}.hog-active-flag,.hog-core{width:50px;height:50px;font-size:31px}.hog-orbit-flag{width:14px;height:12px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.hog-emblem-glint{animation:none}.hog-active-flag{transition:none}}
 
 </style>
@@ -139,9 +139,10 @@ let saved="auto";try{saved=localStorage.getItem("hog-gumroad-language")||"auto"}
 const mount=document.querySelector("[data-hog-world-emblem]");if(!mount)return;
 const codes=["eg","sa","us","gb","fr","de","it","es","pt","gr","in","jp","cn","kr","ca","au","br","mx","ae","tr","se","no","ch","za","bd","nl","be","id","my","ph","sg","za","ng","ke","ma","tn","qa","kw","jo","lb"];
 const regionNames=new Intl.DisplayNames(["en"],{type:"region"}),orbit=mount.querySelector(".hog-orbit"),size=mount.getBoundingClientRect().width,radius=size*.37;
-codes.slice(0,24).forEach((code,i)=>{const a=i/24*Math.PI*2-Math.PI/2,img=document.createElement("img");img.className="hog-orbit-flag";img.src="https://flagcdn.com/w80/"+code+".png";img.alt=(regionNames.of(code.toUpperCase())||code)+" flag";img.loading="lazy";img.style.left=(size/2+Math.cos(a)*radius)+"px";img.style.top=(size/2+Math.sin(a)*radius)+"px";orbit.appendChild(img)});
+function flagEmoji(code){return String.fromCodePoint(...code.toUpperCase().split("").map(char=>127397+char.charCodeAt(0)));}
+codes.slice(0,24).forEach((code,i)=>{const a=i/24*Math.PI*2-Math.PI/2,flag=document.createElement("span");flag.className="hog-orbit-flag";flag.textContent=flagEmoji(code);flag.setAttribute("role","img");flag.setAttribute("aria-label",(regionNames.of(code.toUpperCase())||code)+" flag");flag.style.left=(size/2+Math.cos(a)*radius)+"px";flag.style.top=(size/2+Math.sin(a)*radius)+"px";orbit.appendChild(flag)});
 let i=0,active=null;const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
-async function next(){const code=codes[i++%codes.length],img=document.createElement("img");img.className="hog-active-flag";img.src="https://flagcdn.com/w320/"+code+".png";img.alt=(regionNames.of(code.toUpperCase())||code)+" flag";mount.appendChild(img);active=img;if(reduced)img.classList.add("is-center");else requestAnimationFrame(()=>requestAnimationFrame(()=>img.classList.add("is-center")));await wait(reduced?0:600);if(active!==img)return;await wait(2600);if(active!==img)return;img.classList.remove("is-center");img.classList.add("is-returning");await wait(reduced?0:600);img.remove();if(active===img)active=null;next()}next();
+async function next(){const code=codes[i++%codes.length],flag=document.createElement("span");flag.className="hog-active-flag";flag.textContent=flagEmoji(code);flag.setAttribute("role","img");flag.setAttribute("aria-label",(regionNames.of(code.toUpperCase())||code)+" flag");mount.appendChild(flag);active=flag;if(reduced)flag.classList.add("is-center");else requestAnimationFrame(()=>requestAnimationFrame(()=>flag.classList.add("is-center")));await wait(reduced?0:600);if(active!==flag)return;await wait(2600);if(active!==flag)return;flag.classList.remove("is-center");flag.classList.add("is-returning");await wait(reduced?0:600);flag.remove();if(active===flag)active=null;next()}next();
 })();
 </script>
 <script>
