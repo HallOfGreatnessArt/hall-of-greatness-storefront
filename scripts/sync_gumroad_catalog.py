@@ -427,8 +427,6 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             if incoming_product_url and current.get("url") != incoming_product_url:
                 current["url"] = incoming_product_url
                 changed = True
-            if changed:
-                content_updates.append(str(current.get("name") or permalink))
             try:
                 incoming_price = price_in_usd(product)
             except ValueError as exc:
@@ -450,6 +448,8 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             if incoming_tags and current.get("tags") != incoming_tags:
                 current["tags"] = incoming_tags
                 tag_updates.append(str(current.get("name") or permalink))
+            if changed:
+                content_updates.append(str(current.get("name") or permalink))
             continue
 
         # Never import or prepare a product that Gumroad currently marks unpublished.
