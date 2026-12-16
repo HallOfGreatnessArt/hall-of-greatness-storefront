@@ -76,7 +76,7 @@ jobs:
       - name: Verify rendered catalogue in desktop and mobile browsers
         run: |
           set -euo pipefail
-          python -m pip install playwright
+          python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium
           mkdir -p gumroad-profile-evidence
           python - <<'PY'
