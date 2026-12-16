@@ -166,7 +166,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
             for key, value in details.items() if str(value or "").strip()
         )
         section = re.search(
-            r"(<section\\b[^>]*\\bid=\"product-details\"[^>]*>)(.*?)(</section\\s*>)",
+            r"(<section\b[^>]*\bid=\"product-details\"[^>]*>)(.*?)(</section\s*>)",
             page, flags=re.I | re.S,
         )
         if rows:
@@ -180,7 +180,7 @@ def refresh_landing_html(page: str, product: dict) -> str:
                 section_html = (
                     '<section class="section" id="product-details" data-hog-product-details>'
                     '<div class="eyebrow">Product information</div><h2>Product details</h2>' +
-                    rows + '</section>\\n'
+                    rows + '</section>\n'
                 )
                 marker = '<section class="section" id="printing"'
                 if marker in page:
