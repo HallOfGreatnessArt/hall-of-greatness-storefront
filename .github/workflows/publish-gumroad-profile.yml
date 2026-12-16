@@ -168,7 +168,7 @@ jobs:
               assert page.locator(".card").count() == expected, "Mobile viewport lost product cards"
               mobile_width = page.evaluate("document.documentElement.scrollWidth")
               assert mobile_width <= 390, f"Mobile horizontal overflow: {mobile_width}px"
-              asyncio.run(verify_product_covers("Mobile"))
+              verify_product_covers("Mobile")
               page.locator("#art").scroll_into_view_if_needed()
               page.screenshot(path="gumroad-profile-evidence/mobile-art-section.png")
 
