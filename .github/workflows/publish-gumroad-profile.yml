@@ -103,6 +103,22 @@ jobs:
               total = page.locator(".card").count()
               assert total == expected, f"Expected {expected} visible product cards, found {total}"
 
+              # Verify the Gumroad-only international header and all 12 language choices.
+              language = page.locator("#hog-language")
+              choices = language.locator("option").evaluate_all("(items) => items.map(item => item.value)")
+              expected_languages = ["auto", "en", "ar", "fr", "hi", "bn", "zh-Hans", "es", "de", "pt", "ru", "ja", "it"]
+              assert choices == expected_languages, f"Unexpected language selector choices: {choices}"
+              assert page.locator(".hog-crown-tile").count() == 1, "Golden crown header is missing"
+              assert page.locator("[data-hog-world-emblem]").count() == 1, "Animated country-flag emblem is missing"
+              for code in expected_languages[1:]:
+                  language.select_option(code)
+                  expected_dir = "rtl" if code == "ar" else "ltr"
+                  assert page.locator("html").get_attribute("dir") == expected_dir, f"Wrong text direction for {code}"
+                  assert page.locator(".card").count() == expected, f"Language {code} changed the product count"
+                  assert page.locator(".card a.view").first.inner_text().strip(), f"Product action label missing for {code}"
+              language.select_option("en")
+              assert page.locator("html").get_attribute("dir") == "ltr", "English did not restore LTR direction"
+
               section_counts = {}
               for section in ("ebook", "art-decor", "lifestyle", "course"):
                   count = page.locator(f'[data-section="{section}"] .card').count()
@@ -119,6 +135,28 @@ jobs:
               search.fill("")
               assert page.locator(".card").count() == expected, "Clearing search did not restore all products"
 
+              # Force lazy-loaded covers to load and verify their decoded image data
+              # before capturing evidence. A rendered card alone does not prove its cover is visible.
+              def verify_product_covers(viewport_name):
+                  images = page.locator(".card img")
+                  image_count = images.count()
+                  failures = []
+                  for index in range(image_count):
+                      image = images.nth(index)
+                      image.scroll_into_view_if_needed()
+                      try:
+                          image.evaluate("img => img.decode()")
+                      except Exception as error:
+                          failures.append(f"image {index + 1}: decode failed ({error})")
+                          continue
+                      dimensions = image.evaluate("img => ({width: img.naturalWidth, height: img.naturalHeight, src: img.currentSrc || img.src})")
+                      if dimensions["width"] <= 0 or dimensions["height"] <= 0:
+                          failures.append(f"image {index + 1}: no decoded pixels ({dimensions['src']})")
+                  assert not failures, f"{viewport_name}: {len(failures)}/{image_count} product covers failed to load: " + "; ".join(failures[:10])
+                  assert image_count > 0, f"{viewport_name}: no product cover images were rendered"
+                  print(f"PASS: {viewport_name}: all {image_count} rendered product covers decoded successfully.")
+
+              verify_product_covers("Desktop")
               page.locator("#art").scroll_into_view_if_needed()
               page.screenshot(path="gumroad-profile-evidence/desktop-art-section.png")
               desktop_width = page.evaluate("document.documentElement.scrollWidth")
@@ -130,6 +168,7 @@ jobs:
               assert page.locator(".card").count() == expected, "Mobile viewport lost product cards"
               mobile_width = page.evaluate("document.documentElement.scrollWidth")
               assert mobile_width <= 390, f"Mobile horizontal overflow: {mobile_width}px"
+              verify_product_covers("Mobile")
               page.locator("#art").scroll_into_view_if_needed()
               page.screenshot(path="gumroad-profile-evidence/mobile-art-section.png")
 
