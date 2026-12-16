@@ -175,7 +175,10 @@ def refresh_landing_html(page: str, product: dict) -> str:
                 heading = re.search(r'<h2\b[^>]*>.*?</h2\s*>', body, flags=re.I | re.S)
                 heading_end = heading.end() if heading else 0
                 body = body[:heading_end] + rows
-                page = page[:section.start()] + section.group(1) + body + section.group(3) + page[section.end():]
+                opening = section.group(1)
+                if not re.search(r'\bdata-hog-product-details\b', opening, flags=re.I):
+                    opening = opening[:-1] + ' data-hog-product-details>'
+                page = page[:section.start()] + opening + body + section.group(3) + page[section.end():]
             else:
                 section_html = (
                     '<section class="section" id="product-details" data-hog-product-details>'
