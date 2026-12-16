@@ -117,7 +117,7 @@ function init(){
  if(!dataNode){document.querySelectorAll(".cards").forEach(el=>el.innerHTML='<p class="empty">The live Gumroad catalogue could not be loaded. Please use the direct product links below.</p>');return;}
  try{
   const data=JSON.parse(dataNode.textContent||"{}");
-  products=Array.isArray(data.products)?data.products:[];
+  products=Array.isArray(data)?data:(Array.isArray(data.products)?data.products:[]);
   render();
  }catch(e){document.querySelectorAll(".cards").forEach(el=>el.innerHTML='<p class="empty">The catalogue is temporarily unavailable.</p>');}
 }
