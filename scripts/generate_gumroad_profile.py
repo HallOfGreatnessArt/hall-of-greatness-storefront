@@ -23,19 +23,22 @@ def main() -> None:
     cards = []
     for product in products:
         permalink = str(product.get("permalink", "")).strip()
+        product_id = str(product.get("product_id", "")).strip()
         kind = str(product.get("content_type", "")).strip()
         url = str(product.get("url", "")).strip()
-        if not permalink or kind not in ALLOWED:
-            raise SystemExit(f"Published product lacks a valid permalink/section: {product.get('name')!r}")
-        if permalink in mapping:
-            raise SystemExit(f"Duplicate product permalink in catalogue: {permalink}")
+        if not permalink or not product_id or kind not in ALLOWED:
+            raise SystemExit(f"Published product lacks a valid product ID/permalink/section: {product.get('name')!r}")
+        if product_id in mapping:
+            raise SystemExit(f"Duplicate Gumroad product ID in catalogue: {product_id}")
         if not url.startswith("https://alshayebemad.gumroad.com/l/"):
             raise SystemExit(f"Published product has no verified existing Gumroad purchase URL: {product.get('name')!r}")
         price = product.get("price_usd")
         if not isinstance(price, (int, float)) or price < 0:
             raise SystemExit(f"Published product has no valid catalogue price: {product.get('name')!r}")
-        mapping[permalink] = kind
+        # Gumroad live data uses immutable product IDs; its permalink can differ.
+        mapping[product_id] = kind
         cards.append({
+            "product_id": product_id,
             "name": product.get("name", ""),
             "summary": product.get("summary", ""),
             "permalink": permalink,
