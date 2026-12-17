@@ -96,7 +96,7 @@ class GumroadLandingSyncTests(unittest.TestCase):
 
 
     def test_course_01_removes_only_the_inaccurate_five_book_bundle_notice(self):
-        page = """<html><body>
+        page = """<html><body><h1 data-hog-title>Course 01</h1>
 <section class="section"><div class="eyebrow">Before you purchase</div>
 <h2>Digital download details</h2>
 <p>This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection.</p>
