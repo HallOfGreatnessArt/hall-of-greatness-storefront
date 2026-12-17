@@ -145,4 +145,55 @@ def refresh_landing_html(page: str, product: dict) -> str:
             body = body[:heading_end] + paragraphs
             page = page[:section.start()] + section.group(1) + body + section.group(3) + page[section.end():]
 
+
+    # Gumroad additional details are source-owned product information. Refresh
+    # their visible section without changing its curated heading or page layout.
+    if isinstance(product.get("product_details"), dict):
+        details = product["product_details"]
+        labels = {
+            "files_included": "Files included",
+            "product_type": "Product type",
+            "product_format": "Product format",
+            "delivery": "Delivery",
+            "physical_item": "Physical item",
+            "printing": "Printing",
+            "usage": "Usage and license",
+            "bundle_item_count": "Collection contents",
+        }
+        rows = "".join(
+            "<p><strong>" + _escaped(labels.get(key, key.replace("_", " ").title())) +
+            ":</strong> " + _escaped(value) + "</p>"
+            for key, value in details.items() if str(value or "").strip()
+        )
+        section = re.search(
+            r"(<section\b[^>]*\bid=\"product-details\"[^>]*>)(.*?)(</section\s*>)",
+            page, flags=re.I | re.S,
+        )
+        if rows:
+            if section:
+                body = section.group(2)
+                heading = re.search(r'<h2\b[^>]*>.*?</h2\s*>', body, flags=re.I | re.S)
+                heading_end = heading.end() if heading else 0
+                body = body[:heading_end] + rows
+                opening = section.group(1)
+                if not re.search(r'\bdata-hog-product-details\b', opening, flags=re.I):
+                    opening = opening[:-1] + ' data-hog-product-details>'
+                page = page[:section.start()] + opening + body + section.group(3) + page[section.end():]
+            else:
+                section_html = (
+                    '<section class="section" id="product-details" data-hog-product-details>'
+                    '<div class="eyebrow">Product information</div><h2>Product details</h2>' +
+                    rows + '</section>\n'
+                )
+                marker = '<section class="section" id="printing"'
+                if marker in page:
+                    page = page.replace(marker, section_html + marker, 1)
+                elif '<section class="closing"' in page:
+                    page = page.replace('<section class="closing"', section_html + '<section class="closing"', 1)
+                elif "</main>" in page:
+                    page = page.replace("</main>", section_html + "</main>", 1)
+        elif section:
+            page = page[:section.start()] + page[section.end():]
+
+
     return page

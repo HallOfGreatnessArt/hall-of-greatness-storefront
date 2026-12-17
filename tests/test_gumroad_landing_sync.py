@@ -48,6 +48,35 @@ class GumroadLandingSyncTests(unittest.TestCase):
         self.assertNotIn("Old title", updated)
         self.assertNotIn("Old long copy", updated)
 
+
+    def test_refreshes_gumroad_additional_details_and_preserves_section_heading(self):
+        page = """<html><body>
+<section id="product-details" data-hog-product-details>
+<div class="eyebrow">Product specifications</div><h2>Product details</h2>
+<p>Old detail</p></section>
+<section id="custom-curated"><p>Keep this module</p></section>
+</body></html>"""
+        updated = refresh_landing_html(page, {
+            "product_details": {
+                "product_type": "Digital ebook",
+                "structure": "15 chapters",
+                "author": "EMAD ALSHAYEB",
+            }
+        })
+        self.assertIn("Product details</h2>", updated)
+        self.assertIn("Digital ebook", updated)
+        self.assertIn("15 chapters", updated)
+        self.assertIn("EMAD ALSHAYEB", updated)
+        self.assertNotIn("Old detail", updated)
+        self.assertIn("Keep this module", updated)
+
+    def test_inserts_product_details_when_missing(self):
+        updated = refresh_landing_html("<html><body><section class=\"closing\">Buy</section></body></html>", {
+            "product_details": {"delivery": "Instant digital download"}
+        })
+        self.assertIn('id="product-details" data-hog-product-details', updated)
+        self.assertIn("Instant digital download", updated)
+
     def test_short_official_summary_updates_visible_copy_but_preserves_seo_description(self):
         page = '<html><head><meta name="description" content="A carefully written search description with sufficient length to meet SEO requirements."></head><body><p data-hog-summary>Old visible summary.</p></body></html>'
         updated = refresh_landing_html(page, {"summary": "A concise Gumroad summary."})

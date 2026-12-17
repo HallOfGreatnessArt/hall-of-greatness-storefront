@@ -17,7 +17,7 @@ import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "catalog-data.json"
@@ -209,6 +209,9 @@ def build_record(product: dict, used_slugs: set[str]) -> dict:
         "summary": summary,
         "full_description": extract_full_description(product) or summary,
     }
+    incoming_details = extract_product_details(product)
+    if incoming_details is not None:
+        record["product_details"] = incoming_details
     incoming_tags = normalize_gumroad_tags(product.get("tags"))
     if incoming_tags:
         record["tags"] = incoming_tags
@@ -284,6 +287,69 @@ def fetch_products(token: str) -> list[dict]:
             return products
         url = urljoin("https://api.gumroad.com", str(next_page_url))
     raise RuntimeError(f"Gumroad product pagination exceeded the safety limit of {max_pages} pages.")
+
+
+def fetch_product_details(token: str, product_id: str) -> dict:
+    """Fetch the canonical single-product record, including summary and additional details."""
+    if not re.fullmatch(r"[A-Za-z0-9_=-]+", str(product_id or "")):
+        raise ValueError(f"Invalid Gumroad product id: {product_id!r}")
+    url = API_URL + "/" + quote(str(product_id), safe="")
+    request = urllib.request.Request(url, headers={
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/json",
+        "User-Agent": "HALL-OF-GREATNESS-storefront-sync/1.0",
+    })
+    try:
+        with urllib.request.urlopen(request, timeout=45) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:500]
+        raise RuntimeError(f"Gumroad product detail request returned HTTP {exc.code}: {body}") from exc
+    except urllib.error.URLError as exc:
+        raise RuntimeError(f"Could not fetch Gumroad product details for {product_id}: {exc}") from exc
+    if payload.get("success") is not True or not isinstance(payload.get("product"), dict):
+        raise RuntimeError(f"Gumroad did not confirm product details for {product_id}: {payload}")
+    detail = payload["product"]
+    returned_id = str(detail.get("id") or "")
+    if returned_id and returned_id != str(product_id):
+        raise RuntimeError(f"Gumroad returned a mismatched product id for {product_id}")
+    return detail
+
+
+def enrich_products_with_details(token: str, products: list[dict]) -> list[dict]:
+    """Merge each list record with its authoritative single-product API response."""
+    enriched = []
+    for product in products:
+        product_id = str(product.get("id") or "")
+        if not product_id:
+            raise RuntimeError(f"Cannot retrieve complete Gumroad details for {product.get('name') or 'unnamed product'}: missing product id")
+        detail = fetch_product_details(token, product_id)
+        enriched.append({**product, **detail})
+    print(f"Fetched canonical Gumroad details for {len(enriched)} product(s).")
+    return enriched
+
+
+def extract_product_details(product: dict) -> dict | None:
+    """Normalize Gumroad additional_details into stable storefront keys."""
+    if "additional_details" not in product:
+        return None
+    raw = product.get("additional_details")
+    if raw is None:
+        return {}
+    entries = raw.items() if isinstance(raw, dict) else raw if isinstance(raw, list) else []
+    details = {}
+    for item in entries:
+        if isinstance(raw, dict):
+            name, value = item
+        elif isinstance(item, dict):
+            name, value = item.get("name"), item.get("value")
+        else:
+            continue
+        key = re.sub(r"[^a-z0-9]+", "_", str(name or "").strip().lower()).strip("_")
+        value = clean_text(value)
+        if key and value:
+            details[key] = value
+    return details
 
 def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], list[str], list[str]]:
     existing = catalog.setdefault("products", [])
@@ -361,8 +427,6 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
             if incoming_product_url and current.get("url") != incoming_product_url:
                 current["url"] = incoming_product_url
                 changed = True
-            if changed:
-                content_updates.append(str(current.get("name") or permalink))
             try:
                 incoming_price = price_in_usd(product)
             except ValueError as exc:
@@ -376,10 +440,16 @@ def sync(products: list[dict], catalog: dict) -> tuple[list[str], list[str], lis
                 current["pay_what_you_want"] = bool(customizable)
             if product.get("currency"):
                 current["currency"] = str(product["currency"]).lower()
+            incoming_details = extract_product_details(product)
+            if incoming_details is not None and current.get("product_details") != incoming_details:
+                current["product_details"] = incoming_details
+                changed = True
             incoming_tags = normalize_gumroad_tags(product.get("tags"))
             if incoming_tags and current.get("tags") != incoming_tags:
                 current["tags"] = incoming_tags
                 tag_updates.append(str(current.get("name") or permalink))
+            if changed:
+                content_updates.append(str(current.get("name") or permalink))
             continue
 
         # Never import or prepare a product that Gumroad currently marks unpublished.
@@ -412,7 +482,7 @@ def main() -> int:
 
     verify_connected_store(token)
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-    gumroad_products = fetch_products(token)
+    gumroad_products = enrich_products_with_details(token, fetch_products(token))
     added, tag_updates, price_updates, content_updates = sync(gumroad_products, catalog)
 
     if added or tag_updates or price_updates or content_updates:
@@ -433,7 +503,7 @@ def main() -> int:
             "full_description": str(record.get("full_description") or "")[:1200],
         }, ensure_ascii=False))
     print(f"Refreshed Gumroad tag metadata for {len(tag_updates)} existing product(s).")
-    print(f"Updated source-owned product content for {len(content_updates)} existing product(s).")
+    print(f"Updated source-owned product content and additional details for {len(content_updates)} existing product(s).")
     print(f"Updated verified USD prices for {len(price_updates)} existing product(s).")
     for name in price_updates:
         print(f" - price refreshed: {name}")

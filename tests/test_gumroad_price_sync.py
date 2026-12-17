@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from scripts.sync_gumroad_catalog import fetch_products, sync
+from scripts.sync_gumroad_catalog import fetch_product_details, fetch_products, extract_product_details, sync
 
 
 class GumroadPriceSyncTests(unittest.TestCase):
@@ -45,6 +45,62 @@ class GumroadPriceSyncTests(unittest.TestCase):
         with patch("scripts.sync_gumroad_catalog.urllib.request.urlopen", return_value=Response()):
             with self.assertRaisesRegex(RuntimeError, "unexpected Gumroad pagination URL"):
                 fetch_products("test-token")
+
+
+    def test_fetch_product_details_reads_canonical_product_record(self):
+        import json
+        class Response:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return json.dumps({"success": True, "product": {
+                    "id": "product-id==", "summary": "Current Gumroad summary",
+                    "additional_details": [{"name": "Key themes", "value": "Trust and clarity"}],
+                }}).encode("utf-8")
+        requested = []
+        def fake_urlopen(request, timeout):
+            requested.append(request.full_url)
+            return Response()
+        with patch("scripts.sync_gumroad_catalog.urllib.request.urlopen", side_effect=fake_urlopen):
+            product = fetch_product_details("test-token", "product-id==")
+        self.assertEqual(product["summary"], "Current Gumroad summary")
+        self.assertIn("/v2/products/product-id%3D%3D", requested[0])
+
+    def test_extract_product_details_preserves_all_gumroad_detail_fields(self):
+        product = {"additional_details": [
+            {"name": "Product type", "value": "Digital ebook"},
+            {"name": "Key themes", "value": "Human dignity and agency"},
+            {"name": "Audience", "value": "Readers and educators"},
+        ]}
+        self.assertEqual(extract_product_details(product), {
+            "product_type": "Digital ebook",
+            "key_themes": "Human dignity and agency",
+            "audience": "Readers and educators",
+        })
+
+    def test_sync_refreshes_additional_details_from_gumroad(self):
+        product = {
+            "id": "detail-id", "name": "Book", "permalink": "book",
+            "price_cents": 700, "currency": "usd", "published": True,
+            "additional_details": [
+                {"name": "Product type", "value": "Digital ebook"},
+                {"name": "Structure", "value": "15 chapters"},
+                {"name": "Author", "value": "EMAD ALSHAYEB"},
+            ],
+        }
+        catalog = {"products": [{
+            "product_id": "detail-id", "name": "Book", "permalink": "book",
+            "url": "https://alshayebemad.gumroad.com/l/book", "price_usd": 7.00,
+            "summary": "Existing summary", "full_description": "Existing description",
+            "cover_url": "https://cdn.example/book.jpg", "landing_slug": "book",
+            "product_details": {"product_type": "Old value"}, "published": True,
+        }]}
+        result = sync([product], catalog)
+        self.assertEqual(catalog["products"][0]["product_details"], {
+            "product_type": "Digital ebook", "structure": "15 chapters",
+            "author": "EMAD ALSHAYEB",
+        })
+        self.assertEqual(result[3], ["Book"])
 
     def test_existing_product_syncs_authoritative_name_and_price_while_preserving_storefront_fields(self):
         product = {
