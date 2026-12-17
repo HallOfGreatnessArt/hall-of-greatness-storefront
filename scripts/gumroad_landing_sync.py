@@ -201,9 +201,9 @@ def refresh_landing_html(page: str, product: dict) -> str:
     # curated sections and product pages untouched.
     if str(product.get("permalink") or "").strip() == "AIMASTERYACADEMYCourse01":
         bundle_notice = re.compile(
-            r'<section\\b[^>]*>.*?'
-            r'<div\\b[^>]*class=["\\'][^"\\']*eyebrow[^"\\']*["\\'][^>]*>\\s*Before you purchase\\s*</div>.*?'
-            r'This is a digital book bundle\\..*?five books.*?</section\\s*>',
+            r'<section\b[^>]*>.*?'
+            r'<div\b[^>]*class=["\'][^"\']*eyebrow[^"\']*["\'][^>]*>\s*Before you purchase\s*</div>.*?'
+            r'This is a digital book bundle\..*?five books.*?</section\s*>',
             flags=re.I | re.S,
         )
         page = bundle_notice.sub("", page, count=1)
