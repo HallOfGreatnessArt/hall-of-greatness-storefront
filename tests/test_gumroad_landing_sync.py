@@ -109,6 +109,8 @@ class GumroadLandingSyncTests(unittest.TestCase):
         })
         self.assertNotIn("This is a digital book bundle", updated)
         self.assertNotIn("five books", updated)
+        self.assertIn('data-hog-title', updated)
+        self.assertIn("<h1", updated)
         self.assertIn('id="reading-experience"', updated)
         self.assertIn("Keep the reading experience.", updated)
         self.assertNotIn('id="product-details"', updated)
