@@ -95,5 +95,43 @@ class GumroadLandingSyncTests(unittest.TestCase):
         self.assertIn("<title>Official name | HALL OF GREATNESS</title>", updated)
 
 
+    def test_course_01_removes_only_the_inaccurate_five_book_bundle_notice(self):
+        page = """<html><body><h1 data-hog-title>Course 01</h1>
+<section class="section"><div class="eyebrow">Before you purchase</div>
+<h2>Digital download details</h2>
+<p>This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection.</p>
+</section>
+<section id="reading-experience"><p>Keep the reading experience.</p></section>
+</body></html>"""
+        updated = refresh_landing_html(page, {
+            "permalink": "AIMASTERYACADEMYCourse01",
+            "product_details": {},
+        })
+        self.assertNotIn("This is a digital book bundle", updated)
+        self.assertNotIn("five books", updated)
+        self.assertIn('data-hog-title', updated)
+        self.assertIn("<h1", updated)
+        self.assertIn('id="reading-experience"', updated)
+        self.assertIn("Keep the reading experience.", updated)
+        self.assertNotIn('id="product-details"', updated)
+
+    def test_course_01_without_gumroad_details_does_not_invent_specifications(self):
+        page = '<html><body><section id="curated"><p>Keep this section.</p></section></body></html>'
+        updated = refresh_landing_html(page, {
+            "permalink": "AIMASTERYACADEMYCourse01",
+            "product_details": {},
+        })
+        self.assertNotIn('id="product-details"', updated)
+        self.assertIn("Keep this section.", updated)
+
+    def test_bundle_notice_is_not_removed_from_other_products(self):
+        page = """<html><body><section><div class="eyebrow">Before you purchase</div>
+<h2>Digital download details</h2>
+<p>This is a digital book bundle. After purchase, access the five books through your Gumroad library.</p>
+</section></body></html>"""
+        updated = refresh_landing_html(page, {"permalink": "ANOTHERPRODUCT"})
+        self.assertIn("This is a digital book bundle", updated)
+
+
 if __name__ == "__main__":
     unittest.main()

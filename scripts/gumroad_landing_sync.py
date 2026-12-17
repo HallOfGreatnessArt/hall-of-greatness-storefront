@@ -196,4 +196,28 @@ def refresh_landing_html(page: str, product: dict) -> str:
             page = page[:section.start()] + page[section.end():]
 
 
+    # Course 01 is a standalone EPUB, not the five-book bundle. Remove only
+    # the legacy buyer notice on this exact Gumroad product; leave all other
+    # curated sections and product pages untouched.
+    if str(product.get("permalink") or "").strip() == "AIMASTERYACADEMYCourse01":
+        def remove_course_01_bundle_notice(match):
+            section = match.group(0)
+            if (
+                re.search(r'<div\b[^>]*class=["\'][^"\']*eyebrow[^"\']*["\'][^>]*>\s*Before you purchase\s*</div>', section, flags=re.I | re.S)
+                and re.search(r'This is a digital book bundle\..*?five books', section, flags=re.I | re.S)
+            ):
+                return ""
+            return section
+
+        # Inspect each section independently so the match can never consume
+        # the hero/title or any preceding curated content.
+        page = re.sub(
+            r'<section\b[^>]*>.*?</section\s*>',
+            remove_course_01_bundle_notice,
+            page,
+            count=0,
+            flags=re.I | re.S,
+        )
+
+
     return page
