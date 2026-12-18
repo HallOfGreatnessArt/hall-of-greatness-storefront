@@ -87,6 +87,8 @@ for p in CATALOG.get("products",[]):
     if not p.get("published") or not key or key in known:
         continue
     reasons=[]
+    product_id=str(p.get("product_id") or "").strip()
+    if not product_id: reasons.append("missing canonical Gumroad product_id required by the Gumroad CLI")
     if p.get("content_type") not in valid_types: reasons.append("missing or unsupported content_type")
     if not p.get("name") or not p.get("summary") or not p.get("cover_url","").startswith("https://"): reasons.append("missing product name, summary, or HTTPS cover")
     if not p.get("url","").startswith("https://"): reasons.append("missing HTTPS Gumroad product URL")
@@ -103,7 +105,7 @@ for p in CATALOG.get("products",[]):
     else:
         target.parent.mkdir(parents=True,exist_ok=True)
         target.write_text(render(p),encoding="utf-8")
-    pending.append({"permalink":key,"name":p["name"],"landing_file":str(target.relative_to(ROOT)),"content_type":p["content_type"]})
+    pending.append({"product_id":product_id,"permalink":key,"name":p["name"],"landing_file":str(target.relative_to(ROOT)),"content_type":p["content_type"]})
 
 report={"pending":pending,"skipped":skipped}
 (ROOT/"gumroad-landings"/"automation-pending.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
