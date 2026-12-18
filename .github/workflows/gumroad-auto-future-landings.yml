@@ -12,13 +12,14 @@ on:
           - "1"
           - "0"
       rollout_scope:
-        description: "Limit this run to all pending products or only the two remaining lifestyle products"
+        description: "Select all pending products, the two lifestyle remainder, or the single approved phone-wallpapers product"
         type: choice
         required: true
         default: "all_pending"
         options:
           - "all_pending"
           - "two_lifestyle_remainder"
+          - "single_luxury_phone_wallpapers"
   workflow_run:
     workflows:
       - Publish HALL OF GREATNESS storefront
@@ -85,24 +86,40 @@ jobs:
             echo "::error::The two-product targeted scope requires rollout_limit=0; no products will be published."
             exit 1
           fi
+          if [ "${{ inputs.rollout_scope }}" = "single_luxury_phone_wallpapers" ] && [ "$ROLLOUT_LIMIT" != "1" ]; then
+            echo "::error::The single-product targeted scope requires rollout_limit=1; no products will be published."
+            exit 1
+          fi
 
       - name: Generate landing pages for eligible published products within the selected limit
         env:
           GUMROAD_LANDING_LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.rollout_limit || '0' }}
-          GUMROAD_LANDING_TARGETS: ${{ github.event_name == 'workflow_dispatch' && inputs.rollout_scope == 'two_lifestyle_remainder' && '4KLuxuryWallpapersCustomAppIcons,THEROYALDIGITALEXPERIENCE' || '' }}
+          GUMROAD_LANDING_TARGETS: ${{ github.event_name == 'workflow_dispatch' && inputs.rollout_scope == 'two_lifestyle_remainder' && '4KLuxuryWallpapersCustomAppIcons,THEROYALDIGITALEXPERIENCE' || (github.event_name == 'workflow_dispatch' && inputs.rollout_scope == 'single_luxury_phone_wallpapers' && '4KLuxuryWallpapersCustomAppIcons' || '') }}
         run: |
           set -euo pipefail
           python scripts/prepare_gumroad_native_landings.py
-          if [ "${{ github.event_name == 'workflow_dispatch' && inputs.rollout_scope || 'all_pending' }}" = "two_lifestyle_remainder" ]; then
-            python - <<'PY'
+          SCOPE="${{ github.event_name == 'workflow_dispatch' && inputs.rollout_scope || 'all_pending' }}"
+          if [ "$SCOPE" = "two_lifestyle_remainder" ] || [ "$SCOPE" = "single_luxury_phone_wallpapers" ]; then
+            python - "$SCOPE" <<'PY'
           import json
+          import sys
           from pathlib import Path
-          expected={"4KLuxuryWallpapersCustomAppIcons","THEROYALDIGITALEXPERIENCE"}
+          scope=sys.argv[1]
           data=json.loads(Path("gumroad-landings/automation-pending.json").read_text(encoding="utf-8"))
-          actual={item["permalink"] for item in data.get("pending",[])}
-          if actual != expected or len(data.get("pending",[])) != 2 or data.get("skipped"):
-              raise SystemExit(f"Refusing publication: expected exactly the two remaining lifestyle products; got pending={sorted(actual)}, skipped={data.get('skipped')}")
-          print("Targeted safety check passed: exactly two lifestyle products are pending; no other product is eligible for this run.")
+          pending=data.get("pending",[])
+          skipped=data.get("skipped",[])
+          if scope == "single_luxury_phone_wallpapers":
+              expected_permalink="4KLuxuryWallpapersCustomAppIcons"
+              expected_product_id="-xxDky4SN6tySBvz5Vjm7w=="
+              if len(pending) != 1 or pending[0].get("permalink") != expected_permalink or pending[0].get("product_id") != expected_product_id or skipped:
+                  raise SystemExit(f"Refusing publication: expected exactly the one approved phone-wallpapers product and no skipped targets; got pending={pending}, skipped={skipped}")
+              print("Single-product safety check passed: exactly Luxury Phone Wallpapers & Custom App Icons is pending.")
+          else:
+              expected={"4KLuxuryWallpapersCustomAppIcons","THEROYALDIGITALEXPERIENCE"}
+              actual={item["permalink"] for item in pending}
+              if actual != expected or len(pending) != 2 or skipped:
+                  raise SystemExit(f"Refusing publication: expected exactly the two remaining lifestyle products; got pending={sorted(actual)}, skipped={skipped}")
+              print("Targeted safety check passed: exactly the two lifestyle products are pending.")
           PY
           fi
 
