@@ -32,7 +32,7 @@ concurrency:
 
 jobs:
   discover-preview-publish:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
+    if: ${{ github.event_name == 'workflow_dispatch' || ((github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')) && vars.GUMROAD_BULK_ROLLOUT_ENABLED == 'true') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
