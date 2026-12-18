@@ -3,6 +3,7 @@
 from __future__ import annotations
 import json, os, subprocess, sys
 from pathlib import Path
+from gumroad_cli_args import product_page_command
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/"gumroad-landings"
@@ -42,7 +43,7 @@ for item in pending.get("pending",[]):
             raise RuntimeError("Landing HTML is missing or has no Gumroad buy action.")
         prefix=permalink.replace("/","_")
         preview_path=evidence/f"{prefix}-preview.json"
-        raw=run(["gumroad","products","page","preview",product_id,landing_file,"--json","--no-input","--non-interactive"],preview_path)
+        raw=run(product_page_command("preview",product_id,landing_file,flags=("--json","--no-input","--non-interactive")),preview_path)
         data=json.loads(raw)
         report=data.get("sanitization_report")
         if not isinstance(report,dict):
@@ -56,9 +57,9 @@ for item in pending.get("pending",[]):
             print(f"BLOCKED (sanitization): {permalink}")
             continue
         publish_path=evidence/f"{prefix}-publish.json"
-        run(["gumroad","products","page","publish",product_id,landing_file,"--json","--no-input","--non-interactive"],publish_path)
+        run(product_page_command("publish",product_id,landing_file,flags=("--json","--no-input","--non-interactive")),publish_path)
         url_path=evidence/f"{prefix}-landing-url.txt"
-        url=run(["gumroad","products","page","url",product_id,"--json","--jq",".product.landing_url","--no-input","--non-interactive"],url_path).strip().strip('"')
+        url=run(product_page_command("url",product_id,flags=("--json","--jq",".product.landing_url","--no-input","--non-interactive")),url_path).strip().strip('"')
         if not url.startswith("https://"):
             raise RuntimeError("Gumroad did not return a valid HTTPS landing URL.")
         entry["status"]="published"

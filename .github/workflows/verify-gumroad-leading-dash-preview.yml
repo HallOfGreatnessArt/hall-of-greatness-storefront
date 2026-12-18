@@ -1,0 +1,61 @@
+name: Verify Gumroad leading-dash product ID (preview only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out the selected revision
+        uses: actions/checkout@v4
+
+      - name: Install Gumroad CLI
+        run: |
+          set -euo pipefail
+          curl -fsSL https://gumroad.com/install-cli.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+          command -v gumroad
+          gumroad --help >/dev/null
+
+      - name: Preview only the remaining lifestyle product (no publish command)
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          PRODUCT_ID: "-xxDky4SN6tySBvz5Vjm7w=="
+          LANDING_FILE: "gumroad-landings/4k-luxury-wallpapers-and-custom-app-icons/landing.html"
+        run: |
+          set -euo pipefail
+          test -n "${GUMROAD_ACCESS_TOKEN:-}" || {
+            echo "::error::GUMROAD_ACCESS_TOKEN is required for the read-only preview."
+            exit 1
+          }
+          mkdir -p gumroad-preview-evidence
+          gumroad products page preview --json --no-input --non-interactive -- "$PRODUCT_ID" "$LANDING_FILE" \
+            > gumroad-preview-evidence/preview.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path("gumroad-preview-evidence/preview.json").read_text(encoding="utf-8"))
+          report=data.get("sanitization_report")
+          if not isinstance(report,dict):
+              raise SystemExit("Preview response did not include sanitization_report.")
+          Path("gumroad-preview-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          if (report.get("removed_tags") != [] or report.get("removed_attributes") != []
+              or report.get("total_removed") != 0 or report.get("truncated") is not False):
+              raise SystemExit("Preview completed, but sanitization is not clean; publication remains blocked.")
+          print("READ-ONLY PREVIEW PASSED: clean sanitization. No publish command was run.")
+          PY
+
+      - name: Upload read-only preview evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gumroad-leading-dash-read-only-preview
+          path: gumroad-preview-evidence/
+          if-no-files-found: warn
+          retention-days: 30
