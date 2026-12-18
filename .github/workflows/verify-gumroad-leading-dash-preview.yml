@@ -35,7 +35,7 @@ jobs:
             exit 1
           }
           mkdir -p gumroad-preview-evidence
-          gumroad products page preview --json --no-input --non-interactive -- "$PRODUCT_ID" "$LANDING_FILE" \\
+          gumroad products page preview --json --no-input --non-interactive -- "$PRODUCT_ID" "$LANDING_FILE" \
             > gumroad-preview-evidence/preview.json
           python - <<'PY'
           import json
@@ -44,7 +44,7 @@ jobs:
           report=data.get("sanitization_report")
           if not isinstance(report,dict):
               raise SystemExit("Preview response did not include sanitization_report.")
-          Path("gumroad-preview-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          Path("gumroad-preview-evidence/sanitization-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
           if (report.get("removed_tags") != [] or report.get("removed_attributes") != []
               or report.get("total_removed") != 0 or report.get("truncated") is not False):
               raise SystemExit("Preview completed, but sanitization is not clean; publication remains blocked.")
