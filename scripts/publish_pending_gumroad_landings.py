@@ -31,15 +31,18 @@ def run(args, output_path):
 
 for item in pending.get("pending",[]):
     permalink=item["permalink"]
+    product_id=str(item.get("product_id") or "").strip()
     landing_file=item["landing_file"]
     entry={"permalink":permalink,"name":item["name"],"landing_file":landing_file,"status":"pending"}
     try:
+        if not product_id:
+            raise RuntimeError("Pending record is missing canonical Gumroad product_id; refusing to call the CLI with a permalink.")
         html_path=ROOT/landing_file
         if not html_path.is_file() or 'data-gumroad-action="buy"' not in html_path.read_text(encoding="utf-8"):
             raise RuntimeError("Landing HTML is missing or has no Gumroad buy action.")
         prefix=permalink.replace("/","_")
         preview_path=evidence/f"{prefix}-preview.json"
-        raw=run(["gumroad","products","page","preview",permalink,landing_file,"--json","--no-input","--non-interactive"],preview_path)
+        raw=run(["gumroad","products","page","preview",product_id,landing_file,"--json","--no-input","--non-interactive"],preview_path)
         data=json.loads(raw)
         report=data.get("sanitization_report")
         if not isinstance(report,dict):
@@ -53,9 +56,9 @@ for item in pending.get("pending",[]):
             print(f"BLOCKED (sanitization): {permalink}")
             continue
         publish_path=evidence/f"{prefix}-publish.json"
-        run(["gumroad","products","page","publish",permalink,landing_file,"--json","--no-input","--non-interactive"],publish_path)
+        run(["gumroad","products","page","publish",product_id,landing_file,"--json","--no-input","--non-interactive"],publish_path)
         url_path=evidence/f"{prefix}-landing-url.txt"
-        url=run(["gumroad","products","page","url",permalink,"--json","--jq",".product.landing_url","--no-input","--non-interactive"],url_path).strip().strip('"')
+        url=run(["gumroad","products","page","url",product_id,"--json","--jq",".product.landing_url","--no-input","--non-interactive"],url_path).strip().strip('"')
         if not url.startswith("https://"):
             raise RuntimeError("Gumroad did not return a valid HTTPS landing URL.")
         entry["status"]="published"
