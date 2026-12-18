@@ -10,6 +10,7 @@ MANIFEST_PATH=ROOT/"gumroad-landings/automation-manifest.json"
 manifest=json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
 known=set(manifest.get("automatically_published_products",[]))|set(manifest.get("excluded_products",[]))
 limit=max(0,int(os.environ.get("GUMROAD_LANDING_LIMIT","0")))
+targets={x.strip() for x in os.environ.get("GUMROAD_LANDING_TARGETS","").split(",") if x.strip()}
 
 valid_types={"art-decor","ebook","course","lifestyle"}
 pending=[]
@@ -84,6 +85,8 @@ for p in CATALOG.get("products",[]):
     if limit and len(pending)>=limit:
         break
     key=str(p.get("permalink","")).strip()
+    if targets and key not in targets:
+        continue
     if not p.get("published") or not key or key in known:
         continue
     reasons=[]
@@ -107,6 +110,11 @@ for p in CATALOG.get("products",[]):
         target.write_text(render(p),encoding="utf-8")
     pending.append({"product_id":product_id,"permalink":key,"name":p["name"],"landing_file":str(target.relative_to(ROOT)),"content_type":p["content_type"]})
 
+if targets:
+    found={item["permalink"] for item in pending}
+    missing=sorted(targets-found)
+    if missing:
+        raise SystemExit("Targeted rollout safety check failed; requested products were not all eligible and pending: "+", ".join(missing))
 report={"pending":pending,"skipped":skipped}
 (ROOT/"gumroad-landings"/"automation-pending.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps({"pending_count":len(pending),"skipped_count":len(skipped),"pending":pending,"skipped":skipped},ensure_ascii=False))
