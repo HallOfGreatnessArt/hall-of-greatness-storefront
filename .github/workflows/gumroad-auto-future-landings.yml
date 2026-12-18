@@ -1,6 +1,15 @@
 name: Auto-publish Gumroad Landing Pages for Future Products
 
 on:
+  workflow_dispatch:
+    inputs:
+      rollout_limit:
+        description: "Safety limit for this manual live pilot (one product only)"
+        type: choice
+        required: true
+        default: "1"
+        options:
+          - "1"
   workflow_run:
     workflows:
       - Publish HALL OF GREATNESS storefront
@@ -23,7 +32,7 @@ concurrency:
 
 jobs:
   discover-preview-publish:
-    if: ${{ github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
@@ -53,7 +62,20 @@ jobs:
           }
           python scripts/sync_gumroad_catalog.py
 
-      - name: Generate landing pages for all live eligible published products not yet completed
+      - name: Validate the manual one-product safety limit
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        env:
+          ROLLOUT_LIMIT: ${{ inputs.rollout_limit }}
+        run: |
+          set -euo pipefail
+          if [ "$ROLLOUT_LIMIT" != "1" ]; then
+            echo "::error::Manual live pilot is restricted to exactly one product."
+            exit 1
+          fi
+
+      - name: Generate landing pages for eligible published products within the selected limit
+        env:
+          GUMROAD_LANDING_LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.rollout_limit || '0' }}
         run: |
           set -euo pipefail
           python scripts/prepare_gumroad_native_landings.py
