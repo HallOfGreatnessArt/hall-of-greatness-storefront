@@ -11,7 +11,7 @@ manifest=json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
 known=set(manifest.get("automatically_published_products",[]))|set(manifest.get("excluded_products",[]))
 limit=max(0,int(os.environ.get("GUMROAD_LANDING_LIMIT","0")))
 
-valid_types={"art-decor","ebook","course"}
+valid_types={"art-decor","ebook","course","lifestyle"}
 pending=[]
 skipped=[]
 
@@ -27,10 +27,10 @@ def render(p):
     permalink=esc(p["permalink"])
     cover=esc(p["cover_url"])
     kind=p["content_type"]
-    label={"art-decor":"DIGITAL ARTWORK","ebook":"DIGITAL BOOK","course":"DIGITAL COURSE"}[kind]
-    hero={"art-decor":"A meaningful artwork for spaces with a story.","ebook":"Ideas and insight for a changing world.","course":"A learning experience designed to build practical understanding."}[kind]
-    story={"art-decor":"Bring a story, a value, or a feeling into the spaces you inhabit.","ebook":"Explore the ideas, evidence, and perspectives presented in this digital publication.","course":"Explore the learning experience and the knowledge it is designed to share."}[kind]
-    deliver={"art-decor":"Instant digital delivery after purchase. No physical print or frame will be shipped.","ebook":"Digital book delivery through Gumroad after purchase. No physical book will be shipped.","course":"Digital course access is provided according to the product details on Gumroad."}[kind]
+    label={"art-decor":"DIGITAL ARTWORK","ebook":"DIGITAL BOOK","course":"DIGITAL COURSE","lifestyle":"DIGITAL LIFESTYLE"}[kind]
+    hero={"art-decor":"A meaningful artwork for spaces with a story.","ebook":"Ideas and insight for a changing world.","course":"A learning experience designed to build practical understanding.","lifestyle":"A coordinated digital experience for everyday devices."}[kind]
+    story={"art-decor":"Bring a story, a value, or a feeling into the spaces you inhabit.","ebook":"Explore the ideas, evidence, and perspectives presented in this digital publication.","course":"Explore the learning experience and the knowledge it is designed to share.","lifestyle":"Explore the included digital assets, design elements, and practical setup information for personal devices."}[kind]
+    deliver={"art-decor":"Instant digital delivery after purchase. No physical print or frame will be shipped.","ebook":"Digital book delivery through Gumroad after purchase. No physical book will be shipped.","course":"Digital course access is provided according to the product details on Gumroad.","lifestyle":"Digital lifestyle files are delivered through Gumroad after purchase. No physical item will be shipped; device compatibility and setup may vary by product."}[kind]
     return f"""<!doctype html>
 <html lang="en" data-theme="auto">
 <head>
