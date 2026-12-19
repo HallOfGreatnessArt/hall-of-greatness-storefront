@@ -2,7 +2,7 @@
   "source": "Public Gumroad product page (no OAuth)",
   "account": "Emad Alshayeb",
   "verified_at": "2026-12-19",
-  "product_count": 90,
+  "product_count": 91,
   "products": [
     {
       "name": "THE ART OF ELEGANCE & SERENITY",
@@ -348,7 +348,7 @@
       ]
     },
     {
-      "name": "SILENT HORIZONS .",
+      "name": "SILENT HORIZONS",
       "price_usd": 2,
       "url": "https://alshayebemad.gumroad.com/l/SILENTHORIZONS",
       "permalink": "SILENTHORIZONS",
@@ -400,11 +400,13 @@
       "cover_url": "https://public-files.gumroad.com/ccwv2juknfghh86kjysyzctv66g0",
       "summary": "Golden Flow brings the natural drama of marble and the elegance of gold into a contemporary abstract composition. Flowing dark and light forms create depth, movement, and understated luxury—an expressive digital art print for sophisticated modern interiors.",
       "product_details": {
-        "product_type": "Digital artwork download",
-        "delivery": "Instant digital download after purchase",
-        "physical_item": "No physical print or frame will be shipped",
-        "printing": "Print the supplied files with your preferred print provider; check the included dimensions before choosing a size",
-        "usage": "Follow the personal-use and other license terms included with the download"
+        "product_type": "Digital printable artwork",
+        "print_ratio": "2:3 portrait",
+        "listed_print_sizes": "4 × 6, 8 × 12, 12 × 18, 16 × 24, and 20 × 30 inches",
+        "included_guide": "PDF printing and sizing guide",
+        "usage": "Personal-use license; commercial display requires an appropriate commercial license",
+        "delivery": "Instant digital download through Gumroad",
+        "physical_shipment": "No physical print or frame will be shipped"
       },
       "full_description": "GOLDEN FLOW\n\nThe Art of Timeless Luxury\n\nWhere Elegance Flows Beyond Boundaries\n\nTransform your space with the captivating beauty of Golden Flow, an exquisite contemporary abstract artwork inspired by the natural elegance of marble and the timeless brilliance of gold.\n\nThis striking composition brings together flowing layers of deep charcoal black, soft ivory, warm cream, and shimmering golden veins. Each organic movement creates a beautiful sense of depth, fluidity, and visual harmony.\n\nThe graceful interaction between dark and light elements gives this artwork its distinctive character, while the golden accents introduce a luxurious atmosphere without overwhelming the surrounding space.\n\nMore than a decorative print, Golden Flow is a statement of refined taste, artistic expression, and contemporary sophistication.\n\n✨ WHY YOU'LL LOVE THIS ARTWORK\n\nLuxury Aesthetic: Inspired by premium marble surfaces and natural stone formations.\n\nElegant Gold Details: Beautiful golden veins create a sophisticated visual impact.\n\nTimeless Color Palette: Black, ivory, cream, and gold complement a wide range of interiors.\n\nContemporary Appeal: An artistic statement that balances modern design with classic elegance.\n\nVersatile Styling: Designed to enhance both minimalist and luxurious environments.\n\n🏡 PERFECT FOR\n\nElegant living rooms and modern bedrooms.\n\nLuxury hotels and premium hospitality interiors.\n\nExecutive offices and corporate reception areas.\n\nUpscale restaurants, cafés, and lounges.\n\nInterior design projects and stylish commercial spaces.\n\nA sophisticated gift for art and design lovers.\n\n📦 WHAT YOU WILL RECEIVE\n\nYour digital download package will include:\n\nHigh-quality digital artwork in JPG format.\n\nA professionally prepared 2:3 portrait print version.\n\nMultiple popular print-size options.\n\nA PDF printing and sizing guide.\n\nDownloading, printing, and artwork care instructions.\n\nA personal-use license with clear usage terms.\n\n🖨️ AVAILABLE PRINT SIZES\n\nThe artwork is designed around a 2:3 portrait ratio, supporting the following popular dimensions:\n\n4 × 6 inches\n\n8 × 12 inches\n\n12 × 18 inches\n\n16 × 24 inches\n\n20 × 30 inches\n\nFor the most beautiful results, we recommend professional printing on premium matte, satin, or fine-art paper.\n\nIMPORTANT INFORMATION\n\nThis is a digital download. No physical artwork or frame will be shipped.\n\nColors may vary slightly depending on your monitor, printer, and paper.\n\nDigital files are provided for personal, non-commercial use unless a separate commercial license is purchased.\n\nCommercial display in hotels, offices, cafés, restaurants, and other business premises requires an appropriate commercial license.\n\nDigital files may not be resold, redistributed, or shared.\n\n✨ ELEVATE YOUR SPACE WITH TIMELESS ART\n\nLet the beauty of flowing marble, the richness of gold, and the elegance of contemporary design transform your walls.\n\nGOLDEN FLOW — A Statement of Elegance. A Celebration of Art.\n\nART PRINT & SEARCH DETAILS\n\nDiscover this GOLDEN FLOW The Art of Timeless Luxury digital art print for printable wall art, distinctive home décor, and thoughtfully designed interiors. A downloadable artwork for personal display, with printing options chosen to suit the supplied file and your space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer files attached to this listing through Gumroad. Review the supplied file specifications and license before printing. No physical print or frame will be shipped.\n\nChoose Download to bring this artwork's story into your space.\n\nDEUTSCH\n\nGOLDEN FLOW The Art of Timeless Luxury ist ein digital artwork inspired by elegance, refined forms, and serene luxury. Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet.\n\nSuchbegriffe: elegante Wandkunst, luxuriöse Kunstdrucke, moderne Dekoration.\n\nहिन्दी\n\nGOLDEN FLOW The Art of Timeless Luxury सुरुचिपूर्ण रूपों और शांत विलासिता से प्रेरित डिजिटल कलाकृति। डिजिटल डाउनलोड।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা\n\nGOLDEN FLOW The Art of Timeless Luxury মার্জিত রূপ ও শান্ত বিলাসিতার ভাবনা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম। ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।",
       "tags": [
@@ -2042,7 +2044,8 @@
       "permalink_aliases": [
         "THEAIPOWERGAME",
         "isbsay"
-      ]
+      ],
+      "pay_what_you_want": true
     },
     {
       "name": "THE LAST LIBRARY OF HUMANITY",
@@ -2620,7 +2623,7 @@
         "ebooks"
       ],
       "content_type": "ebook",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "79yd7jyexODACUFlHMtYzg==",
       "permalink_aliases": [
@@ -2667,7 +2670,7 @@
         "ebooks"
       ],
       "content_type": "ebook",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "lercTJf7VOGMGJBFzBY5sw==",
       "permalink_aliases": [
@@ -2714,7 +2717,7 @@
         "ebooks"
       ],
       "content_type": "ebook",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "YUeb8io0HAxxwyJyGJcj_w==",
       "permalink_aliases": [
@@ -2761,7 +2764,7 @@
         "ebooks"
       ],
       "content_type": "ebook",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "K6DM7xWtceYKQMShd7D07A==",
       "permalink_aliases": [
@@ -2813,7 +2816,7 @@
         "ebooks"
       ],
       "content_type": "ebook",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "qWtAJywZX6nv0urFCKus2Q==",
       "permalink_aliases": [
@@ -2857,7 +2860,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "nsFWGc7CRoKwtBrRiVm2bw==",
       "permalink_aliases": [
@@ -2901,7 +2904,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "UvVuEEmFe7XfszZCpCrMXA==",
       "permalink_aliases": [
@@ -2945,7 +2948,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "7mqLkqMNV2Df8un_Q3bKqA==",
       "permalink_aliases": [
@@ -2989,7 +2992,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "tyC25t_lV8I5yFL-7FZ_gw==",
       "permalink_aliases": [
@@ -3033,7 +3036,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "zntUmxdgQdnYA3-CidffCg==",
       "permalink_aliases": [
@@ -3077,7 +3080,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "wt4eexFQlbtiyRv4TqGsVg==",
       "permalink_aliases": [
@@ -3121,7 +3124,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "tMJUDMjef_iLnwXphBr9Wg==",
       "permalink_aliases": [
@@ -3141,13 +3144,15 @@
       "category": "Global",
       "landing_slug": "the-quiet-embrace",
       "cover_url": "https://public-files.gumroad.com/195cbzgl3xwr8lnkqjbqe5molnsa",
-      "summary": "A gentle digital artwork expressing comfort, closeness, and the reassurance of a caring embrace. Printable digital artwork; no physical item shipped.",
+      "summary": "A gentle digital artwork expressing comfort, closeness, and the reassurance of a caring embrace. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE QUIET EMBRACE\n\nA gentle digital artwork expressing comfort, closeness, and the reassurance of a caring embrace.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nEin sanftes digitales Kunstwerk über Geborgenheit, Nähe und den Trost einer liebevollen Umarmung. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet.\n\nSuchbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nअपनापन, निकटता और स्नेहभरे आलिंगन के सुकून को व्यक्त करने वाली डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা\n\nনিরাপত্তা, ঘনিষ্ঠতা এবং স্নেহময় আলিঙ্গনের আশ্বাস নিয়ে তৈরি কোমল ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Customer ZIP package delivered through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "product_format": "Digital artwork download; no physical print or frame shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3164,7 +3169,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "tyBdaXvCJB4SrxGkuPbVzA==",
       "permalink_aliases": [
@@ -3184,13 +3189,15 @@
       "category": "Humanity",
       "landing_slug": "the-gift-of-love",
       "cover_url": "https://public-files.gumroad.com/serveos1j3iifof5yt6ce8az7bo0",
-      "summary": "A heartfelt digital artwork celebrating generosity, affection, and the beauty of giving love. Printable digital artwork; no physical item shipped.",
+      "summary": "A heartfelt digital artwork celebrating generosity, affection, and the beauty of giving love. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE GIFT OF LOVE\n\nA heartfelt digital artwork celebrating generosity, affection, and the beauty of giving love.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nDieses digitale Kunstwerk feiert Liebe, Nähe und menschliche Verbundenheit. Als digitaler Kunstdruck herunterladen und zu Hause oder im persönlichen Raum ausstellen. Kein physischer Artikel wird versendet.\n\nSuchbegriffe: Wandkunst zum Ausdrucken, digitale Kunst, liebevolle Wohndekoration.\n\nहिन्दी\n\nयह डिजिटल कलाकृति प्रेम, अपनापन और मानवीय संबंधों का उत्सव मनाती है। इसे डाउनलोड करके घर या निजी स्थान में प्रिंट और प्रदर्शित करें। कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: प्रिंटेबल वॉल आर्ट, डिजिटल कला, घर की सजावट।\n\nবাংলা\n\nএই ডিজিটাল শিল্পকর্ম ভালোবাসা, ঘনিষ্ঠতা ও মানবিক বন্ধনকে উদযাপন করে। ডাউনলোড করে ঘর বা ব্যক্তিগত স্থানে প্রিন্ট ও প্রদর্শন করুন। কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: প্রিন্টযোগ্য ওয়াল আর্ট, ডিজিটাল শিল্প, ঘর সাজানো।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Customer ZIP package delivered through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "product_format": "Digital artwork download; no physical print or frame shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3207,7 +3214,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "PjRWJt0Y9T29_406fTh2UQ==",
       "permalink_aliases": [
@@ -3227,13 +3234,15 @@
       "category": "Humanity",
       "landing_slug": "the-rise-of-kindness",
       "cover_url": "https://public-files.gumroad.com/uuee0ptuxcs1s8vqawlgv9iq9och",
-      "summary": "An uplifting digital artwork celebrating kindness as a force for hope, resilience, and humanity.",
+      "summary": "An uplifting digital artwork celebrating kindness as a force for hope, resilience, and humanity. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE RISE OF KINDNESS\n\nAn uplifting reminder that kindness is not weakness; it is a force that can help humanity rise above division and hardship.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nTHE RISE OF KINDNESS erinnert daran, dass Freundlichkeit keine Schwäche ist, sondern eine Kraft, die Menschen helfen kann, Spaltung und Schwierigkeiten zu überwinden. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nSuchbegriffe: Kunst über Freundlichkeit, Mitgefühl, inspirierende Wandkunst, Menschlichkeit.\n\nहिन्दी\n\nTHE RISE OF KINDNESS याद दिलाती है कि दयालुता कमजोरी नहीं, बल्कि ऐसी शक्ति है जो लोगों को विभाजन और कठिनाइयों से ऊपर उठने में मदद कर सकती है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: दयालुता की कला, करुणा, प्रेरणादायक वॉल आर्ट, मानवता।\n\nবাংলা\n\nTHE RISE OF KINDNESS মনে করিয়ে দেয় যে সদয়তা দুর্বলতা নয়; বরং এমন এক শক্তি, যা মানুষকে বিভেদ ও প্রতিকূলতা অতিক্রম করতে সাহায্য করে। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: সদয়তার শিল্প, সহমর্মিতা, অনুপ্রেরণামূলক দেয়াল শিল্প, মানবতা।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Customer ZIP package delivered through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "product_format": "Digital artwork download; no physical print or frame shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3250,7 +3259,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "Yp3XJ3R9XAdl_VWJfZpN1A==",
       "permalink_aliases": [
@@ -3270,13 +3279,15 @@
       "category": "Humanity",
       "landing_slug": "the-sanctuary-of-love",
       "cover_url": "https://public-files.gumroad.com/rch39tu52ej6k5tvso4lxtq2y5l9",
-      "summary": "A meaningful digital artwork portraying love as a refuge of warmth, care, and belonging.",
+      "summary": "A meaningful digital artwork portraying love as a refuge of warmth, care, and belonging. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE SANCTUARY OF LOVE\n\nA visual invitation to imagine love as refuge—a place of care, safety, warmth, and emotional belonging.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nTHE SANCTUARY OF LOVE ist ein digitales Kunstwerk, das Liebe als Zufluchtsort voller Fürsorge, Sicherheit, Wärme und emotionaler Geborgenheit darstellt. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nSuchbegriffe: Kunst über Geborgenheit, Liebe und Fürsorge, romantische Wandkunst, bedeutungsvolle Dekoration.\n\nहिन्दी\n\nTHE SANCTUARY OF LOVE प्रेम को देखभाल, सुरक्षा, अपनत्व और भावनात्मक सुकून के आश्रय के रूप में दर्शाने वाली डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: अपनत्व की कला, प्रेम और देखभाल, रोमांटिक वॉल आर्ट, अर्थपूर्ण सजावट।\n\nবাংলা\n\nTHE SANCTUARY OF LOVE ভালোবাসাকে যত্ন, নিরাপত্তা, উষ্ণতা ও মানসিক আশ্রয়ের স্থান হিসেবে তুলে ধরা একটি ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: আপনত্বের শিল্প, ভালোবাসা ও যত্ন, রোমান্টিক দেয়াল শিল্প, অর্থবহ সাজসজ্জা।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Customer ZIP package delivered through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "product_format": "Digital artwork download; no physical print or frame shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3293,7 +3304,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "Fut-ItGom9k2E5J0L2B4vw==",
       "permalink_aliases": [
@@ -3313,13 +3324,15 @@
       "category": "Humanity",
       "landing_slug": "the-embrace-of-eternity",
       "cover_url": "https://public-files.gumroad.com/403vdy249m33p8ufv7ry976wp3nr",
-      "summary": "A heartfelt digital artwork expressing tenderness, lasting love, and a bond that feels beyond time.",
+      "summary": "A heartfelt digital artwork expressing tenderness, lasting love, and a bond that feels beyond time. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE EMBRACE OF ETERNITY\n\nA heartfelt expression of love, tenderness, and the comforting promise of a bond held beyond time.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nTHE EMBRACE OF ETERNITY ist ein gefühlvolles digitales Kunstwerk über Zärtlichkeit, dauerhafte Liebe und die tröstliche Vorstellung einer Verbindung, die die Zeit überdauert. Digitaler Kunstdruck zum Herunterladen; kein physischer Druck oder Rahmen wird versendet.\n\nSuchbegriffe: romantische Wandkunst, Kunst über Zärtlichkeit, ewige Liebe, digitaler Kunstdruck.\n\nहिन्दी\n\nTHE EMBRACE OF ETERNITY कोमलता, स्थायी प्रेम और समय से परे बने रहने वाले रिश्ते की सुकूनभरी भावना को व्यक्त करने वाली भावपूर्ण डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें; कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द: रोमांटिक वॉल आर्ट, कोमलता की कला, शाश्वत प्रेम, डिजिटल प्रिंट।\n\nবাংলা\n\nTHE EMBRACE OF ETERNITY কোমলতা, স্থায়ী ভালোবাসা এবং সময়কে অতিক্রম করে টিকে থাকা সম্পর্কের সান্ত্বনাময় অনুভূতি প্রকাশ করে এমন আবেগঘন ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: রোমান্টিক দেয়াল শিল্প, কোমলতার শিল্প, চিরন্তন ভালোবাসা, ডিজিটাল আর্ট প্রিন্ট।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Customer ZIP package delivered through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "product_format": "Digital artwork download; no physical print or frame shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3336,7 +3349,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "JGwoTRpp7PqTAszJ4AX9Xg==",
       "permalink_aliases": [
@@ -3356,13 +3369,15 @@
       "category": "Global",
       "landing_slug": "harmony-in-motion",
       "cover_url": "https://public-files.gumroad.com/bfqfbxzo7hg3m3kyxcb5nsnqve3f",
-      "summary": "A digital artwork reflecting harmony, balance, movement, and the beauty of coexistence.",
+      "summary": "A digital artwork reflecting harmony, balance, movement, and the beauty of coexistence. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "HARMONY IN MOTION\n\nAn artistic reflection on balance and harmony—not as stillness, but as the living rhythm of change, movement, and coexistence.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nEin digitales Kunstwerk über Harmonie, Ausgewogenheit und die lebendige Bewegung des Miteinanders. Als digitaler Kunstdruck zum Herunterladen und Ausdrucken; kein physischer Artikel wird versendet.\n\nSuchbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nसामंजस्य, संतुलन और साथ मिलकर आगे बढ़ने की भावना पर आधारित डिजिटल कलाकृति। इसे डाउनलोड करके प्रिंट किया जा सकता है; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা\n\nসম্প্রীতি, ভারসাম্য এবং একসঙ্গে এগিয়ে চলার সৌন্দর্য নিয়ে তৈরি ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Digital download through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "physical_item": "No physical print or frame will be shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3379,7 +3394,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "dDBpphdL4yEGau2yn_THPQ==",
       "permalink_aliases": [
@@ -3399,13 +3414,15 @@
       "category": "Elegance",
       "landing_slug": "the-awakening-of-grace",
       "cover_url": "https://public-files.gumroad.com/i0h866xlf8z4psao8z7oy1qna952",
-      "summary": "A contemplative digital artwork exploring grace, renewal, and inner transformation.",
+      "summary": "A contemplative digital artwork exploring grace, renewal, and inner transformation. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE AWAKENING OF GRACE\n\nA contemplative artwork inspired by grace, renewal, inner calm, and the quiet transformation that begins within.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nTHE AWAKENING OF GRACE ist ein besinnliches digitales Kunstwerk über Anmut, Erneuerung, innere Ruhe und die stille Verwandlung, die im eigenen Inneren beginnt. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nSuchbegriffe: Kunst über innere Ruhe, spirituelle Wandkunst, Erneuerung, anmutige Wohndekoration.\n\nहिन्दी\n\nTHE AWAKENING OF GRACE सौम्यता, नए आरंभ, आंतरिक शांति और भीतर से शुरू होने वाले शांत परिवर्तन पर आधारित चिंतनशील डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: आंतरिक शांति की कला, आध्यात्मिक वॉल आर्ट, नया आरंभ, सुंदर घर की सजावट।\n\nবাংলা\n\nTHE AWAKENING OF GRACE সৌম্যতা, নবায়ন, অন্তরের প্রশান্তি এবং নিজের ভেতর থেকে শুরু হওয়া নীরব পরিবর্তন নিয়ে তৈরি মননশীল ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: অন্তরের প্রশান্তির শিল্প, আধ্যাত্মিক দেয়াল শিল্প, নবসূচনা, রুচিশীল ঘর সাজানো।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Digital download through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "physical_item": "No physical print or frame will be shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3422,7 +3439,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "c2fVRABANak-VJcu-hTg9g==",
       "permalink_aliases": [
@@ -3442,13 +3459,15 @@
       "category": "Global",
       "landing_slug": "the-art-of-lifting-each-other",
       "cover_url": "https://public-files.gumroad.com/hif7zglpcfnkr51us9wf5mwm64mw",
-      "summary": "A meaningful digital artwork honoring solidarity, mutual support, and the strength of lifting one another.",
+      "summary": "A meaningful digital artwork honoring solidarity, mutual support, and the strength of lifting one another. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE ART OF LIFTING EACH OTHER\n\nA tribute to mutual support—the strength we discover when we help one another rise, especially when life feels heavy.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nTHE ART OF LIFTING EACH OTHER ist eine Hommage an gegenseitige Unterstützung und die Kraft, die entsteht, wenn Menschen einander helfen, wieder aufzustehen – besonders in schwierigen Zeiten. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nSuchbegriffe: Kunst über Zusammenhalt, gegenseitige Hilfe, inspirierende Wandkunst, Mitgefühl.\n\nहिन्दी\n\nTHE ART OF LIFTING EACH OTHER पारस्परिक सहयोग और उस शक्ति को समर्पित डिजिटल कलाकृति है, जो कठिन समय में एक-दूसरे को फिर से उठने में मदद करने से मिलती है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: एकजुटता की कला, पारस्परिक सहयोग, प्रेरणादायक वॉल आर्ट, करुणा।\n\nবাংলা\n\nTHE ART OF LIFTING EACH OTHER পারস্পরিক সহায়তা এবং কঠিন সময়ে একে অপরকে উঠে দাঁড়াতে সাহায্য করার মধ্যকার শক্তির প্রতি শ্রদ্ধা জানানো ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: সংহতির শিল্প, পারস্পরিক সহায়তা, অনুপ্রেরণামূলক দেয়াল শিল্প, সহমর্মিতা।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Digital download through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "physical_item": "No physical print or frame will be shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3465,7 +3484,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "oqhGDvJDWf35cTOIqE3sfA==",
       "permalink_aliases": [
@@ -3485,13 +3504,15 @@
       "category": "Humanity",
       "landing_slug": "the-golden-thread-of-connection",
       "cover_url": "https://public-files.gumroad.com/ocf765ojk8pz4rzpq0558rvybwsw",
-      "summary": "A symbolic digital artwork about the invisible threads of human connection, belonging, and compassion.",
+      "summary": "A symbolic digital artwork about the invisible threads of human connection, belonging, and compassion. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "THE GOLDEN THREAD OF CONNECTION\n\nA symbolic celebration of the invisible threads that connect people through compassion, shared experience, and belonging.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nTHE GOLDEN THREAD OF CONNECTION ist ein symbolisches digitales Kunstwerk über die unsichtbaren Fäden, die Menschen durch Mitgefühl, gemeinsame Erfahrungen und Zugehörigkeit verbinden. Digitaler Kunstdruck zum Herunterladen; kein physischer Druck oder Rahmen wird versendet.\n\nSuchbegriffe: Kunst über menschliche Verbundenheit, symbolische Wandkunst, Mitgefühl, digitale Kunstdrucke.\n\nहिन्दी\n\nTHE GOLDEN THREAD OF CONNECTION उन अदृश्य धागों का प्रतीकात्मक डिजिटल चित्रण है, जो करुणा, साझा अनुभवों और अपनत्व के माध्यम से लोगों को जोड़ते हैं। डाउनलोड करके प्रिंट करें; कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द: मानवीय जुड़ाव की कला, प्रतीकात्मक वॉल आर्ट, करुणा, डिजिटल प्रिंट।\n\nবাংলা\n\nTHE GOLDEN THREAD OF CONNECTION এমন অদৃশ্য বন্ধনের প্রতীকী ডিজিটাল শিল্পকর্ম, যা সহমর্মিতা, যৌথ অভিজ্ঞতা ও আপনত্বের মাধ্যমে মানুষকে একত্র করে। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: মানবিক সংযোগের শিল্প, প্রতীকী দেয়াল শিল্প, সহমর্মিতা, ডিজিটাল আর্ট প্রিন্ট।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Digital download through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "physical_item": "No physical print or frame will be shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3508,7 +3529,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "mrz65Wkuhn0OsIzB-TLP0g==",
       "permalink_aliases": [
@@ -3528,13 +3549,15 @@
       "category": "Humanity",
       "landing_slug": "embrace-of-eternity",
       "cover_url": "https://public-files.gumroad.com/oc1wsa2xy32urtiakcvk5emq78jd",
-      "summary": "A timeless digital artwork celebrating enduring love and connections that outlast the moment.",
+      "summary": "A timeless digital artwork celebrating enduring love and connections that outlast the moment. Printable digital artwork delivered as a ZIP download. The included printing guide explains supported print formats and recommended sizes. No physical print or frame is shipped.",
       "full_description": "EMBRACE OF ETERNITY\n\nA timeless reflection on enduring love, connection, and the bonds that transcend passing moments.\n\nCreated for those who value art with meaning, this printable digital artwork brings a thoughtful visual message into your home, studio, office, or personal space.\n\nYOUR DIGITAL ARTWORK\n\nAfter purchase, download the digital customer package through Gumroad. Review the included file specifications and usage terms before printing. No physical print or frame will be shipped.\n\nDISPLAY INSPIRATION\n\nA meaningful addition to living rooms, bedrooms, reading corners, offices, studios, and thoughtfully designed interiors.\n\nBring its message into your space—and let the meaning stay with you.\n\nHALL OF GREATNESS — Art with a Soul. A Message Without Borders.\n\nDEUTSCH\n\nEMBRACE OF ETERNITY ist ein zeitloses digitales Kunstwerk über beständige Liebe und Beziehungen, die über den Augenblick hinausreichen. Als digitaler Kunstdruck herunterladen und in Ihrem Zuhause oder persönlichen Raum ausstellen. Kein physischer Druck oder Rahmen wird versendet.\n\nSuchbegriffe: Kunst über ewige Liebe, romantische Wandkunst, digitaler Kunstdruck, bedeutungsvolle Wohndekoration.\n\nहिन्दी\n\nEMBRACE OF ETERNITY स्थायी प्रेम और उन रिश्तों का उत्सव मनाने वाली कालातीत डिजिटल कलाकृति है, जो समय के क्षणों से आगे बढ़ते हैं। इसे डाउनलोड करके प्रिंट करें और अपने घर या निजी स्थान में सजाएँ। कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द: शाश्वत प्रेम की कला, रोमांटिक वॉल आर्ट, डिजिटल प्रिंटेबल कला, अर्थपूर्ण सजावट।\n\nবাংলা\n\nEMBRACE OF ETERNITY চিরস্থায়ী ভালোবাসা এবং সময়ের সীমা ছাড়িয়ে থাকা সম্পর্কের উদযাপনমূলক এক কালজয়ী ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করে ঘর বা ব্যক্তিগত স্থানে সাজান। কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: চিরন্তন ভালোবাসার শিল্প, রোমান্টিক দেয়াল শিল্প, ডিজিটাল প্রিন্টযোগ্য শিল্প, অর্থবহ ঘর সাজানো।",
       "product_details": {
-        "product_type": "Digital printable artwork",
-        "delivery": "Digital download through Gumroad after purchase",
-        "physical_shipment": "No physical print or frame shipped",
-        "physical_item": "No physical print or frame will be shipped"
+        "product_type": "Digital printable wall art",
+        "file_delivery": "One downloadable ZIP package",
+        "print_specifications": "See the included printing guide for supported ratios and recommended print sizes",
+        "resolution_guidance": "Follow the guide's recommended sizes to preserve image quality",
+        "license": "Personal use only; see included license",
+        "physical_item": "No physical print or frame is shipped"
       },
       "description_source": "Public Gumroad product page; no OAuth",
       "tags": [
@@ -3551,7 +3574,7 @@
         "art-decor"
       ],
       "content_type": "art-decor",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "product_id": "SDXFpRj0T42cF8bdFR9nMA==",
       "permalink_aliases": [
@@ -3584,7 +3607,7 @@
         "audience": "General readers, students, educators, professionals, and decision-makers"
       },
       "description_source": "Public Gumroad product page; no OAuth",
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "tags": [
         "ebook",
@@ -3613,7 +3636,7 @@
       "permalink": "4KLuxuryWallpapersCustomAppIcons",
       "published": true,
       "is_bundle": false,
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "category": "Elegance",
       "landing_slug": "4k-luxury-wallpapers-and-custom-app-icons",
@@ -3650,7 +3673,7 @@
       "permalink": "THEROYALDIGITALEXPERIENCE",
       "published": true,
       "is_bundle": false,
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "category": "Elegance",
       "landing_slug": "the-royal-digital-experience-signature-collection",
@@ -3687,7 +3710,7 @@
       "permalink": "AIMASTERYACADEMYCourse01",
       "published": true,
       "is_bundle": false,
-      "pay_what_you_want": null,
+      "pay_what_you_want": true,
       "currency": "usd",
       "category": "Global",
       "landing_slug": "ai-mastery-academy-course-01",
@@ -3699,16 +3722,22 @@
         "machine-learning",
         "digital-book",
         "ai-education",
-        "ai-course",
         "arabic-ebook",
         "deep-learning",
         "ai-ethics",
-        "ai-basics",
+        "ai-literacy",
         "smart-world",
+        "ai-fundamentals",
         "ebooks"
       ],
       "content_type": "ebook",
-      "product_details": {}
+      "product_details": {
+        "language": "Arabic",
+        "format": "EPUB digital book",
+        "chapters": "10",
+        "edition": "v3.1 — Scientific & Editorial Review",
+        "delivery": "Instant digital download"
+      }
     },
     {
       "name": "AI MASTERY ACADEMY — المسار التأسيسي للذكاء الاصطناعي | برنامج تعلّم عربي",
@@ -3718,7 +3747,7 @@
       "permalink": "AIMASTERYACADEMY",
       "published": true,
       "is_bundle": false,
-      "pay_what_you_want": null,
+      "pay_what_you_want": true,
       "currency": "usd",
       "category": "Global",
       "landing_slug": "ai-mastery-academy",
@@ -3726,12 +3755,16 @@
       "summary": "برنامج تعليمي عربي ذاتيّ الدراسة يأخذك من المفاهيم الأساسية للذكاء الاصطناعي إلى فهم تطبيقاته وتقنياته.",
       "full_description": "AI MASTERY ACADEMY\n\nالمسار التأسيسي للذكاء الاصطناعي — برنامج تعلّم عربي\n\nبرنامج تعليمي رقمي باللغة العربية صُمّم ليمنح المتعلم أساساً واضحاً ومنظماً لفهم الذكاء الاصطناعي، وتطوره، ومفاهيمه وتقنياته، وكيفية توظيفه في العالم الحقيقي.\n\nماذا ستتعلم في هذا البرنامج؟\n\nفهم مفهوم الذكاء الاصطناعي ومجالاته الأساسية.\n\nالتعرف إلى المراحل الرئيسية في تطور الذكاء الاصطناعي.\n\nالتمييز بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق.\n\nاستيعاب الفرق بين الذكاء الاصطناعي الرمزي والأنظمة القائمة على التعلّم.\n\nفهم كيفية تعلّم الآلات من البيانات.\n\nالتعرف إلى الخوارزميات والنماذج وكيف تنتج التنبؤات.\n\nفهم تقييم النماذج من حيث الدقة والموثوقية والقدرة على التعميم.\n\nاستكشاف الشبكات العصبية والتعلّم العميق.\n\nلمن هذا البرنامج؟\n\nللمهتمين بالتقنية والطلاب وصنّاع المحتوى والمهنيين وكل من يرغب في بناء معرفة تأسيسية بالذكاء الاصطناعي باللغة العربية، دون افتراض خبرة تقنية متقدمة.\n\nطريقة التعلّم والتسليم\n\nمادة تعليمية رقمية ذاتية الدراسة، تُقدَّم في صورة كتاب إلكتروني باللغة العربية يمكن قراءته وفق وتيرتك الخاصة. لا يتضمن هذا المنتج دروس فيديو أو شهادة مهنية أو اعتماداً أكاديمياً.\n\nاللغة: العربية\n\nالمؤلف: EMAD ALSHAYEB\n\nالناشر: HALL OF GREATNESS\n\nالسعر: 6.99 دولار أمريكي\n\nابدأ رحلتك المعرفية لفهم الذكاء الاصطناعي، من المبادئ إلى النماذج والتطبيقات.",
       "tags": [
-        "تعلم-الآلة",
-        "كورسات",
-        "ذكاء-اصطناعي",
-        "تعليم-عربي",
-        "ai-بالعربية",
-        "تعلم-عميق",
+        "technology",
+        "machine-learning",
+        "ai-education",
+        "arabic-ebook",
+        "deep-learning",
+        "ai-ethics",
+        "ai-literacy",
+        "smart-world",
+        "digital-learning",
+        "ai-fundamentals",
         "courses"
       ],
       "content_type": "course",
@@ -3819,7 +3852,7 @@
       "permalink": "DesertCopperTheGoldenEmbrace",
       "published": true,
       "is_bundle": false,
-      "pay_what_you_want": false,
+      "pay_what_you_want": true,
       "currency": "usd",
       "category": "Humanity",
       "landing_slug": "desert-copper-the-golden-embrace",
@@ -3844,6 +3877,42 @@
         "modern-decor",
         "warm-neutral",
         "copper-art",
+        "art-decor"
+      ],
+      "content_type": "art-decor"
+    },
+    {
+      "name": "SUNLIT COURTYARD",
+      "product_id": "lNijxDA99cvOuCjMPJ0UmA==",
+      "price_usd": 2.0,
+      "url": "https://alshayebemad.gumroad.com/l/SUNLITCOURTYARD",
+      "permalink": "SUNLITCOURTYARD",
+      "published": true,
+      "is_bundle": false,
+      "pay_what_you_want": true,
+      "currency": "usd",
+      "category": "Heritage",
+      "landing_slug": "sunlit-courtyard",
+      "cover_url": "https://public-files.gumroad.com/0u2ak9tq9o9iihacge7b6c7im7o6",
+      "summary": "A serene Mediterranean courtyard fine-art print in warm terracotta, golden stone and contemplative crimson.",
+      "full_description": "SUNLIT COURTYARD captures a quiet moment of contemplation within an ancient sunlit stone courtyard. Warm terracotta arches, sculptural geometric shadows, a timeworn olive tree and a solitary figure in a deep crimson robe create an atmosphere of stillness, warmth and timeless Mediterranean beauty.\n\nDesigned as elegant printable wall art for living rooms, bedrooms, offices, reading spaces and thoughtfully curated interiors.\n\nWHAT'S INCLUDED\n\n19 high-quality RGB JPEG print files across five format families: 2:3, 3:4, 4:5, 11:14 and ISO A-series.\n\nPrint-size options include 4×6 through 24×36 inches, selected 3:4 and 4:5 formats, 11×14 inches, and A4, A3, A2 and A1.\n\nEnglish buyer guide with printing instructions and personal-use license.\n\nPackage manifest listing exact pixel dimensions and effective sampling resolution for each file.\n\nIMPORTANT PRINT-RESOLUTION INFORMATION\n\nThe artwork source is 1024 × 1536 pixels. The supplied files preserve the complete composition without cropping. For formats other than 2:3, the artwork is proportionally fitted with quiet warm-toned canvas extensions where needed. Effective print resolution varies by physical print size; it is documented in the included guide and manifest. The 300 DPI metadata is a print-workflow sizing reference only and does not create additional source detail. Large-format prints are best viewed from an appropriate distance; please review the stated resolution before choosing a size.\n\nPRINTING\n\nDownload the ZIP, select the file matching your frame ratio, and ask your print provider to preserve the full image without automatic cropping. For color-critical output, your print lab should handle RGB-to-CMYK conversion using its own printer-and-paper ICC profile. Paper, ink and display calibration may affect final colors.\n\nLICENSE & DELIVERY\n\nThis is a digital download. No physical print or frame will be shipped. Your purchase includes a non-exclusive, non-transferable personal-use license. You may print the artwork for your own personal spaces and keep reasonable backup copies. Resale, redistribution, sharing, sublicensing and commercial use of the digital files are not permitted.\n\nDiscover Art. Inspire Spaces. Make Walls Beautiful.\n\nHall Of Greatness",
+      "product_details": {
+        "delivery": "1 ZIP download",
+        "included_files": "19 JPEG print files + PDF buyer guide + manifest",
+        "print_formats": "2:3, 3:4, 4:5, 11:14 and ISO A",
+        "source_artwork": "1024 × 1536 pixels",
+        "license": "Personal use only"
+      },
+      "tags": [
+        "architecture",
+        "mediterranean",
+        "terracotta",
+        "digital-art",
+        "courtyard",
+        "printable-wall-art",
+        "wall-art",
+        "home-decor",
+        "fine-art-print",
         "art-decor"
       ],
       "content_type": "art-decor"
