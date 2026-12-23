@@ -34,6 +34,7 @@ on:
       - "locales/**"
       - "assets/i18n.js"
       - "assets/landing-i18n.js"
+      - "cover-protection/**"
   workflow_dispatch:
     inputs:
       publish:
@@ -260,7 +261,8 @@ jobs:
           cp -R landing _site/
           cp -R publishing _site/
           cp -R products _site/
-          echo "Storefront artifact prepared with all product landing pages."
+          cp -R cover-protection _site/
+          echo "Storefront artifact prepared with all product landing pages and the standalone cover protection studio."
 
       - name: Run responsive layout and three-section browser checks
         run: python scripts/test_responsive_storefront.py
