@@ -332,6 +332,20 @@ for path in pages:
         page = page.replace("</style>", ".footer-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}.footer-links a{color:var(--gold);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-size:12px}\n</style>", 1)
     if "assets/utm-attribution.js" not in page:
         page = page.replace("</body>", '<script src="../../assets/utm-attribution.js" defer></script>\n</body>', 1)
+    # Two legacy artwork pages have narrow-screen intrinsic-width overflow.
+    # Keep the correction scoped to those pages and preserve all content.
+    if path.parent.name in {"silent-horizons", "beyond-the-universe"}:
+        mobile_safety = """
+/* Narrow-screen overflow correction for this legacy landing page */
+@media(max-width:360px){
+  .wrap,.hero,.hero>*{min-width:0;max-width:100%}
+  .wrap{overflow-x:clip}
+  .wrap *{overflow-wrap:anywhere}
+  header>*{min-width:0;max-width:100%}
+  #hog-page-language{min-width:0;max-width:100%}
+}
+"""
+        page = page.replace("</style>", mobile_safety + "\\n</style>", 1)
     path.write_text(page, encoding="utf-8")
 
 print(f"Updated {len(pages)} landing pages: artwork proportions, buyer guidance, SEO metadata, and trust navigation.")
