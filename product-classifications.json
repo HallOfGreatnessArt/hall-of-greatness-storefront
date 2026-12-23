@@ -448,5 +448,12 @@
       ],
       "override": true
     }
+    ,
+    "AffiliateContentOperatingSystemProEdition": {
+      "content_type": "lifestyle",
+      "tags": [
+        "lifestyle"
+      ]
+    }
   }
 }
