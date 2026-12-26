@@ -31,7 +31,14 @@ const autoDirectionTargets=[
  "[data-hog-title]","[data-hog-summary]",
  "[data-hog-full-description]","[data-hog-product-details]"
 ].join(",");
-document.querySelectorAll(autoDirectionTargets).forEach(el=>el.setAttribute("dir","auto"));
+function setContentDirection(lang){
+ const rtl=(registry.find(x=>x.code===lang)||{}).rtl||lang==="ar"||lang==="fa"||lang==="he"||lang==="ur";
+ const direction=rtl?"rtl":"ltr";
+ document.querySelectorAll(autoDirectionTargets).forEach(el=>{
+  el.setAttribute("dir",direction);
+  el.style.textAlign="start";
+ });
+}
 async function init(){
  try{
   const [languageResponse, availabilityResponse]=await Promise.all([
@@ -126,6 +133,7 @@ async function init(){
   document.documentElement.lang=lang;
   const rtl=(registry.find(x=>x.code===lang)||{}).rtl||false;
   document.documentElement.dir=rtl?"rtl":"ltr";
+  setContentDirection(lang);
   if(p.summary){document.querySelectorAll("[data-hog-summary]").forEach(el=>el.textContent=p.summary);}
   if(p.category){document.querySelectorAll("[data-hog-category]").forEach(el=>el.textContent=p.category);}
   if(p.full_description){const box=document.querySelector("[data-hog-full-description]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());p.full_description.split(/\n\s*\n/).filter(Boolean).forEach(t=>{const el=document.createElement("p");el.textContent=t;box.appendChild(el);});}}
@@ -134,8 +142,9 @@ async function init(){
   if(lang==="ar" && body.dataset.contentType==="course"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="دورة تعليمية · HALL OF GREATNESS";}
   if(select)select.value=code;
  }
- const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");await apply(initial);
+ const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");
  if(select)select.addEventListener("change",()=>{const v=select.value;try{if(v==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",v)}catch(e){}apply(v);});
+ await apply(initial);
 }
 if(select)init();
 })();
