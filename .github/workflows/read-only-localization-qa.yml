@@ -63,6 +63,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Validate landing-page JavaScript syntax
+        run: node --check assets/landing-i18n.js
+
       - name: Check Python script syntax
         run: python -m compileall -q scripts
 
