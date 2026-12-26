@@ -40,12 +40,12 @@ on:
         description: "Product permalink for targeted landing QA"
         required: false
         type: string
-        default: NATURESMAJESTY
+        default: THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION
       language:
         description: "Language code for targeted landing QA"
         required: false
         type: string
-        default: zh-CN
+        default: ar
 
 permissions:
   contents: read
