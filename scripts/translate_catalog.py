@@ -15,6 +15,7 @@ ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description="Translate storefront catalogue and UI copy with Argos Translate.")
 parser.add_argument("--ui-only",action="store_true",help="Only fill missing UI keys; do not reprocess products or e-book copy.")
 parser.add_argument("--retry-fallback-ui",action="store_true",help="Retry previously stored English-fallback UI keys.")
+parser.add_argument("--product",help="Translate one Gumroad product identified by permalink, retained alias, or product ID.")
 ARGS=parser.parse_args()
 REGISTRY_PATH=ROOT/"locales/languages.json"
 REGISTRY_DATA=json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
@@ -29,6 +30,12 @@ ui=UI_DICTIONARY["en"]
 
 # Argos package language codes are not always identical to BCP-47 storefront tags.
 CODE_MAP={"zh-CN":"zh","pt":"pt","fa":"fa","he":"he","ar":"ar"}
+def product_selected(product):
+    if not ARGS.product:
+        return True
+    identifiers=[product.get("permalink"),product.get("product_id"),*(product.get("permalink_aliases") or [])]
+    return ARGS.product.casefold() in {str(value).strip().casefold() for value in identifiers if value}
+
 def digest(obj):
     return hashlib.sha256(json.dumps(obj,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 
@@ -94,10 +101,10 @@ for lang_index,lang in enumerate(REG,1):
     products=old.setdefault("products",{})
     pending=[]
     for p in CAT["products"]:
-        if not p.get("published"): continue
+        if not p.get("published") or not product_selected(p): continue
         key=p["permalink"]
-        fields={k:p.get(k) for k in ("summary","full_description","category") if p.get(k)}
-        fields["product_details"]=p.get("product_details") or {}
+        from localization_source import landing_translation_fields
+        fields=landing_translation_fields(p)
         existing=products.get(key,{})
         existing_status=existing.get("_translation_status")
         if existing_status in ("editorial-draft-ai-assisted","editorially-reviewed"):
@@ -228,6 +235,7 @@ for lang_index,lang in enumerate(REG,1):
             if k=="detail": item.setdefault("product_details",{})[dk]=value
             else: item[k]=value
         item["_source_hash"]=source_hash
+        item["_translation_status"]="machine-generated-unreviewed"
         products[key]=item
 
     # Translate curated e-book copy field-by-field. Never replace existing
@@ -303,7 +311,7 @@ for lang_index,lang in enumerate(REG,1):
     # products while preserving any existing editorially prepared title.
     if code=="ar" and not ARGS.ui_only:
         for p in CAT["products"]:
-            if not p.get("published") or not p.get("permalink"):
+            if not p.get("published") or not p.get("permalink") or not product_selected(p):
                 continue
             item=products.setdefault(p["permalink"],{})
             if str(item.get("title_ar","")).strip():
