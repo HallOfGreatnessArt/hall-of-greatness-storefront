@@ -440,6 +440,30 @@ for path in pages:
             updated = urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
             return match.group(1) + html_lib.escape(updated, quote=True) + match.group(3)
         page = re.sub(r'(\s+href=["\'])([^"\']+)(["\'])', refresh_checkout_href, page, flags=re.I)
+        # Art & Decor landing pages lead directly to the matching Gumroad product page.
+        # Keep campaign attribution on the landing-page visit, but do not add a second
+        # tracking URL to the buyer's final product destination.
+        if product.get("content_type") == "art-decor":
+            def direct_product_url(raw):
+                parts = urlsplit(raw)
+                if (parts.scheme, parts.netloc, parts.path) != (product_parts.scheme, product_parts.netloc, product_parts.path):
+                    return raw
+                query = [(key, value) for key, value in parse_qsl(parts.query, keep_blank_values=True)
+                         if not key.lower().startswith("utm_") and key.lower() != "wanted"]
+                query.append(("wanted", "true"))
+                return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
+
+            def mark_direct_product_link(match):
+                raw = html_lib.unescape(match.group(2))
+                updated = direct_product_url(raw)
+                if updated == raw:
+                    return match.group(0)
+                tag = match.group(0)
+                tag = re.sub(r'(\bhref=["\'])[^"\']+(["\'])', lambda href: href.group(1) + html_lib.escape(updated, quote=True) + href.group(2), tag, count=1, flags=re.I)
+                tag = re.sub(r'\sdata-hog-direct-product\s*=\s*(["\'][^"\']*["\']|[^\s>]+)', '', tag, flags=re.I)
+                return tag[:-1] + ' data-hog-direct-product="true">'
+
+            page = re.sub(r'<a\b[^>]*\bhref=(["\'])([^"\']+)\1[^>]*>', mark_direct_product_link, page, flags=re.I)
     canonical_pattern = re.compile(
         r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>\s*',
         flags=re.I,
@@ -485,7 +509,7 @@ for path in pages:
             "category": str(product.get("category", "Digital Art")),
             "offers": {
                 "@type": "Offer",
-                "url": str(product.get("url", "")).strip(),
+                "url": direct_product_url(str(product.get("url", "")).strip()) if product.get("content_type") == "art-decor" else str(product.get("url", "")).strip(),
                 "priceCurrency": "USD",
                 "price": f'{float(product.get("price_usd", 0)):.2f}',
                 "availability": "https://schema.org/InStock",

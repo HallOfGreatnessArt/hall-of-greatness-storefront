@@ -120,6 +120,7 @@
     if (!element || element.nodeType !== 1) return;
     if (element.matches && element.matches("a[href]")) {
       var href = element.getAttribute("href");
+      if (element.hasAttribute("data-hog-direct-product")) return;
       if (href && href.charAt(0) !== "#" && !/^(mailto:|tel:|javascript:)/i.test(href)) {
         var updated = enrich(href);
         if (updated !== href) element.setAttribute("href", updated);
