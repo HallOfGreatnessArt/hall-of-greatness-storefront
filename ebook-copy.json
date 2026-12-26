@@ -340,5 +340,34 @@
       "package": [],
       "cta": "اقرأ رحلة مترابطة لفهم أنظمة الذكاء الاصطناعي وقوتها ومعناها الإنساني ومستقبلها."
     }
+  },
+  "THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION": {
+    "en": {
+      "title": "THE AI AGE — THE COMPLETE FIVE-BOOK COLLECTION",
+      "subtitle": "Five Books. Five Perspectives. One Essential Guide to the AI Age.",
+      "strapline": "Five connected books exploring AI systems, the future of work, digital power, human values, and humanity’s future.",
+      "overview": "Get all five books for $12.90 instead of $37.99 individually—save $25.09 (about 66%). Explore AI systems, the future of work, digital power, human values, and humanity’s future in one complete English-language collection.",
+      "audience": "For students, professionals, educators, entrepreneurs, leaders, policymakers, and curious readers who want an accessible, connected understanding of the AI age.",
+      "cta": "Explore five complementary perspectives on the technology reshaping our world.",
+      "format": "Five-book digital bundle",
+      "structure": "Five separate English-language digital books",
+      "delivery": "Access all five included titles through your Gumroad library after purchase.",
+      "explore": [
+        "THE AI BLACK BOX — Understand AI models, evaluation, transparency, accountability, and oversight.",
+        "THE LAST JOB — Explore how AI changes work, occupations, skills, and productivity.",
+        "THE ALGORITHM EMPIRE — Examine data, chips, computing platforms, and global technological power.",
+        "THE HUMANITY TEST — Consider dignity, identity, privacy, freedom, and human agency.",
+        "THE FINAL FRONTIER — Explore emerging risks and choices shaping humanity’s future."
+      ],
+      "takeaways": [
+        "Understand AI from five complementary perspectives.",
+        "Connect technical change with its effects on work, society, and human values.",
+        "Separate informed analysis from hype and fear."
+      ],
+      "package": [
+        "Five separate digital books in English",
+        "Access to the five included titles through Gumroad"
+      ]
+    }
   }
 }
