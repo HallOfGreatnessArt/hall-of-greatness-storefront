@@ -170,7 +170,7 @@ for product in published:
         parsed = urlparse(script_src)
         if parsed.scheme or script_src.startswith("//"):
             continue
-        target = (path.parent / script_src).resolve()
+        target = (path.parent / parsed.path).resolve()
         if not target.is_file():
             fail(f"{path}: local script not found: {script_src}")
 
