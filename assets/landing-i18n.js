@@ -17,7 +17,46 @@ const select=document.getElementById("hog-page-language");
 const canonical=document.querySelector('link[rel="canonical"]');
 const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
 const siteRoot=new URL("../../",pageUrl);
+
 const localeUrl=(path)=>new URL(path,siteRoot).href;
+
+// Rebuild only the product-page header. The existing language select node is
+// moved intact so its options, saved preference, event handler and dimensions remain unchanged.
+(function buildLandingHeader(){
+ const header=document.querySelector(".wrap > header");
+ if(!header || !select || header.dataset.hogHeaderEnhanced==="true")return;
+ const oldBack=header.querySelector("a.back");
+ const oldHome=header.querySelector("a.brand");
+ const languageLabel=header.querySelector(".language-label");
+ if(!oldBack || !oldHome || !languageLabel)return;
+ const galleryUrl=oldBack.getAttribute("href")||oldHome.getAttribute("href")||"../../index.html";
+ const flags=["🇺🇸","🇬🇧","🇫🇷","🇩🇪","🇮🇹","🇪🇸","🇪🇬","🇸🇦","🇯🇵","🇨🇳","🇧🇷","🇨🇦"];
+ const makeFlagRail=()=>{
+  const rail=document.createElement("div");rail.className="hog-flag-rail";rail.setAttribute("aria-hidden","true");
+  const track=document.createElement("div");track.className="hog-flag-track";
+  [...flags,...flags].forEach((flag)=>{const item=document.createElement("span");item.textContent=flag;track.appendChild(item);});
+  rail.appendChild(track);return rail;
+ };
+ const top=document.createElement("div");top.className="hog-header-top";
+ const identity=document.createElement("div");identity.className="hog-header-identity";
+ const brand=document.createElement("a");brand.className="hog-header-brand";brand.href=galleryUrl;brand.setAttribute("aria-label","HALL OF GREATNESS home");
+ const crown=document.createElement("span");crown.className="hog-header-crown";crown.textContent="♛";crown.setAttribute("aria-hidden","true");
+ const wordmark=document.createElement("span");wordmark.className="hog-header-wordmark";wordmark.textContent="HALL OF GREATNESS";
+ brand.append(crown,wordmark);identity.append(makeFlagRail(),brand,makeFlagRail());
+ const language=document.createElement("div");language.className="hog-header-language";language.append(languageLabel,select);
+ top.append(identity,language);
+ const nav=document.createElement("nav");nav.className="hog-header-nav";nav.setAttribute("aria-label","Page navigation");
+ const links=[
+  [galleryUrl,"gallery","Explore Gallery"],
+  ["#product-details","buyer","Buyer Experience"],
+  ["#full-description","story","Artwork Story"]
+ ];
+ links.forEach(([href,key,label])=>{const a=document.createElement("a");a.href=href;a.dataset.hogNav=key;a.textContent=label;nav.appendChild(a);});
+ header.replaceChildren(top,nav);
+ header.classList.add("hog-landing-header");
+ header.dataset.hogHeaderEnhanced="true";
+})();
+
 
 let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0, productKeys=[permalink];
 const autoDirectionTargets=[
@@ -207,6 +246,8 @@ async function init(){
    const heroButton=document.querySelector(".hero .btn");if(heroButton)heroButton.textContent="استكشف الدورة";
    const closingButton=document.querySelector(".closing .btn");if(closingButton)closingButton.textContent="ابدأ رحلة التعلم";
   }
+  const navLabels=lang==="ar"?{gallery:"العودة إلى المعرض",buyer:"تجربة المشتري",story:"قصة العمل الفني"}:{gallery:"Explore Gallery",buyer:"Buyer Experience",story:"Artwork Story"};
+  document.querySelectorAll("[data-hog-nav]").forEach(el=>{const key=el.dataset.hogNav;if(navLabels[key])el.textContent=navLabels[key];});
   if(select)select.value=code;
   document.documentElement.dataset.languageReady=lang;
  }
