@@ -34,18 +34,40 @@ def expected_copy(product,code):
     key=product["permalink"]
     if product.get("content_type")=="ebook" and key in COPY:
         if code=="en": return COPY[key]["en"]["overview"]
-        if code=="ar": return COPY[key]["ar"]["overview"]
         locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
-        return locale["ebooks"][key]["overview"]
-    if code=="en": return product.get("summary","")
+        return locale.get("ebooks",{}).get(key,{}).get("overview","")
+    if code=="en":
+        return product.get("summary","")
     locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
-    product=next(x for x in CAT["products"] if x.get("permalink")==key)
     translated=locale.get("products") or {}
     aliases=[key,*(product.get("permalink_aliases") or [])]
     item=next((translated.get(alias) for alias in aliases if isinstance(translated.get(alias),dict)),None)
-    if item is None:
-        raise KeyError(f"No product translation found for {key} or aliases {aliases}")
+    if item is None: raise KeyError(f"No product translation found for {key} or aliases {aliases}")
     return item["summary"]
+
+def expected_full_copy(product,code):
+    key=product["permalink"]
+    if product.get("content_type")=="ebook" and key in COPY:
+        if code=="en": source=COPY[key]["en"]
+        else:
+            locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
+            source=locale.get("ebooks",{}).get(key,{})
+        paragraphs=[source.get("strapline",""),source.get("overview","")]
+        for field in ("explore","takeaways"):
+            values=source.get(field) or []
+            if values: paragraphs.append("\\n".join("• "+str(value) for value in values))
+        if source.get("audience"): paragraphs.append(source["audience"])
+        if source.get("cta"): paragraphs.append(source["cta"])
+        return "\\n\\n".join(value for value in paragraphs if value)
+    if code=="en":
+        from localization_source import landing_translation_fields
+        return landing_translation_fields(product).get("full_description","")
+    locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
+    translated=locale.get("products") or {}
+    aliases=[key,*(product.get("permalink_aliases") or [])]
+    item=next((translated.get(alias) for alias in aliases if isinstance(translated.get(alias),dict)),None)
+    if item is None: raise KeyError(f"No full product translation found for {key} or aliases {aliases}")
+    return item.get("full_description","")
 
 def main():
     parser=argparse.ArgumentParser(description="Targeted browser QA for Gumroad landing localization")
