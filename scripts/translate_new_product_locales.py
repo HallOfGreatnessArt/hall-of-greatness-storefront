@@ -28,7 +28,17 @@ def digest(value: object) -> str:
 def load_inputs():
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))["languages"]
-    products = [p for p in catalog["products"] if p.get("published") and p.get("permalink")]
+    report_path = ROOT / "public-gumroad-discovery-report.json"
+    report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
+    imported = report.get("new_products_imported") or []
+    # Strictly limit this automation to products discovered/imported in this run.
+    # Never bulk-backfill the existing catalogue or overwrite established translations.
+    imported_keys = {str(value).strip().lower() for value in imported if str(value).strip()}
+    products = [
+        p for p in catalog["products"]
+        if p.get("published") and p.get("permalink")
+        and str(p["permalink"]).strip().lower() in imported_keys
+    ]
     languages = [
         item for item in registry
         if item.get("code") != "en" and item.get("available") is True
@@ -57,8 +67,8 @@ def pending_for_language(products: list[dict], code: str, locale: dict) -> list[
             pending.append((product, fields))
             continue
         # Existing translations are immutable in this automatic workflow.
-        # Stale or partial entries remain hidden by the page-readiness manifest
-        # and are reported for deliberate review rather than overwritten.
+        # A pre-existing partial/stale translation is not overwritten; it is
+        # reported for review and remains hidden by the page-readiness manifest.
     return pending
 
 
@@ -71,6 +81,10 @@ def write_github_output(has_pending: bool) -> None:
 
 def main() -> int:
     products, languages = load_inputs()
+    if not products:
+        print("No newly discovered Gumroad products in this run; existing catalogue translations are untouched.")
+        write_github_output(False)
+        return 0
     pending_total = 0
     for language in languages:
         code = language["code"]
