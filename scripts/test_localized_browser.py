@@ -16,7 +16,6 @@ LOCAL_BASE = "http://127.0.0.1:8000/"
 LIVE_BASE = "https://hallofgreatnessart.github.io/hall-of-greatness-storefront/"
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
 ARABIC = json.loads((ROOT / "locales/ar.json").read_text(encoding="utf-8"))
-PRODUCT_LANGUAGES = json.loads((ROOT / "locales/product-language-availability.json").read_text(encoding="utf-8"))["products"]
 LANGUAGES = json.loads((ROOT / "locales/languages.json").read_text(encoding="utf-8"))
 ARABIC_ENTRY = next(item for item in LANGUAGES["languages"] if item["code"] == "ar")
 assert ARABIC_ENTRY["available"] is True, "Arabic must be genuinely enabled in locales/languages.json"
@@ -173,6 +172,9 @@ def test_all_product_pages(browser):
     return tested
 
 def test_published_site(browser):
+    # Read after the build step: generate_landing_pages.py regenerates this manifest
+    # from current, source-matched product translations before live QA runs.
+    product_languages = json.loads((ROOT / "locales/product-language-availability.json").read_text(encoding="utf-8"))["products"]
     page = browser.new_page(locale="en-US")
     page.on("pageerror", lambda error: print(f"LIVE PAGE ERROR: {error}"))
     page.on("requestfailed", lambda request: print(f"LIVE REQUEST FAILED: {request.url} :: {request.failure}"))
@@ -225,7 +227,7 @@ def test_published_site(browser):
             timeout=15000,
         )
         options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
-        available_languages = PRODUCT_LANGUAGES.get(slug, ["en"])
+        available_languages = product_languages.get(slug, ["en"])
         assert "en" in options, f"{slug}: English missing from published product selector: {options}"
         assert "en" in available_languages, f"{slug}: English must remain available in the product language registry"
 
