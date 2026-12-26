@@ -459,10 +459,10 @@ for path in pages:
                 if updated == raw:
                     return match.group(0)
                 tag = match.group(0)
-                tag = re.sub(r'\\sdata-hog-direct-product\\s*=\\s*(["\\\'][^"\\\']*["\\\']|[^\\s>]+)', '', tag, flags=re.I)
+                tag = re.sub(r'\sdata-hog-direct-product\s*=\s*(["\'][^"\']*["\']|[^\s>]+)', '', tag, flags=re.I)
                 return tag[:-1] + ' data-hog-direct-product="true">'
 
-            page = re.sub(r'<a\\b[^>]*\\bhref=(["\\\'])([^"\\\']+)\\1[^>]*>', mark_direct_product_link, page, flags=re.I)
+            page = re.sub(r'<a\b[^>]*\bhref=(["\'])([^"\']+)\1[^>]*>', mark_direct_product_link, page, flags=re.I)
     canonical_pattern = re.compile(
         r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>\s*',
         flags=re.I,
