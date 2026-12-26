@@ -20,8 +20,8 @@ const siteRoot=new URL("../../",pageUrl);
 
 const localeUrl=(path)=>new URL(path,siteRoot).href;
 
-// Rebuild only the product-page header. The existing language select node is
-// moved intact so its options, saved preference, event handler and dimensions remain unchanged.
+// Rebuild only the product-page header, reusing the exact gallery world-emblem
+// animation and crown artwork. The existing language selector is moved intact.
 (function buildLandingHeader(){
  const header=document.querySelector(".wrap > header");
  if(!header || !select || header.dataset.hogHeaderEnhanced==="true")return;
@@ -29,34 +29,28 @@ const localeUrl=(path)=>new URL(path,siteRoot).href;
  const oldHome=header.querySelector("a.brand");
  const languageLabel=header.querySelector(".language-label");
  if(!oldBack || !oldHome || !languageLabel)return;
- const galleryUrl=oldBack.getAttribute("href")||oldHome.getAttribute("href")||"../../index.html";
- const flags=["🇺🇸","🇬🇧","🇫🇷","🇩🇪","🇮🇹","🇪🇸","🇪🇬","🇸🇦","🇯🇵","🇨🇳","🇧🇷","🇨🇦"];
- const makeFlagRail=()=>{
-  const rail=document.createElement("div");rail.className="hog-flag-rail";rail.setAttribute("aria-hidden","true");
-  const track=document.createElement("div");track.className="hog-flag-track";
-  [...flags,...flags].forEach((flag)=>{const item=document.createElement("span");item.textContent=flag;track.appendChild(item);});
-  rail.appendChild(track);return rail;
- };
- const top=document.createElement("div");top.className="hog-header-top";
+ const galleryUrl=oldBack.getAttribute("href")||oldHome.getAttribute("href")||localeUrl("index.html");
  const identity=document.createElement("div");identity.className="hog-header-identity";
- const brand=document.createElement("a");brand.className="hog-header-brand";brand.href=galleryUrl;brand.setAttribute("aria-label","HALL OF GREATNESS home");
- const crown=document.createElement("span");crown.className="hog-header-crown";crown.textContent="♛";crown.setAttribute("aria-hidden","true");
- const wordmark=document.createElement("span");wordmark.className="hog-header-wordmark";wordmark.textContent="HALL OF GREATNESS";
- brand.append(crown,wordmark);identity.append(makeFlagRail(),brand,makeFlagRail());
- const language=document.createElement("div");language.className="hog-header-language";language.append(languageLabel,select);
- top.append(identity,language);
+ const emblemLink=document.createElement("a");emblemLink.className="hog-brand";emblemLink.href=galleryUrl;emblemLink.setAttribute("aria-label","HALL OF GREATNESS home");
+ const emblem=document.createElement("div");emblem.className="hog-emblem";emblem.dataset.hogWorldEmblem="";emblem.setAttribute("role","img");emblem.setAttribute("aria-label","Animated international flags emblem");
+ emblem.innerHTML='<div class="hog-orbit" aria-hidden="true"></div><div class="hog-core" aria-hidden="true"></div><div class="hog-emblem-glint" aria-hidden="true"></div>';
+ emblemLink.appendChild(emblem);
+ const wordmark=document.createElement("div");wordmark.className="hog-wordmark";wordmark.textContent="HALL OF GREATNESS";
+ const crown=document.createElement("div");crown.className="hog-crown-tile";crown.setAttribute("role","img");crown.setAttribute("aria-label","Golden royal crown emblem");
+ crown.innerHTML='<svg viewBox="0 0 240 240" aria-hidden="true" focusable="false"><defs><linearGradient id="hog-crown-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b5"/><stop offset=".22" stop-color="#b98532"/><stop offset=".48" stop-color="#f5d98e"/><stop offset=".72" stop-color="#94631f"/><stop offset="1" stop-color="#ffe8a1"/></linearGradient></defs><path d="M42 166 29 73l48 38 43-64 43 64 48-38-13 93z" fill="url(#hog-crown-gold)" stroke="#ffe9a5" stroke-width="5" stroke-linejoin="round"/><path d="M42 166h156l-8 25H50z" fill="url(#hog-crown-gold)" stroke="#8b5c1d" stroke-width="4"/><path d="m29 73 13 93m150 0 19-93M77 111l43-64 43 64" fill="none" stroke="#fff2c4" stroke-width="3" opacity=".8"/><circle cx="29" cy="69" r="10" fill="#f8dfa0" stroke="#9c6a24" stroke-width="3"/><circle cx="120" cy="42" r="11" fill="#f8dfa0" stroke="#9c6a24" stroke-width="3"/><circle cx="211" cy="69" r="10" fill="#f8dfa0" stroke="#9c6a24" stroke-width="3"/><path d="M68 136h104" stroke="#fff1bd" stroke-width="4" opacity=".7"/><path d="M91 150q29-18 58 0" fill="none" stroke="#8a5c20" stroke-width="3" opacity=".7"/></svg>';
+ identity.append(emblemLink,wordmark,crown);
+ const language=document.createElement("div");language.className="header-tools";language.append(languageLabel,select);
  const nav=document.createElement("nav");nav.className="hog-header-nav";nav.setAttribute("aria-label","Page navigation");
- const links=[
-  [galleryUrl,"gallery","Explore Gallery"],
-  ["#product-details","buyer","Buyer Experience"],
-  ["#full-description","story","Artwork Story"]
- ];
+ const links=[[galleryUrl,"gallery","Explore Gallery"],["#product-details","buyer","Buyer Experience"],["#full-description","story","Artwork Story"]];
  links.forEach(([href,key,label])=>{const a=document.createElement("a");a.href=href;a.dataset.hogNav=key;a.textContent=label;nav.appendChild(a);});
- header.replaceChildren(top,nav);
+ header.replaceChildren(identity,language,nav);
  header.classList.add("hog-landing-header");
  header.dataset.hogHeaderEnhanced="true";
+ // Load the same flag-sequence animation used by the public gallery.
+ if(!document.querySelector('script[data-hog-world-emblem-script]')){
+  const script=document.createElement("script");script.src=localeUrl("assets/world-emblem.js");script.defer=true;script.dataset.hogWorldEmblemScript="true";document.body.appendChild(script);
+ }
 })();
-
 
 let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0, productKeys=[permalink];
 const autoDirectionTargets=[
