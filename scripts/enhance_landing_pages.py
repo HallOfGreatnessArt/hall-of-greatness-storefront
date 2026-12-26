@@ -459,6 +459,7 @@ for path in pages:
                 if updated == raw:
                     return match.group(0)
                 tag = match.group(0)
+                tag = re.sub(r'(\bhref=["\'])[^"\']+(["\'])', lambda href: href.group(1) + html_lib.escape(updated, quote=True) + href.group(2), tag, count=1, flags=re.I)
                 tag = re.sub(r'\sdata-hog-direct-product\s*=\s*(["\'][^"\']*["\']|[^\s>]+)', '', tag, flags=re.I)
                 return tag[:-1] + ' data-hog-direct-product="true">'
 
