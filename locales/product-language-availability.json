@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "products": {
     "oubirh": [
       "en"
@@ -143,7 +143,8 @@
       "en"
     ],
     "THEAIPOWERGAME": [
-      "en"
+      "en",
+      "ar"
     ],
     "THELASTLIBRARYOFHUMANITY": [
       "en"
@@ -182,19 +183,24 @@
       "en"
     ],
     "Theaiblackbox": [
-      "en"
+      "en",
+      "ar"
     ],
     "TheHumanityTest": [
-      "en"
+      "en",
+      "ar"
     ],
     "THEALGORITHMEMPIRE": [
-      "en"
+      "en",
+      "ar"
     ],
     "THELASTJOB": [
-      "en"
+      "en",
+      "ar"
     ],
     "THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION": [
-      "en"
+      "en",
+      "ar"
     ],
     "ROOTEDINLIGHT": [
       "en"
@@ -277,5 +283,241 @@
     "AffiliateContentOperatingSystemProEdition": [
       "en"
     ]
+  },
+  "aliases": {
+    "oubirh": [],
+    "hqpird": [],
+    "wdtvt": [],
+    "THEARTOFSTILLNESS": [
+      "mxrljy"
+    ],
+    "GEOMETRYOFELEGANCE": [
+      "gusqyc"
+    ],
+    "CITIESOFTOMORROW": [
+      "aenwi"
+    ],
+    "NATURESMAJESTY": [
+      "gynmhv"
+    ],
+    "MEDITERRANEANDREAMS": [
+      "jrsgce"
+    ],
+    "SILENTHORIZONS": [
+      "ukxrmq"
+    ],
+    "GOLDENFLOW": [
+      "yhkokf"
+    ],
+    "nxkxyq": [],
+    "AShelterofLove": [
+      "mzlqxg"
+    ],
+    "etqsav": [],
+    "TheGoldenVeilofSerenity": [
+      "vwrllor"
+    ],
+    "gkwadk": [],
+    "THEGOLDENTHREADOFHUMANITY": [
+      "rglfun"
+    ],
+    "ROOTSOFTENDERNESS": [
+      "cotnkm"
+    ],
+    "AURELLE": [
+      "kaztbw"
+    ],
+    "THEARTOFINNERPEACE": [
+      "cuitvq"
+    ],
+    "SERENITY": [
+      "rabhc"
+    ],
+    "THETREETHATREFUSEDTODIE": [
+      "ycltf"
+    ],
+    "bctcdz": [],
+    "msuzc": [],
+    "THELEGACYOFGENERATIONS": [
+      "tzlsv"
+    ],
+    "TheMediterraneanMuse": [
+      "bgqxwm"
+    ],
+    "LastCryofEarth": [
+      "aedllm"
+    ],
+    "TheGoldenGaze": [
+      "smuewa"
+    ],
+    "TheQueenOfTheNile": [
+      "jzjbrg"
+    ],
+    "TheCopticSoulofEgypt": [
+      "csyqhm"
+    ],
+    "THENILESETERNALGRACE": [
+      "jvffaq"
+    ],
+    "ABONDBEYONDWORDS": [
+      "kjclzu"
+    ],
+    "xvccaj": [],
+    "EternalEgypt": [
+      "wjxgxb"
+    ],
+    "THECLOCKMAKERSDREAM": [
+      "fgdpqp"
+    ],
+    "TheFirstLight": [
+      "ngqan"
+    ],
+    "APRAYERFORTOMORROW": [
+      "wgojq"
+    ],
+    "AhlanRamadan": [
+      "gljhyf"
+    ],
+    "THECOURAGETOBEGINAGAIN": [
+      "dveiqu"
+    ],
+    "AWORLDBUILTONKINDNESS": [
+      "bqgrph"
+    ],
+    "THELASTEMBRACE": [
+      "wpottc"
+    ],
+    "THETREEOFFAITH": [
+      "lvrxre"
+    ],
+    "PLANTINGTOMORROW": [
+      "csytag"
+    ],
+    "THEBRIDGEOFHOPE": [
+      "dtgnt"
+    ],
+    "AWORLDBLESSEDWITHPEACE": [
+      "mfpenw"
+    ],
+    "THEDOOROFMERCY": [
+      "oyzmq"
+    ],
+    "THEGIFTOFANOTHERDAY": [
+      "ygyyhg"
+    ],
+    "THEWORLDWEPRAYFOR": [
+      "dovnhc"
+    ],
+    "THEAIPOWERGAME": [
+      "isbsay"
+    ],
+    "THELASTLIBRARYOFHUMANITY": [
+      "xqeqaf"
+    ],
+    "THEARCHITECTUREOFSILENCE": [
+      "auccyj"
+    ],
+    "lgrqvk": [],
+    "bdtgaq": [],
+    "THEHANDSTHATHEALTHEWORLD": [
+      "hjheeq"
+    ],
+    "WHENHUMANITYBECOMESONE": [
+      "pfpru"
+    ],
+    "THEGUARDIANSOFTOMORROW": [
+      "frjnal"
+    ],
+    "ATHOUSANDHEARTSONEHOPE": [
+      "pmfah"
+    ],
+    "THESILENTHEROES": [
+      "aaiaau"
+    ],
+    "THEBRIDGEOFATHOUSANDSOULS": [
+      "sngdim"
+    ],
+    "THELIGHTBETWEENGENERATIONS": [
+      "kmnqsqe"
+    ],
+    "wcgqob": [],
+    "Theaiblackbox": [
+      "qsznm"
+    ],
+    "TheHumanityTest": [
+      "wdwtbf"
+    ],
+    "THEALGORITHMEMPIRE": [
+      "ylxtub"
+    ],
+    "THELASTJOB": [
+      "qccitx"
+    ],
+    "THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION": [
+      "wydjxz"
+    ],
+    "ROOTEDINLIGHT": [
+      "padpwr"
+    ],
+    "THEPATHOFGRACE": [
+      "uprzbi"
+    ],
+    "WHEREHOPETAKESROOT": [
+      "kwwilq"
+    ],
+    "BEYONDTHESILENCE": [
+      "qppmkg"
+    ],
+    "WHERETHEEARTHREMEMBERS": [
+      "axwtec"
+    ],
+    "AZUREWHISPER": [
+      "mstqgf"
+    ],
+    "ALEGACYINOURHANDS": [
+      "yeyujq"
+    ],
+    "THEQUIETEMBRACE": [
+      "idekm"
+    ],
+    "THEGIFTOFLOVE": [
+      "xlyziq"
+    ],
+    "THERISEOFKINDNESS": [
+      "mpjth"
+    ],
+    "THESANCTUARYOFLOVE": [
+      "hlwczy"
+    ],
+    "THEEMBRACEOFETERNITY": [
+      "rlvhbo"
+    ],
+    "HARMONYINMOTION": [
+      "kvdyrb"
+    ],
+    "THEAWAKENINGOFGRACE": [
+      "utvkva"
+    ],
+    "THEARTOFLIFTINGEACHOTHER": [
+      "nmewgt"
+    ],
+    "THEGOLDENTHREADOFCONNECTION": [
+      "gadozo"
+    ],
+    "EMBRACEOFETERNITY": [
+      "dynbtp"
+    ],
+    "TheFinalFrontier": [
+      "bfkoa"
+    ],
+    "4KLuxuryWallpapersCustomAppIcons": [],
+    "THEROYALDIGITALEXPERIENCE": [],
+    "AIMASTERYACADEMYCourse01": [],
+    "AIMASTERYACADEMY": [],
+    "THECRIMSONGESTURE": [],
+    "pepue": [],
+    "DesertCopperTheGoldenEmbrace": [],
+    "SUNLITCOURTYARD": [],
+    "AffiliateContentOperatingSystemProEdition": []
   }
 }
