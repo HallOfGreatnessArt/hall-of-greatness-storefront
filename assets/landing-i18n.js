@@ -93,6 +93,16 @@ async function init(){
    document.querySelectorAll(".note").forEach(el=>el.textContent="دفع آمن وتسليم رقمي عبر Gumroad.");
    document.querySelectorAll(".price span").forEach(el=>el.textContent="· تنزيل رقمي");
    const setText=(selector,value)=>{const el=document.querySelector(selector);if(el)el.textContent=value;};
+   const replaceSectionHeading=(source,value)=>document.querySelectorAll(".section h2").forEach(el=>{if(el.textContent.trim()===source)el.textContent=value;});
+   const replaceSectionBody=(heading,value)=>document.querySelectorAll(".section").forEach(section=>{const h=section.querySelector("h2");if(h&&h.textContent.trim()===heading){const p=section.querySelector("p");if(p)p.textContent=value;}});
+   replaceSectionHeading("More than decoration. A feeling that stays.","أكثر من مجرد زينة؛ إحساس يبقى.");
+   replaceSectionHeading("Art that finds its place","فن يجد مكانه في مساحتك");
+   replaceSectionHeading("Digital download details","تفاصيل التنزيل الرقمي");
+   replaceSectionBody("فن يجد مكانه في مساحتك","اختيار فني يثري المنازل والمكاتب والاستوديوهات ومساحات الضيافة، ويمنح المكان طابعاً يعكس ذوقك ومعناك.");
+   replaceSectionBody("تفاصيل التنزيل الرقمي","هذا منتج رقمي. لن يتم شحن لوحة مطبوعة أو إطار مادي. راجع الملفات والمواصفات وشروط الاستخدام المرفقة بالمنتج قبل الشراء.");
+   document.querySelectorAll(".section").forEach(section=>{const h=section.querySelector("h2");if(h&&h.textContent.trim()==="Five books. One connected journey.")h.textContent="خمسة كتب، ورحلة معرفية واحدة مترابطة.";});
+   document.querySelectorAll(".section .eyebrow").forEach(el=>{if(el.textContent.trim()==="Inside this five-book collection")el.textContent="محتويات المجموعة الكاملة من خمسة كتب";});
+   document.querySelectorAll(".section p").forEach(el=>{if(el.textContent.trim().startsWith("Explore the five individual books included in this collection."))el.textContent="استكشف الكتب الخمسة المستقلة التي تضمها هذه المجموعة. يتناول كل كتاب بُعداً مختلفاً من عصر الذكاء الاصطناعي، لتشكّل معاً رحلة قراءة متكاملة.";});
    setText("#full-description .eyebrow","حكاية العمل الفني");
    setText("#full-description h2","قصة العمل كاملة");
    setText("#product-details .eyebrow","محتويات التنزيل");
