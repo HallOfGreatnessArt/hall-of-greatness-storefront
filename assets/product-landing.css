@@ -235,9 +235,6 @@ html[dir="rtl"] .closing{text-align:center}
 .hog-landing-header .hog-crown-tile{width:68px;height:68px;aspect-ratio:1;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:11px;border:1px solid #d8b66b;background:radial-gradient(circle at 50% 38%,#4a391f 0%,#211a10 58%,#11110f 100%);box-shadow:inset 0 0 0 4px #8e6b32,inset 0 0 0 6px #241b10,0 0 0 1px #f0d28c66,0 8px 22px #0008,0 0 22px #d8b66b22}
 .hog-landing-header .hog-crown-tile:before{content:"";position:absolute;inset:6px;border:1px solid #d8b66b66;border-radius:7px;pointer-events:none}
 .hog-landing-header .hog-crown-tile svg{width:78%;height:78%;filter:drop-shadow(0 5px 7px #000b)}
-.hog-landing-header .hog-header-language{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:8px;margin:0}
-.hog-landing-header .language-label{display:none}
-.hog-landing-header #hog-page-language{width:190px;max-width:190px;min-height:40px;height:40px;padding:9px 30px 9px 11px;border-radius:3px;font-size:13px}
 .hog-landing-header .hog-header-nav{width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 10px}
 .hog-landing-header .hog-header-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 14px;border:1px solid #806438;border-radius:3px;background:linear-gradient(180deg,#292217,#19150f);color:#ead8b5;text-decoration:none;font:12px/1.3 Georgia,serif;letter-spacing:.25px}
 .hog-landing-header .hog-header-nav a:hover{border-color:var(--gold);background:#352a18}
@@ -250,8 +247,6 @@ html[dir="rtl"] .closing{text-align:center}
  .hog-landing-header .hog-wordmark{font-size:clamp(14px,4.2vw,19px);letter-spacing:clamp(.5px,.4vw,1.8px)}
  .hog-landing-header .hog-crown-tile{width:clamp(52px,16vw,66px);height:clamp(52px,16vw,66px);border-radius:9px}
  .hog-landing-header .hog-crown-tile:before{inset:5px}
- .hog-landing-header .hog-header-language{justify-content:flex-start}
- .hog-landing-header #hog-page-language{width:190px;max-width:190px;min-height:40px;height:40px}
  .hog-landing-header .hog-header-nav{gap:7px}
  .hog-landing-header .hog-header-nav a{min-height:38px;padding:7px 10px;font-size:11px}
 }
