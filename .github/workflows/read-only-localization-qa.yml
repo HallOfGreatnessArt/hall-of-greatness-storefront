@@ -40,12 +40,12 @@ on:
         description: "Product permalink for targeted landing QA"
         required: false
         type: string
-        default: oubirh
+        default: NATURESMAJESTY
       language:
         description: "Language code for targeted landing QA"
         required: false
         type: string
-        default: en
+        default: zh-CN
 
 permissions:
   contents: read
@@ -97,7 +97,7 @@ jobs:
       - name: Generate one artwork product page locally (no Gumroad API or token)
         if: github.event_name != 'workflow_dispatch' || inputs.suite == 'full'
         env:
-          PREVIEW_PERMALINK: oubirh
+          PREVIEW_PERMALINK: NATURESMAJESTY
         run: python scripts/refresh_gumroad_landing_pages.py --local-only
 
       - name: Generate selected Gumroad landing page for isolated QA
