@@ -8,6 +8,8 @@ on:
       - "index.html"
       - "catalog-data.json"
       - "landing/**"
+      - "assets/**"
+      - "locales/**"
       - "scripts/**"
       - ".github/workflows/seo-validation.yml"
   pull_request:
@@ -17,6 +19,8 @@ on:
       - "index.html"
       - "catalog-data.json"
       - "landing/**"
+      - "assets/**"
+      - "locales/**"
       - "scripts/**"
       - ".github/workflows/seo-validation.yml"
 
@@ -30,6 +34,10 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Validate landing-page JavaScript syntax
+        run: node --check assets/landing-i18n.js
+
       - name: Generate landing pages and sitemap
         run: |
           set -euo pipefail

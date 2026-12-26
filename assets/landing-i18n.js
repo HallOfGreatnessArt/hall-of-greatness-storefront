@@ -59,6 +59,7 @@ async function init(){
   registry=[{code:"en",name:"English",rtl:false,available:true}];
  }
  if(select)select.innerHTML='<option value="auto">🌐 Automatic language</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
+ document.documentElement.dataset.languageSelectorReady="true";
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
@@ -79,11 +80,11 @@ async function init(){
    (ebookCopy.takeaways||[]).length?(ebookCopy.takeaways||[]).map(value=>"• "+value).join("\n"):"",
    ebookCopy.audience,ebookCopy.cta
   ].filter(Boolean).join("\n\n"):"";
-  const p=Object.keys(productCopy).length?productCopy:(Object.keys(ebookCopy).length?{
+  const p=body.dataset.contentType==="ebook"&&Object.keys(ebookCopy).length?{
    title:ebookCopy.title,title_ar:ebookCopy.title,subtitle:ebookCopy.subtitle,
    summary:ebookCopy.overview,full_description:ebookDescription,
    product_details:{format:ebookCopy.format,structure:ebookCopy.structure,delivery:ebookCopy.delivery}
-  }:{});
+  }:{};
   const ui=data.ui||{};
   const setText=(selector,value)=>{const el=document.querySelector(selector);if(el&&value)el.textContent=value;};
   if(lang==="ar"){
@@ -177,7 +178,12 @@ async function init(){
   applyUi("#product-details .eyebrow","landingDetails");
   applyUi("#product-details h2","landingDetailsHeading");
   applyUi(".closing h2","landingPurchaseHeading");
+  // Product-type copy has higher priority than generic landing-page UI copy.
+  // Keep the e-book/course CTA after generic UI labels are applied.
+  if(lang==="ar" && body.dataset.contentType==="ebook")setText(".closing h2","افتح آفاقاً جديدة بالمعرفة");
+  if(lang==="ar" && body.dataset.contentType==="course")setText(".closing h2","ابدأ خطوتك التالية في التعلم");
   if(select)select.value=code;
+  document.documentElement.dataset.languageReady=lang;
  }
  const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");
  if(select)select.addEventListener("change",()=>{const v=select.value;try{if(v==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",v)}catch(e){}apply(v);});

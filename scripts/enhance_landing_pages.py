@@ -3,6 +3,7 @@
 
 The catalogue cover is never cropped, stretched, or duplicated as two different mockups.
 """
+import hashlib
 import html
 import json
 import re
@@ -221,8 +222,21 @@ for path in pages:
             page = page.replace('<section class="closing"', section + '<section class="closing"', 1)
     # Repair pages produced by older enhancer versions that emitted a literal \\n.
     page = page.replace("</script>\\n</body>", "</script>\n</body>")
+    locale_asset = ROOT / "assets" / "landing-i18n.js"
+    locale_version = hashlib.sha256(locale_asset.read_bytes()).hexdigest()[:12]
+    locale_script = f'<script src="../../assets/landing-i18n.js?v={locale_version}" defer></script>'
     if 'landing-i18n.js' not in page:
-        page = page.replace("</body>", '<script src="../../assets/landing-i18n.js" defer></script>\n</body>', 1)
+        page = page.replace("</body>", locale_script + "\n</body>", 1)
+    else:
+        page, replaced = re.subn(
+            r'<script\b[^>]*src=["\'][^"\']*assets/landing-i18n\.js(?:\?[^"\']*)?["\'][^>]*></script>',
+            locale_script,
+            page,
+            count=1,
+            flags=re.I,
+        )
+        if not replaced:
+            raise RuntimeError("Could not version the existing product landing localization script tag.")
     if "</style>" in page:
         if ".product-experience" not in page:
             page = page.replace("</style>", "\n/* Product-category learning and reading modules */\n.product-experience{margin:30px 0;padding:28px;border:1px solid var(--line);background:linear-gradient(135deg,#1d2422,#171b19)}\n.ebook-experience{border-color:#398d88;background:linear-gradient(135deg,#132f30,#171d1d)}\n.course-experience{border-color:#8762b5;background:linear-gradient(135deg,#2a2038,#191720)}\n.experience-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}\n.experience-points>div{padding:16px;border:1px solid #ffffff22;background:#ffffff08}\n.experience-points strong{display:block;color:#b8e8e2;font:600 15px Georgia;margin-bottom:8px}\n.course-experience .experience-points strong{color:#dfcaff}\n.experience-points p{font:14px/1.7 Arial,sans-serif!important;margin:0}\n.digital-delivery{border-left:3px solid #398d88;padding-left:22px}\n.course-experience~.digital-delivery{border-left-color:#8762b5}\n@media(max-width:760px){.product-experience{padding:18px}.experience-points{grid-template-columns:1fr}.digital-delivery{padding-left:16px}}\n" + "\n</style>", 1)
