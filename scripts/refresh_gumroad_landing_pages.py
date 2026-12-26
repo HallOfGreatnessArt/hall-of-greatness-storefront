@@ -64,6 +64,17 @@ if LOCAL_ONLY:
         raise SystemExit(f"Local preview requires exactly one published product; found {len(products)} for {PREVIEW_PERMALINK!r}.")
 groups={}
 for p in products: groups.setdefault(p.get("content_type",""),[]).append(p)
+def matching_product_translation(locale, product, expected_hash):
+    """Resolve canonical Gumroad permalinks and retained legacy aliases safely."""
+    translated = locale.get("products") or {}
+    keys = [product.get("permalink"), *(product.get("permalink_aliases") or [])]
+    for key in dict.fromkeys(str(value).strip() for value in keys if value):
+        item = translated.get(key)
+        if isinstance(item, dict) and item.get("_source_hash") == expected_hash:
+            return item
+    return {}
+
+
 def translations(p):
     key=p["permalink"]
     fields={k:p.get(k) for k in ("summary","full_description","category") if p.get(k)}
@@ -104,8 +115,8 @@ def translations(p):
             if not translation_text_is_safe(translated["full_description"],min_length=40): continue
             out[code]={**translated,"ui":localized_ui}
             continue
-        item=(loc.get("products") or {}).get(key,{})
-        if item.get("_source_hash")!=expected: continue
+        item=matching_product_translation(loc,p,expected)
+        if not item: continue
         summary=item.get("summary","")
         if not translation_text_is_safe(summary,min_length=20): continue
         full=clean_page_copy(item.get("full_description",""))

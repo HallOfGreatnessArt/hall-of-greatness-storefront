@@ -39,7 +39,13 @@ def expected_copy(product,code):
         return locale["ebooks"][key]["overview"]
     if code=="en": return product.get("summary","")
     locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
-    return locale["products"][key]["summary"]
+    product=next(x for x in CAT["products"] if x.get("permalink")==key)
+    translated=locale.get("products") or {}
+    aliases=[key,*(product.get("permalink_aliases") or [])]
+    item=next((translated.get(alias) for alias in aliases if isinstance(translated.get(alias),dict)),None)
+    if item is None:
+        raise KeyError(f"No product translation found for {key} or aliases {aliases}")
+    return item["summary"]
 
 def main():
     parser=argparse.ArgumentParser(description="Targeted browser QA for Gumroad landing localization")
@@ -47,7 +53,7 @@ def main():
     parser.add_argument("--language", help="Optional single language code; omit to test every available language")
     args=parser.parse_args()
     products=[]
-    permalinks=[args.product] if args.product else ["oubirh"]
+    permalinks=[args.product] if args.product else ["NATURESMAJESTY"]
     for permalink in permalinks:
         product=next(x for x in CAT["products"] if x.get("permalink")==permalink)
         products.append(product)
