@@ -20,33 +20,18 @@ const siteRoot=new URL("../../",pageUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
 
 let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0;
-function detectTranslatedArabicDirection(){
- const root=document.documentElement;
- const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- let sample="",node;
- while((node=walker.nextNode())){
-  const parent=node.parentElement;
-  if(parent&&parent.closest("script,style,select,option,svg,noscript"))continue;
-  sample+=" "+(node.nodeValue||"");
- }
- const arabic=(sample.match(/[؀-ۿ]/g)||[]).length;
- const letters=(sample.match(/[A-Za-z؀-ۿ]/g)||[]).length;
- const isArabicTranslation=arabic>=12&&arabic/Math.max(letters,1)>=0.18;
- if(isArabicTranslation){
-  root.dir="rtl";
-  root.lang="ar";
-  root.dataset.hogAutoDirection="rtl";
- }else if(root.dataset.hogAutoDirection==="rtl"){
-  delete root.dataset.hogAutoDirection;
-  const selected=select&&select.value!=="auto"?registry.find(x=>x.code===select.value):null;
-  const language=selected||registry.find(x=>x.code==="en");
-  root.dir=language&&language.rtl?"rtl":"ltr";
-  root.lang=language?language.code:"en";
- }
-}
-const directionObserver=new MutationObserver(()=>detectTranslatedArabicDirection());
-directionObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
-detectTranslatedArabicDirection();
+const autoDirectionTargets=[
+ ".hero h1",".hero .sub",".hero .desc",".hero-copy",
+ ".section h2",".section p",".contents",".contents li",
+ ".feature",".feature strong",".feature span",
+ ".detail",".detail strong",".experience-points",
+ ".experience-points strong",".experience-points p",
+ ".purchase-chip",".print-step",".print-step b",".print-step p",
+ ".digital-reminder",".note",".price",".eyebrow",
+ "[data-hog-title]","[data-hog-summary]",
+ "[data-hog-full-description]","[data-hog-product-details]"
+].join(",");
+document.querySelectorAll(autoDirectionTargets).forEach(el=>el.setAttribute("dir","auto"));
 async function init(){
  try{
   const [languageResponse, availabilityResponse]=await Promise.all([
@@ -70,9 +55,7 @@ async function init(){
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
   const version=++applyVersion;
-  const lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");
-  if(select)select.value=code;
-  let data={};
+  const lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");let data={};
   if(lang!=="en"){try{const r=await fetch(localeUrl("locales/"+encodeURIComponent(lang)+".json"),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale:",e);}}
   if(version!==applyVersion)return;
   const restoreSelectors=[".eyebrow",".section h2",".section p","[data-hog-full-description]","[data-hog-product-details]","[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];
@@ -143,13 +126,13 @@ async function init(){
   document.documentElement.lang=lang;
   const rtl=(registry.find(x=>x.code===lang)||{}).rtl||false;
   document.documentElement.dir=rtl?"rtl":"ltr";
-  detectTranslatedArabicDirection();
   if(p.summary){document.querySelectorAll("[data-hog-summary]").forEach(el=>el.textContent=p.summary);}
   if(p.category){document.querySelectorAll("[data-hog-category]").forEach(el=>el.textContent=p.category);}
   if(p.full_description){const box=document.querySelector("[data-hog-full-description]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());p.full_description.split(/\n\s*\n/).filter(Boolean).forEach(t=>{const el=document.createElement("p");el.textContent=t;box.appendChild(el);});}}
   if(p.product_details){const box=document.querySelector("[data-hog-product-details]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());const labels=lang==="ar"?{files_included:"الملفات المرفقة",product_type:"نوع المنتج",delivery:"التسليم",physical_item:"المنتج المادي",printing:"الطباعة",usage:"الاستخدام والترخيص",bundle_item_count:"محتويات المجموعة"}:{};Object.entries(p.product_details).forEach(([k,v])=>{if(!v)return;const el=document.createElement("p"),strong=document.createElement("strong");strong.textContent=(labels[k]||k.replace(/_/g," "))+": ";el.append(strong,document.createTextNode(v));box.appendChild(el);});}}
   if(lang==="ar" && body.dataset.contentType==="ebook"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="كتاب إلكتروني · HALL OF GREATNESS";}
   if(lang==="ar" && body.dataset.contentType==="course"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="دورة تعليمية · HALL OF GREATNESS";}
+  if(select)select.value=code;
  }
  const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");await apply(initial);
  if(select)select.addEventListener("change",()=>{const v=select.value;try{if(v==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",v)}catch(e){}apply(v);});
