@@ -179,3 +179,36 @@ html[dir="rtl"] .closing{text-align:center}
  text-align:start;
 }
 #hog-page-language { direction:auto; text-align:start; }
+
+
+/* HALL OF GREATNESS — refined product landing-page header only */
+.hog-landing-header{display:flex;flex-direction:column;align-items:stretch;gap:14px;padding:16px 0 18px}
+.hog-header-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px}
+.hog-header-identity{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,22px);min-width:0}
+.hog-header-brand{display:inline-flex;align-items:center;justify-content:center;gap:10px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.hog-header-crown{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #8e6d3c;border-radius:50%;background:radial-gradient(circle at 35% 25%,#5a4829,#17130d 72%);color:#f1d18b;font:42px/1 Georgia,serif;text-shadow:0 2px 12px #d5a84d88;box-shadow:0 0 22px #d5a84d22,inset 0 0 12px #d5a84d18}
+.hog-header-wordmark{font:clamp(15px,2vw,23px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:clamp(1.5px,.35vw,4px);color:#f3e7cc;text-shadow:0 2px 14px #d5a84d30}
+.hog-flag-rail{width:clamp(46px,10vw,130px);overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+.hog-flag-track{display:flex;align-items:center;gap:13px;width:max-content;animation:hogFlagDrift 30s linear infinite}
+.hog-flag-track span{font:clamp(17px,2.3vw,25px)/1 "Apple Color Emoji","Segoe UI Emoji",sans-serif;filter:drop-shadow(0 2px 3px #0008)}
+@keyframes hogFlagDrift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hog-header-language{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.hog-header-language .language-label{margin:0;white-space:nowrap}
+.hog-header-nav{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.hog-header-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 17px;border:1px solid #806438;border-radius:4px;background:linear-gradient(180deg,#292217,#19150f);color:#ead8b5;text-decoration:none;font:12px/1.3 Georgia,serif;letter-spacing:.35px;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.hog-header-nav a:hover{border-color:var(--gold);background:#352a18;transform:translateY(-1px)}
+.hog-header-nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:760px){
+ .hog-landing-header{gap:12px;padding:13px 0 15px}
+ .hog-header-top{grid-template-columns:1fr;gap:10px}
+ .hog-header-identity{gap:8px}
+ .hog-header-crown{width:40px;height:40px;font-size:35px;flex:0 0 40px}
+ .hog-header-wordmark{font-size:clamp(14px,4vw,18px);letter-spacing:1.5px}
+ .hog-flag-rail{width:clamp(35px,9vw,64px)}
+ .hog-flag-track{gap:9px}
+ .hog-header-language{justify-content:center}
+ .hog-header-language #hog-page-language{max-width:190px}
+ .hog-header-nav{gap:7px}
+ .hog-header-nav a{min-height:38px;padding:7px 11px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.hog-flag-track{animation:none}}
