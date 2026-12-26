@@ -32,7 +32,7 @@ def normalize_cta(value):
 
 def expected_copy(product,code):
     key=product["permalink"]
-    if product.get("content_type")=="ebook":
+    if product.get("content_type")=="ebook" and key in COPY:
         if code=="en": return COPY[key]["en"]["overview"]
         if code=="ar": return COPY[key]["ar"]["overview"]
         locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
@@ -51,11 +51,15 @@ def main():
     parser=argparse.ArgumentParser(description="Targeted browser QA for Gumroad landing localization")
     parser.add_argument("--product", help="Optional single product permalink")
     parser.add_argument("--language", help="Optional single language code; omit to test every available language")
+    parser.add_argument("--require-language", action="append", default=[], help="Fail unless this language is available for the selected product; may be repeated.")
+    parser.add_argument("--url", help="Test a published Gumroad landing URL instead of the local generated file.")
     args=parser.parse_args()
     products=[]
-    permalinks=[args.product] if args.product else ["NATURESMAJESTY"]
+    permalinks=[args.product] if args.product else ["wydjxz"]
     for permalink in permalinks:
-        product=next(x for x in CAT["products"] if x.get("permalink")==permalink)
+        product=next((x for x in CAT["products"] if permalink.casefold() in {str(v).casefold() for v in [x.get("permalink"),x.get("product_id"),*(x.get("permalink_aliases") or [])] if v}),None)
+        if product is None:
+            raise SystemExit(f"No catalogue product matches permalink, alias, or ID {permalink!r}")
         products.append(product)
     with sync_playwright() as p:
         browser=p.chromium.launch()
@@ -64,13 +68,15 @@ def main():
             page=browser.new_page(viewport={"width":1440,"height":1000})
             errors=[]
             page.on("pageerror",lambda exc:errors.append(str(exc)))
-            page.goto(f"{BASE}/{slug}/landing.html",wait_until="networkidle")
+            page.goto(args.url or f"{BASE}/{slug}/landing.html",wait_until="networkidle")
             page.locator("#lang").wait_for()
             options=page.locator("#lang option").evaluate_all("(nodes)=>nodes.map(x=>x.value)")
             available_data_codes=page.evaluate("()=>Object.keys(DATA.translations||{})")
             offered_codes=[code for code in options if code!="auto"]
             check("en" in offered_codes,f"{product['permalink']}: English missing: {options}")
             check(set(offered_codes)==set(available_data_codes),f"{product['permalink']}: language selector does not match available product translations: options={offered_codes}, data={available_data_codes}")
+            missing_required=sorted(set(args.require_language)-set(options))
+            check(not missing_required,f"{product['permalink']}: required product languages are missing: {missing_required}; offered={options}")
             selected_codes=[args.language] if args.language else [code for code in options if code!="auto"]
             for code in selected_codes:
                 check(code in options, f"{product['permalink']}: requested language {code} is not offered; options={options}")
@@ -96,7 +102,18 @@ def main():
                 check(normalize(actual)==normalize(expected),f"{product['permalink']}/{code}: product summary differs from gallery locale source after whitespace normalization")
                 check(len(actual.strip())>=20 and actual.strip() not in (".","..","..."),f"{product['permalink']}/{code}: placeholder summary leaked")
                 check("nnnnnn" not in page.locator("body").inner_text().lower(),f"{product['permalink']}/{code}: repeated-character corruption leaked")
+                if "THE AI AGE" in product.get("name","").upper():
+                    if code=="bn":
+                        check(any(term in expected for term in ("এআই","কৃত্রিম বুদ্ধিমত্তা","AI")) and "বই" in expected,
+                              f"{product['permalink']}/{code}: Bengali summary is not semantically about the AI book collection")
+                    if code=="ar":
+                        check(any(term in expected for term in ("الذكاء الاصطناعي","ذكاء اصطناعي")) and "كتب" in expected,
+                              f"{product['permalink']}/{code}: Arabic summary is not semantically about the AI book collection")
                 description_text=(page.locator("#fullDescription").text_content() or "").strip()
+                expected_full=expected_full_copy(product,code).strip()
+                check(bool(expected_full),f"{product['permalink']}/{code}: locale source has no full product description")
+                check(" ".join(description_text.split())==" ".join(expected_full.split()),
+                      f"{product['permalink']}/{code}: rendered full description differs from the locale source")
                 description_lines=[line.strip() for line in description_text.splitlines() if line.strip()]
                 check(bool(description_lines),f"{product['permalink']}/{code}: full product description is empty")
                 check(description_lines[0].casefold() not in ("share","compartir","partager","поделиться"),f"{product['permalink']}/{code}: Gumroad Share control leaked into description")
