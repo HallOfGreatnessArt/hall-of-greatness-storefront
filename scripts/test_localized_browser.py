@@ -129,12 +129,18 @@ def test_all_product_pages(browser):
 
         # The generated selector is the source of truth for languages genuinely
         # available to this product. Never require or fabricate a missing locale.
-        locale_product = (ARABIC.get("products") or {}).get(slug) or (ARABIC.get("ebooks") or {}).get(slug)
+        locale_keys = [slug, *(product.get("permalink_aliases") or [])]
+        locale_section = "ebooks" if content_type == "ebook" else "products"
+        locale_dictionary = ARABIC.get(locale_section) or {}
+        locale_product = next(
+            (locale_dictionary.get(key) for key in locale_keys if isinstance(locale_dictionary.get(key), dict)),
+            None,
+        )
         if "ar" not in product_options:
             print(f"NO ARABIC PRODUCT LOCALE: {slug}; verified the English page only.")
             tested += 1
             continue
-        assert locale_product, f"{slug}: Arabic is offered by the selector but no matching locale entry exists"
+        assert locale_product, f"{slug}: Arabic is offered by the selector but no matching canonical/legacy {locale_section} entry exists"
         expected_title = locale_product.get("title_ar") or locale_product.get("title")
         assert expected_title, f"{slug}: Arabic selector is enabled but the locale has no approved title field"
         page.select_option("#hog-page-language", "ar")
@@ -231,9 +237,15 @@ def test_published_site(browser):
         assert "en" in options, f"{slug}: English missing from published product selector: {options}"
         assert "en" in available_languages, f"{slug}: English must remain available in the product language registry"
 
-        locale_product = ARABIC["products"].get(slug)
+        locale_keys = [slug, *(product.get("permalink_aliases") or [])]
+        locale_section = "ebooks" if product.get("content_type") == "ebook" else "products"
+        locale_dictionary = ARABIC.get(locale_section) or {}
+        locale_product = next(
+            (locale_dictionary.get(key) for key in locale_keys if isinstance(locale_dictionary.get(key), dict)),
+            None,
+        )
         if "ar" in available_languages:
-            assert locale_product, f"{slug}: Arabic is enabled in the product registry but no Arabic product content exists"
+            assert locale_product, f"{slug}: Arabic is enabled in the product registry but no Arabic canonical/legacy {locale_section} content exists"
             assert "ar" in options, f"{slug}: Arabic is enabled but missing from published product selector: {options}"
         else:
             assert "ar" not in options, f"{slug}: Arabic is exposed although the product registry does not enable it: {options}"
@@ -258,7 +270,7 @@ def test_published_site(browser):
             continue
         page.select_option("#hog-page-language", "ar")
         wait_language(page, "ar", "rtl")
-        expected_title = locale_product["title_ar"]
+        expected_title = locale_product.get("title_ar") or locale_product.get("title")
         actual_title = page.locator("[data-hog-title]").inner_text().strip()
         assert actual_title == expected_title, f"{slug}: expected Arabic title {expected_title!r}, got {actual_title!r}"
         description = page.locator("[data-hog-full-description]").inner_text().strip()
