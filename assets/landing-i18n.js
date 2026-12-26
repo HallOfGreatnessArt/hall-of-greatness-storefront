@@ -19,7 +19,7 @@ const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
 const siteRoot=new URL("../../",pageUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
 
-let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0;
+let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0, productKeys=[permalink];
 const autoDirectionTargets=[
  ".hero h1",".hero .sub",".hero .desc",".hero-copy",
  ".section h2",".section p",".contents",".contents li",
@@ -51,6 +51,7 @@ async function init(){
   const manifest=await availabilityResponse.json();
   const availableCodes=new Set((manifest.products||{})[permalink]||["en"]);
   availableCodes.add("en");
+  productKeys=[permalink,...((manifest.aliases||{})[permalink]||[])].filter((value,index,array)=>value&&array.indexOf(value)===index);
   registry=allLanguages.filter(x=>x.code==="en"||x.available!==false&&availableCodes.has(x.code));
   if(!registry.some(x=>x.code==="en"))registry.unshift({code:"en",name:"English",rtl:false,available:true});
  }catch(e){
@@ -69,10 +70,24 @@ async function init(){
   restoreSelectors.forEach(selector=>document.querySelectorAll(selector).forEach(el=>{if(el.dataset.hogDefaultHtml===undefined)el.dataset.hogDefaultHtml=el.innerHTML;el.innerHTML=el.dataset.hogDefaultHtml;}));
   if(document.documentElement.dataset.hogDefaultTitle===undefined)document.documentElement.dataset.hogDefaultTitle=document.title;
   document.title=document.documentElement.dataset.hogDefaultTitle;
-  const p=(data.products||{})[permalink]||{};
-  const setText=(selector,value)=>{const el=document.querySelector(selector);if(el)el.textContent=value;};
+  const findByProductKey=(section)=>{const source=section||{};for(const key of productKeys){if(source[key]&&typeof source[key]==="object")return source[key];}return {};};
+  const productCopy=findByProductKey(data.products);
+  const ebookCopy=body.dataset.contentType==="ebook"?findByProductKey(data.ebooks):{};
+  const ebookDescription=ebookCopy&&ebookCopy.overview?[
+   ebookCopy.strapline,ebookCopy.overview,
+   (ebookCopy.explore||[]).length?(ebookCopy.explore||[]).map(value=>"• "+value).join("\n"):"",
+   (ebookCopy.takeaways||[]).length?(ebookCopy.takeaways||[]).map(value=>"• "+value).join("\n"):"",
+   ebookCopy.audience,ebookCopy.cta
+  ].filter(Boolean).join("\n\n"):"";
+  const p=Object.keys(productCopy).length?productCopy:(Object.keys(ebookCopy).length?{
+   title:ebookCopy.title,title_ar:ebookCopy.title,subtitle:ebookCopy.subtitle,
+   summary:ebookCopy.overview,full_description:ebookDescription,
+   product_details:{format:ebookCopy.format,structure:ebookCopy.structure,delivery:ebookCopy.delivery}
+  }:{});
+  const ui=data.ui||{};
+  const setText=(selector,value)=>{const el=document.querySelector(selector);if(el&&value)el.textContent=value;};
   if(lang==="ar"){
-   if(p.title_ar){const h=document.querySelector("[data-hog-title]");if(h)h.textContent=p.title_ar;document.title=p.title_ar+" | HALL OF GREATNESS";}
+   if(p.title_ar||p.title){const localizedTitle=p.title_ar||p.title;const h=document.querySelector("[data-hog-title]");if(h)h.textContent=localizedTitle;document.title=localizedTitle+" | HALL OF GREATNESS";}
    const sub=document.querySelector("[data-hog-subtitle]");if(sub)sub.textContent="عمل فني رقمي أصيل من HALL OF GREATNESS";
    document.querySelectorAll(".hero .btn,.closing .btn").forEach((el,i)=>el.textContent=i===0?"استكشف واحصل على العمل الفني":"احصل على العمل الفني");
    document.querySelectorAll(".note").forEach(el=>el.textContent="دفع آمن وتسليم رقمي عبر Gumroad.");
@@ -137,9 +152,21 @@ async function init(){
   if(p.summary){document.querySelectorAll("[data-hog-summary]").forEach(el=>el.textContent=p.summary);}
   if(p.category){document.querySelectorAll("[data-hog-category]").forEach(el=>el.textContent=p.category);}
   if(p.full_description){const box=document.querySelector("[data-hog-full-description]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());p.full_description.split(/\n\s*\n/).filter(Boolean).forEach(t=>{const el=document.createElement("p");el.textContent=t;box.appendChild(el);});}}
-  if(p.product_details){const box=document.querySelector("[data-hog-product-details]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());const labels=lang==="ar"?{files_included:"الملفات المرفقة",product_type:"نوع المنتج",delivery:"التسليم",physical_item:"المنتج المادي",printing:"الطباعة",usage:"الاستخدام والترخيص",bundle_item_count:"محتويات المجموعة"}:{};Object.entries(p.product_details).forEach(([k,v])=>{if(!v)return;const el=document.createElement("p"),strong=document.createElement("strong");strong.textContent=(labels[k]||k.replace(/_/g," "))+": ";el.append(strong,document.createTextNode(v));box.appendChild(el);});}}
+  if(p.product_details){const box=document.querySelector("[data-hog-product-details]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());const detailUiKeys={files_included:"landingDetailFiles",product_type:"landingDetailProductType",delivery:"landingDetailDelivery",physical_item:"landingDetailPhysical",printing:"landingDetailPrinting",usage:"landingDetailUsage",bundle_item_count:"landingDetailCollection",format:"landingMetaFormat",structure:"landingMetaStructure"};const arabicLabels={files_included:"الملفات المرفقة",product_type:"نوع المنتج",delivery:"التسليم",physical_item:"المنتج المادي",printing:"الطباعة",usage:"الاستخدام والترخيص",bundle_item_count:"محتويات المجموعة",format:"الصيغة",structure:"البنية"};Object.entries(p.product_details).forEach(([k,v])=>{if(!v)return;const el=document.createElement("p"),strong=document.createElement("strong");strong.textContent=(ui[detailUiKeys[k]]||(lang==="ar"?arabicLabels[k]:null)||k.replace(/_/g," "))+": ";el.append(strong,document.createTextNode(v));box.appendChild(el);});}}
+  if(p.title||p.title_ar){const localizedTitle=p.title_ar||p.title;const heading=document.querySelector("[data-hog-title]");if(heading)heading.textContent=localizedTitle;document.title=localizedTitle+" | HALL OF GREATNESS";}
+  if(p.subtitle){const subtitle=document.querySelector("[data-hog-subtitle]");if(subtitle)subtitle.textContent=p.subtitle;}
   if(lang==="ar" && body.dataset.contentType==="ebook"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="كتاب إلكتروني · HALL OF GREATNESS";}
   if(lang==="ar" && body.dataset.contentType==="course"){const cat=document.querySelector("[data-hog-category]");if(cat)cat.textContent="دورة تعليمية · HALL OF GREATNESS";}
+  const applyUi=(selector,key)=>{if(ui[key])document.querySelectorAll(selector).forEach(el=>el.textContent=ui[key]);};
+  applyUi(".language-label","landingLanguage");
+  applyUi(".hero .btn","landingBuy");
+  applyUi(".closing .btn","landingBuy");
+  applyUi(".note","landingDelivery");
+  applyUi("#full-description .eyebrow","landingStory");
+  applyUi("#full-description h2","landingStoryHeading");
+  applyUi("#product-details .eyebrow","landingDetails");
+  applyUi("#product-details h2","landingDetailsHeading");
+  applyUi(".closing h2","landingPurchaseHeading");
   if(select)select.value=code;
  }
  const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");
