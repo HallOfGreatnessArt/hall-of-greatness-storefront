@@ -173,3 +173,9 @@ html[dir="rtl"] .language-label{margin-left:0;margin-right:auto}
 html[dir="rtl"] #hog-page-language{direction:rtl;text-align:right}
 html[dir="rtl"] .btn{direction:rtl}
 html[dir="rtl"] .closing{text-align:center}
+
+/* Let each text block follow its first strong character (Arabic RTL, English LTR). */
+:is(.hero h1,.hero .sub,.hero .desc,.hero-copy,.section h2,.section p,.contents,.contents li,.feature,.feature strong,.feature span,.detail,.detail strong,.experience-points,.experience-points strong,.experience-points p,.purchase-chip,.print-step,.print-step b,.print-step p,.digital-reminder,.note,.price,.eyebrow,[data-hog-title],[data-hog-summary],[data-hog-full-description],[data-hog-product-details]) {
+ text-align:start;
+}
+#hog-page-language { direction:auto; text-align:start; }

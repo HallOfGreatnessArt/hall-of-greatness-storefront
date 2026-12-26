@@ -18,7 +18,20 @@ const canonical=document.querySelector('link[rel="canonical"]');
 const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
 const siteRoot=new URL("../../",pageUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
+
 let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0;
+const autoDirectionTargets=[
+ ".hero h1",".hero .sub",".hero .desc",".hero-copy",
+ ".section h2",".section p",".contents",".contents li",
+ ".feature",".feature strong",".feature span",
+ ".detail",".detail strong",".experience-points",
+ ".experience-points strong",".experience-points p",
+ ".purchase-chip",".print-step",".print-step b",".print-step p",
+ ".digital-reminder",".note",".price",".eyebrow",
+ "[data-hog-title]","[data-hog-summary]",
+ "[data-hog-full-description]","[data-hog-product-details]"
+].join(",");
+document.querySelectorAll(autoDirectionTargets).forEach(el=>el.setAttribute("dir","auto"));
 async function init(){
  try{
   const [languageResponse, availabilityResponse]=await Promise.all([
@@ -37,7 +50,7 @@ async function init(){
   console.warn("HALL OF GREATNESS product locale manifest unavailable; exposing English only to avoid unsupported translations.",e);
   registry=[{code:"en",name:"English",rtl:false,available:true}];
  }
- if(select)select.innerHTML='<option value="auto">🌐 Auto</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
+ if(select)select.innerHTML='<option value="auto">🌐 Automatic language</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
