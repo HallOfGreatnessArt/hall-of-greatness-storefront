@@ -112,10 +112,38 @@ def test_all_product_pages(browser):
         slug = product["permalink"]
         landing_slug = product["landing_slug"]
         page.goto(LOCAL_BASE + "landing/" + landing_slug + "/", wait_until="domcontentloaded")
+        page_errors = []
+        failed_requests = []
+        page.on("pageerror", lambda exc: page_errors.append(str(exc)))
+        page.on("requestfailed", lambda request: failed_requests.append({
+            "url": request.url,
+            "failure": request.failure,
+        }))
+        response = page.goto(LOCAL_BASE + "landing/" + landing_slug + "/", wait_until="domcontentloaded")
+        assert response and response.status == 200, f"{slug}: local landing page failed to load"
         selector = page.locator("#hog-page-language")
         selector.wait_for()
-        page.wait_for_function("Array.from(document.querySelector('#hog-page-language').options).some(option => option.value === 'en')")
-        product_options = page.locator("#hog-page-language").evaluate("(el) => Array.from(el.options).map(option => option.value)")
+        try:
+            page.wait_for_function(
+                "document.documentElement.dataset.languageSelectorReady === 'true'",
+                timeout=15000,
+            )
+        except PlaywrightTimeoutError as exc:
+            state = page.evaluate("""() => ({
+                url: location.href,
+                title: document.title,
+                selectorExists: !!document.querySelector('#hog-page-language'),
+                selectorOptions: Array.from(document.querySelector('#hog-page-language')?.options || []).map(x => x.value),
+                selectorReady: document.documentElement.dataset.languageSelectorReady || null,
+                languageReady: document.documentElement.dataset.languageReady || null,
+                scripts: Array.from(document.scripts).map(x => x.src).filter(Boolean),
+            })""")
+            raise AssertionError(
+                f"{slug}: product locale JavaScript did not initialize; "
+                f"state={state!r}; page_errors={page_errors!r}; "
+                f"failed_requests={failed_requests!r}"
+            ) from exc
+        product_options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
         assert "en" in product_options, f"{slug}: English option missing from product selector: {product_options}"
         wait_language(page, "en", "ltr")
         original_title = page.locator("[data-hog-title]").inner_text().strip()
