@@ -11,6 +11,32 @@
   if(!(node.nodeValue||"").trim())node.remove();
   else break;
  }
+function detectTranslatedArabicDirection(){
+ const root=document.documentElement;
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let text=\"\",node;
+ while((node=walker.nextNode())){
+  if(node.parentElement&&node.parentElement.closest(\"script,style,select,option,svg\"))continue;
+  text+=\" \"+(node.nodeValue||\"\");
+ }
+ const arabic=(text.match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g)||[]).length;
+ const letters=(text.match(/\p{L}/gu)||[]).length;
+ const translatedArabic=arabic>=12&&arabic/Math.max(letters,1)>=0.18;
+ if(translatedArabic){
+  root.dir=\"rtl\";
+  root.lang=\"ar\";
+  root.dataset.hogAutoDirection=\"rtl\";
+ }else if(root.dataset.hogAutoDirection===\"rtl\"){
+  delete root.dataset.hogAutoDirection;
+  const current=select&&select.value!=="auto"?registry.find(x=>x.code===select.value):null;
+  const language=current||registry.find(x=>x.code==="en");
+  root.dir=language&&language.rtl?"rtl":"ltr";
+  root.lang=language?language.code:"en";
+ }
+}
+const directionObserver=new MutationObserver(()=>detectTranslatedArabicDirection());
+directionObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
+detectTranslatedArabicDirection();
 })();
 const body=document.body, permalink=body.dataset.productPermalink||"";
 const select=document.getElementById("hog-page-language");
@@ -37,7 +63,7 @@ async function init(){
   console.warn("HALL OF GREATNESS product locale manifest unavailable; exposing English only to avoid unsupported translations.",e);
   registry=[{code:"en",name:"English",rtl:false,available:true}];
  }
- if(select)select.innerHTML='<option value="auto">🌐 Auto</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
+ if(select)select.innerHTML='<option value="auto">🌐 Device language</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
@@ -113,6 +139,7 @@ async function init(){
   document.documentElement.lang=lang;
   const rtl=(registry.find(x=>x.code===lang)||{}).rtl||false;
   document.documentElement.dir=rtl?"rtl":"ltr";
+  detectTranslatedArabicDirection();
   if(p.summary){document.querySelectorAll("[data-hog-summary]").forEach(el=>el.textContent=p.summary);}
   if(p.category){document.querySelectorAll("[data-hog-category]").forEach(el=>el.textContent=p.category);}
   if(p.full_description){const box=document.querySelector("[data-hog-full-description]");if(box){box.querySelectorAll(":scope > p").forEach(el=>el.remove());p.full_description.split(/\n\s*\n/).filter(Boolean).forEach(t=>{const el=document.createElement("p");el.textContent=t;box.appendChild(el);});}}

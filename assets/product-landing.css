@@ -173,3 +173,24 @@ html[dir="rtl"] .language-label{margin-left:0;margin-right:auto}
 html[dir="rtl"] #hog-page-language{direction:rtl;text-align:right}
 html[dir="rtl"] .btn{direction:rtl}
 html[dir="rtl"] .closing{text-align:center}
+
+/* Reliable RTL alignment when the browser translates a product page into Arabic. */
+html[dir="rtl"] :is(.hero h1,.hero .sub,.hero .desc,.section h2,.section p,.contents,.contents li,.feature,.feature strong,.feature span,.detail,.detail strong,.experience-points,.experience-points strong,.experience-points p,.purchase-chip,.print-step,.print-step b,.print-step p,.digital-reminder,.note,.price,.eyebrow) {
+ direction:rtl;
+ text-align:right;
+ unicode-bidi:plaintext;
+}
+html[dir="rtl"] .hero-copy,
+html[dir="rtl"] .hero>div:first-child,
+html[dir="rtl"] [data-hog-title],
+html[dir="rtl"] [data-hog-summary],
+html[dir="rtl"] [data-hog-full-description],
+html[dir="rtl"] [data-hog-product-details] {
+ direction:rtl;
+ text-align:right;
+ unicode-bidi:plaintext;
+}
+html[dir="rtl"] #hog-page-language {
+ direction:rtl;
+ text-align:right;
+}
