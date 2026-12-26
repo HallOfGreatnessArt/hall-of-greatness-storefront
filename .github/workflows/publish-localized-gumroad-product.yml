@@ -1,0 +1,172 @@
+name: Publish One Localized Gumroad Product Page
+
+on:
+  workflow_dispatch:
+    inputs:
+      product:
+        description: "Published Gumroad permalink, retained alias, or product ID"
+        required: true
+        type: string
+        default: "wydjxz"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: localized-gumroad-product-${{ inputs.product }}
+  cancel-in-progress: false
+
+jobs:
+  translate-preview-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Check out storefront
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install translation and browser QA dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install argostranslate playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Install Gumroad CLI
+        run: |
+          set -euo pipefail
+          curl -fsSL https://gumroad.com/install-cli.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+          command -v gumroad
+
+      - name: Verify the connected Gumroad account and refresh read-only source data
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "${GUMROAD_ACCESS_TOKEN:-}" || {
+            echo "::error::GUMROAD_ACCESS_TOKEN is required."
+            exit 1
+          }
+          python scripts/sync_gumroad_catalog.py
+
+      - name: Translate only the selected product from canonical Gumroad English copy
+        env:
+          PRODUCT: ${{ inputs.product }}
+        run: |
+          set -euo pipefail
+          python scripts/translate_catalog.py --product "$PRODUCT"
+
+      - name: Generate exactly one localized landing page
+        env:
+          PRODUCT: ${{ inputs.product }}
+        run: |
+          set -euo pipefail
+          python scripts/refresh_gumroad_landing_pages.py --local-only --product "$PRODUCT"
+          test -s gumroad-landing-refresh-evidence/generated-pages.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          items=json.loads(Path("gumroad-landing-refresh-evidence/generated-pages.json").read_text(encoding="utf-8"))
+          if len(items)!=1:
+              raise SystemExit(f"Expected exactly one generated page; got {len(items)}")
+          print(items[0])
+          PY
+
+      - name: Run browser localization QA against the selected page
+        env:
+          PRODUCT: ${{ inputs.product }}
+        run: |
+          set -euo pipefail
+          python -m http.server 8000 --bind 127.0.0.1 > /tmp/hog-preview.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          python scripts/test_gumroad_landing_localization.py --product "$PRODUCT"
+
+      - name: Preview the selected page on Gumroad and require zero sanitization changes
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          PRODUCT: ${{ inputs.product }}
+        run: |
+          set -euo pipefail
+          PAGE=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          items=json.loads(Path("gumroad-landing-refresh-evidence/generated-pages.json").read_text(encoding="utf-8"))
+          print(items[0]["file"])
+          PY
+          )
+          mkdir -p gumroad-landing-refresh-evidence
+          gumroad products page preview "$PRODUCT" "$PAGE" --json --no-input --non-interactive > gumroad-landing-refresh-evidence/targeted-preview.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path("gumroad-landing-refresh-evidence/targeted-preview.json").read_text(encoding="utf-8"))
+          report=data.get("sanitization_report")
+          if data.get("success") is not True or not isinstance(report,dict):
+              raise SystemExit("Gumroad preview did not confirm success.")
+          if report.get("removed_tags") != [] or report.get("removed_attributes") != [] or report.get("total_removed") != 0 or report.get("truncated") is not False:
+              raise SystemExit(f"Unsafe Gumroad sanitization report: {report}")
+          print("Gumroad preview passed: zero removals, no truncation.")
+          PY
+
+      - name: Publish only the selected product landing page
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          PRODUCT: ${{ inputs.product }}
+        run: |
+          set -euo pipefail
+          PAGE=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          items=json.loads(Path("gumroad-landing-refresh-evidence/generated-pages.json").read_text(encoding="utf-8"))
+          print(items[0]["file"])
+          PY
+          )
+          gumroad products page publish "$PRODUCT" "$PAGE" --json --no-input --non-interactive > gumroad-landing-refresh-evidence/targeted-publish.json
+          gumroad products page url "$PRODUCT" --json --jq '.product.landing_url' --no-input --non-interactive > gumroad-landing-refresh-evidence/targeted-landing-url.txt
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlparse
+          value=Path("gumroad-landing-refresh-evidence/targeted-landing-url.txt").read_text(encoding="utf-8").strip().strip('"')
+          parsed=urlparse(value)
+          if parsed.scheme!="https" or parsed.netloc.lower()!="alshayebemad.gumroad.com" or not parsed.path.startswith("/l/"):
+              raise SystemExit(f"Could not verify the published Gumroad landing URL: {value!r}")
+          print(f"Published and verified: {value}")
+          PY
+
+      - name: Commit the selected landing source and refreshed locale data
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog-data.json locales/ gumroad-landings/ gumroad-landing-refresh-evidence/
+          if git diff --cached --quiet; then
+            echo "No tracked changes to commit."
+          else
+            git commit -m "Publish verified localized Gumroad product landing"
+            git fetch origin main
+            git rebase --autostash origin/main
+            git push origin HEAD:main
+          fi
+
+      - name: Upload targeted localization and publish evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: targeted-gumroad-localization-evidence
+          path: gumroad-landing-refresh-evidence/
+          if-no-files-found: warn
+          retention-days: 30
