@@ -180,8 +180,33 @@ async function init(){
   applyUi(".closing h2","landingPurchaseHeading");
   // Product-type copy has higher priority than generic landing-page UI copy.
   // Keep the e-book/course CTA after generic UI labels are applied.
-  if(lang==="ar" && body.dataset.contentType==="ebook")setText(".closing h2","افتح آفاقاً جديدة بالمعرفة");
-  if(lang==="ar" && body.dataset.contentType==="course")setText(".closing h2","ابدأ خطوتك التالية في التعلم");
+  // Reapply product-type Arabic copy after generic UI labels to prevent collisions.
+  if(lang==="ar" && body.dataset.contentType==="ebook"){
+   setText("#full-description .eyebrow","محتوى الكتاب");
+   setText("#full-description h2","عن هذا الكتاب");
+   setText("#product-details .eyebrow","تفاصيل النسخة الرقمية");
+   setText("#product-details h2","مواصفات الكتاب");
+   setText("#reading-experience .eyebrow","تجربة قراءة ثرية");
+   setText("#reading-experience h2","أفكار تستحق الفهم ومعرفة تستحق الاحتفاظ بها");
+   setText("#digital-delivery .eyebrow","نسختك الرقمية");
+   setText("#digital-delivery h2","اشترِ، نزّل، وابدأ القراءة");
+   setText(".closing h2","افتح آفاقاً جديدة بالمعرفة");
+   const heroButton=document.querySelector(".hero .btn");if(heroButton)heroButton.textContent="استكشف الكتاب الإلكتروني";
+   const closingButton=document.querySelector(".closing .btn");if(closingButton)closingButton.textContent="احصل على الكتاب";
+  }
+  if(lang==="ar" && body.dataset.contentType==="course"){
+   setText("#full-description .eyebrow","محتوى الدورة");
+   setText("#full-description h2","ماذا ستتعلم؟");
+   setText("#product-details .eyebrow","تفاصيل الدورة");
+   setText("#product-details h2","المحتوى ومتطلبات الوصول");
+   setText("#learning-experience .eyebrow","تجربة تعلم موجهة");
+   setText("#learning-experience h2","تعلّم بوضوح، وطبّق المعرفة عملياً");
+   setText("#course-access .eyebrow","الوصول إلى الدورة");
+   setText("#course-access h2","سجّل، ابدأ، وتقدّم");
+   setText(".closing h2","ابدأ خطوتك التالية في التعلم");
+   const heroButton=document.querySelector(".hero .btn");if(heroButton)heroButton.textContent="استكشف الدورة";
+   const closingButton=document.querySelector(".closing .btn");if(closingButton)closingButton.textContent="ابدأ رحلة التعلم";
+  }
   if(select)select.value=code;
   document.documentElement.dataset.languageReady=lang;
  }
