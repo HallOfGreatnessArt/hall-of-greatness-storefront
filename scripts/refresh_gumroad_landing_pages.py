@@ -44,16 +44,23 @@ def translation_text_is_safe(value, max_length=12000, min_length=8):
     if text.strip(" .。،,:;!?-—…")=="": return False
     return True
 def product_translation_is_relevant(product, code, summary, full):
-    """Reject known semantic corruption for the AI collection before it reaches buyers."""
+    """Fail closed for known bad AI-collection translations in Arabic and Bengali."""
     if "THE AI AGE" not in str(product.get("name","")).upper():
         return True
     if code == "bn":
-        relevant = any(term in summary for term in ("এআই","কৃত্রিম বুদ্ধিমত্তা","AI")) and "বই" in summary
-        unrelated = any(term in full for term in ("মথি","বাইবেল","লূক"))
+        relevant = (
+            any(term in summary for term in ("কৃত্রিম বুদ্ধিমত্তা", "এআই"))
+            and any(term in summary for term in ("পাঁচটি", "পাঁচ"))
+            and "বই" in summary
+        )
+        unrelated = any(term in (summary + "\\n" + full) for term in ("মথি", "বাইবেল", "লূক", "CLASS proplice"))
         return relevant and not unrelated
     if code == "ar":
-        relevant = any(term in summary for term in ("الذكاء الاصطناعي","ذكاء اصطناعي")) and "كتب" in summary
-        unrelated = "منظمة العفو الدولية" in summary
+        relevant = (
+            "الذكاء الاصطناعي" in summary
+            and "كتب" in summary
+        )
+        unrelated = "منظمة العفو الدولية" in (summary + "\\n" + full)
         return relevant and not unrelated
     return True
 
