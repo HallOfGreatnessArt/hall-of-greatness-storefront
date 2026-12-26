@@ -25,22 +25,38 @@ def main():
     for p in products:
         assert p.get("content_type") in VALID_TYPES, f"{p.get('permalink')}: invalid section type"
 
-    availability = read_json("locales/product-language-availability.json").get("products", {})
+    manifest = read_json("locales/product-language-availability.json")
+    availability = manifest.get("products", {})
+    aliases = manifest.get("aliases", {})
     assert set(availability) == set(permalinks), (
         f"Language registry mismatch: missing={sorted(set(permalinks)-set(availability))}; "
         f"stale={sorted(set(availability)-set(permalinks))}"
     )
     enabled = {x["code"] for x in read_json("locales/languages.json").get("languages", [])
                if x.get("available") is True}
-    ar = read_json("locales/ar.json")
-    ar_products, ar_ebooks = ar.get("products", {}), ar.get("ebooks", {})
+    locale_cache = {}
     for p in products:
         key, codes = p["permalink"], availability[p["permalink"]]
+        expected_aliases = list(dict.fromkeys(x for x in p.get("permalink_aliases", []) if x and x != key))
+        assert aliases.get(key, []) == expected_aliases, f"{key}: canonical/legacy locale aliases missing from manifest"
         assert isinstance(codes, list) and "en" in codes, f"{key}: English must be available"
         assert len(codes) == len(set(codes)), f"{key}: duplicate language codes"
         assert not (set(codes) - enabled), f"{key}: globally unavailable language enabled"
-        if "ar" in codes:
-            assert key in ar_products or key in ar_ebooks, f"{key}: Arabic enabled without product content"
+        lookup_keys = [key, *expected_aliases]
+        for code in set(codes) - {"en"}:
+            if code not in locale_cache:
+                locale_cache[code] = read_json(f"locales/{code}.json")
+            locale = locale_cache[code]
+            assert locale.get("_ui_reviewed") is True and locale.get("_ui_translation_status") == "editorially-reviewed", (
+                f"{key}/{code}: product page exposes an unreviewed interface translation"
+            )
+            section = "ebooks" if p.get("content_type") == "ebook" else "products"
+            dictionary = locale.get(section, {})
+            translated = next((dictionary.get(alias) for alias in lookup_keys if isinstance(dictionary.get(alias), dict)), None)
+            assert translated, f"{key}/{code}: language is enabled without canonical or legacy product copy"
+            assert translated.get("_translation_status") == "editorially-reviewed", (
+                f"{key}/{code}: product page exposes unreviewed product copy"
+            )
 
     commands = ([sys.executable, "scripts/generate_landing_pages.py"],
                 [sys.executable, "scripts/enhance_landing_pages.py"])
