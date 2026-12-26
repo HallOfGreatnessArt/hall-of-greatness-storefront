@@ -131,6 +131,7 @@ for lang_index,lang in enumerate(REG,1):
         print(f"UI up to date: {code}; skipping catalogue and e-book translation.",flush=True)
         continue
     needs_missing_ui=bool(missing_ui_keys)
+    selected_ebook_keys={p["permalink"] for p in CAT["products"] if p.get("published") and product_selected(p) and p.get("content_type")=="ebook"}
     needs_ebooks = False if ARGS.ui_only else any(
         not isinstance(old.get("ebooks",{}).get(book_key),dict)
         or old.get("ebooks",{}).get(book_key,{}).get("_source_hash") != digest(copy.get("en",{}))
@@ -149,7 +150,7 @@ for lang_index,lang in enumerate(REG,1):
             or any(not isinstance(part,str) or len(part.strip()) < 10 for part in old.get("ebooks",{}).get(book_key,{}).get(field,[]))
             for field in ("explore","takeaways","package")
         )
-        for book_key,copy in EBOOK_COPY.items()
+        for book_key,copy in EBOOK_COPY.items() if not ARGS.product or book_key in selected_ebook_keys
     )
     needs_ar_titles = (not ARGS.ui_only) and code=="ar" and any(
         p.get("published") and p.get("permalink") and
@@ -243,6 +244,8 @@ for lang_index,lang in enumerate(REG,1):
     # string and list item even when the source hash has changed.
     ebook_translations=old.setdefault("ebooks",{})
     for book_key, source_copy in ([] if ARGS.ui_only else EBOOK_COPY.items()):
+        if ARGS.product and book_key not in selected_ebook_keys:
+            continue
         source_english=source_copy.get("en",{})
         if not source_english:
             continue
