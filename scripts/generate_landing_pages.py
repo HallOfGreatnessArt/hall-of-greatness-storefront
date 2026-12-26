@@ -182,14 +182,49 @@ if not ui_match:
     raise SystemExit("Cannot read existing gallery UI locale strings.")
 ENGLISH_UI = json.loads(ui_match.group(1)).get("en", {})
 REQUIRED_UI = [key for key in ENGLISH_UI if key.startswith("landing")]
+def product_locale_keys(product):
+    return list(dict.fromkeys(
+        str(value).strip()
+        for value in [product.get("permalink"), *(product.get("permalink_aliases") or [])]
+        if value
+    ))
+
+
+def safe_translation_text(value, minimum):
+    return (
+        isinstance(value, str)
+        and minimum <= len(value.strip()) <= 12000
+        and not re.search(r"(.)\1{5,}", value, re.I)
+        and not re.search(
+            r"add to wishlist|powered by gumroad|more from this creator|explore our collection|^\s*(?:share|compartir|partager|поделиться)\s*$",
+            value, re.I | re.M
+        )
+    )
+
+
+def find_locale_entry(locale_data, section, keys):
+    dictionary = locale_data.get(section) or {}
+    return next((dictionary[key] for key in keys if isinstance(dictionary.get(key), dict)), {})
+
+
 locale_cache = {}
 availability = {}
+aliases = {}
 for product in PRODUCTS.values():
+    permalink = product["permalink"]
+    keys = product_locale_keys(product)
+    aliases[permalink] = [key for key in keys if key != permalink]
+    is_ebook = product.get("content_type") == "ebook"
+    ebook_key = next((key for key in keys if key in EBOOK_COPY), None) if is_ebook else None
     fields = {key: product.get(key) for key in ("summary", "full_description", "category") if product.get(key)}
     fields["product_details"] = product.get("product_details") or {}
-    expected_hash = hashlib.sha256(
+    product_hash = hashlib.sha256(
         json.dumps(fields, ensure_ascii=False, sort_keys=True).encode("utf-8")
     ).hexdigest()
+    ebook_hash = (
+        hashlib.sha256(json.dumps(EBOOK_COPY[ebook_key].get("en", {}), ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+        if ebook_key else None
+    )
     codes = ["en"]
     for language in LANGUAGES:
         code = language.get("code")
@@ -202,28 +237,51 @@ for product in PRODUCTS.values():
             except (OSError, json.JSONDecodeError):
                 locale_cache[code] = {}
         locale_data = locale_cache[code]
-        item = (locale_data.get("products") or {}).get(product["permalink"], {})
-        summary_copy = item.get("summary")
-        full_copy = item.get("full_description")
         localized_ui = locale_data.get("ui") or {}
-        ui_complete = bool(REQUIRED_UI) and all(
-            isinstance(localized_ui.get(key), str)
-            and localized_ui[key].strip()
-            and localized_ui[key] != ENGLISH_UI.get(key)
-            for key in REQUIRED_UI
+        ui_complete = (
+            locale_data.get("_ui_reviewed") is True
+            and locale_data.get("_ui_translation_status") == "editorially-reviewed"
+            and bool(REQUIRED_UI)
+            and all(
+                isinstance(localized_ui.get(key), str)
+                and localized_ui[key].strip()
+                and localized_ui[key] != ENGLISH_UI.get(key)
+                for key in REQUIRED_UI
+            )
         )
-        product_copy_complete = (
-            item.get("_source_hash") == expected_hash
-            and isinstance(summary_copy, str) and len(summary_copy.strip()) >= 20
-            and isinstance(full_copy, str) and len(full_copy.strip()) >= 40
-        )
-        if ui_complete and product_copy_complete:
+        if not ui_complete:
+            continue
+        if is_ebook and ebook_key:
+            item = find_locale_entry(locale_data, "ebooks", keys)
+            required_fields = {
+                "title": 1, "subtitle": 8, "strapline": 8, "overview": 80,
+                "audience": 30, "cta": 8, "format": 8, "structure": 3, "delivery": 8
+            }
+            product_copy_complete = (
+                item.get("_source_hash") == ebook_hash
+                and item.get("_translation_status") == "editorially-reviewed"
+                and all(safe_translation_text(item.get(field), minimum) for field, minimum in required_fields.items())
+                and all(
+                    isinstance(item.get(field), list)
+                    and all(safe_translation_text(value, 10) for value in item[field])
+                    for field in ("explore", "takeaways", "package")
+                )
+            )
+        else:
+            item = find_locale_entry(locale_data, "products", keys)
+            product_copy_complete = (
+                item.get("_source_hash") == product_hash
+                and item.get("_translation_status") == "editorially-reviewed"
+                and safe_translation_text(item.get("summary"), 20)
+                and safe_translation_text(item.get("full_description"), 40)
+            )
+        if product_copy_complete:
             codes.append(code)
-    availability[product["permalink"]] = codes
+    availability[permalink] = codes
 
 manifest_path = ROOT / "locales" / "product-language-availability.json"
 manifest_path.write_text(
-    json.dumps({"version": 1, "products": availability}, ensure_ascii=False, indent=2) + "\n",
+    json.dumps({"version": 2, "products": availability, "aliases": aliases}, ensure_ascii=False, indent=2) + "\n",
     encoding="utf-8",
 )
 print(f"Generated product language availability for {len(availability)} published products.")
