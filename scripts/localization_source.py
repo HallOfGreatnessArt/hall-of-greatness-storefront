@@ -31,7 +31,7 @@ def landing_translation_fields(product: dict) -> dict:
         for key in ("summary", "full_description", "category")
         if product.get(key)
     }
-    if "full_description" in fields:
+    if "full_description" in fields and "THE AI AGE" in str(product.get("name", "")).upper():
         fields["full_description"] = canonical_english_description(fields["full_description"])
     fields["product_details"] = product.get("product_details") or {}
     return fields
