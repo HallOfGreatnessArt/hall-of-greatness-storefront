@@ -346,6 +346,14 @@ for path in pages:
 }
 """
         page = page.replace("</style>", mobile_safety + "\\n</style>", 1)
+    # Apply the approved GOLDEN FLOW visual system as one shared stylesheet.
+    # Keep each product's unique copy, image, price, Gumroad URL and category modules intact.
+    page = re.sub(r"^(?:\\n)+(?=<!doctype|<html)", "", page, flags=re.I)
+    stylesheet = '<link rel="stylesheet" href="../../assets/product-landing.css?v=20261226" data-hog-unified-style>'
+    if 'data-hog-unified-style' not in page:
+        if page.count("</head>") != 1:
+            raise SystemExit(f"Expected one </head> before applying shared design: {path}")
+        page = page.replace("</head>", stylesheet + "\n</head>", 1)
     path.write_text(page, encoding="utf-8")
 
 print(f"Updated {len(pages)} landing pages: artwork proportions, buyer guidance, SEO metadata, and trust navigation.")

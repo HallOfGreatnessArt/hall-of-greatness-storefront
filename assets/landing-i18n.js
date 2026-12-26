@@ -1,5 +1,17 @@
 (function(){
 "use strict";
+// Remove legacy literal \n text nodes that older localized pages could render above the header.
+(function cleanLeadingEscapedNewlines(){
+ const nodes=Array.from(document.body.childNodes);
+ for(const node of nodes){
+  if(node.nodeType!==3)break;
+  const original=node.nodeValue||"";
+  const cleaned=original.replace(/^(?:\s*\\n)+\s*/,"");
+  if(cleaned!==original)node.nodeValue=cleaned;
+  if(!(node.nodeValue||"").trim())node.remove();
+  else break;
+ }
+})();
 const body=document.body, permalink=body.dataset.productPermalink||"";
 const select=document.getElementById("hog-page-language");
 const canonical=document.querySelector('link[rel="canonical"]');
