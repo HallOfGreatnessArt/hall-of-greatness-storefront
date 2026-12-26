@@ -11,32 +11,6 @@
   if(!(node.nodeValue||"").trim())node.remove();
   else break;
  }
-function detectTranslatedArabicDirection(){
- const root=document.documentElement;
- const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- let text=\"\",node;
- while((node=walker.nextNode())){
-  if(node.parentElement&&node.parentElement.closest(\"script,style,select,option,svg\"))continue;
-  text+=\" \"+(node.nodeValue||\"\");
- }
- const arabic=(text.match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g)||[]).length;
- const letters=(text.match(/\p{L}/gu)||[]).length;
- const translatedArabic=arabic>=12&&arabic/Math.max(letters,1)>=0.18;
- if(translatedArabic){
-  root.dir=\"rtl\";
-  root.lang=\"ar\";
-  root.dataset.hogAutoDirection=\"rtl\";
- }else if(root.dataset.hogAutoDirection===\"rtl\"){
-  delete root.dataset.hogAutoDirection;
-  const current=select&&select.value!=="auto"?registry.find(x=>x.code===select.value):null;
-  const language=current||registry.find(x=>x.code==="en");
-  root.dir=language&&language.rtl?"rtl":"ltr";
-  root.lang=language?language.code:"en";
- }
-}
-const directionObserver=new MutationObserver(()=>detectTranslatedArabicDirection());
-directionObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
-detectTranslatedArabicDirection();
 })();
 const body=document.body, permalink=body.dataset.productPermalink||"";
 const select=document.getElementById("hog-page-language");
@@ -44,7 +18,35 @@ const canonical=document.querySelector('link[rel="canonical"]');
 const pageUrl=new URL(canonical&&canonical.href?canonical.href:location.href);
 const siteRoot=new URL("../../",pageUrl);
 const localeUrl=(path)=>new URL(path,siteRoot).href;
+
 let registry=[{code:"en",name:"English",rtl:false,available:true}], applyVersion=0;
+function detectTranslatedArabicDirection(){
+ const root=document.documentElement;
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let sample="",node;
+ while((node=walker.nextNode())){
+  const parent=node.parentElement;
+  if(parent&&parent.closest("script,style,select,option,svg,noscript"))continue;
+  sample+=" "+(node.nodeValue||"");
+ }
+ const arabic=(sample.match(/[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]/g)||[]).length;
+ const letters=(sample.match(/\\p{L}/gu)||[]).length;
+ const isArabicTranslation=arabic>=12&&arabic/Math.max(letters,1)>=0.18;
+ if(isArabicTranslation){
+  root.dir="rtl";
+  root.lang="ar";
+  root.dataset.hogAutoDirection="rtl";
+ }else if(root.dataset.hogAutoDirection==="rtl"){
+  delete root.dataset.hogAutoDirection;
+  const selected=select&&select.value!=="auto"?registry.find(x=>x.code===select.value):null;
+  const language=selected||registry.find(x=>x.code==="en");
+  root.dir=language&&language.rtl?"rtl":"ltr";
+  root.lang=language?language.code:"en";
+ }
+}
+const directionObserver=new MutationObserver(()=>detectTranslatedArabicDirection());
+directionObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
+detectTranslatedArabicDirection();
 async function init(){
  try{
   const [languageResponse, availabilityResponse]=await Promise.all([
@@ -63,7 +65,7 @@ async function init(){
   console.warn("HALL OF GREATNESS product locale manifest unavailable; exposing English only to avoid unsupported translations.",e);
   registry=[{code:"en",name:"English",rtl:false,available:true}];
  }
- if(select)select.innerHTML='<option value="auto">🌐 Device language</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
+ if(select)select.innerHTML='<option value="auto">🌐 Automatic language</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
