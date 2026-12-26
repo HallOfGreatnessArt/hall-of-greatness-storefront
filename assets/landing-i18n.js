@@ -84,7 +84,7 @@ async function init(){
    title:ebookCopy.title,title_ar:ebookCopy.title,subtitle:ebookCopy.subtitle,
    summary:ebookCopy.overview,full_description:ebookDescription,
    product_details:{format:ebookCopy.format,structure:ebookCopy.structure,delivery:ebookCopy.delivery}
-  }:{});
+  }:{};
   const ui=data.ui||{};
   const setText=(selector,value)=>{const el=document.querySelector(selector);if(el&&value)el.textContent=value;};
   if(lang==="ar"){
