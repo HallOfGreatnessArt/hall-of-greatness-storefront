@@ -124,9 +124,9 @@ for product in published:
             fail(f"{path}: expected exactly one data-hog-product-details marker, found {count}")
     if 'html[dir="rtl"]' not in page:
         fail(f"{path}: missing product-page RTL stylesheet rules")
-    if not any(script.endswith("assets/landing-i18n.js") for script in parser.local_scripts):
+    if not any(urlparse(script).path.endswith("/assets/landing-i18n.js") for script in parser.local_scripts):
         fail(f"{path}: missing multilingual product-page script")
-    if not any(script.endswith("assets/utm-attribution.js") for script in parser.local_scripts):
+    if not any(urlparse(script).path.endswith("/assets/utm-attribution.js") for script in parser.local_scripts):
         fail(f"{path}: missing campaign attribution hand-off script")
     expected_price = f'{float(product["price_usd"]):.2f}'
     visible_price_blocks = re.findall(
