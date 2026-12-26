@@ -59,6 +59,7 @@ async function init(){
   registry=[{code:"en",name:"English",rtl:false,available:true}];
  }
  if(select)select.innerHTML='<option value="auto">🌐 Automatic language</option>'+registry.map(x=>'<option value="'+x.code+'">'+x.name+'</option>').join("");
+ document.documentElement.dataset.languageSelectorReady="true";
  const saved=(()=>{try{return localStorage.getItem("hog-language")}catch(e){return null}})();
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
@@ -178,6 +179,7 @@ async function init(){
   applyUi("#product-details h2","landingDetailsHeading");
   applyUi(".closing h2","landingPurchaseHeading");
   if(select)select.value=code;
+  document.documentElement.dataset.languageReady=lang;
  }
  const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");
  if(select)select.addEventListener("change",()=>{const v=select.value;try{if(v==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",v)}catch(e){}apply(v);});
