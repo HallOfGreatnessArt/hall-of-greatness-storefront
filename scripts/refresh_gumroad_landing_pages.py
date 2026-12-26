@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build, preview and safely publish the refreshed multilingual Gumroad landing pages."""
-import hashlib, html, json, os, re, subprocess, time
+import argparse, hashlib, html, json, os, re, subprocess, time
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CAT=json.loads((ROOT/"catalog-data.json").read_text(encoding="utf-8"))
@@ -10,8 +10,15 @@ I18N=(ROOT/"assets/i18n.js").read_text(encoding="utf-8")
 m=re.search(r"const M=(\{[\s\S]*?\});\nconst map=",I18N)
 if not m: raise SystemExit("Cannot read UI translations.")
 UI=json.loads(m.group(1))
-LOCAL_ONLY="--local-only" in __import__("sys").argv[1:]
+parser=argparse.ArgumentParser(description="Build, preview and safely publish Gumroad landing pages.")
+parser.add_argument("--local-only",action="store_true",help="Generate the selected page locally without contacting Gumroad.")
+parser.add_argument("--product",help="Optional Gumroad permalink, retained alias, or product ID to target exactly one product.")
+args=parser.parse_args()
+LOCAL_ONLY=args.local_only
 PREVIEW_PERMALINK=os.environ.get("PREVIEW_PERMALINK","oubirh").strip()
+REQUESTED_PRODUCT=(args.product or os.environ.get("GUMROAD_LANDING_TARGET","")).strip()
+if LOCAL_ONLY and not REQUESTED_PRODUCT:
+    REQUESTED_PRODUCT=PREVIEW_PERMALINK
 TOKEN=os.environ.get("GUMROAD_ACCESS_TOKEN","").strip()
 if not LOCAL_ONLY and not TOKEN: raise SystemExit("GUMROAD_ACCESS_TOKEN is required.")
 ENV=os.environ.copy()
@@ -36,6 +43,20 @@ def translation_text_is_safe(value, max_length=12000, min_length=8):
     if re.search(r"[\uFFFD]|(?:Ã.|Â.|Ø[ء-ي]|Ù[ء-ي])",text): return False
     if text.strip(" .。،,:;!?-—…")=="": return False
     return True
+def product_translation_is_relevant(product, code, summary, full):
+    """Reject known semantic corruption for the AI collection before it reaches buyers."""
+    if "THE AI AGE" not in str(product.get("name","")).upper():
+        return True
+    if code == "bn":
+        relevant = any(term in summary for term in ("এআই","কৃত্রিম বুদ্ধিমত্তা","AI")) and "বই" in summary
+        unrelated = any(term in full for term in ("মথি","বাইবেল","লূক"))
+        return relevant and not unrelated
+    if code == "ar":
+        relevant = any(term in summary for term in ("الذكاء الاصطناعي","ذكاء اصطناعي")) and "كتب" in summary
+        unrelated = "منظمة العفو الدولية" in summary
+        return relevant and not unrelated
+    return True
+
 def ebook_page_copy(source):
     overview=source.get("overview","")
     summary=overview if translation_text_is_safe(overview, min_length=30) else source.get("strapline","")
@@ -58,10 +79,13 @@ def js(v): return json.dumps(v,ensure_ascii=False).replace("<","\\u003c").replac
 def slug(v): return re.sub(r"[^a-z0-9]+","-",str(v).lower()).strip("-") or "product"
 PROTECTED_UNPUBLISHED={"jrsgce","ukxrmq","yhkokf","nxkxyq"}
 products=[p for p in CAT.get("products",[]) if p.get("published") and p.get("permalink") not in PROTECTED_UNPUBLISHED and p.get("url","").startswith("https://") and p.get("cover_url","").startswith("https://")]
-if LOCAL_ONLY:
-    products=[p for p in products if p.get("permalink")==PREVIEW_PERMALINK]
+if REQUESTED_PRODUCT:
+    def matches_requested_product(product):
+        identifiers=[product.get("permalink"),product.get("product_id"),*(product.get("permalink_aliases") or [])]
+        return REQUESTED_PRODUCT.casefold() in {str(value).strip().casefold() for value in identifiers if value}
+    products=[p for p in products if matches_requested_product(p)]
     if len(products)!=1:
-        raise SystemExit(f"Local preview requires exactly one published product; found {len(products)} for {PREVIEW_PERMALINK!r}.")
+        raise SystemExit(f"Expected exactly one published Gumroad product for {REQUESTED_PRODUCT!r}; found {len(products)}.")
 groups={}
 for p in products: groups.setdefault(p.get("content_type",""),[]).append(p)
 def matching_product_translation(locale, product, expected_hash):
@@ -77,8 +101,8 @@ def matching_product_translation(locale, product, expected_hash):
 
 def translations(p):
     key=p["permalink"]
-    fields={k:p.get(k) for k in ("summary","full_description","category") if p.get(k)}
-    fields["product_details"]=p.get("product_details") or {}
+    from localization_source import landing_translation_fields
+    fields=landing_translation_fields(p)
     expected=digest(fields)
     out={}
     english_ui=UI.get("en",{})
@@ -87,7 +111,7 @@ def translations(p):
         out["en"]={**base,"ui":english_ui}
     else:
         base_summary=p.get("summary","")
-        base_full=clean_page_copy(p.get("full_description") or base_summary)
+        base_full=clean_page_copy(fields.get("full_description") or base_summary)
         if not translation_text_is_safe(base_summary, min_length=20):
             base_summary=p.get("name","")
         if not translation_text_is_safe(base_full, min_length=20):
@@ -122,6 +146,8 @@ def translations(p):
         full=clean_page_copy(item.get("full_description",""))
         if not translation_text_is_safe(full,min_length=40):
             full=summary
+        if not product_translation_is_relevant(p,code,summary,full):
+            continue
         details=item.get("product_details") or {}
         details={k:v for k,v in details.items() if k in ALLOWED_DETAIL_KEYS and translation_text_is_safe(v,max_length=500,min_length=3)}
         localized_name=item.get("title_ar") if code=="ar" else p["name"]
