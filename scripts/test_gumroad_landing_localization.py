@@ -67,10 +67,10 @@ def expected_full_copy(product,code):
         paragraphs=[source.get("strapline",""),source.get("overview","")]
         for field in ("explore","takeaways"):
             values=source.get(field) or []
-            if values: paragraphs.append("\\n".join("• "+str(value) for value in values))
+            if values: paragraphs.append("\n".join("• "+str(value) for value in values))
         if source.get("audience"): paragraphs.append(source["audience"])
         if source.get("cta"): paragraphs.append(source["cta"])
-        return "\\n\\n".join(value for value in paragraphs if value)
+        return "\n\n".join(value for value in paragraphs if value)
     if code=="en": return product.get("full_description") or product.get("summary","")
     locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
     translated=locale.get("products") or {}
@@ -126,7 +126,7 @@ def main():
                     print(f"DIAGNOSTIC {product['permalink']}/{code}: expected={expected!r}")
                     print(f"DIAGNOSTIC {product['permalink']}/{code}: actual={actual!r}")
                     print("DIAGNOSTIC unified diff (source -> rendered):")
-                    print("\\n".join(difflib.unified_diff(expected.splitlines(),actual.splitlines(),fromfile="locale-source",tofile="rendered-page",lineterm="")))
+                    print("\n".join(difflib.unified_diff(expected.splitlines(),actual.splitlines(),fromfile="locale-source",tofile="rendered-page",lineterm="")))
                 normalize=lambda value: " ".join(value.split())
                 check(normalize(actual)==normalize(expected),f"{product['permalink']}/{code}: product summary differs from gallery locale source after whitespace normalization")
                 check(len(actual.strip())>=20 and actual.strip() not in (".","..","..."),f"{product['permalink']}/{code}: placeholder summary leaked")
