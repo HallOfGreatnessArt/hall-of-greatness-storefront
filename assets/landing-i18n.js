@@ -29,8 +29,8 @@ function detectTranslatedArabicDirection(){
   if(parent&&parent.closest("script,style,select,option,svg,noscript"))continue;
   sample+=" "+(node.nodeValue||"");
  }
- const arabic=(sample.match(/[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]/g)||[]).length;
- const letters=(sample.match(/\\p{L}/gu)||[]).length;
+ const arabic=(sample.match(/[؀-ۿ]/g)||[]).length;
+ const letters=(sample.match(/[A-Za-z؀-ۿ]/g)||[]).length;
  const isArabicTranslation=arabic>=12&&arabic/Math.max(letters,1)>=0.18;
  if(isArabicTranslation){
   root.dir="rtl";
