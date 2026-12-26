@@ -229,8 +229,9 @@ def test_published_site(browser):
         # its language-registry fetch. Waiting only for the static HTML
         # document lang="en" can race that initialization and see Auto alone.
         page.wait_for_function(
-            "document.querySelector('#hog-page-language').options.length > 1",
-            timeout=15000,
+            "document.documentElement.dataset.languageSelectorReady === 'true' && "
+            "document.documentElement.dataset.languageReady === 'en'",
+            timeout=20000,
         )
         options = selector.evaluate("(el) => Array.from(el.options).map(option => option.value)")
         available_languages = product_languages.get(slug, ["en"])
