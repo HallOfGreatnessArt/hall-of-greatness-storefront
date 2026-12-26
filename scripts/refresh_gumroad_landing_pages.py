@@ -64,68 +64,88 @@ if LOCAL_ONLY:
         raise SystemExit(f"Local preview requires exactly one published product; found {len(products)} for {PREVIEW_PERMALINK!r}.")
 groups={}
 for p in products: groups.setdefault(p.get("content_type",""),[]).append(p)
+def product_locale_keys(product):
+    return list(dict.fromkeys(str(value).strip() for value in [product.get("permalink"), *(product.get("permalink_aliases") or [])] if value))
+
+
 def matching_product_translation(locale, product, expected_hash):
-    """Resolve canonical Gumroad permalinks and retained legacy aliases safely."""
+    """Resolve canonical Gumroad permalinks and retained aliases; only reviewed copy is publishable."""
     translated = locale.get("products") or {}
-    keys = [product.get("permalink"), *(product.get("permalink_aliases") or [])]
-    for key in dict.fromkeys(str(value).strip() for value in keys if value):
+    for key in product_locale_keys(product):
         item = translated.get(key)
-        if isinstance(item, dict) and item.get("_source_hash") == expected_hash:
+        if isinstance(item, dict) and item.get("_source_hash") == expected_hash and item.get("_translation_status") == "editorially-reviewed":
+            return item
+    return {}
+
+
+def matching_ebook_source_key(product):
+    """E-book editorial copy is keyed by a stable legacy ID on some catalogue records."""
+    return next((key for key in product_locale_keys(product) if key in EBOOK_COPY), None)
+
+
+def matching_ebook_translation(locale, product, ebook_key):
+    """Resolve curated e-book translations by canonical permalink or catalogued aliases."""
+    books = locale.get("ebooks") or {}
+    expected_hash = digest(EBOOK_COPY[ebook_key].get("en", {}))
+    for key in product_locale_keys(product):
+        item = books.get(key)
+        if (isinstance(item, dict) and item.get("_source_hash") == expected_hash
+                and item.get("_translation_status") == "editorially-reviewed"):
             return item
     return {}
 
 
 def translations(p):
-    key=p["permalink"]
-    fields={k:p.get(k) for k in ("summary","full_description","category") if p.get(k)}
-    fields["product_details"]=p.get("product_details") or {}
-    expected=digest(fields)
-    out={}
-    english_ui=UI.get("en",{})
-    if p.get("content_type")=="ebook" and key in EBOOK_COPY:
-        base=ebook_page_copy(EBOOK_COPY[key].get("en",{}))
-        out["en"]={**base,"ui":english_ui}
+    key = p["permalink"]
+    fields = {k:p.get(k) for k in ("summary","full_description","category") if p.get(k)}
+    fields["product_details"] = p.get("product_details") or {}
+    expected = digest(fields)
+    out = {}
+    english_ui = UI.get("en", {})
+    ebook_key = matching_ebook_source_key(p) if p.get("content_type") == "ebook" else None
+    if ebook_key:
+        base = ebook_page_copy(EBOOK_COPY[ebook_key].get("en", {}))
+        out["en"] = {**base, "ui":english_ui}
     else:
-        base_summary=p.get("summary","")
-        base_full=clean_page_copy(p.get("full_description") or base_summary)
-        if not translation_text_is_safe(base_summary, min_length=20):
-            base_summary=p.get("name","")
-        if not translation_text_is_safe(base_full, min_length=20):
-            base_full=base_summary
-        base_details=p.get("product_details") or {}
-        base_details={k:v for k,v in base_details.items() if k in ALLOWED_DETAIL_KEYS and translation_text_is_safe(v,max_length=500,min_length=3)}
-        out["en"]={"name":p["name"],"summary":base_summary,"full_description":base_full,"details":base_details,"ui":english_ui}
+        base_summary = p.get("summary", "")
+        base_full = clean_page_copy(p.get("full_description") or base_summary)
+        if not translation_text_is_safe(base_summary, min_length=20): base_summary = p.get("name", "")
+        if not translation_text_is_safe(base_full, min_length=20): base_full = base_summary
+        base_details = p.get("product_details") or {}
+        base_details = {k:v for k,v in base_details.items() if k in ALLOWED_DETAIL_KEYS and translation_text_is_safe(v,max_length=500,min_length=3)}
+        out["en"] = {"name":p["name"],"summary":base_summary,"full_description":base_full,"details":base_details,"ui":english_ui}
     for lang in REG:
-        code=lang["code"]
-        if code=="en": continue
-        locale_path=ROOT/"locales"/(code+".json")
+        code = lang["code"]
+        if code == "en": continue
+        locale_path = ROOT/"locales"/(code+".json")
         if not locale_path.exists(): continue
-        try: loc=json.loads(locale_path.read_text(encoding="utf-8"))
+        try: loc = json.loads(locale_path.read_text(encoding="utf-8"))
         except Exception: continue
-        localized_ui=loc.get("ui") or {}
-        required_ui=[k for k in english_ui if k.startswith("landing")]
+        # Only expose locales whose interface copy has been editorially reviewed.
+        if loc.get("_ui_reviewed") is not True or loc.get("_ui_translation_status") != "editorially-reviewed":
+            continue
+        localized_ui = loc.get("ui") or {}
+        required_ui = [k for k in english_ui if k.startswith("landing")]
         if not required_ui or any(not isinstance(localized_ui.get(k),str) or not localized_ui.get(k).strip() or localized_ui.get(k)==english_ui.get(k) for k in required_ui):
             continue
-        if p.get("content_type")=="ebook" and key in EBOOK_COPY:
-            item=(loc.get("ebooks") or {}).get(key,{})
-            source_hash=digest(EBOOK_COPY[key].get("en",{}))
-            if item.get("_source_hash")!=source_hash: continue
-            translated=ebook_page_copy(item)
+        if ebook_key:
+            item = matching_ebook_translation(loc,p,ebook_key)
+            if not item: continue
+            translated = ebook_page_copy(item)
             if not translation_text_is_safe(translated["summary"],min_length=30): continue
             if not translation_text_is_safe(translated["full_description"],min_length=40): continue
-            out[code]={**translated,"ui":localized_ui}
+            out[code] = {**translated,"ui":localized_ui}
             continue
-        item=matching_product_translation(loc,p,expected)
+        item = matching_product_translation(loc,p,expected)
         if not item: continue
-        summary=item.get("summary","")
+        summary = item.get("summary","")
         if not translation_text_is_safe(summary,min_length=20): continue
-        full=clean_page_copy(item.get("full_description",""))
-        if not translation_text_is_safe(full,min_length=40):
-            full=summary
-        details=item.get("product_details") or {}
-        details={k:v for k,v in details.items() if k in ALLOWED_DETAIL_KEYS and translation_text_is_safe(v,max_length=500,min_length=3)}
-        localized_name=item.get("title_ar") if code=="ar" else p["name"]
-        out[code]={"name":localized_name or p["name"],"summary":summary,"full_description":full,"details":details,"ui":localized_ui}
+        full = clean_page_copy(item.get("full_description",""))
+        if not translation_text_is_safe(full,min_length=40): continue
+        details = item.get("product_details") or {}
+        details = {k:v for k,v in details.items() if k in ALLOWED_DETAIL_KEYS and translation_text_is_safe(v,max_length=500,min_length=3)}
+        localized_name = item.get("title_ar") if code == "ar" else p["name"]
+        out[code] = {"name":localized_name or p["name"],"summary":summary,"full_description":full,"details":details,"ui":localized_ui}
     return out
 def render(p):
     tr=translations(p); related=[{"name":x["name"],"url":x["url"]} for x in groups.get(p.get("content_type",""),[]) if x["permalink"]!=p["permalink"]][:4]

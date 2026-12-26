@@ -30,22 +30,57 @@ def normalize_cta(value):
     folded=unicodedata.normalize("NFKD", " ".join(value.split()).casefold())
     return "".join(char for char in folded if not unicodedata.combining(char))
 
+def product_keys(product):
+    return list(dict.fromkeys(str(value).strip() for value in [product.get("permalink"), *(product.get("permalink_aliases") or [])] if value))
+
+
+def ebook_key_for(product):
+    return next((key for key in product_keys(product) if key in COPY), None)
+
+
 def expected_copy(product,code):
-    key=product["permalink"]
-    if product.get("content_type")=="ebook":
-        if code=="en": return COPY[key]["en"]["overview"]
-        if code=="ar": return COPY[key]["ar"]["overview"]
+    keys=product_keys(product)
+    ebook_key=ebook_key_for(product) if product.get("content_type")=="ebook" else None
+    if ebook_key:
+        if code=="en": return COPY[ebook_key]["en"]["overview"]
         locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
-        return locale["ebooks"][key]["overview"]
+        item=next((locale.get("ebooks",{}).get(key) for key in keys if isinstance(locale.get("ebooks",{}).get(key),dict)),None)
+        if item is None: raise KeyError(f"No e-book translation found for {product['permalink']} or aliases {keys}")
+        return item["overview"]
     if code=="en": return product.get("summary","")
     locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
-    product=next(x for x in CAT["products"] if x.get("permalink")==key)
     translated=locale.get("products") or {}
-    aliases=[key,*(product.get("permalink_aliases") or [])]
-    item=next((translated.get(alias) for alias in aliases if isinstance(translated.get(alias),dict)),None)
-    if item is None:
-        raise KeyError(f"No product translation found for {key} or aliases {aliases}")
+    item=next((translated.get(alias) for alias in keys if isinstance(translated.get(alias),dict)),None)
+    if item is None: raise KeyError(f"No product translation found for {product['permalink']} or aliases {keys}")
     return item["summary"]
+
+
+def expected_full_copy(product,code):
+    keys=product_keys(product)
+    ebook_key=ebook_key_for(product) if product.get("content_type")=="ebook" else None
+    if ebook_key:
+        if code=="en": source=COPY[ebook_key]["en"]
+        else:
+            locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
+            source=next((locale.get("ebooks",{}).get(key) for key in keys if isinstance(locale.get("ebooks",{}).get(key),dict)),None)
+            if source is None: raise KeyError(f"No full e-book translation found for {product['permalink']} or aliases {keys}")
+        paragraphs=[source.get("strapline",""),source.get("overview","")]
+        for field in ("explore","takeaways"):
+            values=source.get(field) or []
+            if values: paragraphs.append("\n".join("• "+str(value) for value in values))
+        if source.get("audience"): paragraphs.append(source["audience"])
+        if source.get("cta"): paragraphs.append(source["cta"])
+        return "\n\n".join(value for value in paragraphs if value)
+    if code=="en": return product.get("full_description") or product.get("summary","")
+    locale=json.loads((ROOT/"locales"/(code+".json")).read_text(encoding="utf-8"))
+    translated=locale.get("products") or {}
+    item=next((translated.get(alias) for alias in keys if isinstance(translated.get(alias),dict)),None)
+    if item is None: raise KeyError(f"No full product translation found for {product['permalink']} or aliases {keys}")
+    return item.get("full_description","")
+
+
+def normalized(value):
+    return " ".join(str(value or "").split())
 
 def main():
     parser=argparse.ArgumentParser(description="Targeted browser QA for Gumroad landing localization")
@@ -53,7 +88,7 @@ def main():
     parser.add_argument("--language", help="Optional single language code; omit to test every available language")
     args=parser.parse_args()
     products=[]
-    permalinks=[args.product] if args.product else ["NATURESMAJESTY"]
+    permalinks=[args.product] if args.product else ["THEAIAGETHECOMPLETEFIVE-BOOKCOLLECTION"]
     for permalink in permalinks:
         product=next(x for x in CAT["products"] if x.get("permalink")==permalink)
         products.append(product)
@@ -91,12 +126,14 @@ def main():
                     print(f"DIAGNOSTIC {product['permalink']}/{code}: expected={expected!r}")
                     print(f"DIAGNOSTIC {product['permalink']}/{code}: actual={actual!r}")
                     print("DIAGNOSTIC unified diff (source -> rendered):")
-                    print("\\n".join(difflib.unified_diff(expected.splitlines(),actual.splitlines(),fromfile="locale-source",tofile="rendered-page",lineterm="")))
+                    print("\n".join(difflib.unified_diff(expected.splitlines(),actual.splitlines(),fromfile="locale-source",tofile="rendered-page",lineterm="")))
                 normalize=lambda value: " ".join(value.split())
                 check(normalize(actual)==normalize(expected),f"{product['permalink']}/{code}: product summary differs from gallery locale source after whitespace normalization")
                 check(len(actual.strip())>=20 and actual.strip() not in (".","..","..."),f"{product['permalink']}/{code}: placeholder summary leaked")
                 check("nnnnnn" not in page.locator("body").inner_text().lower(),f"{product['permalink']}/{code}: repeated-character corruption leaked")
+                expected_full=expected_full_copy(product,code)
                 description_text=(page.locator("#fullDescription").text_content() or "").strip()
+                check(normalized(description_text)==normalized(expected_full),f"{product['permalink']}/{code}: full product story differs from the canonical locale source")
                 description_lines=[line.strip() for line in description_text.splitlines() if line.strip()]
                 check(bool(description_lines),f"{product['permalink']}/{code}: full product description is empty")
                 check(description_lines[0].casefold() not in ("share","compartir","partager","поделиться"),f"{product['permalink']}/{code}: Gumroad Share control leaked into description")
