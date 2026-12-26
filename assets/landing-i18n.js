@@ -178,6 +178,10 @@ async function init(){
   applyUi("#product-details .eyebrow","landingDetails");
   applyUi("#product-details h2","landingDetailsHeading");
   applyUi(".closing h2","landingPurchaseHeading");
+  // Product-type copy has higher priority than generic landing-page UI copy.
+  // Keep the e-book/course CTA after generic UI labels are applied.
+  if(lang==="ar" && body.dataset.contentType==="ebook")setText(".closing h2","افتح آفاقاً جديدة بالمعرفة");
+  if(lang==="ar" && body.dataset.contentType==="course")setText(".closing h2","ابدأ خطوتك التالية في التعلم");
   if(select)select.value=code;
   document.documentElement.dataset.languageReady=lang;
  }
