@@ -85,6 +85,10 @@ for product in published:
         fail(f"literal escaped newline tokens remain before the document: {path}")
     if "</script>\\n" in page or "\\n</body>" in page:
         fail(f"literal escaped newline leaked into script/body boundary: {path}")
+    if page.count('data-hog-unified-style') != 1:
+        fail(f"missing or duplicate shared GOLDEN FLOW stylesheet: {path}")
+    if 'href="../../assets/product-landing.css?v=20261226"' not in page:
+        fail(f"shared GOLDEN FLOW stylesheet path is incorrect: {path}")
 
     parser = PageParser()
     try:
