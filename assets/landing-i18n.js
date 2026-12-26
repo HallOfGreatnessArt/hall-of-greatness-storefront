@@ -80,7 +80,7 @@ async function init(){
    (ebookCopy.takeaways||[]).length?(ebookCopy.takeaways||[]).map(value=>"• "+value).join("\n"):"",
    ebookCopy.audience,ebookCopy.cta
   ].filter(Boolean).join("\n\n"):"";
-  const p=Object.keys(productCopy).length?productCopy:(Object.keys(ebookCopy).length?{
+  const p=body.dataset.contentType==="ebook"&&Object.keys(ebookCopy).length?{
    title:ebookCopy.title,title_ar:ebookCopy.title,subtitle:ebookCopy.subtitle,
    summary:ebookCopy.overview,full_description:ebookDescription,
    product_details:{format:ebookCopy.format,structure:ebookCopy.structure,delivery:ebookCopy.delivery}
