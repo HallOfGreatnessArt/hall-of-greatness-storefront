@@ -68,5 +68,49 @@ class TranslationSafetyTests(unittest.TestCase):
         self.assertEqual("".join(chunks), source)
 
 
+    def test_punctuation_and_digit_only_segments_never_reach_argos(self):
+        class EmptyOnCallTranslator:
+            def __init__(self):
+                self.calls = []
+
+            def translate(self, text):
+                self.calls.append(text)
+                return ""
+
+        translator = EmptyOnCallTranslator()
+        for source in ("।\n\n", "২০", "  — …  ", "１２３"):
+            self.assertEqual(
+                MODULE.translate_long_text(source, translator, "ru"),
+                source,
+            )
+        self.assertEqual(translator.calls, [])
+
+    def test_punctuation_between_protected_scripts_is_preserved(self):
+        class EmptyOnCallTranslator:
+            def __init__(self):
+                self.calls = []
+
+            def translate(self, text):
+                self.calls.append(text)
+                return ""
+
+        translator = EmptyOnCallTranslator()
+        source = "। العربية ।"
+        self.assertEqual(
+            MODULE.translate_long_text(source, translator, "ru"),
+            source,
+        )
+        self.assertEqual(translator.calls, [])
+
+    def test_unchanged_prose_detection_ignores_whitespace_and_case(self):
+        self.assertTrue(MODULE._is_unchanged_text("Original\n copy", " original copy "))
+        self.assertFalse(MODULE._is_unchanged_text("Original copy", "Translated copy"))
+
+    def test_single_unbroken_token_is_not_corrupted(self):
+        source = "X" * 500
+        chunks = MODULE.split_translation_chunks(source, limit=80)
+        self.assertEqual("".join(chunks), source)
+
+
 if __name__ == "__main__":
     unittest.main()

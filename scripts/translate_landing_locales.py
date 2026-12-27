@@ -133,17 +133,39 @@ def _protected_spans(text: str) -> list[tuple[int, int]]:
     return [(begin, finish) for begin, finish in merged]
 
 
+def _has_latin_letters(text: str) -> bool:
+    """Return whether a segment contains ordinary Latin-script prose.
+
+    Protected non-Latin spans are reconstructed unchanged. Their adjacent
+    punctuation, whitespace, or digits can therefore form standalone segments;
+    those segments must not be sent to Argos as translation requests.
+    """
+    return any(
+        unicodedata.category(char).startswith("L")
+        and "LATIN" in unicodedata.name(char, "")
+        for char in text
+    )
+
+
+def _is_unchanged_text(source: str, translated: str) -> bool:
+    """Detect copy that is identical apart from whitespace/case differences."""
+    normalize = lambda value: re.sub(r"\s+", " ", value).strip().casefold()
+    return normalize(source) == normalize(translated)
+
+
 def translate_long_text(text: str, translator, language_code: str) -> str:
     """Translate only ordinary text segments; never send protected source to Argos."""
     if not text.strip():
         return text
 
     def translate_segment(segment: str) -> str:
-        if not segment.strip():
+        # Do not call Argos for whitespace, punctuation, digits, or isolated
+        # non-Latin fragments. They are source content, not translatable prose.
+        if not _has_latin_letters(segment):
             return segment
         output: list[str] = []
         for chunk in split_translation_chunks(segment):
-            if not chunk.strip():
+            if not chunk.strip() or not _has_latin_letters(chunk):
                 output.append(chunk)
                 continue
             translated = None
@@ -330,8 +352,11 @@ def main():
             translated_fields["_translation_status"] = "machine-generated-unreviewed"
             if not safe_text(translated_fields.get("summary"), 20) or not safe_text(translated_fields.get("full_description"), 40):
                 raise ValueError("Translated product copy failed minimum completeness checks.")
-            if translated_fields["summary"].strip() == str(fields.get("summary", "")).strip():
-                raise ValueError("Summary remained identical to English source.")
+            for prose_field in ("summary", "full_description"):
+                source_copy = fields.get(prose_field)
+                translated_copy = translated_fields.get(prose_field)
+                if source_copy and _is_unchanged_text(str(source_copy), str(translated_copy or "")):
+                    raise ValueError(f"{prose_field} remained identical to English source.")
             products[permalink] = translated_fields
             print(f"[{index}/{len(published)}] {permalink}: product candidate", flush=True)
         except Exception as exc:
