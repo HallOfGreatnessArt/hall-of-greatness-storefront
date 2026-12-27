@@ -8,72 +8,72 @@
     {
       "language": "de",
       "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: Unsafe/empty translation returned for 'AI MASTERY ACADEMY — Course 01\\n\\nمدخل إلى الذكاء الاصطناعي والعالم الذك'; AIMASTERYACADEMY: Unsafe/empty translation returned for 'AI MASTERY ACADEMY\\n\\nالمسار التأسيسي للذكاء الاصطناعي — برنامج تعلّم عر'"
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "es",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "fa",
-      "status": "success",
-      "reason": "All eligible product entries generated; editorial review is still required."
+      "status": "partial",
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "fr",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "hi",
-      "status": "success",
-      "reason": "All eligible product entries generated; editorial review is still required."
+      "status": "partial",
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "id",
       "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: Unsafe/empty translation returned for 'AI MASTERY ACADEMY — Course 01\\n\\nمدخل إلى الذكاء الاصطناعي والعالم الذك'; AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: Unsafe/empty translation returned for 'AI MASTERY ACADEMY — Course 01\\n\\nمدخل إلى الذكاء الاصطناعي والعالم الذك'; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "it",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "ja",
       "status": "partial",
-      "reason": "4KLuxuryWallpapersCustomAppIcons: Unsafe/empty translation for ja after 3 attempts: ' ২০'; Argos returned an empty translation; THEROYALDIGITALEXPERIENCE: Unsafe/empty translation for ja after 3 attempts: ' ১২'; Argos returned an empty translation"
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "ko",
-      "status": "success",
-      "reason": "All eligible product entries generated; editorial review is still required."
+      "status": "partial",
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "nl",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "pt-BR",
       "status": "failed",
-      "reason": "\u001b[0;93m2026-12-27 16:01:02.725016238 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... No exact free Argos model en -> pt-BR. No candidate was written; the language remains English-only until a suitable model is available. "
+      "reason": "\u001b[0;93m2026-12-27 18:32:46.544432507 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... No exact free Argos model en -> pt-BR. No candidate was written; the language remains English-only until a suitable model is available. "
     },
     {
       "language": "pt",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "ru",
       "status": "partial",
-      "reason": "oubirh: Unsafe/empty translation for ru after 3 attempts: '।\\n\\n'; Argos returned an empty translation; hqpird: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; wdtvt: Unsafe/empty translation for ru after 3 attempts: '।\\n\\n'; Argos returned an empty translation; THEARTOFSTILLNESS: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; GEOMETRYOFELEGANCE: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; CITIESOFTOMORROW: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; NATURESMAJESTY: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; MEDITERRANEANDREAMS: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; SILENTHORIZONS: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; nxkxyq: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; AShelterofLove: Unsafe/empty translation for ru after 3 attempts: '। '; Argos returned an empty translation; etqsav: Unsafe"
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "sv",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "sw",
@@ -83,32 +83,32 @@
     {
       "language": "th",
       "status": "partial",
-      "reason": "etqsav: Unsafe/empty translation returned for 'THE CELESTIAL GARDEN\\n\\nA dreamlike digital artwork inspired by celestia'; TheGoldenVeilofSerenity: Unsafe/empty translation returned for 'THE GOLDEN VEIL OF SERENITY\\n\\nAn elegant digital artwork combining gold'; THEGOLDENTHREADOFHUMANITY: Unsafe/empty translation returned for 'THE GOLDEN THREAD OF HUMANITY\\n\\nA symbolic digital artwork celebrating '; LastCryofEarth: Unsafe/empty translation returned for 'LAST CRY OF EARTH 🌏\\n\\nWhen the planet cries, humanity must listen. When'; xvccaj: Unsafe/empty translation returned for 'GLOBAL ART & IMAGINATION\\n\\nSix Artworks. Limitless Worlds.\\n\\nA curated d'; AhlanRamadan: Unsafe/empty translation returned for 'AHLAN RAMADAN\\n\\nA celebratory digital artwork welcoming Ramadan and ref'; THELASTLIBRARYOFHUMANITY: Unsafe/empty translation returned for 'THE LAST LIBRARY OF HUMANITY\\n\\nA visionary digital artwork reflecting t'; THELIGHTBETWEENGENERATIONS: Unsafe/empty translation returned for 'THE LIGHT BETWEEN GENERATIONS\\n\\nA meaningful digital artwork celebratin'; THEARTOFLIFTINGEACHOTHER: Unsafe/empty translation returned for 'THE ART OF LIFTING EACH OTHER\\n\\nA tribute to mutual support—the stre"
+      "reason": "MEDITERRANEANDREAMS: Unsafe/empty translation returned for 'MEDITERRANEAN DREAMS\\n\\nA digital artwork inspired by Mediterranean atmo'; SILENTHORIZONS: Unsafe/empty translation returned for 'SILENT HORIZONS\\n\\nThe Beauty of Stillness\\n\\nWhere Nature Whispers and th'; nxkxyq: Unsafe/empty translation returned for 'BEYOND THE UNIVERSE\\n\\nWhere Imagination Meets Infinity\\n\\nA Journey Beyon'; TheGoldenVeilofSerenity: Unsafe/empty translation returned for 'THE GOLDEN VEIL OF SERENITY\\n\\nAn elegant digital artwork combining gold'; ROOTSOFTENDERNESS: Unsafe/empty translation returned for 'ROOTS OF TENDERNESS\\n\\nA gentle digital artwork celebrating tenderness, '; LastCryofEarth: Unsafe/empty translation returned for 'LAST CRY OF EARTH 🌏\\n\\nWhen the planet cries, humanity must listen. When'; xvccaj: Unsafe/empty translation returned for 'GLOBAL ART & IMAGINATION\\n\\nSix Artworks. Limitless Worlds.\\n\\nA curated d'; AhlanRamadan: Unsafe/empty translation returned for 'AHLAN RAMADAN\\n\\nA celebratory digital artwork welcoming Ramadan and ref'; THELASTLIBRARYOFHUMANITY: Unsafe/empty translation returned for 'THE LAST LIBRARY OF HUMANITY\\n\\nA visionary digital artwork reflecting t'; THEARTOFLIFTING"
     },
     {
       "language": "tl",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "tr",
       "status": "partial",
-      "reason": "oubirh: Unsafe/empty translation for tr after 3 attempts: '।\\n\\n'; Argos returned an empty translation; hqpird: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; wdtvt: Unsafe/empty translation for tr after 3 attempts: '।\\n\\n'; Argos returned an empty translation; THEARTOFSTILLNESS: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; GEOMETRYOFELEGANCE: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; CITIESOFTOMORROW: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; NATURESMAJESTY: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; MEDITERRANEANDREAMS: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; SILENTHORIZONS: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; nxkxyq: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; AShelterofLove: Unsafe/empty translation for tr after 3 attempts: '। '; Argos returned an empty translation; etqsav: Unsafe"
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "ur",
-      "status": "success",
-      "reason": "All eligible product entries generated; editorial review is still required."
+      "status": "partial",
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "vi",
       "status": "partial",
-      "reason": "AIMASTERYACADEMY: Summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
     },
     {
       "language": "zh",
       "status": "partial",
-      "reason": "gkwadk: Unsafe/empty translation returned for 'THE HAND THAT HOLDS TOMORROW\\n\\nA symbolic digital artwork about care, r'; 4KLuxuryWallpapersCustomAppIcons: Unsafe/empty translation returned for 'Give your phone a refined, coordinated look.\\n\\nBring a touch of quiet l'; pepue: Translated product copy failed minimum completeness checks."
+      "reason": "oubirh: Unsafe/empty translation returned for 'THE ART OF ELEGANCE & SERENITY\\n\\nSix Works of Timeless Beauty.\\n\\nA refin'; hqpird: Unsafe/empty translation returned for 'EGYPTIAN & COPTIC HERITAGE\\n\\nThe Soul of a Civilization.\\n\\nA curated col'; THEARTOFSTILLNESS: Unsafe/empty translation returned for 'A contemplative digital artwork celebrating quiet, balance, and the re'; GEOMETRYOFELEGANCE: Unsafe/empty translation returned for 'GEOMETRY OF ELEGANCE\\n\\nA refined digital artwork exploring geometric ba'; CITIESOFTOMORROW: Unsafe/empty translation returned for 'CITIES OF TOMORROW\\n\\nA visionary digital artwork imagining future citie'; NATURESMAJESTY: Unsafe/empty translation returned for \"NATURE'S MAJESTY\\n\\nA digital artwork celebrating the timeless beauty, s\"; MEDITERRANEANDREAMS: Unsafe/empty translation returned for 'MEDITERRANEAN DREAMS\\n\\nA digital artwork inspired by Mediterranean atmo'; SILENTHORIZONS: Unsafe/empty translation returned for 'SILENT HORIZONS\\n\\nThe Beauty of Stillness\\n\\nWhere Nature Whispers and th'; nxkxyq: Unsafe/empty translation returned for 'BEYOND THE UNIVERSE\\n\\nWhere Imagination Meets Infinity\\n\\nA Journey Beyon'; TheGoldenVeilofSerenity: Unsafe/em"
     }
   ]
 }

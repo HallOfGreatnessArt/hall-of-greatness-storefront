@@ -8,15 +8,15 @@
   "ui": {
     "landingLanguage": "选择语言",
     "landingBuy": "购买/ 下载",
-    "landingDelivery": "购买后即时数字投递. 退货前审查产品细节.",
+    "landingDelivery": "购买后即时提供数字快递. 退货前审查产品细节.",
     "landingStory": "故事",
     "landingStoryHeading": "这部作品背后的故事",
     "landingDetails": "产品标签",
-    "landingDetailsHeading": "包括什么和需要知道什么",
-    "landingRelated": "进一步探讨",
-    "landingRelatedHeading": "从伟大的家园中发现更多",
+    "landingDetailsHeading": "包含的内容和了解的内容",
+    "landingRelated": "进一步探索",
+    "landingRelatedHeading": "发现更多 从伟大的家园",
     "landingPurchase": "让它你",
-    "landingPurchaseHeading": "把这工作带进你的世界",
+    "landingPurchaseHeading": "把这个工作带进你的世界",
     "landingReadMore": "读完整的故事",
     "landingSecureCheckout": "通过 Gumroad 安全检查",
     "landingDigitalOnly": "· 不运送实物",
@@ -33,10 +33,10 @@
     "landingMetaStructure": "结构",
     "landingMetaFormat": "格式",
     "landingMetaDelivery": "交付",
-    "landingReaderValue": "估计值",
+    "landingReaderValue": "估值",
     "landingReaderValueHeading": "你从阅读中得到什么",
     "landingAudience": "审校",
-    "landingAudienceHeading": "这本书是给谁用的?",
+    "landingAudienceHeading": "这本书是给谁的?",
     "landingEdition": "编辑和交付",
     "landingEditionHeading": "编辑信息",
     "landingPackage": "你的下楼",
@@ -48,44 +48,14 @@
     "landingDetailStructure": "书本结构"
   },
   "products": {
-    "oubirh": {
-      "summary": "六件精细的数码艺术品 结合了金色的口音 和平的形式 优雅的抽象和视觉和谐",
-      "full_description": "A. 出席和出席\n\n\"无时之美\"的六部作品.\n\n精细的数码艺术集 汇集了优雅的形态 光辉的金色 光泽的主体 以及优雅的抽象的构成\n\n第六艺术\n\n内部和平的艺术\n\n宁静的黄金维勒\n\n奥地利\n\n安静\n\n静态艺术\n\n金色的迷宫\n\n向何处传播\n\n设计以补充卧室,客厅,办公室,精品酒店,阅读角落,以及复杂的当代室内.\n\n数字艺术收集\n\n数字捆绑提供六件单独的艺术品。 通过Gumroad下载包含的文件,并在打印前检查文件规格和使用术语. 不运送任何实物指纹或帧 。 打印的颜色可能因屏幕显示而异.\n\n选择优雅. 承承安乐. 重新定义你的空间。\n\n伟大之光——通过艺术提高空间。\n\n数字\n\n(原始内容存档于2018-09-26). The ART of Elegance & Serenition vereint sechs digitle Kunstwerke mit golden Akzenten, ruhigen Formen, 优雅的Astraktion und visueller Harmonie. Ein digities Kunstpaket mits sechs 分离Werken. 中国植物物种信息数据库.\n\nsuchbegriffe:优雅的Wandkunst,金色的Kunstdrucke,abstrakte Kunst,现代的Wohnkultur.\n\nहिन्दीA. 出席和出席छह डिजिटल कलाकृतियों का संग्रह है, (中文).जिसमें सुनहरे रंग, (中文).शांत आकृतियाँ, (中文).सुंदर अमूर्त डिज़ाइन और दृश्य संतुलन शामिल हैं।\n\nखोज शब्द编号 :सुरुचिपूर्ण वॉल आर्ट, (中文).गोल्डन आर्ट प्रिंट, (中文).अमूर्त कला, (中文).आधुनिक घर सजावट।\n\nবাংলাA. 出席和出席ছয়টি ডিজিটাল শিল্পকর্মের সংগ্রহ, (中文).যেখানে সোনালি আভা, (中文).শান্ত রূপ, (中文).মার্জিত বিমূর্ত নকশা এবং দৃশ্যগত সামঞ্জস্য রয়েছে।\n\nঅনুসন্ধান শব্দ编号 :মার্জিত দেয়াল শিল্প, (中文).সোনালি আর্ট প্রিন্ট, (中文).বিমূর্ত শিল্প, (中文).আধুনিক ঘর সাজানো।",
-      "category": "收藏",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "physical_item": "将不发送物理打印或帧",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "请遵守下载时包含的用法"
-      },
-      "title": "THE ART OF ELEGANCE & SERENITY",
-      "_source_hash": "3dab0fdd299464465df1cebc222c510b28c13a9f985a32487d7809b70448018c",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "hqpird": {
-      "summary": "庆祝埃及和科普特遗产、文化记忆和埃及持久精神的三件数字艺术品。",
-      "full_description": "埃及和刚果\n\n文明之灵.\n\n埃及文化记忆、历史深度和科普特遗产,\n\n三部艺术\n\n永恒的埃及——古文明的永恒精神\n\n尼罗河女王\n\n埃及的科普特灵魂\n\n向何处传播\n\n对住宅、学习、办公室、旅馆、美术馆和文化内部进行有意义的选择。 显示三个工作并用或分别作为单个的焦点.\n\n数字艺术收集\n\n数字捆绑提供了三件独立的艺术品。 通过Gumroad下载包含的文件,并在打印前审查其规格和使用术语. 不运送任何实物指纹或帧 。打印的颜色可能因屏幕显示而异.\n\n让埃及的永恒精神成为你们空间的一部分。\n\n伟大的希望——遗产成为艺术的地方。\n\n数字\n\nEGYPTIAN & COPITIC HERITAGE PRäsentiert drei digitle Kunstwerke über Gyptens kulturelles Gedächtnis, historische Tiefe und koptisches Erbe. Eine digitale Sammlung; keine physischen Drucke. 中国植物物种信息数据库.\n\nsuchbegriffe:ägyptische Kunst, koptische Kunst, ägyptisches Erbe, historische Wandkunst. 中国植物物种信息数据库.\n\nहिन्दी埃及和刚果मिस्र की सांस्कृतिक स्मृति, (中文).इतिहास और कॉप्टिक विरासत का उत्सव मनाने वाली तीन डिजिटल कलाकृतियों का संग्रह है।यह डिजिटल डाउनलोड है।\n\nखोज शब्द编号 :मिस्र की कला, (中文).कॉप्टिक कला, (中文).मिस्र की विरासत, (中文).ऐतिहासिक वॉल आर्ट।\n\nবাংলা埃及和刚果মিশরের সাংস্কৃতিক স্মৃতি, (中文).ইতিহাস এবং কপটিক ঐতিহ্য উদযাপনকারী তিনটি ডিজিটাল শিল্পকর্মের সংগ্রহ।এটি ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :মিশরীয় শিল্প, (中文).কপটিক শিল্প, (中文).মিশরের ঐতিহ্য, (中文).ঐতিহাসিক দেয়াল শিল্প।",
-      "category": "收藏",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "physical_item": "将不发送物理打印或帧",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "请遵守下载时包含的用法"
-      },
-      "title": "EGYPTIAN & COPTIC HERITAGE",
-      "_source_hash": "7d8a3a23f3a334f279e90e9a5e5f141f27a42d25b17f7defa53ea81e2cac3174",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "wdtvt": {
-      "summary": "探索同情心、复原力、人际联系和希望的十件数字艺术品,",
-      "full_description": "人道法\n\n十艺文. 一个通用消息。\n\n收藏了十部原创数字艺术作品,颂扬同情、尊严、复原力、爱,以及跨越世代和国界连接人类的纽带。\n\n十项艺术\n\n地球最后的哭声\n\n手的楼梯\n\n人类的黄金线索\n\n明天握着的手\n\n字外的债券\n\n世代的遗产\n\n我们彼此的光芒\n\n爱的避难所\n\n温柔的根\n\n不肯死的树\n\n向何处传播\n\n在客厅,办公室,演播室,酒店,教育场所,文化室内,打造协调画廊墙或展示个人作品.\n\n数字艺术收集\n\n数字捆绑可以提供十个独立的艺术品。通过Gumroad下载包含的文件,并在打印前审查文件规格和使用术语. 不运送任何实物指纹或帧 。 打印的颜色可能因屏幕显示而异.\n\n把人类的遗产带入你的空间\n\n伟大之旅——讲人类的艺术。\n\n数字\n\n(原始内容存档于2019-09-21). Many LegACY umfast zeshn digitle Kunstwerke über Mitgefühl, Würde, Broadstandskraft, menschliche Verbundenheit und Hoffnung. Eine Digitale Sammlung mit zehn 分离Werken zum Herunterladen. 中国植物物种信息数据库.\n\nsuchbegriffe: Kunst über Menschlichkeit, inspirierende Wandkunst, Mitgefühl, Hoffnung, digitle Kunstsammlung. 中国植物物种信息数据库.\n\nहिन्दी人道法दस डिजिटल कलाकृतियों का संग्रह है, (中文).जो करुणा, (中文).गरिमा, (中文).संघर्ष से उबरने की शक्ति, (中文).मानवीय जुड़ाव और आशा को दर्शाता है।\n\nखोज शब्द编号 :मानवता पर कला, (中文).प्रेरणादायक वॉल आर्ट, (中文).करुणा, (中文).आशा, (中文).डिजिटल कला संग्रह।\n\nবাংলা人道法দশটি ডিজিটাল শিল্পকর্মের সংগ্রহ, (中文).যেখানে সহমর্মিতা, (中文).মর্যাদা, (中文).ঘুরে দাঁড়ানোর শক্তি, (中文).মানবিক সংযোগ এবং আশার কথা তুলে ধরা হয়েছে।\n\nঅনুসন্ধান শব্দ编号 :মানবতার শিল্প, (中文).অনুপ্রেরণামূলক দেয়াল শিল্প, (中文).সহমর্মিতা, (中文).আশা, (中文).ডিজিটাল শিল্প সংগ্রহ।",
+      "summary": "探索同情心、复原力、人际联系和希望的十件数码艺术品,",
+      "full_description": "人道法\n\n十艺相. 一通通教谕.\n\n收藏了10个原始数字艺术作品,以庆祝同情、尊严、复原力、爱,以及跨越世代和国界连接人类的纽带。\n\n十项艺术\n\n最后的地球之泪\n\n手的楼梯\n\n人类的黄金线\n\n手握着明天\n\n字外键\n\n世代相传\n\n我们彼此的光芒\n\n爱的避难所\n\n招标的根\n\n不肯死的树\n\n向何处去\n\n在客厅、办公室、工作室、旅馆、教育场所和文化室内建立协调的画廊墙或展示个人作品。\n\n数字艺术收集\n\n数字捆绑提供10个独立的艺术品。通过Gumroad下载包含的文件,并在打印前审查文件规格和使用术语. 不运送任何实物指纹或相框。 打印的颜色可能因屏幕显示而异.\n\n把人类的遗产带入你的空间\n\n伟大之名——讲人类的艺术.\n\n美国\n\n(原始内容存档于2017-10-21) (英语). The Humanity LegACY umfast zeshn digitle Kunstwerke über Mitgefühl, Würde, Broadstandskraft, menschliche Verbundenheit und Hoffnung. Eine Digitale Sammlung mit sethn 分出Werken zum Herunterladen(英语:Werken zum Herunterladen) 维基语录链接:名人名言 - 文学作品 - 谚语 - 谚语 - 谚语\n\n(原始内容存档于2018-10-21) (英语). Suchbegriffe: Kunst über Menschlichkeit, inspirierende Wandkunst, Mitgefühl, Hoffnung, Digitale Kunstsammlung.\n\nहिन्दी人道法दस डिजिटल कलाकृतियों का संग्रह है, जो करुणा, गरिमा, संघर्ष से उबरने की शक्ति, मानवीय जुड़ाव और आशा को दर्शाता है।\n\nखोज शब्द: मानवता पर कला, प्रेरणादायक वॉल आर्ट, करुणा, आशा, डिजिटल कला संग्रह।\n\nবাংলা人道法দশটি ডিজিটাল শিল্পকর্মের সংগ্রহ, যেখানে সহমর্মিতা, মর্যাদা, ঘুরে দাঁড়ানোর শক্তি, মানবিক সংযোগ এবং আশার কথা তুলে ধরা হয়েছে।\n\nঅনুসন্ধান শব্দ: মানবতার শিল্প, অনুপ্রেরণামূলক দেয়াল শিল্প, সহমর্মিতা, আশা, ডিজিটাল শিল্প সংগ্রহ।",
       "category": "收藏",
       "product_details": {
         "product_type": "数字艺术下载",
         "delivery": "购买后立即进行数字下载",
-        "physical_item": "将不发送物理打印或帧",
+        "physical_item": "不运出任何实物打印或相框",
         "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
         "usage": "请遵守下载时包含的用法"
       },
@@ -93,507 +63,86 @@
       "_source_hash": "d93397fe1212c93b72ee2ab08ac5bfff185ae41a8888e43642012a52d7891014",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "THEARTOFSTILLNESS": {
-      "summary": "一个平坦的数码艺术 庆祝安静,平衡, 和静态的恢复性美。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "仍然如此\n\n一个平坦的数码艺术 庆祝安静,平衡, 和静态的恢复性美。\n\n这部可打印的数码艺术为那些欣赏深思熟虑的视觉表现的人创作, 将它独特的氛围带入你的家、办公室、工作室或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n给你的空间 一个值得忍受的视觉故事。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n深思熟虑的当代内幕的 数字艺术 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी仍然如此आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति।इसे डाउनलोड करके प्रिंट किया जा सकता है· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা仍然如此আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在\"法学院\"中. 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE ART OF STILLNESS",
-      "_source_hash": "3d5bcd0534a6b58bebf568af0f01491608b2bbad5e471594f3025d58ce140496",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "GEOMETRYOFELEGANCE": {
-      "summary": "精细的数码艺术 探索几何平衡 优雅的结构 优雅的形态 可打印的数字艺术品;没有运送实物。",
-      "full_description": "出 席 情 况\n\n精细的数码艺术 探索几何平衡 优雅的结构 优雅的形态\n\n这部可打印的数码艺术为那些欣赏深思熟虑的视觉表现的人创作, 将它独特的氛围带入你的家、办公室、工作室或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n给你的空间 一个值得忍受的视觉故事。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nGeomety Of Elegance 是在优雅、精致和舒适奢侈的激励下制作的数码艺术品。 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe:优雅的Wandkunst,奢侈的Kunstdrucke,现代的脱口秀.\n\nहिन्दी出 席 情 况सुरुचिपूर्ण रूपों और शांत विलासिता से प्रेरित डिजिटल कलाकृति।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা出 席 情 况মার্জিত রূপ ও শান্ত বিলাসিতার ভাবনা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这一艺术作品被列入全球ART & IMAGINATION。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "GEOMETRY OF ELEGANCE",
-      "_source_hash": "2457d26ea8d65c94b20af4d97ebaec5699f4cf6fb9095dfce3b37ce1c5a16f71",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "CITIESOFTOMORROW": {
-      "summary": "一个有远见的数码艺术 想象未来的城市 创新、建筑和人类的想象力 可打印的数字艺术品;没有运送实物。",
-      "full_description": "明天的城镇\n\n一个有远见的数码艺术 想象未来的城市 创新、建筑和人类的想象力\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n明天的城镇 创新与想象的交汇处 是为深思熟虑的当代内幕而创作的数字艺术 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी明天的城镇 创新实现想象的地方आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति।इसे डाउनलोड करके प्रिंट किया जा सकता है· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা明天的城镇 创新实现想象的地方আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这一艺术作品被列入全球ART & IMAGINATION。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "CITIES OF TOMORROW Where Innovation Meets Imagination",
-      "_source_hash": "18608cd91b34dc7328fba1a039a17239efbbd68d677feb1e07e66e7a5a937397",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "NATURESMAJESTY": {
-      "summary": "庆祝自然世界无时无刻的美丽 规模和静静的力量 可打印的数字艺术品;没有运送实物。",
-      "full_description": "大自然的伟大\n\n庆祝自然世界无时无刻的美丽 规模和静静的力量\n\n这部可打印的数码艺术为那些欣赏深思熟虑的视觉表现的人创作, 将它独特的氛围带入你的家、办公室、工作室或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n给你的空间 一个值得忍受的视觉故事。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n大自然的伟大 自然的无时无刻的美人 被自然、成长和自然世界的美人所启发 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\n(原始内容存档于2018-07-21). Suchbegriffe: Naturkunst, 植物学家Wandkunst, Natur Kunstdruck.\n\nहिन्दी大自然的伟大 永恒的自然美人प्रकृति, (中文).विकास और प्राकृतिक दुनिया की सुंदरता से प्रेरित डिजिटल कला।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা大自然的伟大 永恒的自然美人প্রকৃতি, (中文).বিকাশ এবং প্রাকৃতিক জগতের সৌন্দর্য থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这一艺术作品被列入全球ART & IMAGINATION。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "NATURE'S MAJESTY The Timeless Beauty of Nature",
-      "_source_hash": "0d165a9a30ea7499e7ea2ba5a1986893ce4d269cf13d0f8b3dfadaab40f04a72",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "MEDITERRANEANDREAMS": {
-      "summary": "由地中海大气层、海岸光线和遥远海岸的想象力所启发的数码艺术。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "地中海梦境\n\n由地中海大气层、海岸光线和遥远海岸的想象力所启发的数码艺术。\n\n这部可打印的数码艺术为那些欣赏深思熟虑的视觉表现的人创作, 将它独特的氛围带入你的家、办公室、工作室或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n给你的空间 一个值得忍受的视觉故事。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nMEDITRANANEN DREAMS是用于深思熟虑的当代内幕的数码艺术品。 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी地中海梦境आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति।इसे डाउनलोड करके प्रिंट किया जा सकता है· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা地中海梦境আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这一艺术作品被列入全球ART & IMAGINATION。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "physical_item": "将不发送物理打印或帧",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款"
-      },
-      "title": "MEDITERRANEAN DREAMS",
-      "_source_hash": "b247ab94ea5622c99f439d4743894a644dcdeb18293fd591c5dd77a46ab2873d",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "SILENTHORIZONS": {
-      "summary": "SELENT HORIZONS包括一个ZIP买主包,PDF打印指南,以及START HERE文本文件. ZIP文件名为“SELENT HEROES”;用START HERE和包件内容确认艺术品身份。 在打印前检查所提供的艺术品尺寸 。 只进行数字下载;没有发送物理打印或帧.",
-      "full_description": "安静的呼噜声\n\n静静的美丽\n\n自然之声和灵魂寻和平\n\n以寂静的地平线 将大自然中令人惊叹的美貌 带入你的周围 一种充满魅力的地平线\n\n这种诱人成分在日出时捕捉一个宏伟的山湖,其中雪覆盖的山峰升起于细腻的漂流雾层之上,而第一道阳光的金色射线照亮了地平线.\n\n美丽的雕塑常绿树优雅地站在天然岩石和生机勃勃的叶子之间,形成了一个与雄伟的山景相对的引人注目的焦点.在下面,水晶清澈的湖泊反映了温暖的阳光,混合了绿宝石的遮荫,深绿宝石,辉煌的金子,成为了令人迷惑的自然杰作.\n\n每一个细节都会唤起一种宁静感,更新感,以及与自然世界的联系.\n\n不止是景观的印记,寂静的地平线是视觉的逃逸——提醒人们慢下来,深呼吸,欣赏目前非凡的美丽.\n\n✨你为什么会喜欢这个艺术作品\n\n自然启迪的优雅:由山,水,森林,阳光组成的令人叹息的结合.\n\n大气美人:柔软的晨雾和光辉的金光创造出显著的深度.\n\n和谐色:富贵的tur,绿绿的,温暖的金色,以及天然的土质色调.\n\n\"无时无刻\"的吸引力:一种完善的景观,可以补充当代和经典的内部.\n\n情感连接:激发和平,平衡,乐观,对自然的重新欣赏.\n\n🏡完美无缺\n\n客厅及平和的卧室内部.\n\n奢侈酒店和山地度假村.\n\n健康中心,温泉和放松空间\n\n执行办公室和专业接待区。\n\n咖啡馆,餐馆, 和酒店招待场所。\n\n度假住宅和自然启发的内部.\n\n给自然和景观艺术爱好者的深思熟虑的礼物.\n\n你的公寓下层封装\n\nThe SILENT HEROES BUYER 包机 (ZIP) (英语).\n\n打印 和 下载 指南 (PDF)\n\n开始位置( TXT)\n\n文件名说明:ZIP文件名是指“SELENT HEROES”,而这一产品的名称是“SELENT HORIZONS”。 请检查START HERE 和 ZIP 内容, 在打印前确认艺术品身份 。\n\n绘图信息\n\n目前的列表没有确定艺术品的像素尺寸或经核实的一组打印尺寸. 在订购打印前, 请检查实际的艺术文件和包含的向导 。 请您的打印提供者审查文件和证据 。 不运送任何实物打印或帧。\n\n自由主义\n\n遵循下载包中包含的许可证 。除非许可证明确允许,否则不得转售、重新分配或共享文件。\n\n让金色的日出 和平的海水 和雄伟的山岳 将你的墙变成安静的窗户\n\n(原始内容存档于2017-09-21). Silent Horizons——发现静态艺术.\n\nART Print & Search 文件夹\n\n发现这个SILENT HORIZONS. 数字艺术印刷品,用于印刷的墙壁艺术, 独特的家徽, 和精心设计的室内。可下载个人展示的艺术作品, 并选择了适合所提供文件和空间的打印选项 。\n\n你的数码艺术\n\n购买后,通过Gumroad下载本列表所附的数字客户文件. 在打印前审查所提供的文件规格和许可证。 不运送任何实物打印或帧。\n\n选择下载将这个艺术故事带入您的空间 。\n\n数字\nSELENT HORIZONS是用于深思熟虑的当代内幕的数码艺术品。 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी安静的呼噜声आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति।इसे डाउनलोड करके प्रिंट किया जा सकता है· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা安静的呼噜声আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n重要的下层建筑和喷涂\n\n您的 Gumroad 下载目前列出三个文件: THE SILENT HEROES BUYER PACKAGE (ZIP), 打印 and Download Guide (PDF),和START HERE (TXT). ZIP文件名包含“SELENT HEROES”,而这一产品名为“SOLENT HORIZONS”。 请打开 START  HERE 并仔细审查包内容, 在打印前确认里面的艺术文件 。\n\n产品清单不保证具体的印刷尺寸。 在选择打印大小之前, 请检查艺术的实际像素尺寸和包含的打印指南 。 请您打印提供者先审查文件和证据 。 不运送任何实物打印或帧。\n\n只有按照你购买的许可证才能使用艺术品。不转售、重新分配或共享数字文件,除非包含的许可证明确允许。",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "included_files": "ZIP 买主包 + PDF 打印指南 + STR HERE TXT",
-        "package_filename_note": "ZIP 文件名指“ The Silent Heroes”; 在START HERE和包内验证艺术品身份",
-        "printing": "在选择打印大小前检查所提供的艺术尺寸",
-        "physical_item": "将不发送物理打印或帧",
-        "usage": "遵守下载时包含的许可证条款"
-      },
-      "title": "SILENT HORIZONS",
-      "_source_hash": "2d4af764b78c2f8bdfe7bfac3023e751432a07c9b46e61bb47434e2909c544f0",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "GOLDENFLOW": {
-      "summary": "在木炭、象牙、奶油和光亮的金子中 画有大理石灵感的抽象艺术品 包括一个数字 ZIP 艺术品包、一个单独的 PDF 打印指南和一个START HERE 文件。 仅限数字下载;个人使用许可证.",
-      "full_description": "- ART和DECOR乐队\n\n歌尔登飞翔\n\n永恒的奢侈艺术\n\n凡优雅流过境界.\n\n用GOLDEN FLOW为你的空间带来精致的移动感和安静的奢侈,这是当代抽象的艺术作品,灵感来源于大理石的自然美观和金的永恒辉煌.\n\n流动形态的木炭黑色,软象牙和暖奶油会遇到光亮的金脉.黑暗和光的对比在不压倒房间的情况下创造了深度,流畅性和视觉和谐.\n\n艺术\n\nGOLDEN FLOW为内饰设计,其价值为平衡,性格和低描述的精密度. 其丰富但受约束的调色板补充了现代最小化空间和更豪华的设置.\n\n为什么它站出来\n\n大理石启发运动:有机流体形式产生独特的深度感.\n\n精致金色口音:金色细节增加温暖和视觉精炼.\n\n无时无刻的调色板:木炭,象牙,奶油和金子在一系列内饰中完美地工作.\n\nVersatile的存在:当代和经典启发空间的一种深思熟虑的口音.\n\n在那里,它会\n\n客厅和卧室\n\n执行办公室和接待区\n\n旅馆和招待室\n\n餐厅、咖啡馆和休息室\n\n内部设计项目和深思熟虑的空间\n\n你会收到什么\n\n您的购买是一个数字下载。 目前客户包包括:\n\n包含数字艺术文件的 ZIP 包\n\n单独的 PDF 打印和缩放指南\n\n带有下载和使用指导的START HERE文本文件\n\n绘图信息\n\n艺术工作方向:2:3肖像.\n\n列出的打印维度 :\n\n4 × 6 英寸 (简体中文)\n\n8 × 12 英寸 (简体中文)\n\n12 × 18 英寸 (简体中文)\n\n16 × 24 英寸 内\n\n20 × 30 英寸 (简体中文)\n\n请在选择打印大小之前审查所提供的文件和打印指南 。 为了取得最佳成果,使用有声誉的印刷服务和优质的matte、satin或精美的纸张。 实际输出质量取决于所提供的文件,打印机和纸张.\n\n必须知道\n\n这是一个数字产品。 不运送任何实物打印或帧。\n\n屏幕、打印机和纸张类型之间的颜色可能略有不同。\n\n其中包括个人和非商业用途的许可证。\n\n在酒店,办公室,咖啡馆,餐馆或其他营业场所进行商业展示,需要适当的商业许可证.\n\n数字文件不得转售,重新分配或共享.\n\n创造时空艺术\n\n让流动的形态,温暖的金色口音 和平衡的对比 GOLDEN FLOW 给您的墙上带来独特的完成感。\n\nGOLDEN FLOW——一份优雅的声明. 艺术的庆祝。\n\n伟大的希望\n\n发现艺术 启示空间 让墙变得美丽",
+      "summary": "木炭、象牙、奶油和发光金等大理石启发的抽象艺术品。 包括一个数字 ZIP 艺术品包,一个单独的 PDF 打印指南和一个START HERE 文件. 仅限数字下载;个人使用许可证.",
+      "full_description": "- ART和DECOR的荣誉\n\n歌尔登飞起\n\n永恒的奢侈艺术\n\n所出优雅流出界外之处.\n\n带着GOLDEN FLOW为你的空间带来一种精致的运动感和宁静的奢侈,这是由大理石的自然美和金子的永恒辉煌所激发的当代抽象艺术.\n\n流出形式的木炭黑色,柔软的象牙和取暖的奶油会遇到发光的金脉.黑暗和光的对比在不压倒房间的情况下创造了深度,流动性和视觉和谐.\n\n艺术\n\nGOLDEN FLOW为内地所设计,其价值为平衡,性能和低称的精密. 其丰富而受约束的调色板补充了现代最小化空间和更豪华的设置.\n\n为什么它站出来\n\n大理石启发运动:有机流出形式产生出独特的深度感.\n\n精通金口音:金色细节会增加温暖和视觉精细.\n\n无时有刻的调色板:木炭,象牙,奶油和金子在一系列内饰上完美地工作.\n\nVersatile的存在:当代和经典灵感空间的深思熟虑口音.\n\n在那里,它属于\n\n起居室和卧室\n\n执行办公室和接待区\n\n旅馆和招待室\n\n餐厅、咖啡馆和休息室\n\n内部设计项目和深思熟虑的空间\n\n你会收到什么\n\n你的购买是数字下载 目前客户包包括:\n\n包含数字艺术文件的 ZIP 包\n\n单独的 PDF 打印和缩放指南\n\n带有下载和使用指导的START HERE文本文件\n\n绘图信息\n\n美术取向:2:3肖像.\n\n列出的打印尺寸 :\n\n4×6英寸(平方英寸)\n\n8 × 12 英寸 (简体中文)\n\n12 × 18 英寸 (简体中文)\n\n16 × 24 英寸 (简体中文)\n\n20 × 30 英寸 (简体中文)\n\n请在选择打印大小之前审查所提供的文件和打印指南 。 为了取得最佳成果,使用有声誉的印刷服务和优质的matte、satin或精美的纸张。 实际输出质量取决于所提供的文件,打印机和纸张.\n\n重要知识\n\n这是一个数字产品。 不运送任何实物打印或相框。\n\n屏幕、打印机和纸张类型之间的颜色可能略有不同。\n\n其中包括个人和非商业用途的许可证。\n\n在旅馆,办公室,咖啡馆,餐馆或其他营业场所进行商业展示,需要适当的商业许可证.\n\n数字文件不得转售,再分配或共享.\n\n创造时空艺术\n\n让流出的形式,温暖的金色口音 和GOLDEN FLOW的平衡对比 在你的墙上带来独特的完成感。\n\nGOLDEN FLOW——一份优雅的声明. 艺术庆典.\n\n伟大的荣誉\n\n发现艺术 灵感空间 让墙变得美丽",
       "category": "优雅",
       "product_details": {
-        "product_type": "数字印刷艺术品",
+        "product_type": "数字可打印艺术品",
         "print_ratio": "2:3 肖像画",
-        "listed_print_sizes": "4×6,8×12,12×18,16×24,20×30英寸).",
+        "listed_print_sizes": "4×6,8×12,12×18,16×24,和20×30英寸",
         "included_guide": "PDF 打印和缩放指南",
         "usage": "个人使用许可证;商业展示需要适当的商业许可证",
         "delivery": "通过 Gumroad 即时数字下载",
-        "physical_shipment": "将不发送物理打印或帧"
+        "physical_shipment": "不运出任何实物打印或相框"
       },
       "title": "GOLDEN FLOW The Art of Timeless Luxury",
       "_source_hash": "2392e02504784b023dc733c2ae136f9c9c4fb2f90a0d8c27e20d034731ed5230",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "nxkxyq": {
-      "summary": "BEYOND The UNIVERSE包括一个2:3的JPG打印主机,一个ZIP客户包,START HERE文本文件,以及PDF打印指南. ZIP文件名提到“BEYOND The SILENCE”;用START HERE和包件内容确认艺术品身份。 在打印前检查 JPG 维度 。 只进行数字下载;没有发送物理打印或帧.",
-      "full_description": "大学的两边\n\n想象无限相遇的地方\n\n超越想象极限的旅程\n\n通过当代空间艺术的非凡作品,发现宇宙中令人惊叹的美丽.\n\n在宇宙之外 捕捉着宇宙的宏伟神秘 其特点是一个光辉的金色螺旋星系 环绕着遥远的行星 闪亮的恒星和壮观的宇宙色彩\n\n在这个艺术的核心, 一个辉煌的银河系发展 就像通往无限的通道, 混合金光,深蓝蓝宝石,紫色星云, 和天体奇迹 在一个迷惑的成分。\n\n不只是装饰性的印刷品, 这幅画是邀请人们 探索未知事物的美丽, 颂扬想象力, 并给周围的环境带来奇迹感。\n\n✨你为什么会喜欢这个艺术作品\n\n无时无刻的宇宙美人:无限宇宙启发的迷惑视觉.\n\n奢华彩色调色板:富含金色,蓝宝石蓝,紫色,和天体色调.\n\n当代设计:现代内饰的优雅语句作品.\n\n华丽装饰:补充各种室内设计风格.\n\n有意义的灵感:每天提醒人们想象力没有界限.\n\n🏡完美无缺\n\n现代客厅和卧室.\n\n奢侈酒店和招待室内.\n\n执行办公室和创造性工作空间。\n\n当代咖啡馆和餐馆.\n\n美术馆和时尚接待区.\n\n一个深思熟虑的礼物 天文学和艺术爱好者。\n\n你的公寓下层封装\n\n(原始内容存档于2018-09-26) (中文(中国大陆) ). BEYOND THE SINE CUSTOMER PackAGE(ZIP)\n\n超出  the Universe print Master 2x3 (JPG) 范围\n\n打印 和 下载 指南 (PDF)\n\n开始位置( TXT)\n\n文件名说明:ZIP文件名提到“BEYOND The SILENCE”,而这一产品的标题是“BEYOND The UNIVERSE”。 请使用START HERE并检查包裹内容以确认艺术品身份 。\n\n绘图信息\n\n所提供的JPG被确定为2:3肖像印刷大师.侧面比描述其比例,而非保证的打印大小. 在选择打印大小之前, 请检查 JPG 的像素尺寸和包含的指南 。 请您打印提供者审查文件和证据 。 不运送任何实物打印或帧。\n\n重要信息\n\n在展出或复制艺术品之前,审查包括购买在内的使用许可证。\n\n🌌带入你的太空\n\n让宇宙成为你日常环境的一部分\n\n超越宇宙——艺术与无限相遇之处.\n\nART Print & Search 文件夹\n\n发现这个银河系🌏数字艺术印刷品,用于印刷的墙壁艺术,独特的家装饰,以及精心设计的室内装饰. 可下载个人展示的艺术作品, 并选择了适合所提供文件和空间的打印选项 。\n\n你的数码艺术\n\n购买后,通过Gumroad下载本列表所附的数字客户文件. 在打印前审查所提供的文件规格和许可证。不运送任何实物打印或帧。\n\n选择下载将这个艺术故事带入您的空间 。\n\n数字\n\n独角兽是深思熟虑的当代室内数码艺术 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी大学的两边आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति।इसे डाउनलोड करके प्रिंट किया जा सकता है· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা大学的两边আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "included_files": "2:3 JPG 打印主机 + ZIP 买主包 + STARE HERE TXT + PDF 打印指南",
-        "package_filename_note": "ZIP 文件名指“ BEYOND The SILENCE”; 在START HERE 和包件内容中验证艺术品身份",
-        "printing": "在选择打印大小前检查所提供的 JPG 维度",
-        "physical_item": "将不发送物理打印或帧",
-        "usage": "遵守下载时包含的许可证条款"
-      },
-      "title": "BEYOND THE UNIVERSE 🌏",
-      "_source_hash": "76494983c64c6c115630618c7a31703be889a79ea8d1896a80903232a5f43d44",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "AShelterofLove": {
-      "summary": "一个温柔的数码艺术 庆祝爱情成为安全、同情、温暖和归属的地方。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "爱的阴影\n\n一个温柔的数码艺术 庆祝爱情成为安全、同情、温暖和归属的地方。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n爱的避难所是ein digitles Kunstwerk über Liebe, Nähe und die Wärme menschlicher oder levelischer Verbundenheit. 中国植物物种信息数据库. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nsuchbegriffe:Kunst über Liebe, Verbundenheit, bedeutungsvolle Wanddekoratation. 中国植物物种信息数据库.\n\nहिन्दी爱的避难所प्रेम, (中文).अपनत्व और गहरे संबंधों पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা爱的避难所ভালোবাসা, (中文).আপনত্ব এবং গভীর সম্পর্কের ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
+      "summary": "一个温柔的数码艺术 庆祝爱情成为安全、同情、温暖和归属的地方 可打印的数字艺术品;没有运送实物。",
+      "full_description": "爱的一幕\n\n一个温柔的数码艺术 庆祝爱情成为安全、同情、温暖和归属的地方\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术品将一个独特的视觉信息带入了你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n\" 爱的庇护所 \" 是 \" ein digiters Kunstwerk über Liebe, Nähe und die Wärme menschlicher oder levelischer Verbundenheit \" 。 Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\n(原始内容存档于2018-10-21). Suchbegriffe: Kunst über Liebe, Verbundenheit, bedeutungsvolle Wanddekoratation.\n\nहिन्दी爱的避难所प्रेम, अपनत्व और गहरे संबंधों पर आधारित डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা爱的避难所ভালোবাসা, আপনত্ব এবং গভীর সম্পর্কের ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।\n\n处理完整的ART收缩\n\n这部作品也是作为人道法的一部分提供的。 探索全面整理藏品,以获得更广泛的视觉体验.",
       "category": "人类",
       "product_details": {
         "product_type": "数字艺术下载",
         "delivery": "购买后立即进行数字下载",
         "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
+        "usage": "遵循下载时包含的个人使用和其他许可条件",
+        "product_format": "数字艺术下载;没有发送实物打印或帧"
       },
       "title": "A Shelter of Love ♥",
       "_source_hash": "66bde15abce5183fc242da62f6a3639bb7ffdd4fea2bc6678effe030de66b7d3",
       "_translation_status": "machine-generated-unreviewed"
     },
     "etqsav": {
-      "summary": "一个梦幻般的数码艺术 灵感来自天上的美丽 月亮般的奇妙 以及一个超越普通的想象中的花园 可打印的数字艺术品;没有运送实物。",
-      "full_description": "主教座堂\n\n一个梦幻般的数码艺术 灵感来自天上的美丽 月亮般的奇妙 以及一个超越普通的想象中的花园\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2017-09-29). The Celestal Garden – A Dance Beneath the Moon ist ein digities Kunstwerk, inspiriert von kosmischer Schönheit, Sternen und der Weite des Universums. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nsuchbegriffe:Weltraumkunst, kosmische Wandkunst, Galaxie Kunstdruck. 中国植物物种信息数据库.\n\nहिन्दी天空花园——月球下方的舞蹈ब्रह्मांड, (中文).तारों और आकाशीय सुंदरता से प्रेरित डिजिटल कलाकृति है।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা天空花园——月球下方的舞蹈মহাবিশ্ব, (中文).নক্ষত্র এবং মহাজাগতিক সৌন্দর্য থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这一艺术作品被列入全球ART & IMAGINATION。 从HALL OF GreatNESS中发掘出完整的藏品.",
+      "summary": "一个梦幻般的数码艺术 灵感来自天上之美 月亮之奇 以及一个超越平凡的想象中的花园 可打印的数字艺术品;没有运送实物。",
+      "full_description": "选帝侯\n\n一个梦幻般的数码艺术 灵感来自天上之美 月亮之奇 以及一个超越平凡的想象中的花园\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术品将一个独特的视觉信息带入了你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n(原始内容存档于2018-10-25). The Celestal Garden – A Dance Beneth the Moon ist ein digiters Kunstwerk, inspiriert von kosmischer Schönheit, Sternen und der Weite des Universums. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nsuchbegriffe:Weltraumkunst, kosmische Wandkunst, Galaxie Kunstdruck. 中国植物物种信息数据库.\n\nहिन्दी天堂花园 -- -- 在月球下起舞ब्रह्मांड, तारों और आकाशीय सुंदरता से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা天堂花园 -- -- 在月球下起舞মহাবিশ্ব, নক্ষত্র এবং মহাজাগতিক সৌন্দর্য থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম। ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।\n\n探索完整的艺术合作\n\n这些艺术品被列入全球ART和IMAGINATION。 从HALL OF GreatNESS中发现全集.",
       "category": "优雅",
       "product_details": {
         "product_type": "数字艺术下载",
         "delivery": "购买后立即进行数字下载",
         "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
+        "usage": "遵循下载时包含的个人使用和其他许可条件",
+        "product_format": "数字艺术下载;没有发送实物打印或帧"
       },
       "title": "The Celestial Garden – A Dance Beneath the Moon",
       "_source_hash": "ff627cc793ac33e75d278c1c264822566755b30595e60cb8abc6bd07e5709416",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "TheGoldenVeilofSerenity": {
-      "summary": "一个优雅的数码艺术 结合金色的精炼 与冷静、平衡和宁静的美感 可打印的数字艺术品;没有运送实物。",
-      "full_description": "太阳系的冰川\n\n一个优雅的数码艺术 结合金色的精炼 与冷静、平衡和宁静的美感\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-21). GOLDEN VEL SIRENITY ENSTWERK, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nSuchbegriffe:优雅的Wandkunst,金色的Kunstrucke, ruhige Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी太阳系的冰川सुंदरता, (中文).शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা太阳系的冰川সৌন্দর্য, (中文).প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在\"法学院\"中. 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE GOLDEN VEIL OF SERENITY",
-      "_source_hash": "a5f1963aeb1dfebc03f0ccb13f729b66b1a802584c0862d2958363458d1b993d",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEGOLDENTHREADOFHUMANITY": {
-      "summary": "一个象征意义的数字墙艺术收藏,庆祝团结、同情和人类共享。 包括5个大小家庭的19个有组织的JPEG印刷版图、原始艺术品以及购买者印刷和个人使用指南。 即时数字下载;没有运送实物项目.",
-      "full_description": "高尔登三层人文\n\n象征着共同的纽带、同情心和共同的尊严,\n\n为那些重视艺术意义的人创作的这幅可打印的艺术品,给客厅,卧室,阅读角落,工作室,办公室,以及精心设计的室内,带来了深思熟虑的视觉陈述.\n\n你的强化数字包\n\n您的下载内容包括19个有组织的RGB JPEG打印文件, 包括五家格式家庭,\n\n2:3 比率:4x6、6x9、8x12、12x18、16x24、20x30、24x36\n\n3:4 比率:6×8、9×12、12×16、18×24\n\n4:5 比率:4×5、8×10、16×20\n\n11: 14 格式 : 11×14 in\n\nISO A系列: A4, A3, A2, A1\n\n完整的组成保存下来. 对于原2:3比例以外的格式,艺术品以木炭画布为中心,以免部分成分被故意裁剪或拉伸。\n\n重要说明和决议\n\n所提供的原始艺术品为1024×1536像素. 这19个印刷版式是重新标注在300 DPI 上的输出画布.重样修改输出维度和打印元数据;它不创建额外的原始图像细节或原生的300-DPI细节. 更小的打印尺寸一般会提供更尖锐的表面效果;大格式打印在近距离观看时可能看起来更柔软. 请查看包含的指南, 请在订购大字体前向打印提供者索取证明 。\n\n你会收到什么\n\n19 JPEG 打印布局按大小家族排列.\n\n所提供的原始1024×1536像素艺术品。\n\nPDF买家指南,附有尺寸清单,打印指南,源解析披露,个人使用许可证.\n\n文件和“先读我”文件。\n\n人员使用和交付\n\n这是一个即时数字下载。 将不运送实物打印、帧或附件。您的购买许可 个人,非商业使用许可 详见PDF。 您可自行打印个人空间的复制品,并随身打印为个人礼物。 您不得转售、分享、重新分配、分版或向他人提供数字文件,或未经单独书面许可在商业上使用。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2019-09-21). GOLDEN 3th humanity ist ein digities Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik.Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nSuchbegriffe:优雅的Wandkunst,金色的Kunstrucke, ruhige Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी高尔登三层人文सुंदरता, (中文).शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা高尔登三层人文সৌন্দর্য, (中文).প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
-      "category": "人类",
-      "product_details": {
-        "package": "19 RGB JPEG 打印布局 + 原画 + PDF 买家指南",
-        "print_formats": "2:3、3、4、4、5、11:14和ISO A系列",
-        "source_resolution": "原始艺术品: 1024×1536像素",
-        "print_metadata": "300 DPI 上标记的输出布局; 复制不添加原始细节",
-        "delivery": "即时数字 ZIP 下载",
-        "license": "个人、非商业用途;包括PDF的全部术语",
-        "physical_item": "没有发送物理打印或帧"
-      },
-      "title": "THE GOLDEN THREAD OF HUMANITY",
-      "_source_hash": "26b8e082910ddc5043f68cb94a4a1759c6edf3e2d1d95094b494dc5ce8881095",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "ROOTSOFTENDERNESS": {
-      "summary": "一个温柔的数码艺术 颂扬温柔 情感的根基 和宁静的同情的力量 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一、结 论\n\n一个温柔的数码艺术 颂扬温柔 情感的根基 和宁静的同情的力量\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nTENERENESS的ROOTS eot in digitales Kunstwerk für eine persönliche und stilvle Raumgestaltung. 中国植物物种信息数据库. Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी一、结 论एक डिजिटल कलाकृति है, (中文).जिसे घर या कार्यस्थल में सजावट के लिए डाउनलोड करके प्रिंट किया जा सकता है।कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা一、结 论একটি ডিজিটাল শিল্পকর্ম, (中文).যা ঘর বা কর্মস্থল সাজানোর জন্য ডাউনলোড করে প্রিন্ট করা যায়।কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在人道法律中。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "ROOTS OF TENDERNESS ♥",
-      "_source_hash": "79d4059796b278d412414dbee00e50a8f69d5a3cdfafe4a6c9bd3fd21caa625d",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "AURELLE": {
-      "summary": "一种优雅的数码艺术 用来给一个空间带来精致的美感、优雅和金色的精致 可打印的数字艺术品;没有运送实物。",
-      "full_description": "奥地利\n\n一种优雅的数码艺术 用来给一个空间带来精致的美感、优雅和金色的精致\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nAURELLE eint ein digities Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. 中国植物物种信息数据库. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nSuchbegriffe:优雅的Wandkunst,金色的Kunstrucke, ruhige Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी奥地利सुंदरता, (中文).शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা奥地利সৌন্দর্য, (中文).প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在\"法学院\"中. 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "AURELLE 👑",
-      "_source_hash": "0c384493af854f65c5bab063c58021d148f69d09056a22d46c31c9304143f9cd",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEARTOFINNERPEACE": {
-      "summary": "由平静、平衡和在内心寻找和平的静静工作所激发的光彩化数码艺术。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "内部和平的艺术\n\n由平静、平衡和在内心寻找和平的静静工作所激发的光彩化数码艺术。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2019-09-21). The ART INER Peace ist ein digities Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nSuchbegriffe:优雅的Wandkunst,金色的Kunstrucke, ruhige Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी内部和平的艺术सुंदरता, (中文).शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা内部和平的艺术সৌন্দর্য, (中文).প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在\"法学院\"中. 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE ART OF INNER PEACE",
-      "_source_hash": "8c206370b1e3338eb2ce6f3535d792f06fb50070863c184d4a984c337ce791c3",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "SERENITY": {
-      "summary": "和平的数码艺术品 表达简洁、冷静 和休息的美丽 可打印的数字艺术品;没有运送实物。",
-      "full_description": "同性恋\n\n和平的数码艺术品 表达简洁、冷静 和休息的美丽\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nSERENITY是ein digitales Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. 中国植物物种信息数据库. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nSuchbegriffe:优雅的Wandkunst,金色的Kunstrucke, ruhige Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी同性恋सुंदरता, (中文).शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা同性恋সৌন্দর্য, (中文).প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在\"法学院\"中. 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "SERENITY 🤍",
-      "_source_hash": "96a28459e2dc1b9ea5c8a1d0e35043fa2b48dfd1bf462c3b5f3486d64e3a94f6",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THETREETHATREFUSEDTODIE": {
-      "summary": "一个强大的象征意义 数字艺术 关于韧性,生存, 和决心增长 尽管困难。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "死亡的树\n\n一个强大的象征意义 数字艺术 关于韧性,生存, 和决心增长 尽管困难。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n死亡的路由是数字化的 Kunstwerk für eine persönliche und stilvle Raumgestaltung。 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी死亡的树एक डिजिटल कलाकृति है, (中文).जिसे घर या कार्यस्थल में सजावट के लिए डाउनलोड करके प्रिंट किया जा सकता है।कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা死亡的树একটি ডিজিটাল শিল্পকর্ম, (中文).যা ঘর বা কর্মস্থল সাজানোর জন্য ডাউনলোড করে প্রিন্ট করা যায়।কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在人道法律中。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE TREE THAT REFUSED TO DIE",
-      "_source_hash": "5c629332330d1832ecfd2e4ec763d4dd21866c4097e9703823ba3f3b291446e0",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "bctcdz": {
-      "summary": "一部关于善良、记忆和永恒的光芒的 真诚的数码作品 将人们留在彼此的生活中 可打印的数字艺术品;没有运送实物。",
-      "full_description": "光,我们离开对方\n\n一部关于善良、记忆和永恒的光芒的 真诚的数码作品 将人们留在彼此的生活中\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n我们留下的光线是数字化的 Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung。 Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी光,我们离开对方मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা光,我们离开对方মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE LIGHT WE LEAVE EACH OTHER 🕯",
-      "_source_hash": "3fe27cbb2ea1b0215ebfc1c885615d32aaa1979b67c04e49bae251e33398695f",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "msuzc": {
-      "summary": "庆祝团结、共同努力和相互帮助的力量。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "楼梯的手\n\n庆祝团结、共同努力和相互帮助的力量。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n楼梯的手✊️(原始内容存档于2017-07-29). Ist ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी楼梯的手✊️ मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা楼梯的手✊️ মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "A STAIRWAY OF HANDS ✊️",
-      "_source_hash": "4215d9f53878c4fee18026cd325f27174624257e58c3b8678081a0a4c393432d",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THELEGACYOFGENERATIONS": {
-      "summary": "一个庆祝家庭纽带的有意义的数字艺术, 继承智慧, 遗产从一代传到下一代。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "性别立法\n\n一个庆祝家庭纽带的有意义的数字艺术, 继承智慧, 遗产从一代传到下一代。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nErinnerung und Hoffnung. (原始内容存档于2018-09-29). GENERATIONS LEACY is et ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी性别立法मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা性别立法মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE LEGACY OF GENERATIONS",
-      "_source_hash": "292c0616f5d59363ef49b83086811eeb3a35ffc47c8b048cee44df2fdbe13bf5",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "TheMediterraneanMuse": {
-      "summary": "由地中海的美丽、海岸的氛围 和永恒的文化和想象力的交融所激发的数码艺术 可打印的数字艺术品;没有运送实物。",
-      "full_description": "地中海博物馆\n\n由地中海的美丽、海岸的氛围 和永恒的文化和想象力的交融所激发的数码艺术\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2017-07-21). Menterian Muse ist ein digities Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी地中海博物馆मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা地中海博物馆মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这一艺术作品被列入全球ART & IMAGINATION。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "The Mediterranean Muse",
-      "_source_hash": "7228f445f796142eef74b83c1dd9816602cbb0d539c0f42f41ef81c30a687ee1",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "LastCryofEarth": {
-      "summary": "一个强大的环境艺术品,提醒我们保护地球的共同责任。 Premium数字打印包:2个原变体,扩大的JPEG,TIFF主机,打印的PDF,多个2:3大小,向导和许可证. 仅限数字下载.",
-      "full_description": "最后的地球之声🌏当地球哭泣时,人类必须倾听。 当损害是我们的,责任也必须是我们的。\n\nLast CRY OF EARTH是一个强大的环境艺术作品, 创造出来的不只是装饰一堵墙。 它要求我们面对我们对待我们共同家园的方式的后果,并记住地球的未来是由我们今天所作的选择决定的。\n\n一个我们无法克服的印象\n\n空气和水污染、塑料和工业废物、车辆废气、森林和自然生境的破坏、鲁莽的消费以及武装冲突造成的环境破坏都给地球留下了痕迹。 这些不是遥远的抽象:它们影响到生态系统、公共卫生、生计、人的尊严和子孙后代的前景。\n\n这幅作品直观地提醒我们,地球并不是无限的资源,也不是没有权利的拥有。 这是我们共同的家。 保护它不是一个国家、机构或一代人的责任,而是人的责任。\n\n让这个画面提出一个简单但紧迫的问题: 我们留下什么样的世界,我们准备在为时已晚之前改变什么?\n\n给空间一个目的\n\nLast CRY OF Earth 凭借其引人注目的环境主题,可以作为有意义的墙壁和对话启动的视觉声明:\n\n住宅:客厅,学习,阅读角,以及个人创作空间.\n\n工作场所:办公室、工作室、会议室和企业可持续性空间。\n\n招待所:旅馆、客房、接待区和周到的室内。\n\n教育:学校、学院、大学、研究所和学院。\n\n专家学习:农业学院、环境科学系、可持续性方案和保护学院。\n\n公益环境:环境组织、养护倡议和从事健康环境、人类福祉和尊严之间关系的工作的人权组织。\n\n在教育和机构环境中,它可以作为宣传品和讨论的起点展示,而不是作为科学或教学材料的替代品。\n\n序言 数字包\n\n这是数字下载。 不包括实物打印、帧或货运。 您的订正客户包中包含:\n\n两个原始的艺术品JPEG变体,保存在1024×1536像素上未变.\n\n在3000×4500像素和4500×6750像素两种变种中,都扩大了印刷的JPEG衍生物.\n\n这两个拓宽维度的两种变体的TIFF打印主机,带有嵌入式标准sRGB ICC配置.\n\nPDF打印文件在10×15英寸和15×22.5英寸处,对应300个PPI输出维度.\n\n新增5×7.5英寸和8×12英寸JPEG打印尺寸.\n\n印刷指南、技术披露、买方许可证和SHA-256文件清单。\n\n重要 -- -- 口头决议和审阅资料\n\n所提供的原始艺术品为1024×1536像素. 较大的文件是通过重新复制和限制磨损而创造的高质量的插值扩展. 它们保留原始的构成、框架和2:3的侧面比例;它们不创造或恢复来源中没有的精细细节。300PPI值描述的是预期的打印输出密度,而不是该分辨率的原生源细节.\n\n打印衍生工具使用带有嵌入式标准sRGB ICC profile的RGB. 您的打印提供者可以请求特定的纸张/ 压缩 ICC 配置文件或提供商特定的 CMYK 转换 。 请遵循打印实验室的工作流程,而不是应用任意的CMYK转换.\n\n为了取得最好的结果,请您在您打算使用的纸张上提供实物证明. 检查精细的边缘,面部,手部,阴影细节,以及彩色过渡后再命令大印运行. 屏幕预览无法验证最终打印的外观 。\n\n透明度事项:这一包尚未经过印刷实验室的实物印证或认证。没有提出档案、博物馆级或实验室认证产出的要求。\n\n分解和喷发\n\n保持原2:3的比例;不拉伸或裁剪艺术品。\n\n选择合适的纸张, 请打印提供者在制作前检查文件 。\n\n屏幕、打印机、墨水和纸张的颜色可能有所不同。\n\n在打印前使用包含的指南和许可证.\n\n在艺术后面的想法\n\n美丽的空间可以传递有意义的信息。 让这些艺术作品能够提醒你、家人、同事、学生、客人和社区,\n\n别让地球的哭声成为背景噪音 让它成为关心、学习和采取行动的理由。\n\n伟大的荣誉——超越装饰艺术.\n\n数字\n\n最后的地球之哭是 ein eindringliches 数码 Kunstwerk über die Verletzlichkeit unseres Planeten, die Umweltzerstörung und d die gemeinsame Verantwortung der Menschheit, die Erde zu schützen. 地球之哭是 地球之哭是 ein eindringliches digites kunstwerk über die Verletzlichkeit unseles Planeten, die Umweltzerstörung und d d d d d d die geinsame Verantwortung der Menschheit, die Erde zu schützen。 地球之哭是 地球之泪,是 ein die die Endd schtcht. e, uncht. (原始内容存档于2018-12-09). Das Motiv stellt den Gegensatz zwischen einer durch Umweltverschmutzung und Klimawandel bedrohten Welt und der Hoffnung auf eine grünere, nachhaltigere Zukunft dar.(原始内容存档于2018-09-29). Ein digital er Kunstdruck zum Herunterladen und Ausdrucken; es wird kein physischer Artikel versendet.\n\n(原始内容存档于2017-09-29). Suchbegriffe: Umwelt Wandkunst, Klimaschutz Kunstdruck, Erde Poster zum Ausdrucken, nachhaltige Wanddekoratation.\n\nहिन्दी地球最后的哭声एक प्रभावशाली डिजिटल कलाकृति है, (中文).जो हमारे ग्रह की नाज़ुक स्थिति, (中文).पर्यावरण के विनाश और पृथ्वी की रक्षा करने की मानवता की साझा ज़िम्मेदारी को दर्शाती है।यह चित्र प्रदूषण और जलवायु परिवर्तन से प्रभावित धरती तथा हरित और टिकाऊ भविष्य की आशा के बीच का अंतर दिखाता है।यह डाउनलोड करके प्रिंट की जाने वाली डिजिटल कला है· ;कोई भौतिक वस्तु भेजी नहीं जाएगी।\n\nखोज शब्द编号 :पर्यावरण वॉल आर्ट, (中文).जलवायु संरक्षण पोस्टर, (中文).पृथ्वी की डिजिटल कला, (中文).प्रिंट करने योग्य पोस्टर।\n\nবাংলা地球最后的哭声একটি ভাবনাজাগানো ডিজিটাল শিল্পকর্ম, (中文).যা আমাদের গ্রহের ভঙ্গুর অবস্থা, (中文).পরিবেশের ধ্বংস এবং পৃথিবীকে রক্ষা করার জন্য সমগ্র মানবজাতির সম্মিলিত দায়িত্ব তুলে ধরে।ছবিটিতে দূষণ ও জলবায়ু পরিবর্তনে বিপন্ন পৃথিবীর সঙ্গে সবুজ ও টেকসই ভবিষ্যতের আশার বৈপরীত্য দেখানো হয়েছে।এটি ডাউনলোড করে প্রিন্ট করার উপযোগী ডিজিটাল শিল্পকর্ম· ;কোনো বাস্তব পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :পরিবেশ বিষয়ক ওয়াল আর্ট, (中文).জলবায়ু সচেতনতা পোস্টার, (中文).পৃথিবীর ডিজিটাল শিল্প, (中文).প্রিন্টযোগ্য পোস্টার।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
-      "category": "人类",
-      "product_details": {
-        "edition": "打印版——数字下载",
-        "original_artwork": "2个未更改的RGB JPEG变体——1024×1536 px——2:3",
-        "large_print_jpegs_tiffs": "两种变体的3000×4500 px和4500×6750 px",
-        "print_pdfs": "10×15英寸和15×22.5英寸——300 PPI输出尺寸",
-        "additional_print_sizes": "5×7.5英寸,8×12英寸",
-        "color_management": "RGB 带有嵌入式标准 sRGB ICC 配置文件",
-        "resolution_disclosure": "大文件是内插扩展;来源为1024×1536 px",
-        "included_documentation": "印刷指南、技术披露、购买许可证和SHA-256清单",
-        "delivery": "只进行数字下载——没有发送任何实物打印或帧"
-      },
-      "title": "Last Cry of Earth 🌏",
-      "_source_hash": "243baf3713501e4990d629b4c34acae04cc26e9a56c557ddfcafaf6f96b88986",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "TheGoldenGaze": {
-      "summary": "一种充满表现力的数码艺术 围绕存在 感知 以及令人注目的静静力量 可打印的数字艺术品;没有运送实物。",
-      "full_description": "歌尔登加泽\n\n一种充满表现力的数码艺术 围绕存在 感知 以及令人注目的静静力量\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nGOLDEN GAZE是Ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. [2018年7月20日] (英语). Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी歌尔登加泽मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা歌尔登加泽মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在\"法学院\"中. 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "遗产",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE GOLDEN GAZE 👁",
-      "_source_hash": "6a9f0eed994b8e60537c4e9011c3c3267004ad639029c2935db419af8ae95eaf",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "TheQueenOfTheNile": {
-      "summary": "由尼罗王陛下和埃及遗产的 永恒象征而来 可打印的数字艺术品;没有运送实物。",
-      "full_description": "尼日尔女王\n\n由尼罗王陛下和埃及遗产的 永恒象征而来\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-26). The Queen Of The Nile ist ein digities Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी尼罗河女王मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা尼罗河女王মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在EGYPTIAN和COPTIC HERITAGE中。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "遗产",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "The Queen Of The Nile 👑",
-      "_source_hash": "c37ad1354c7dfcd7deccaee1e015b3690cc558b3310c546d1b65011e78efc749",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "TheCopticSoulofEgypt": {
-      "summary": "纪念科普特埃及精神记忆、特性和持久遗产的文化数字艺术。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "埃及的天主教会\n\n纪念科普特埃及精神记忆、特性和持久遗产的文化数字艺术。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n埃及的科普特灵魂是ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. 中国植物物种信息数据库. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nsuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी埃及的科普特灵魂मानवीय जुड़ाव, (中文).स्मृति और आशा पर आधारित डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা埃及的科普特灵魂মানবিক সংযোগ, (中文).স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在EGYPTIAN和COPTIC HERITAGE中。 从HALL OF GreatNESS中发掘出完整的藏品.",
-      "category": "遗产",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "The Coptic Soul of Egypt",
-      "_source_hash": "2629ba0bd542a39d5e439ffc82ce6a3999cf59d5f292add0c8860528974c8d89",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THENILESETERNALGRACE": {
-      "summary": "在尼罗河的永恒存在和埃及遗产的永恒光辉的启示下, 可打印的数字艺术品;没有运送实物。",
-      "full_description": "尼尔的埃特纳格蕾丝\n\n在尼罗河的永恒存在和埃及遗产的永恒光辉的启示下,\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nNILE的ETERNAL GRACE是Ein digitales Kunstwerk, inspiriert von der zeitlosen Präsenz des Nils und der beständigen Anmut des ägyptischen Kulturerbes. 中国植物物种信息数据库. 阿尔斯数码器 Kunstruck herunterladen und in Wohnräumen, Büros oder persönlichen Räumen austellen. 中国植物物种信息数据库. Kein physischer Druck oder Rahmen wird versendet. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe: ägyptische Wandkunst, Nil Kunst, ägyptisches Kultuerbe, historische Kunstdrucke. 中国植物物种信息数据库.\n\nहिन्दी尼尔的埃特纳格蕾丝नील नदी की कालातीत उपस्थिति और मिस्र की स्थायी सांस्कृतिक विरासत से प्रेरित डिजिटल कलाकृति है।इसे डाउनलोड करके घर, (中文).कार्यालय या निजी स्थान में प्रिंट करके सजाएँ।कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द编号 :मिस्र की दीवार कला, (中文).नील नदी की कला, (中文).मिस्र की विरासत, (中文).ऐतिहासिक प्रिंट।\n\nবাংলা尼尔的埃特纳格蕾丝নীল নদের চিরন্তন উপস্থিতি এবং মিশরের স্থায়ী সাংস্কৃতিক ঐতিহ্য থেকে অনুপ্রাণিত একটি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে ঘর, (中文).অফিস বা ব্যক্তিগত স্থানে প্রিন্ট করে সাজান।কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :মিশরীয় দেয়াল শিল্প, (中文).নীল নদের শিল্প, (中文).মিশরের ঐতিহ্য, (中文).ঐতিহাসিক আর্ট প্রিন্ট।",
-      "category": "遗产",
-      "product_details": {
-        "artwork_resolution": "6000×4000 px JPG 单曲",
-        "print_sizes": "7个尺寸:6×4至30×20英寸",
-        "aspect_ratio": "3:2 景观",
-        "included_files": "JPG 主机 + 7 打印准备的 PDF",
-        "delivery": "即时数字 ZIP 下载",
-        "license": "仅限个人使用",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE NILE'S ETERNAL GRACE",
-      "_source_hash": "a9fe8272b9fc3a1f13ecb48dfeedc1c832daccfd6d513b65ba796e24ae50f957",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "ABONDBEYONDWORDS": {
       "summary": "表示无条件的爱和不需要文字的连接。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一条金字塔的话\n\n表示无条件的爱和不需要文字的连接。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n一条金字塔的话 \"无条件的爱之美\" 是庆祝爱、连接和人类温暖的数码艺术 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe: Liebeskunst, Wandkunst über Verbundenheit, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी一条不附带条件的爱情之美प्रेम, (中文).संबंध और मानवीय अपनत्व का उत्सव मनाती डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা一条不附带条件的爱情之美ভালোবাসা, (中文).সম্পর্ক এবং মানবিক উষ্ণতা উদযাপন করে এই ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n处理完整的艺术收集\n\n这部作品也作为人道法的一部分提供。 探索全面整理藏品,实现更广泛的视觉体验.",
+      "full_description": "{\\fn黑体\\fs20\\shad2\\2aH82\\3aH20\\4aH33\\fscx95\\3cH592001\\be1}一个双眼话\n\n表示无条件的爱和不需要文字的连接。\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术品将一个独特的视觉信息带入了你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n{\\fn黑体\\fs20\\shad2\\2aH82\\3aH20\\4aH33\\fscx95\\3cH592001\\be1}一个双眼话 \"无条件的爱之美\" 是庆祝爱、连接和人类温暖的数码艺术 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\n(原始内容存档于2018-10-21) (英语). Suchbegriffe: Liebeskunst, Wandkunst über Verbundenheit, bedeutungsvolle Dekoratation.\n\nहिन्दी一个不附带条件的爱的美人प्रेम, संबंध और मानवीय अपनत्व का उत्सव मनाती डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা一个不附带条件的爱的美人ভালোবাসা, সম্পর্ক এবং মানবিক উষ্ণতা উদযাপন করে এই ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।\n\n处理完整的ART收缩\n\n这部作品也是作为人道法的一部分提供的。 探索全面整理藏品,以获得更广泛的视觉体验.",
       "category": "人类",
       "product_details": {
         "product_type": "数字艺术下载",
         "delivery": "购买后立即进行数字下载",
         "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
+        "usage": "遵循下载时包含的个人使用和其他许可条件",
+        "product_format": "数字艺术下载;没有发送实物打印或帧"
       },
       "title": "A BOND BEYOND WORDS The Beauty of Unconditional Love",
       "_source_hash": "32bbdbb6364b25b078bcfeaf293d488e70d37458ead956cfb8a7dc075e972ed7",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "xvccaj": {
-      "summary": "一部六艺数码收藏, 涵盖天体的美丽,未来城市,自然,地中海的灵感, 和优雅的设计。",
-      "full_description": "全球艺术和图像\n\n六艺文. 无限世界.\n\n一部精致的数字艺术集,通过天体美观,远见卓识的建筑,自然,地中海的灵感,精细的几何学来庆祝想象力.\n\n第六艺术\n\n天堂花园\n\n明日城市组织\n\n大自然的王爷\n\n地中海梦\n\n地中海博物馆\n\n优雅几何\n\n向何处传播\n\n用于生活空间、办公室、工作室、招待室内和创造性环境的多功能收藏。 一起或单独显示作品 。\n\n数字艺术收集\n\n数字捆绑 包含六件单独的艺术品 通过Gumroad下载包含的文件,并在打印前审查其规格和使用术语. 不运送任何实物指纹或帧 。打印的颜色可能因屏幕显示而异.\n\n发现无疆界艺术. 让想象力塑造你的世界\n\n伟大之旅——无界限艺术.\n\n数字\n\nGlobal ART & IMAGINATION ist eine digitle Sammlung as sechs Kunstwerken zu Kosmos, Zukunftstädten, Natur, mediterraner Inspirition und generalem Design. 互联网档案馆的存檔,存档日期2013-03-04. (原始内容存档于2018-09-21). Sechs selected digitle Kunstwerke zum Herunterladen; keine physichen Drucke.\n\nsuchbegriffe:digite Kunstsammlung, Wandkunst zum Ausdrucken, 现代 Kunstdrucke, 纳图尔昆斯特.\n\nहिन्दी全球艺术和图像छह डिजिटल कलाकृतियों का संग्रह है, (中文).जिसमें अंतरिक्ष, (中文).भविष्य के शहर, (中文).प्रकृति, (中文).भूमध्यसागरीय प्रेरणा और सुरुचिपूर्ण डिज़ाइन शामिल हैं।छह अलग- 怎么样?अलग डिजिटल कलाकृतियाँ डाउनलोड के लिए उपलब्ध हैं।\n\nखोज शब्द编号 :डिजिटल कला संग्रह, (中文).प्रिंटेबल वॉल आर्ट, (中文).आधुनिक कला, (中文).प्रकृति कला।\n\nবাংলা全球艺术和图像ছয়টি ডিজিটাল শিল্পকর্মের সংগ্রহ. . . . . .মহাকাশ, (中文).ভবিষ্যতের শহর, (中文).প্রকৃতি, (中文).ভূমধ্যসাগরীয় অনুপ্রেরণা এবং মার্জিত নকশা নিয়ে।ছয়টি আলাদা ডিজিটাল কাজ ডাউনলোড করা যাবে।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল শিল্প সংগ্রহ, (中文).প্রিন্টযোগ্য ওয়াল আর্ট, (中文).আধুনিক শিল্প, (中文).প্রকৃতির শিল্প।",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字艺术下载",
-        "delivery": "购买后立即进行数字下载",
-        "physical_item": "将不发送物理打印或帧",
-        "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "请遵守下载时包含的用法"
-      },
-      "title": "GLOBAL ART & IMAGINATION | Six-Work Digital Art Bundle",
-      "_source_hash": "69baff6849384033375aef57dc58dc9023d5edc79f8b6527776f2b9a42e1301b",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "EternalEgypt": {
       "summary": "庆祝古埃及永恒精神、历史和文化辉煌的数码艺术品。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "厄立特里亚\n\n庆祝古埃及永恒精神、历史和文化辉煌的数码艺术品。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n厄立特里亚 古代文明的永恒精神是埃及历史、遗产和文化记忆所启发的数字艺术。 Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe:ägyptische Kunst, ägyptisches Erbe, historische Wandkunst. 中国植物物种信息数据库.\n\nहिन्दी厄立特里亚 古文明的永恒精神मिस्र के इतिहास, (中文).विरासत और सांस्कृतिक स्मृति से प्रेरित डिजिटल कलाकृति।डिजिटल डाउनलोड।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা厄立特里亚 古文明的永恒精神মিশরের ইতিহাস, (中文).ঐতিহ্য ও সাংস্কৃতিক স্মৃতি থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।\n\n探索完整的ART控制\n\n这部作品包含在EGYPTIAN和COPTIC HERITAGE中。 从HALL OF GreatNESS中发掘出完整的藏品.",
+      "full_description": "埃及\n\n庆祝古埃及永恒精神、历史和文化辉煌的数码艺术品。\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术品将一个独特的视觉信息带入了你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n埃及 由埃及历史、遗产和文化记忆所启发的古代文明的永恒精神, Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe:ägyptische Kunst, ägyptisches Erbe, historische Wandkunst. 中国植物物种信息数据库.\n\nहिन्दी埃及 古文明的永恒精神मिस्र के इतिहास, विरासत और सांस्कृतिक स्मृति से प्रेरित डिजिटल कलाकृति। डिजिटल डाउनलोड।\n\nखोज शब्द: डिजिटल वॉल आर्ट, प्रिंटेबल कला, घर की सजावट।\n\nবাংলা埃及 古文明的永恒精神মিশরের ইতিহাস, ঐতিহ্য ও সাংস্কৃতিক স্মৃতি থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম। ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ: ডিজিটাল ওয়াল আর্ট, প্রিন্টযোগ্য শিল্প, ঘর সাজানো।\n\n探索完整的艺术合作\n\n这部作品包含在EGYPTIAN和COPTIC HERITAGE中。 从HALL OF GreatNESS中发现全集.",
       "category": "遗产",
       "product_details": {
         "product_type": "数字艺术下载",
         "delivery": "购买后立即进行数字下载",
         "printing": "用您首选的打印提供者打印所提供的文件; 在选择大小前检查包含的尺寸",
-        "usage": "遵循下载时包含的个人使用和其他许可条款",
-        "product_format": "数字艺术下载;没有实际打印或帧"
+        "usage": "遵循下载时包含的个人使用和其他许可条件",
+        "product_format": "数字艺术下载;没有发送实物打印或帧"
       },
       "title": "ETERNAL EGYPT The Timeless Spirit of an Ancient Civilization",
       "_source_hash": "288c011d1b84a491e4005eb7aed9fbc41cd3d262d4eb730971b48caffc9ea3b3",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "THECLOCKMAKERSDREAM": {
-      "summary": "一个充满想象力的数字艺术 灵感来自时间,工艺,精准, 和隐藏在每一刻的梦想。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "锁匠的梦想\n\n一个充满想象力的数字艺术 灵感来自时间,工艺,精准, 和隐藏在每一刻的梦想。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包. 在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin fantasievolles digities Kunstwerk, inspiriert von Zeit, Handwerkskunst, Präzision und den Träumen in jedem Augenblick. 中国植物物种信息数据库. Digitaler Kunstdruck zum Download. (原始内容存档于2018-09-29). 維基物種中有關 Kun的數據\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nसमय, (中文).शिल्पकला, (中文).सटीकता और हर पल में छिपे सपनों से प्रेरित कल्पनाशील डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nসময়, (中文).কারুশিল্প, (中文).নিখুঁততা এবং প্রতিটি মুহূর্তে লুকিয়ে থাকা স্বপ্ন থেকে অনুপ্রাণিত কল্পনাময় ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "delivery": "即时ZIP下载",
-        "included_file": "时钟制造商的梦客户包",
-        "physical_shipping": "无——只有数字产品",
-        "suggested_display": "学习、家庭办公室、图书馆、阅读点或创意工作室",
-        "printing": "选择保留原始艺术比例的打印大小",
-        "license": "只使用个人显示; 不转售或重新分配",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE CLOCKMAKER'S DREAM",
-      "_source_hash": "12fff2960f2c8371ba88f5238c963aae11d2d52f979e42bb52ffd404b278e4fa",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "TheFirstLight": {
-      "summary": "一个充满希望的数字艺术 庆祝开始,可能性, 和第一个光 伴随黑暗。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "第一次灯光\n\n一个充满希望的数字艺术 庆祝开始,可能性, 和第一个光 伴随黑暗。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin hoffnungsvolles digities Kunstwerk über Neuanfänge, Möglichkeiten und daste Licht nach der Dunkelheit. 中国植物物种信息数据库. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nनई शुरुआत, (中文).संभावनाओं और अंधकार के बाद आने वाली पहली रोशनी का उत्सव मनाती डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nনতুন শুরু, (中文).সম্ভাবনা এবং অন্ধকারের পর প্রথম আলোর আশা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "artwork_type": "数字可打印墙壁艺术",
-        "original_artwork": "1 个 JPG 文件",
-        "print_files": "4×4、6×6和8×8英寸打印的3个PDF文件",
-        "buyer_documentation": "READ ME FIRST 指令 + 个人使用许可证",
-        "delivery": "此产品附带的六个可下载文件",
-        "print_guidance": "使用提供的 PDF 大小; 其他大小可能需要专业调整大小",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "THE FIRST LIGHT",
-      "_source_hash": "f0355f2c5720f0306c38bf8ae5d41368e979b033a9a6d186e952a2639748e7e9",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "APRAYERFORTOMORROW": {
-      "summary": "一个反射的数码艺术 表达着希望、信念和对明天更光明的衷心祝愿 可打印的数字艺术品;没有运送实物。",
-      "full_description": "为明天祈祷\n\n一个反射的数码艺术 表达着希望、信念和对明天更光明的衷心祝愿\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin besinnliches digitles Kunstwerk über Hoffnung, Glauben und den Wunsch nach einem helleren Morgen. 中国植物物种信息数据库. 中国植物物种信息数据库. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nआशा, (中文).विश्वास और उज्ज्वल भविष्य की कामना व्यक्त करने वाली चिंतनशील डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nআশা, (中文).বিশ্বাস এবং উজ্জ্বল আগামীর প্রার্থনা প্রকাশ করে এই চিন্তাশীল ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "A PRAYER FOR TOMORROW",
-      "_source_hash": "e5818dd20d3f14b7f11dc80e920f79ae2ff9e1373a8f61daf04ff8479d1ee8b7",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "AhlanRamadan": {
-      "summary": "欢庆的数码艺术品欢迎斋月,并反映了神圣月的温暖、反思和慷慨。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "阿赫兰·拉马丹\n\n欢庆的数码艺术品欢迎斋月,并反映了神圣月的温暖、反思和慷慨。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nAHLAN RAMADAN是 ein digitales Kunstwerk zur Begrüßung des Ramadan. 中国植物物种信息数据库. (原始内容存档于2018-09-09). Es verbindet die firtuelle Atmosphäre des heiligen Monats mit einer Botschaft von Frieden, Zusammenhalt und gegenseitigem Respekt zwishen Menschen unterschiedlicher Glaubensrichtungen. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\n(原始内容存档于2018-09-22). Suchbegriffe: Ramadan Wandkunst, Islamische Kunst, Ramadan Dekoration, Kunst über Frieden und Zusammenhalt.\n\nहिन्दी阿赫兰·拉马丹रमज़ान के स्वागत में बनाई गई डिजिटल कलाकृति है।यह पवित्र महीने की आध्यात्मिक भावना के साथ विभिन्न आस्थाओं के लोगों के बीच शांति, (中文).एकता और पारस्परिक सम्मान का संदेश देती है।डिजिटल डाउनलोड· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :रमज़ान वॉल आर्ट, (中文).इस्लामी कला, (中文).रमज़ान सजावट, (中文).शांति और एकता की कला।\n\nবাংলা阿赫兰·拉马丹পবিত্র রমজানকে স্বাগত জানানো একটি ডিজিটাল শিল্পকর্ম।এটি রমজানের আধ্যাত্মিক আবহের পাশাপাশি ভিন্ন বিশ্বাসের মানুষের মধ্যে শান্তি, (中文).ঐক্য ও পারস্পরিক শ্রদ্ধার বার্তা তুলে ধরে।ডিজিটাল ডাউনলোড· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :রমজান ওয়াল আর্ট, (中文).ইসলামিক শিল্প, (中文).রমজান সাজসজ্জা, (中文).শান্তি ও ঐক্যের শিল্প।",
+      "summary": "欢庆的数码相片欢迎斋月并反映了圣月的温暖、思考和慷慨。 可打印的数字艺术品;没有运送实物。",
+      "full_description": "阿赫兰·拉马丹\n\n欢庆的数码相片欢迎斋月并反映了圣月的温暖、思考和慷慨。\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\nAHLAN RAMADAN是 ein digiters Kunstwerk zur Begrüßung des Ramadan. 中国植物物种信息数据库. (原始内容存档于2018-09-29) (英语). Es verbindet die sirtuelle Atmosphäre des heiligen Monats mit einer Botschaft von Frieden, Zusammenhalt und gegenseitigem Respekt zwischen Menschen unterschiedlicher Glaubensrichtungen. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29) (中文(中国大陆) ).\n\n(原始内容存档于2018-10-21). Suchbegriffe: Ramadan Wandkunst, Islamische Kunst, Ramadan Dekoration, Kunst über Frieden und Zusammenhalt.\n\nहिन्दी阿赫兰·拉马丹रमज़ान के स्वागत में बनाई गई डिजिटल कलाकृति है। यह पवित्र महीने की आध्यात्मिक भावना के साथ विभिन्न आस्थाओं के लोगों के बीच शांति, एकता और पारस्परिक सम्मान का संदेश देती है। डिजिटल डाउनलोड; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: रमज़ान वॉल आर्ट, इस्लामी कला, रमज़ान सजावट, शांति और एकता की कला।\n\nবাংলা阿赫兰·拉马丹পবিত্র রমজানকে স্বাগত জানানো একটি ডিজিটাল শিল্পকর্ম। এটি রমজানের আধ্যাত্মিক আবহের পাশাপাশি ভিন্ন বিশ্বাসের মানুষের মধ্যে শান্তি, ঐক্য ও পারস্পরিক শ্রদ্ধার বার্তা তুলে ধরে। ডিজিটাল ডাউনলোড; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: রমজান ওয়াল আর্ট, ইসলামিক শিল্প, রমজান সাজসজ্জা, শান্তি ও ঐক্যের শিল্প।",
       "category": "遗产",
       "product_details": {
         "product_type": "数字艺术作品 — 可下载的 ZIP",
@@ -601,507 +150,15 @@
         "featured_symbolism": "清真寺和教会",
         "suggested_display": "家庭、办公室、旅馆、活动和宗教场所",
         "delivery": "通过 Gumroad 即时数字下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
+        "product_format": "数字艺术下载;没有发送实物打印或帧"
       },
       "title": "AHLAN RAMADAN 🌙",
       "_source_hash": "3aa84681c1d171c1cd06a4ba661bd55e42823567c114c0ac5adcb56d73f36b5c",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "THECOURAGETOBEGINAGAIN": {
-      "summary": "一个鼓舞人心的数码艺术, 有关复原力,第二次机会, 和勇气重新开始。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "重新开始的历程\n\n一个鼓舞人心的数码艺术, 有关复原力,第二次机会, 和勇气重新开始。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin inspirierendes digitles Kunstwerk über Broadstandskraft, zweite Chancen und den Mut zum Neuanfang. 中国植物物种信息数据库. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nधैर्य, (中文).दूसरे अवसर और फिर से शुरुआत करने के साहस पर आधारित प्रेरक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nঘুরে দাঁড়ানোর শক্তি, (中文).দ্বিতীয় সুযোগ এবং নতুন করে শুরু করার সাহস নিয়ে তৈরি অনুপ্রেরণামূলক ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE COURAGE TO BEGIN AGAIN",
-      "_source_hash": "8dca61d8ba9f6c69d0691081f573f893c66444a3195fcb85a272f81d9f8dd923",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "AWORLDBUILTONKINDNESS": {
-      "summary": "一个令人振奋的数码艺术 想象着一个充满同情、慷慨和善行的世界 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一场世界大战\n\n一个令人振奋的数码艺术 想象着一个充满同情、慷慨和善行的世界\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin aufbauendes digitles Kunstwerk über Mitgefühl, Großzügigkeit und alltägliche Gesten der Freundlichkeit. 中国植物物种信息数据库. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nकरुणा, (中文).उदारता और रोज़मर्रा की दयालुता से बनी दुनिया की कल्पना करने वाली प्रेरक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nসহমর্মিতা, (中文).উদারতা এবং প্রতিদিনের ছোট ছোট সদয় কাজ দিয়ে গড়া পৃথিবীর কল্পনা নিয়ে তৈরি অনুপ্রেরণামূলক ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "本产品附带一个可下载的 ZIP 包",
-        "print_guidance": "审查所支持格式的买方指南和建议的打印尺寸",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "A WORLD BUILT ON KINDNESS",
-      "_source_hash": "e76e9bd9f18e9286542ccd1b69cbbcc7fecda3b3ab54530c1f5334ddb90effd4",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THELASTEMBRACE": {
-      "summary": "深情的数码艺术 尊重爱情、温柔、记忆 以及最后拥抱的持久力量 可打印的数字艺术品;没有运送实物。",
-      "full_description": "最后一页\n\n深情的数码艺术 尊重爱情、温柔、记忆 以及最后拥抱的持久力量\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin bewegendes digitles Kunstwerk über Liebe, Zärtlichkeit, Erinnerung und die bleibende Kraft einer letzten Umarmung. 中国植物物种信息数据库. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nप्रेम, (中文).कोमलता, (中文).स्मृति और अंतिम आलिंगन की स्थायी भावना को समर्पित भावुक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nভালোবাসা, (中文).কোমলতা, (中文).স্মৃতি এবং শেষ আলিঙ্গনের চিরস্থায়ী অনুভূতিকে সম্মান জানানো আবেগঘন ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE LAST EMBRACE",
-      "_source_hash": "6159b6fa34dee57588b9e0c8e2c6787b550776738882b367d23b5b77efff2388",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THETREEOFFAITH": {
-      "summary": "一个象征性的数字艺术 探索信仰,耐心, 和力量 从深厚的根基。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "法西斯的铁轨\n\n一个象征性的数字艺术 探索信仰,耐心, 和力量 从深厚的根基。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-21). Ein sicisches digitles Kunstwerk über Glauben, Geduld und die Stärke, die aus tiffen Wurzeln wächst. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nआस्था, (中文).धैर्य और गहरी जड़ों से मिलने वाली शक्ति पर आधारित प्रतीकात्मक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nবিশ্বাস, (中文).ধৈর্য এবং গভীর শিকড় থেকে জন্ম নেওয়া শক্তি নিয়ে তৈরি প্রতীকী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE TREE OF FAITH",
-      "_source_hash": "71543028403deb01b366480ef30a4efacbe4e786e8a32c39b81adb10cb5dd49a",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "PLANTINGTOMORROW": {
-      "summary": "一个鼓舞人心的数字艺术,旨在培养当今的可能性,并为子孙后代创造一个更美好的未来。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "计划明天\n\n一个鼓舞人心的数字艺术,旨在培养当今的可能性,并为子孙后代创造一个更美好的未来。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin inspirierendes digites Kunstwerk über das Fördern neer Möglichkeiten und eine bessere Zukunft für kommende Generationen. 中国植物物种信息数据库. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nआज संभावनाओं को पोषित करके आने वाली पीढ़ियों के लिए बेहतर भविष्य बनाने पर आधारित प्रेरक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nআজ সম্ভাবনাকে লালন করে আগামী প্রজন্মের জন্য সুন্দর ভবিষ্যৎ গড়ার অনুপ্রেরণামূলক ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "本产品附带一个可下载的 ZIP 包",
-        "print_guidance": "审查所支持格式的买方指南和建议的打印尺寸",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "PLANTING TOMORROW",
-      "_source_hash": "2edd7682048c9ae8abc4eb3b07acd14924e41ee9058554ce70217c8829d1d3ec",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEBRIDGEOFHOPE": {
-      "summary": "象征着连接、勇气和通往更充满希望的未来的道路。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一、希望的创造\n\n象征着连接、勇气和通往更充满希望的未来的道路。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2019-09-29). Ein siculisches digitles Kunstwerk über Verbundenheit, Mut und den gemeinsamen Weg in eine hoffnungsvollere Zukunft. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nजुड़ाव, (中文).साहस और आशापूर्ण भविष्य की ओर रास्ता बनाने पर आधारित प्रतीकात्मक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nসংযোগ, (中文).সাহস এবং আশাব্যঞ্জক ভবিষ্যতের পথে এগিয়ে যাওয়ার প্রতীকী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "本产品附带一个可下载的 ZIP 包",
-        "print_guidance": "审查所支持格式的买方指南和建议的打印尺寸",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE BRIDGE OF HOPE",
-      "_source_hash": "3d43c5dba490572a197064ea0a48b22b331fe32acda44df3a5521974c8ce3773",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "AWORLDBLESSEDWITHPEACE": {
-      "summary": "和平的数码艺术品,表达和谐、同情和对一个没有冲突的世界的普遍希望。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一个和平的世界\n\n和平的数码艺术品,表达和谐、同情和对一个没有冲突的世界的普遍希望。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin fryvolles digitles Kunstwerk über Harmonie, Mitgefühl und d die uniselle Hoffnung auf eine Welt ohne Konflikte. 中国植物物种信息数据库. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nसद्भाव, (中文).करुणा और संघर्ष- 怎么样?मुक्त दुनिया की सार्वभौमिक आशा को व्यक्त करने वाली शांतिपूर्ण डिजिटल कला।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nসম্প্রীতি, (中文).সহমর্মিতা এবং সংঘাতহীন পৃথিবীর সর্বজনীন আশা প্রকাশ করে এই শান্তিময় ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "本产品附带一个可下载的 ZIP 包",
-        "print_guidance": "审查所支持格式的买方指南和建议的打印尺寸",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "A WORLD BLESSED WITH PEACE",
-      "_source_hash": "ef71c837047ef770681f1fbb3a3a760b016c91bdc90f8bbb2230975cadd78058",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEDOOROFMERCY": {
-      "summary": "明亮的大门象征着仁慈、宽恕和重新开始的可能性。 即时数字下载;没有运送实物项目.",
-      "full_description": "寒冷的门\n\n一个新的开始是可能的。\n\n古石门道开暖光. 一朵小花生长在它的门槛上——一个安静的象征希望,宽恕和复兴的象征.\n\n含义\n\n提醒大家,再次开始的慈悲和勇气可以打开我们认为已经关闭的大门。\n\n你的数字下来\n\n一个包含数码艺术品包的ZIP文件. 购买后下载.不运送任何实物打印或帧。\n\n流离失所问题\n\n在卧室,阅读角落,办公室, 以及和平的个人空间中,\n\n伟大的幸福——赋予我们生活空间意义的艺术.\n\n数字\n\nEin digitales Kunstwerk über Barmherzigkeit, Vergebung und die Möglichkeit eines Neuanfangs. 中国植物物种信息数据库.Ein ZIP-Download mit dem digitalen Kunstpaket; kein physscher Druck oder Rahmen wird versendet. 中国植物物种信息数据库.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nदया, (中文).क्षमा और नई शुरुआत की संभावना पर आधारित डिजिटल कलाकृति। ZIPफ़ाइल में डिजिटल आर्ट पैकेज मिलेगा· ;कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nদয়া, (中文).ক্ষমা এবং নতুন করে শুরু করার সম্ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম। ZIPফাইলে ডিজিটাল আর্ট প্যাকেজ থাকবে· ;কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "优雅",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "本产品附带一个可下载的 ZIP 包",
-        "print_guidance": "审查所支持格式的买方指南和建议的打印尺寸",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE DOOR OF MERCY",
-      "_source_hash": "855868b605b4f0e6e17e327747a055478740ae7f7cc6cfd08703039c8d3674c7",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEGIFTOFANOTHERDAY": {
-      "summary": "充满反射的数码艺术 庆祝感激之情 重获新生的可能性 以及新的一天的宁静 可打印的数字艺术品;没有运送实物。",
-      "full_description": "再过一天\n\n充满反射的数码艺术 庆祝感激之情 重获新生的可能性 以及新的一天的宁静\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin besinnliches digitles Kunstwerk über Dankbarkeit, neue Möglichkeiten und das stille Geschenk eines neuen tages. 中国植物物种信息数据库. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nकृतज्ञता, (中文).नई संभावनाओं और नए दिन के अनमोल उपहार का उत्सव मनाती चिंतनशील डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nকৃতজ্ঞতা, (中文).নতুন সম্ভাবনা এবং নতুন দিনের নীরব উপহার উদযাপন করে এই চিন্তাশীল ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "通过 Gumroad 可下载的 ZIP 文件",
-        "print_specifications": "检查所提供的艺术品文件和买方指南,以了解适用的印刷格式和尺寸",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "THE GIFT OF ANOTHER DAY",
-      "_source_hash": "471421d9ea3d3ae00a939fe780c9485068fc5cab8d4c53531cb3e40287a5af82",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEWORLDWEPRAYFOR": {
-      "summary": "充满希望的数码艺术品,表达了对和平、同情心和更加人道的世界的共同渴望。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "我们祈祷的世界\n\n充满希望的数码艺术品,表达了对和平、同情心和更加人道的世界的共同渴望。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin hoffnungsvolles digitles Kunstwerk über den gemeinsamen Wunsch nach Frieden, Migefühl und einer menschlicheren Welt. 中国植物物种信息数据库. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nशांति, (中文).करुणा और अधिक मानवीय दुनिया की साझा आशा को व्यक्त करने वाली डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nশান্তি, (中文).সহমর্মিতা এবং আরও মানবিক পৃথিবীর সম্মিলিত আকাঙ্ক্ষা প্রকাশ করে এই ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "通过 Gumroad 可下载的 ZIP 文件",
-        "print_specifications": "检查所提供的艺术品文件和买方指南,以了解适用的印刷格式和尺寸",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "THE WORLD WE PRAY FOR",
-      "_source_hash": "9cc4469ac9cb2a6391acc4f9ead1038bd8e044f1b47fcb1165eec555ce0a887d",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THELASTLIBRARYOFHUMANITY": {
-      "summary": "反映知识、记忆、想象力和人类故事价值的有远见的数字艺术必须保存。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "人类的最后自由\n\n反映知识、记忆、想象力和人类故事价值的有远见的数字艺术必须保存。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n人类的最后一个自由是 ein visionäres digites Kunstwerk über den Wirt von Wissen, Erinnerung, Vorstellungskraft und den Geschichten, 死亡 Menschheit bewahren sollte. 阿尔斯数码器 Kunstdruck herunterladen und in Wohnräumen, Lesebereichen, Büros oder Studios austellen. 阿尔斯数码器(英语:Kunstruck herunterladen und in Wohnräumen, Lesebereichen, Büros oder Studios auustellen) 维基语录链接:维基语录链接:名人名言 - 文学作品 - 谚语 - 谚语 Kein physischer Druck oder Rahmen wird versendet. (原始内容存档于2018-09-29) (英语).\n\n(原始内容存档于2018-03-29). Suchbegriffe: Bibliothek Wandkunst, Kunst über Wissen, lterarische Wanddekoration, Kunstdruck zum Ausdrucken. 中国植物物种信息数据库.\n\nहिन्दी人类的最后自由ज्ञान, (中文).स्मृति, (中文).कल्पना और उन कहानियों के महत्व पर आधारित एक दूरदर्शी डिजिटल कलाकृति है जिन्हें मानवता को संजोकर रखना चाहिए।इसे डाउनलोड करके घर, (中文).पढ़ने के कोने, (中文).कार्यालय या स्टूडियो में प्रिंट करके सजाएँ।कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द编号 :पुस्तकालय कला, (中文).ज्ञान पर आधारित कला, (中文).साहित्यिक दीवार सजावट, (中文).प्रिंटेबल वॉल आर्ट।\n\nবাংলা人类的最后自由জ্ঞান, (中文).স্মৃতি, (中文).কল্পনা এবং মানবতার সংরক্ষণ করা উচিত এমন গল্পগুলোর মূল্য নিয়ে নির্মিত এক দূরদর্শী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে বসার ঘর, (中文).পড়ার কোণ, (中文).অফিস বা স্টুডিওতে প্রিন্ট করে সাজান।কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :গ্রন্থাগার শিল্প, (中文).জ্ঞানভিত্তিক শিল্প, (中文).সাহিত্যিক দেয়াল সাজসজ্জা, (中文).প্রিন্টযোগ্য ওয়াল আর্ট।",
-      "category": "遗产",
-      "product_details": {
-        "collection": "人类遗产",
-        "product_type": "数字印刷艺术品",
-        "delivery": "附有数字客户包",
-        "physical_shipping": "无——只有数字产品",
-        "suggested_display": "图书馆、学习室、阅览室、办公室或文化空间",
-        "printing": "选择保留艺术比例的大小",
-        "license": "只使用个人显示; 不转售或重新分配",
-        "publication_status": "已公布的数字列表; 套件附后",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE LAST LIBRARY OF HUMANITY",
-      "_source_hash": "f6549bcabbf5d8d10563a70964474887720ed382a6ae727f56fcf25ae1343f29",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEARCHITECTUREOFSILENCE": {
-      "summary": "一个平坦的数码艺术 探索宁静的空间 深思熟虑的结构 以及那些未言而喻的美景 可打印的数字艺术品;没有运送实物。",
-      "full_description": "安静的建筑\n\n一个平坦的数码艺术 探索宁静的空间 深思熟虑的结构 以及那些未言而喻的美景\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 带来了一个独特的视觉信息 在你的家,工作室,办公室,或个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin besinnliches digitles Kunstwerk über stille Räume, durchdachte Formen und die Schönheit des Ungesagten. 中国植物物种信息数据库. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nशांत स्थानों, (中文).सुविचारित संरचना और अनकही बातों की सुंदरता पर आधारित चिंतनशील डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nনীরব স্থান, (中文).সুচিন্তিত কাঠামো এবং না- 怎么样?বলা কথার সৌন্দর্য নিয়ে তৈরি মননশীল ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "delivery": "附有数字客户包",
-        "physical_shipping": "无——只有数字产品",
-        "suggested_display": "现代家庭、办公室、工作室或阅览室",
-        "printing": "保留原始艺术比例",
-        "license": "只使用个人显示",
-        "publication_status": "已公布的数字列表; 套件附后",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE ARCHITECTURE OF SILENCE",
-      "_source_hash": "be560c398c34fd76c03575a7eb90cb905445629888f2b6ecfbf242a64db4f5e7",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "lgrqvk": {
-      "summary": "一个奇幻的数码艺术 庆祝想象力,奇迹, 和事物的美丽曾经认为不可能。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "无法承受的飞船之门\n\n一个奇幻的数码艺术 庆祝想象力,奇迹, 和事物的美丽曾经认为不可能。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包. 在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin fantasievolles digitles Kunstwerk über Vorstellungskraft, Staunnen und die Schönheit des einst Unmöglichen. 中国植物物种信息数据库. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nकल्पनाशक्ति, (中文).आश्चर्य और कभी असंभव मानी गई चीज़ों की सुंदरता का उत्सव मनाती काल्पनिक डिजिटल कलाकृति।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nকল্পনা, (中文).বিস্ময় এবং একসময় অসম্ভব মনে হওয়া জিনিসের সৌন্দর্য উদযাপন করে এই কল্পনাময় ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "delivery": "附有数字客户包",
-        "physical_shipping": "无——只有数字产品",
-        "suggested_display": "客厅、卧室、工作室或阅读角落",
-        "printing": "保留原始艺术比例",
-        "license": "只使用个人显示",
-        "publication_status": "已公布的数字列表; 套件附后",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE GARDEN OF IMPOSSIBLE FLOWERS",
-      "_source_hash": "b48fe24239ee3802243fe0c966a06bb92f51dafd532a217b39fe70618924f9e9",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "bdtgaq": {
-      "summary": "由深夜爵士乐、灵魂节奏和城市灯光的氛围所激发的 富于心情的数码艺术 可打印的数字艺术品;没有运送实物。",
-      "full_description": "雅兹之后,也许\n\n由深夜爵士乐、灵魂节奏和城市灯光的氛围所激发的 富于心情的数码艺术\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin stimmungsvolles digities Kunstwerk, inspiriert von spätem Jazz, gefühlvollem Rhythmus und nächtlichen Stadtlichtern. 中国植物物种信息数据库. 数码下载.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nदेर रात के जैज़, (中文).भावपूर्ण लय और शहर की रोशनी से प्रेरित वातावरणपूर्ण डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nগভীর রাতের জ্যাজ, (中文).আবেগময় ছন্দ এবং শহরের আলোকচ্ছটা থেকে অনুপ্রাণিত আবহময় ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "delivery": "附有数字客户包",
-        "physical_shipping": "无——只有数字产品",
-        "suggested_display": "音乐室、休息室、工作室、咖啡馆或家庭办公室",
-        "printing": "保留原始艺术比例",
-        "license": "只使用个人显示",
-        "publication_status": "已公布的数字列表; 套件附后",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "JAZZ AFTER MIDNIGHT",
-      "_source_hash": "ffe4c70f8b5fe6fc938aa6ebc2fd7dbada3022b77a61dd25c8b686f9f8815969",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEHANDSTHATHEALTHEWORLD": {
-      "summary": "一个有意义的数字艺术 荣誉的护理,服务,治疗 和帮助恢复希望的双手。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "拯救世界的手\n\n一个有意义的数字艺术 荣誉的护理,服务,治疗 和帮助恢复希望的双手。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29). Ein bedeutungsvolles digities Kunstwerk zu Fürsorge, Dienst, Heilung und den Händen, die Hoffnung zurückbringen. 昆斯特沃克·祖·弗尔索尔格,迪恩斯特,海伦格·恩德·赫恩登,死. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nदेखभाल, (中文).सेवा, (中文).उपचार और आशा लौटाने वाले हाथों को सम्मानित करती अर्थपूर्ण डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nযত্ন, (中文).সেবা, (中文).আরোগ্য এবং আশাকে ফিরিয়ে আনা হাতগুলোর প্রতি শ্রদ্ধা জানানো অর্থবহ ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "format": "高质量数字艺术品",
-        "delivery": "附有数字客户包",
-        "use": "个人印刷和显示",
-        "price": "5美元",
-        "publication_status": "已公布的数字列表; 套件附后",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE HANDS THAT HEAL THE WORLD",
-      "_source_hash": "c2034d101618dcce789ad21317ad61b1c07e01060230d7896566521d0c474a50",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "WHENHUMANITYBECOMESONE": {
-      "summary": "一个普遍的数字艺术品,庆祝团结、同情和超越国界站在一起的可能性。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "当人性成为一\n\n一个普遍的数字艺术品,庆祝团结、同情和超越国界站在一起的可能性。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包. 在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin universelles digitles Kunstwerk über Einheit, Empathie und das Miteinander über alle Grenzen hinweg. (原始内容存档于2017-09-29) (英语). (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nएकता, (中文).सहानुभूति और सीमाओं से परे साथ खड़े होने की संभावना का उत्सव मनाती सार्वभौमिक डिजिटल कला।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nঐক্য, (中文).সহমর্মিতা এবং সব সীমানা পেরিয়ে একসঙ্গে দাঁড়ানোর সম্ভাবনা উদযাপন করে এই সর্বজনীন ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "WHEN HUMANITY BECOMES ONE",
-      "_source_hash": "de78279d3dee37d8cbd1fdacbff08d65f28b2eb87fc4c0081ae2ee65e319344f",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEGUARDIANSOFTOMORROW": {
-      "summary": "一个鼓舞人心的数字艺术,纪念那些保护、引导和培养后代未来的人。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "明天的守护者\n\n一个鼓舞人心的数字艺术,纪念那些保护、引导和培养后代未来的人。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包. 在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin inspirierendes digites Kunstwerk als Hommage an jene, die Zukunft kommender Generationen schützen, pleaseleiten und fördern. (原始内容存档于2018-09-29) (英语). 数码下载.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nআগামী প্রজন্মের ভবিষ্যৎ রক্ষা, (中文).পথনির্দেশ ও লালন করেন. . . . . .এমন মানুষদের প্রতি অনুপ্রেরণামূলক ডিজিটাল শ্রদ্ধাঞ্জলি।ডাউনলোড করে প্রিন্ট করা যায়।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nआने वाली पीढ़ियों के भविष्य की रक्षा, (中文).मार्गदर्शन और देखभाल करने वालों को समर्पित प्रेरक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE GUARDIANS OF TOMORROW",
-      "_source_hash": "407ee9ccb3f0490c4b1b89effffb5d12158d2f397f63908d47cccb2322e2e5e7",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "ATHOUSANDHEARTSONEHOPE": {
-      "summary": "一个象征性的数字艺术 庆祝共同的希望,同情心, 和人民的力量 站在一起。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一个十足的心,一个希望\n\n一个象征性的数字艺术 庆祝共同的希望,同情心, 和人民的力量 站在一起。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包. 在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29). Ein siculisches digitles Kunstwerk über gemeinsame Hoffnung, Mitgefühl und die Stärke des Zusammenhalts. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nसाझा आशा, (中文).करुणा और एकजुट लोगों की शक्ति का उत्सव मनाती प्रतीकात्मक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nসম্মিলিত আশা, (中文).সহমর্মিতা এবং একসঙ্গে দাঁড়ানো মানুষের শক্তি উদযাপন করে এই প্রতীকী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "A THOUSAND HEARTS, ONE HOPE",
-      "_source_hash": "6d2e482bcda4637f0275fece3c34befa3949976fdcace31585dd0ab76955dd93",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THESILENTHEROES": {
-      "summary": "在数字艺术中向宁静的勇气, 看不见的服务, 以及那些善良能带来持久变化的人致敬。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "隐蔽的英雄\n\n在数字艺术中向宁静的勇气, 看不见的服务, 以及那些善良能带来持久变化的人致敬。\n\n为那些重视艺术意义的人创作的, 这幅可打印的数字艺术 将独特的视觉氛围和深思熟虑的主题 带入了你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n适合客厅,卧室,阅读角,办公室,工作室,以及精心设计的室内.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEine Hommage in digitaler Kunst an stillen Mut, unsichtbaren Einsatz und Menschen, deren Freundlichkeit einen bleibenden Unterschied macht. 维基语录链接:名人名言 - 文学作品 - 谚语 - 谚语 - 谚语 - 谚语 - 谚语 数码下载.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nনীরব সাহস, (中文).অদেখা সেবা এবং মানুষের জীবনে স্থায়ী পরিবর্তন আনা সদয় মানুষদের প্রতি ডিজিটাল শিল্পের শ্রদ্ধাঞ্জলি।ডাউনলোড করে প্রিন্ট করা যায়।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nनिःशब्द साहस, (中文).अनदेखी सेवा और अपनी दयालुता से स्थायी बदलाव लाने वाले लोगों को समर्पित डिजिटल कला।डाउनलोड करके प्रिंट करें।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE SILENT HEROES",
-      "_source_hash": "46e081d5731f235ab98102dcf1daff3cde5825b62e0cc587b744d2b041974513",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEBRIDGEOFATHOUSANDSOULS": {
-      "summary": "象征着人类的连结 共同的旅程 以及许多生命的纽带 可打印的数字艺术品;没有运送实物。",
-      "full_description": "一千个灵魂的面包\n\n象征着人类的连结 共同的旅程 以及许多生命的纽带\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29). Ein spiciles digitles Kunstwerk über menschliche Verbundenheit, gemeinsame Wege und die Bande, die viele Leben vereinen. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nमानवीय जुड़ाव, (中文).साझा यात्राओं और अनेक जीवनों को जोड़ने वाले रिश्तों पर आधारित प्रतीकात्मक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nমানবিক সংযোগ, (中文).যৌথ যাত্রা এবং বহু জীবনকে একত্রে বাঁধা সম্পর্ক নিয়ে তৈরি প্রতীকী ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE BRIDGE OF A THOUSAND SOULS",
-      "_source_hash": "7c62fb16948e5a544b2796bdd29a098eee768c1c1c6dd9f9159b09e920ded832",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THELIGHTBETWEENGENERATIONS": {
-      "summary": "纪念智慧、爱和价值观的有意义的数字艺术代代相传。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "细胞之间的光芒\n\n纪念智慧、爱和价值观的有意义的数字艺术代代相传。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin bedeutungsvolles digitles Kunstwerk über Weisheit, Liebe und Werte, die von einer Generation zur nächsten weitegergeben werden. 中国植物物种信息数据库. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nएक पीढ़ी से दूसरी पीढ़ी तक पहुँचने वाले ज्ञान, (中文).प्रेम और मूल्यों का उत्सव मनाती अर्थपूर्ण डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nএক প্রজন্ম থেকে পরবর্তী প্রজন্মে পৌঁছে যাওয়া জ্ঞান, (中文).ভালোবাসা ও মূল্যবোধ উদযাপন করে এই অর্থবহ ডিজিটাল শিল্পকর্ম।\n\nঅনুসন্ধান शब्द编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "数字下载——此产品所附文件",
-        "print_guidance": "审查包括的买方指南并保留原始艺术品比例",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE LIGHT BETWEEN GENERATIONS",
-      "_source_hash": "a71bce9f58849441bd244936ba9848be4d32ac9ec829276ca097fb3868324151",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "wcgqob": {
-      "summary": "一个象征性的数码艺术 有关方向,希望, 和光 帮助我们找到我们的方式。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "指导星\n\n一个象征性的数码艺术 有关方向,希望, 和光 帮助我们找到我们的方式。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-21). Ein spiciles digitles kunstwerk über Orientierung, Hoffnung und das Licht, das uns den Weg weist. (原始内容存档于2018-07-21). Digitaler Kunstdruck zum Herunterladen.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nদিকনির্দেশনা, (中文).আশা এবং পথ দেখানো আলোর প্রতীকী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nदिशा, (中文).आशा और रास्ता दिखाने वाली रोशनी पर आधारित प्रतीकात्मक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "collection": "新开始的光芒 2027年",
-        "artwork_type": "数字可打印墙壁艺术",
-        "delivery": "本产品附带一个可下载的 ZIP 包",
-        "print_guidance": "审查所支持格式的买方指南和建议的打印尺寸",
-        "physical_item": "没有发送物理打印或框架",
-        "license": "遵循买方包件中的许可证"
-      },
-      "title": "THE GUIDING STAR",
-      "_source_hash": "71a10e772a77233b0af650ce87119a3916fe8817c401e3f682d2dbbd6ab149d0",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "ROOTEDINLIGHT": {
-      "summary": "象征着希望、内在力量 以及寻找稳定的光源 可打印的数字艺术品;没有运送实物。",
-      "full_description": "在灯光下旋转\n\n象征着希望、内在力量 以及寻找稳定的光源\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29). Ein siculisches digitles Kunstwerk über Hoffnung, inne Stärke und eine beständige Quelle des Lichts. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nआशा, (中文).आंतरिक शक्ति और जीवन में प्रकाश पाने की भावना पर आधारित प्रतीकात्मक डिजिटल कला।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nআশা, (中文).অন্তরের শক্তি এবং আলোর স্থায়ী উৎস খুঁজে পাওয়ার ভাবনা নিয়ে তৈরি প্রতীকী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "ROOTED IN LIGHT",
-      "_source_hash": "dcf20effe3ff68f7037dd1d7a36061b0bf5be688269013c031a09f077a65b743",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEPATHOFGRACE": {
-      "summary": "由恩典、同情心 和决定有意义生活的选择 所激发的光彩化数码艺术 可打印的数字艺术品;没有运送实物。",
-      "full_description": "格拉斯之路\n\n由恩典、同情心 和决定有意义生活的选择 所激发的光彩化数码艺术\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29). Ein besinnliches digities Kunstwerk, inspiriert von Anmut, Mitgefühl und den Entscheidungen eines erfüllten Lebens. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nकरुणा, (中文).सौम्यता और सार्थक जीवन के चुनावों से प्रेरित चिंतनशील डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nমর্যাদা, (中文).সহমর্মিতা এবং অর্থবহ জীবনের সিদ্ধান্ত থেকে অনুপ্রাণিত চিন্তাশীল ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "THE PATH OF GRACE",
-      "_source_hash": "8de632f12ef107815b6d8b3f2ed9f2892171a47b4bf34f16ebf3e80bb70a446c",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "WHEREHOPETAKESROOT": {
-      "summary": "一个充满希望的数码艺术 庆祝复原能力 更新 和在艰难的季节成长的力量 可打印的数字艺术品;没有运送实物。",
-      "full_description": "在那里的希望 root\n\n一个充满希望的数码艺术 庆祝复原能力 更新 和在艰难的季节成长的力量\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin hoffnungsvolles digitles Kunstwerk über wrotestandskraft, Erneuerung und d die Kraft, auch in schwierigen Zeiten zu wachsen. 中国植物物种信息数据库. Digitaler Download; kein physischer Artikel wird versendet. (原始内容存档于2018-09-29).\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nकठिन समय में धैर्य, (中文).नई शुरुआत और आगे बढ़ने की शक्ति का उत्सव मनाती डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nকঠিন সময়েও ঘুরে দাঁড়ানো, (中文).নতুন করে শুরু করা এবং বেড়ে ওঠার শক্তি নিয়ে তৈরি আশাবাদী ডিজিটাল শিল্পকর্ম।ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "WHERE HOPE TAKES ROOT",
-      "_source_hash": "b8525220e06622827d2fb7fd8e3703ba1169f6e50a0e87acecc2fb26be9b3ec0",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "BEYONDTHESILENCE": {
-      "summary": "一个反射的数码艺术, 讲述那些未言而喻的事物, 内心的感受, 以及宁静的理解力量。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "寂静的两边\n\n一个反射的数码艺术, 讲述那些未言而喻的事物, 内心的感受, 以及宁静的理解力量。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin nachdenkliches digitles Kunstwerk über unausgesprochene Gefühle, 内在的Empfindungen und die stille Kraft des Verstehens. 中国植物物种信息数据库. Digitaler Kunstdruck zum Download. (原始内容存档于2018-09-29). 維基物種中有關 Kun的數據\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nअनकहे भावों, (中文).मन की अनुभूतियों और समझ की शांत शक्ति पर आधारित विचारशील डिजिटल कला।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nনা- 怎么样?বলা অনুভূতি, (中文).মনের কথা এবং বোঝাপড়ার নীরব শক্তি নিয়ে তৈরি ভাবনামূলক ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "BEYOND THE SILENCE",
-      "_source_hash": "a99812b8a0e8b73686f6b36eeb6cecfe55c23de9e1c57d367b28def074030058",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "WHERETHEEARTHREMEMBERS": {
-      "summary": "一个自然启发的数码艺术 反映记忆 归属和人类与地球的持久联系 可打印的数字艺术品;没有运送实物。",
-      "full_description": "地球的记忆\n\n一个自然启发的数码艺术 反映记忆 归属和人类与地球的持久联系\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin naturinspiriertes digities Kunstwerk über Erinnerung, Zugehörigkeit und die dauerhafte Verbindung zwischen Mensch und Erde. 数码下载.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nপ্রকৃতির স্মৃতি, (中文).আপনত্ব এবং পৃথিবীর সঙ্গে মানুষের চিরন্তন সম্পর্ক নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nप्रकृति, (中文).स्मृति, (中文).अपनापन और धरती के साथ मानवता के स्थायी संबंध पर आधारित डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "WHERE THE EARTH REMEMBERS",
-      "_source_hash": "b848f39a4c60b41545e1fd61f077a3aa712f1accd5bc11e67623a5ebd727ba23",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "AZUREWHISPER": {
-      "summary": "AZURE WHISPER是一个平静的,蓝色的可打印的数字艺术. 您的购买包括一个ZIP买家包。 打开软件包,在选择打印尺寸之前审查其包括的打印指南、文件规格和许可证。 只进行数字下载;没有发送物理打印或帧.",
-      "full_description": "阿苏雷·韦斯珀\n\n一种静静的数码艺术 灵感来源于蓝色地平线的宁静美观 平静和沉思\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nAZURE WHISPER ist ein ruhiger, blau inspirierter Kunstdruck zum Herunterladen – 理想的Wanddekoratation für moderne Wohnräume, Schlafzimer und Büros. 中国植物物种信息数据库.\n\n(原始内容存档于2018-09-25). Suchbegriffe: blaue Wandkunst, Kunstdruck zum Ausdrucken, 现代的Wanddekoratation.\n\nहिन्दी阿苏雷·韦斯珀नीले रंगों से प्रेरित शांत डिजिटल वॉल आर्ट है।इसे डाउनलोड करके घर, (中文).शयनकक्ष या कार्यालय के लिए प्रिंट किया जा सकता है।\n\nखोज शब्द编号 :नीली दीवार कला, (中文).प्रिंटेबल वॉल आर्ट, (中文).आधुनिक सजावट।\n\nবাংলা阿苏雷·韦斯珀নীল রঙের আবহে তৈরি শান্ত ও নান্দনিক ডিজিটাল ওয়াল আর্ট।ডাউনলোড করে ঘর, (中文).শোবার ঘর বা অফিসের জন্য প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :নীল দেয়াল শিল্প, (中文).প্রিন্টযোগ্য ওয়াল আর্ট, (中文).আধুনিক ঘর সাজানো।",
-      "category": "优雅",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "AZURE WHISPER | Blue Printable Wall Art",
-      "_source_hash": "5f4e368407d21215f6a6b4b59c5d04d30755d44a7e8f1b3ae54e8a9ca7ad5803",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "ALEGACYINOURHANDS": {
-      "summary": "一个深思熟虑的数字艺术品 关于责任, 共享遗产, 和未来委托给我们。 可打印的数字艺术品;没有运送实物。",
-      "full_description": "我们手里的一个立法者\n\n一个深思熟虑的数字艺术品 关于责任, 共享遗产, 和未来委托给我们。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin bedeutungsvolles digitles Kunstwerk über Verantwortung, Gemeinsames Erbe und die Zukunft, die in unseren Händen liegt. 中国植物物种信息数据库. 数码器下载zum Ausdrucken.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nजिम्मेदारी, (中文).साझा विरासत और हमारे हाथों में सौंपी गई भविष्य की जिम्मेदारी पर आधारित अर्थपूर्ण डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nদায়িত্ব, (中文).যৌথ ঐতিহ্য এবং আমাদের হাতে অর্পিত ভবিষ্যৎ নিয়ে তৈরি অর্থবহ ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字印刷艺术品",
-        "print_ratio": "2: 3 (简体中文)",
-        "print_options": "四个高清尺寸",
-        "included_guide": "专业印刷指南",
-        "licenses": "个人用途和商用文件",
-        "delivery": "即时数字 ZIP 下载",
-        "product_format": "数字艺术下载;没有实际打印或帧"
-      },
-      "title": "A LEGACY IN OUR HANDS",
-      "_source_hash": "743b5d84060279889ad0fcb932313578fa7e54436cf6f1cff619b55792d97226",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THEQUIETEMBRACE": {
-      "summary": "一个温柔的数码艺术 表达舒适 亲近 以及爱心的拥抱的保证 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "快速的埃布里亚克\n\n一个温柔的数码艺术 表达舒适 亲近 以及爱心的拥抱的保证\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin sanftes digitles Kunstwerk über Geborgenheit, Nähe und den Trost einer liebevollen Umarmung. 中国植物物种信息数据库. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet. (原始内容存档于2018-03-29). 維基共享資源中相关的原始文献: 維基物種中有關 的數據\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nअपनापन, (中文).निकटता और स्नेहभरे आलिंगन के सुकून को व्यक्त करने वाली डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nনিরাপত্তা, (中文).ঘনিষ্ঠতা এবং স্নেহময় আলিঙ্গনের আশ্বাস নিয়ে তৈরি কোমল ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "file_delivery": "一个可下载的 ZIP 软件包",
-        "print_specifications": "参看所支持比率和建议打印大小的打印指南",
-        "resolution_guidance": "遵循指南推荐的大小来保存图像质量",
-        "license": "仅限个人使用;见许可证",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "THE QUIET EMBRACE",
-      "_source_hash": "eff4ea97cdd83070fbb14ec408e65a98544c3d837f160e4be7db7db97f0915f6",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "THEGIFTOFLOVE": {
-      "summary": "一个衷心的数码艺术 庆祝慷慨,爱, 和给予爱的美丽。 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "爱的魅力\n\n一个衷心的数码艺术 庆祝慷慨,爱, 和给予爱的美丽。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29). Dieses digitale Kunstwerk feiert Liebe, Nähe und menschliche Verbundenheit. 阿尔斯数码器 Kunstdruck herunterladen und zu Hause oder im persönlichen Raum auustellen. 中国植物物种信息数据库. Kein physischer Artikel wird versendet. 中国植物物种信息数据库.\n\nsuchbegriffe:Wandkunst zum Ausdrucken,数字化的昆士(英语:Digitale Kunst, liebevolle Wohndekoratation) 维基语录链接:名人名言 - 文学作品 - 谚语 - 谚语 - 谚语 - 谚语 - 谚语\n\nहिन्दी\n\nयह डिजिटल कलाकृति प्रेम, (中文).अपनापन और मानवीय संबंधों का उत्सव मनाती है।इसे डाउनलोड करके घर या निजी स्थान में प्रिंट और प्रदर्शित करें।कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :प्रिंटेबल वॉल आर्ट, (中文).डिजिटल कला, (中文).घर की सजावट।\n\nবাংলা\n\nএই ডিজিটাল শিল্পকর্ম ভালোবাসা, (中文).ঘনিষ্ঠতা ও মানবিক বন্ধনকে উদযাপন করে।ডাউনলোড করে ঘর বা ব্যক্তিগত স্থানে প্রিন্ট ও প্রদর্শন করুন।কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :প্রিন্টযোগ্য ওয়াল আর্ট, (中文).ডিজিটাল শিল্প, (中文).ঘর সাজানো।",
+      "summary": "一种衷心的数码艺术 庆祝慷慨、爱和爱的美 以ZIP下载方式交付的可打印数字艺术品。 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有运送任何实物打印或相框。",
+      "full_description": "爱的魅力\n\n一种衷心的数码艺术 庆祝慷慨、爱和爱的美\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n(原始内容存档于2018-03-26). Dieses digitale Kunstwerk feiert Liebe, Nähe und menschliche Verbundenheit. 阿尔斯数码器 Kunstdruck herunterladen und zu Hause oder im persönlichen Raum auustellen. 中国植物物种信息数据库. Kein physischer Artikel wird versendet. 中国植物物种信息数据库.\n\nsuchbegriffe:Wandkunst zum Ausdrucken, Digitale Kunst, libevole Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nयह डिजिटल कलाकृति प्रेम, अपनापन और मानवीय संबंधों का उत्सव मनाती है। इसे डाउनलोड करके घर या निजी स्थान में प्रिंट और प्रदर्शित करें। कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: प्रिंटेबल वॉल आर्ट, डिजिटल कला, घर की सजावट।\n\nবাংলা\n\nএই ডিজিটাল শিল্পকর্ম ভালোবাসা, ঘনিষ্ঠতা ও মানবিক বন্ধনকে উদযাপন করে। ডাউনলোড করে ঘর বা ব্যক্তিগত স্থানে প্রিন্ট ও প্রদর্শন করুন। কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: প্রিন্টযোগ্য ওয়াল আর্ট, ডিজিটাল শিল্প, ঘর সাজানো।",
       "category": "人类",
       "product_details": {
         "product_type": "数字可打印墙壁艺术",
@@ -1115,41 +172,9 @@
       "_source_hash": "af209ad68f9ea9c735dda5bee660871bc4ce5cc2468d2fe5297512571f22f849",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "THERISEOFKINDNESS": {
-      "summary": "高涨的数码艺术 颂扬善意 成为希望、复原力和人类的力量。 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "(原始内容存档于2018-09-21) (英语). Rise of Kindness\n\n令人振奋的提醒人们,仁爱不是软弱;它是帮助人类超越分裂和困难的力量。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-29) (英语). The Rise of Kindness erinnert daran, dass Freundlichkeit keine Schwäche ist, sondern eine Kraft, die Menschen Helfen Kann, Spaltung und Schwierigkeiten zu überwinden. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\n(原始内容存档于2018-09-29). Suchbegriffe: Kunst über Freundlichkeit, Migefühl, inspirierende Wandkunst, Menschlichkeit.\n\nहिन्दी(原始内容存档于2018-09-21) (英语). Rise of Kindnessयाद दिलाती है कि दयालुता कमजोरी नहीं, (中文).बल्कि ऐसी शक्ति है जो लोगों को विभाजन और कठिनाइयों से ऊपर उठने में मदद कर सकती है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :दयालुता की कला, (中文).करुणा, (中文).प्रेरणादायक वॉल आर्ट, (中文).मानवता।\n\nবাংলা(原始内容存档于2018-09-21) (英语). Rise of Kindnessমনে করিয়ে দেয় যে সদয়তা দুর্বলতা নয়· ;বরং এমন এক শক্তি, (中文).যা মানুষকে বিভেদ ও প্রতিকূলতা অতিক্রম করতে সাহায্য করে।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :সদয়তার শিল্প, (中文).সহমর্মিতা, (中文).অনুপ্রেরণামূলক দেয়াল শিল্প, (中文).মানবতা।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "file_delivery": "一个可下载的 ZIP 软件包",
-        "print_specifications": "参看所支持比率和建议打印大小的打印指南",
-        "resolution_guidance": "遵循指南推荐的大小来保存图像质量",
-        "license": "仅限个人使用;见许可证",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "THE RISE OF KINDNESS",
-      "_source_hash": "980c1dd05fbe33b94eb56815c6861a25c4cf083a0bf98dc35b840425c3b663a6",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "THESANCTUARYOFLOVE": {
-      "summary": "将爱情描绘成温暖、关爱和归属的避难所。 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "爱的温馨\n\n将爱视为避难所的视觉邀请——一个关爱、安全、温暖和情感归属的地方。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-21). The SANCTUARY of Love ist ein digities Kunstwerk, das Liebe als Zufluchtsortvoller Fürsorge, Sicherheit, Wärme und emotioner Geborgenheit darstellt. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nsuchbegriffe: Kunst über Geborgenheit, Liebe und Fürsorge, romantische Wandkunst, bedeutungsvolle Dekoratation. 中国植物物种信息数据库.\n\nहिन्दी爱的温馨प्रेम को देखभाल, (中文).सुरक्षा, (中文).अपनत्व और भावनात्मक सुकून के आश्रय के रूप में दर्शाने वाली डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :अपनत्व की कला, (中文).प्रेम और देखभाल, (中文).रोमांटिक वॉल आर्ट, (中文).अर्थपूर्ण सजावट।\n\nবাংলা爱的温馨ভালোবাসাকে যত্ন, (中文).নিরাপত্তা, (中文).উষ্ণতা ও মানসিক আশ্রয়ের স্থান হিসেবে তুলে ধরা একটি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :আপনত্বের শিল্প, (中文).ভালোবাসা ও যত্ন, (中文).রোমান্টিক দেয়াল শিল্প, (中文).অর্থবহ সাজসজ্জা।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "file_delivery": "一个可下载的 ZIP 软件包",
-        "print_specifications": "参看所支持比率和建议打印大小的打印指南",
-        "resolution_guidance": "遵循指南推荐的大小来保存图像质量",
-        "license": "仅限个人使用;见许可证",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "THE SANCTUARY OF LOVE",
-      "_source_hash": "4ec6628e81a01ea6cf6c399abebc35fe68ee2ec6de8e4f8016bb6c87ae9eb5da",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "THEEMBRACEOFETERNITY": {
-      "summary": "一个真诚的数字艺术 表达温柔 永恒的爱情 以及一种超越时间的感情 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "恐怖主义的影响\n\n真诚的表达爱,温柔, 和舒适的许诺 债券持有超过时间。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-25). ETERNITY的EMBRACE ist ein gefühlvolles digites Kunstwerk über Zärtlichkeit, dauerhafte Liebe und d d die tröstliche Vorstellung einer Verbindung, die Zeit überdauert. (原始内容存档于2018-07-26). Digitaler Kunstdruck zum Herunterladen; kein physischer Druck oder Rahmen wird versendet.\n\nsuchbegriffe:romantische Wandkunst, Kunst über Zärtlichkeit, ewige Liebe, 数码机 昆斯德鲁克.\n\nहिन्दी恐怖主义的影响कोमलता, (中文).स्थायी प्रेम और समय से परे बने रहने वाले रिश्ते की सुकूनभरी भावना को व्यक्त करने वाली भावपूर्ण डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द编号 :रोमांटिक वॉल आर्ट, (中文).कोमलता की कला, (中文).शाश्वत प्रेम, (中文).डिजिटल प्रिंट।\n\nবাংলা恐怖主义的影响কোমলতা, (中文).স্থায়ী ভালোবাসা এবং সময়কে অতিক্রম করে টিকে থাকা সম্পর্কের সান্ত্বনাময় অনুভূতি প্রকাশ করে এমন আবেগঘন ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :রোমান্টিক দেয়াল শিল্প, (中文).কোমলতার শিল্প, (中文).চিরন্তন ভালোবাসা, (中文).ডিজিটাল আর্ট প্রিন্ট।",
+      "summary": "一种真诚的数码艺术 表达温柔 永恒的爱 一种超越时间的纽带 以ZIP下载方式交付的可打印数字艺术品。 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有运送任何实物打印或相框。",
+      "full_description": "恐怖主义的影响\n\n真诚的表达爱,温柔, 和慰藉的保证 持有超过时间。\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n(原始内容存档于2018-10-21). ETERNITY的活体是ein gefühlvolles digites Kunstwerk über Zärtlichkeit, dauerhafte Liebe und d d d die tröstliche Vorstellung einer Verbindung, die Zeit überdauert. (原始内容存档于2018-10-21). Digitaler Kunstdruck zum Herunterladen; kein physscher Druck oder Rahmen wird versendet.\n\nsuchbegriffe: romantische Wandkunst, Kunst über Zärtlichkeit, Ewige Liebe, 数码相机 昆斯德鲁克.\n\nहिन्दी恐怖主义的影响कोमलता, स्थायी प्रेम और समय से परे बने रहने वाले रिश्ते की सुकूनभरी भावना को व्यक्त करने वाली भावपूर्ण डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें; कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द: रोमांटिक वॉल आर्ट, कोमलता की कला, शाश्वत प्रेम, डिजिटल प्रिंट।\n\nবাংলা恐怖主义的影响কোমলতা, স্থায়ী ভালোবাসা এবং সময়কে অতিক্রম করে টিকে থাকা সম্পর্কের সান্ত্বনাময় অনুভূতি প্রকাশ করে এমন আবেগঘন ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: রোমান্টিক দেয়াল শিল্প, কোমলতার শিল্প, চিরন্তন ভালোবাসা, ডিজিটাল আর্ট প্রিন্ট।",
       "category": "人类",
       "product_details": {
         "product_type": "数字可打印墙壁艺术",
@@ -1163,25 +188,9 @@
       "_source_hash": "b5606d22d86dc201fbfda2c1fcfc625933dd8349f6abbad6d1f042f15f61bb81",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "HARMONYINMOTION": {
-      "summary": "反映和谐、平衡、运动和共存美的数码艺术品。 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "转机中\n\n对平衡与和谐的艺术反思——不象静态,而是变化、运动和共存的节奏。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\nEin digitles Kunstwerk über Harmonie, Ausgewogenheit und die lebendige Bewegung des Miteinanders. 中国植物物种信息数据库. 中国植物物种信息数据库. 阿尔斯数码器 Kunstdruck zum Herunterladen und Ausdrucken; kein physischer Artikel wird versendet. 中国植物物种信息数据库.\n\nSuchbegriffe:digite Wandkunst, Kunstdruck zum Ausdrucken, 现代 Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी\n\nसामंजस्य, (中文).संतुलन और साथ मिलकर आगे बढ़ने की भावना पर आधारित डिजिटल कलाकृति।इसे डाउनलोड करके प्रिंट किया जा सकता है· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :डिजिटल वॉल आर्ट, (中文).प्रिंटेबल कला, (中文).घर की सजावट।\n\nবাংলা\n\nসম্প্রীতি, (中文).ভারসাম্য এবং একসঙ্গে এগিয়ে চলার সৌন্দর্য নিয়ে তৈরি ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :ডিজিটাল ওয়াল আর্ট, (中文).প্রিন্টযোগ্য শিল্প, (中文).ঘর সাজানো।",
-      "category": "全球",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "file_delivery": "一个可下载的 ZIP 软件包",
-        "print_specifications": "参看所支持比率和建议打印大小的打印指南",
-        "resolution_guidance": "遵循指南推荐的大小来保存图像质量",
-        "license": "仅限个人使用;见许可证",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "HARMONY IN MOTION",
-      "_source_hash": "3dc059d60539436ec4b0a502d60c520a5e962a66534a81d22b93020f3cf0ced6",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "THEAWAKENINGOFGRACE": {
-      "summary": "探索优雅、更新和内在转化 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "格拉斯的震动\n\n由恩典、更新、内在平静 以及从内心开始的静静的转变 所激发的光辉艺术\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-21) (英语). The Awaking of GRACE ist ein besinnliches digitles Kunstwerk über Anmut, Erneuerung, 内人Ruhe und die stille Verwandlung, die im eigenen Inneren startnt. (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nsuchbegriffe:Kunst über neire Ruhe,sirtuelle Wandkunst, Erneuerung, anmutige Wohndekoratation. 中国植物物种信息数据库.\n\nहिन्दी格拉斯的震动सौम्यता, (中文).नए आरंभ, (中文).आंतरिक शांति और भीतर से शुरू होने वाले शांत परिवर्तन पर आधारित चिंतनशील डिजिटल कलाकृति है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :आंतरिक शांति की कला, (中文).आध्यात्मिक वॉल आर्ट, (中文).नया आरंभ, (中文).सुंदर घर की सजावट।\n\nবাংলা格拉斯的震动সৌম্যতা, (中文).নবায়ন, (中文).অন্তরের প্রশান্তি এবং নিজের ভেতর থেকে শুরু হওয়া নীরব পরিবর্তন নিয়ে তৈরি মননশীল ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :অন্তরের প্রশান্তির শিল্প, (中文).আধ্যাত্মিক দেয়াল শিল্প, (中文).নবসূচনা, (中文).রুচিশীল ঘর সাজানো।",
+      "summary": "高清的数码艺术 探索优雅、更新和内在转变 以ZIP下载方式交付的可打印数字艺术品。 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有运送任何实物打印或相框。",
+      "full_description": "格拉斯的警报\n\n由优雅、再生、内在平静 以及从内心开始的静静的转变所激发的艺术\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\nGRACE的警告是 ein besinnliches 数字化 Kunstwerk über Anmut, Erneuerung, 内人Ruhe und die stille Verwandlung, die im eigenen Inneren startnt. (原始内容存档于2018-09-26) (英语). Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\n(原始内容存档于2017-10-21) (英语). Suchbegriffe: Kunst über neire Ruhe, sirtuelle Wandkunst, Erneuerung, anmutige Wohndekoratation.\n\nहिन्दी格拉斯的警报सौम्यता, नए आरंभ, आंतरिक शांति और भीतर से शुरू होने वाले शांत परिवर्तन पर आधारित चिंतनशील डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: आंतरिक शांति की कला, आध्यात्मिक वॉल आर्ट, नया आरंभ, सुंदर घर की सजावट।\n\nবাংলা格拉斯的警报সৌম্যতা, নবায়ন, অন্তরের প্রশান্তি এবং নিজের ভেতর থেকে শুরু হওয়া নীরব পরিবর্তন নিয়ে তৈরি মননশীল ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: অন্তরের প্রশান্তির শিল্প, আধ্যাত্মিক দেয়াল শিল্প, নবসূচনা, রুচিশীল ঘর সাজানো।",
       "category": "优雅",
       "product_details": {
         "product_type": "数字可打印墙壁艺术",
@@ -1196,8 +205,8 @@
       "_translation_status": "machine-generated-unreviewed"
     },
     "THEARTOFLIFTINGEACHOTHER": {
-      "summary": "一个有意义的数字艺术 尊重团结、相互支持和相互提升的力量 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "彼此相处的艺术\n\n互相支持——当我们互相帮助,特别是当生活感到沉重时,我们发现的力量。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n学习彼此的艺术是 一种格温斯提格·恩特斯图宗(英语:Unterstützung und die Kraft), 死因特(英语:Wenn Menschen einander Helfen), (原始内容存档于2018-09-26). Digitaler Kunstdruck zum Herunterladen; kein physscher Artikel wird versendet.\n\nsuchbegriffe:Kunst über Zusammenhalt, gegenseitige Hilfe, inspirierende Wandkunst, Mitgefühl. 中国植物物种信息数据库.\n\nहिन्दी彼此相处的艺术पारस्परिक सहयोग और उस शक्ति को समर्पित डिजिटल कलाकृति है, (中文).जो कठिन समय में एक- 怎么样?दूसरे को फिर से उठने में मदद करने से मिलती है।डाउनलोड करके प्रिंट करें· ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द编号 :एकजुटता की कला, (中文).पारस्परिक सहयोग, (中文).प्रेरणादायक वॉल आर्ट, (中文).करुणा।\n\nবাংলা彼此相处的艺术পারস্পরিক সহায়তা এবং কঠিন সময়ে একে অপরকে উঠে দাঁড়াতে সাহায্য করার মধ্যকার শক্তির প্রতি শ্রদ্ধা জানানো ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :সংহতির শিল্প, (中文).পারস্পরিক সহায়তা, (中文).অনুপ্রেরণামূলক দেয়াল শিল্প, (中文).সহমর্মিতা।",
+      "summary": "一个有意义的数字艺术 尊重团结,相互支持, 和相互提升的力量。 以ZIP下载方式交付的可打印数字艺术品。 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有运送任何实物打印或相框。",
+      "full_description": "彼此相处的艺术\n\n互相支持——当我们互相帮助,特别是当生活变得沉重时,我们发现的力量。\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n互相学习的艺术是 eine Hommage a gegenseitige Unterstützung und d d d die Kraft, die entseht, wenn Menschen einander Helfen, wieder aufzustehen – besonders in schwierigen Zeiten. (原始内容存档于2018-09-26) (英语). Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\n(原始内容存档于2019-10-21). Suchbegriffe: Kunst über Zusammenhalt, gegenseitige Hilfe, inspirierende Wandkunst, Mitgefühl.\n\nहिन्दी彼此相处的艺术पारस्परिक सहयोग और उस शक्ति को समर्पित डिजिटल कलाकृति है, जो कठिन समय में एक-दूसरे को फिर से उठने में मदद करने से मिलती है। डाउनलोड करके प्रिंट करें; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द: एकजुटता की कला, पारस्परिक सहयोग, प्रेरणादायक वॉल आर्ट, करुणा।\n\nবাংলা彼此相处的艺术পারস্পরিক সহায়তা এবং কঠিন সময়ে একে অপরকে উঠে দাঁড়াতে সাহায্য করার মধ্যকার শক্তির প্রতি শ্রদ্ধা জানানো ডিজিটাল শিল্পকর্ম। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত পণ্য পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: সংহতির শিল্প, পারস্পরিক সহায়তা, অনুপ্রেরণামূলক দেয়াল শিল্প, সহমর্মিতা।",
       "category": "全球",
       "product_details": {
         "product_type": "数字可打印墙壁艺术",
@@ -1212,8 +221,8 @@
       "_translation_status": "machine-generated-unreviewed"
     },
     "THEGOLDENTHREADOFCONNECTION": {
-      "summary": "象征着人类联系、归属和同情的无形线条。 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "高尔登三层连接\n\n象征着通过同情、分享经验和归属将人联系起来的无形线条的庆祝。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2019-09-21). GOLDEN Thore of Connection ist ein symisses digities Kunstwerk über die unsichtbaren Fäden, die Menschen durch Mitgefühl, gemeinsame Erfahrungen und Zugehörigkeit verbinden. (原始内容存档于2018-07-26). Digitaler Kunstdruck zum Herunterladen; kein physischer Druck oder Rahmen wird versendet.\n\nsuchbegriffe: Kunst über menschliche Verbundenheit, 符号化的Wandkunst, Midgefühl, 数字化的 Kunstdrucke.\n\nहिन्दी高尔登三层连接उन अदृश्य धागों का प्रतीकात्मक डिजिटल चित्रण है, (中文).जो करुणा, (中文).साझा अनुभवों और अपनत्व के माध्यम से लोगों को जोड़ते हैं।डाउनलोड करके प्रिंट करें· ;कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द编号 :मानवीय जुड़ाव की कला, (中文).प्रतीकात्मक वॉल आर्ट, (中文).करुणा, (中文).डिजिटल प्रिंट।\n\nবাংলা高尔登三层连接এমন অদৃশ্য বন্ধনের প্রতীকী ডিজিটাল শিল্পকর্ম, (中文).যা সহমর্মিতা, (中文).যৌথ অভিজ্ঞতা ও আপনত্বের মাধ্যমে মানুষকে একত্র করে।ডাউনলোড করে প্রিন্ট করা যায়· ;কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :মানবিক সংযোগের শিল্প, (中文).প্রতীকী দেয়াল শিল্প, (中文).সহমর্মিতা, (中文).ডিজিটাল আর্ট প্রিন্ট।",
+      "summary": "象征着人类联系、归属和同情的无形线条。 以ZIP下载方式交付的可打印数字艺术品。 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有运送任何实物打印或相框。",
+      "full_description": "哥伦布三联赛\n\n象征性地庆祝通过同情、分享经验和归属将人联系在一起的无形线条。\n\n为那些重视艺术意义的人创作的,这种可打印的数字艺术将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间.\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或相框。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及深思熟虑地设计的室内,都有有意义的增加.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n美国\n\n(原始内容存档于2018-09-21) (英语). GOLDEN Threathe of Connection ist ein symissings digiters 数字化 Kunstwerk über die unsichtbaren Fäden, die Menschen durch Mitgefühl, geminesame Erfahrungen und Zugehörigkeit verbinden. (原始内容存档于2018-10-21). Digitaler Kunstdruck zum Herunterladen; kein physscher Druck oder Rahmen wird versendet.\n\n(原始内容存档于2017-10-21) (英语). Suchbegriffe: Kunst über menschliche Verbundenheit, siculische Wandkunst, Midgefühl, Digitale Kunstrucke.\n\nहिन्दी哥伦布三联赛उन अदृश्य धागों का प्रतीकात्मक डिजिटल चित्रण है, जो करुणा, साझा अनुभवों और अपनत्व के माध्यम से लोगों को जोड़ते हैं। डाउनलोड करके प्रिंट करें; कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द: मानवीय जुड़ाव की कला, प्रतीकात्मक वॉल आर्ट, करुणा, डिजिटल प्रिंट।\n\nবাংলা哥伦布三联赛এমন অদৃশ্য বন্ধনের প্রতীকী ডিজিটাল শিল্পকর্ম, যা সহমর্মিতা, যৌথ অভিজ্ঞতা ও আপনত্বের মাধ্যমে মানুষকে একত্র করে। ডাউনলোড করে প্রিন্ট করা যায়; কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ: মানবিক সংযোগের শিল্প, প্রতীকী দেয়াল শিল্প, সহমর্মিতা, ডিজিটাল আর্ট প্রিন্ট।",
       "category": "人类",
       "product_details": {
         "product_type": "数字可打印墙壁艺术",
@@ -1227,99 +236,57 @@
       "_source_hash": "359b6a068885e199376e8f30a4ac1b3b3fe44dbb30145946145f3dd4653fa785",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "EMBRACEOFETERNITY": {
-      "summary": "永恒的数码艺术 庆祝永恒的爱和连接 超过瞬间。 作为ZIP下载提供的可打印数字艺术品. 包括的印刷指南解释了支持的印刷格式和建议的尺寸。 没有发送物理打印或帧 。",
-      "full_description": "紧急状态\n\n永恒的思考 永恒的爱,连接, 以及超越过去时刻的纽带。\n\n为那些重视艺术意义的人创作的, 这个可打印的数字艺术 将一个深思熟虑的视觉信息带入你的家,工作室,办公室,或者个人空间。\n\n你的数码艺术\n\n购买后,通过Gumroad下载数字客户包.在打印前审查包括的文件规格和使用术语。 不运送任何实物打印或帧。\n\n流离失所问题\n\n在客厅,卧室,阅读角,办公室,工作室,以及周密设计的室内进行有意义的补充.\n\n请你把它的消息带入你的空间,你应当永居其中。\n\n伟大的艺术与灵魂。 一个信息无国界。\n\n数字\n\n(原始内容存档于2018-09-21). EBRE of ETERNITY is ein zeitloses digites Kunstwerk über beständige Liebe und Beziehungen, die über den Augenblick hinausreichen. 阿尔斯数码器 Kunstdruck herunterladen und in Ihrem Zuhause oder persönlichen Raum ausstellen. 中国植物物种信息数据库. Kein physischer Druck oder Rahmen wird versendet. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe: Kunst über ewige Liebe, 罗马语系 Wandkunst, 数字化者 Kunstdruck, bedeutungsvolle Wohndekoratation.\n\nहिन्दी紧急状态स्थायी प्रेम और उन रिश्तों का उत्सव मनाने वाली कालातीत डिजिटल कलाकृति है, (中文).जो समय के क्षणों से आगे बढ़ते हैं।इसे डाउनलोड करके प्रिंट करें और अपने घर या निजी स्थान में सजाएँ।कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द编号 :शाश्वत प्रेम की कला, (中文).रोमांटिक वॉल आर्ट, (中文).डिजिटल प्रिंटेबल कला, (中文).अर्थपूर्ण सजावट।\n\nবাংলা紧急状态চিরস্থায়ী ভালোবাসা এবং সময়ের সীমা ছাড়িয়ে থাকা সম্পর্কের উদযাপনমূলক এক কালজয়ী ডিজিটাল শিল্পকর্ম।ডাউনলোড করে প্রিন্ট করে ঘর বা ব্যক্তিগত স্থানে সাজান।কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না।\n\nঅনুসন্ধান শব্দ编号 :চিরন্তন ভালোবাসার শিল্প, (中文).রোমান্টিক দেয়াল শিল্প, (中文).ডিজিটাল প্রিন্টযোগ্য শিল্প, (中文).অর্থবহ ঘর সাজানো।",
-      "category": "人类",
-      "product_details": {
-        "product_type": "数字可打印墙壁艺术",
-        "file_delivery": "一个可下载的 ZIP 软件包",
-        "print_specifications": "参看所支持比率和建议打印大小的打印指南",
-        "resolution_guidance": "遵循指南推荐的大小来保存图像质量",
-        "license": "仅限个人使用;见许可证",
-        "physical_item": "没有发送物理打印或框架"
-      },
-      "title": "EMBRACE OF ETERNITY",
-      "_source_hash": "97bf3b54ba401201f06d139f869757571a8378654323a68bc87c24e8f6c57513",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "TheFinalFrontier": {
-      "summary": "审查AI时代的更深层风险并界定选择. 这本书探索了先进的AI,伦理和社会责任,技术力量,人的尊严,以及文明的未来. 英文非小说数字电子书作为ZIP下载提供.",
-      "full_description": "最后一关\n\n不明风险、终极问题和人类文明的未来\n\n由艾玛德·阿尔沙耶卜(英语:Emad Alshayeb)编著\n\n人工智能的变化比我们使用的工具要多. 它正在重新塑造可能决定人类未来的工作、权力、知识、机构和选择。\n\n最后的FRONTIER研究了这一转变背后的更深层问题:值得认真关注的风险、伴随技术力量的责任以及影响我们留给后代的文明类型的决定。\n\n在书里\n\n较不明显的风险和较广泛的先进AI后果.\n\n能力日益增强的技术引起的人、伦理、社会和体制问题。\n\n创新、责任、权力和人的尊严之间的关系。\n\n社会面对的抉择,正经历着不确定的技术未来。\n\n谁该读?\n\n对人工智能,技术与社会,AI伦理,工作前途,公共政策,哲学,人类文明的长远未来感兴趣的读者.\n\n你得到的东西\n\n购买后通过Gumroad作为ZIP下载提供的数字书包. 这是一个数字产品;不会运送任何实物书籍。\n\n作者: Emad Alshayeb\n\n出版商:HALL OF Greatness出版\n\n一本关于我们仍然存在的选择的书,\n\n探索五波堆积\n\n这个标题是AI AGE的一部分——五部曲的完整合集,来自伟大的HALL 出版业. 继续探索人工智能系统、工作、数字力量、人类价值和人类未来的相关视角。 发掘完整的五书集.\n\n数字\n\n最后的FRONTIER不死 Weniger sichtbaren Risiken fortsgeschrittener KI, menschliche und gesellschaftliche Verantwortung sowie Entscheidungen, die Zukunft der Zivilisation prägen können. 维兰蒂翁·索韦兰蒂翁(英语:Entscheidungen, died Zukunft der Zivilisation prägen können. Sachbuch in englischer Sprache als digitales ZIP-E-Book. (原始内容存档于2018-09-29). Sachbuch in englischer Sprache als digitales ZIP-E-Book.\n\nsuchbegriffe:KI und Gesellschaft, Risiken künstlicher Intelligenz, KI-Ethik, Zukunft der Menschheit. 中国植物物种信息数据库.\n\nहिन्दी最后一关उन्नत कृत्रिम बुद्धिमत्ता के कम दिखाई देने वाले जोखिमों, (中文).मानवीय और सामाजिक जिम्मेदारी तथा सभ्यता के भविष्य को आकार देने वाले निर्णयों की पड़ताल करती है।यह अंग्रेज़ी भाषा की नॉन- 怎么样?फिक्शन ई- 怎么样?बुक है और津巴布韦डिजिटल डाउनलोड के रूप में उपलब्ध है।\n\nखोज शब्द编号 :एआई और समाज, (中文).कृत्रिम बुद्धिमत्ता के जोखिम, (中文).एआई नैतिकता, (中文).मानवता का भविष्य।\n\nবাংলা最后一关উন্নত কৃত্রিম বুদ্ধিমত্তার কম দৃশ্যমান ঝুঁকি, (中文).মানবিক ও সামাজিক দায়িত্ব এবং সভ্যতার ভবিষ্যৎ গঠনে প্রভাব ফেলা সিদ্ধান্তগুলো বিশ্লেষণ করে।এটি ইংরেজি ভাষার নন- 怎么样?ফিকশন ই- 怎么样?বুক; ZIP 软件ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ编号 :এআই ও সমাজ, (中文).কৃত্রিম বুদ্ধিমত্তার ঝুঁকি, (中文).এআই নৈতিকতা, (中文).মানবতার ভবিষ্যৎ।",
+      "summary": "考察AI时代更深层的风险并界定选择. 这本书探索了先进的AI,伦理和社会责任,技术力量,人的尊严,以及文明的未来. 英文非小说数字电子书作为ZIP下载提供.",
+      "full_description": "最后的决战\n\n不明风险、终极问题和人类文明的未来\n\n由Emad Alshayeb 编著\n\n人工智能的变化比我们使用的工具要多. 它正在重新塑造可能决定人类未来的工作、权力、知识、机构和选择。\n\n最后的FRONTIER研究了这一转变背后的更深层问题:值得认真关注的风险、伴随技术力量的责任以及将影响我们留给子孙后代的文明类型的决定。\n\n在书里\n\n较不明显的风险和较广泛的先进AI后果.\n\n能力日益增强的技术引起的人、伦理、社会和体制问题。\n\n创新、责任、权力和人的尊严之间的关系。\n\n社会面临的选择,正经历着不确定的技术未来。\n\n谁该读?\n\n对人工智能,技术与社会,AI伦理,工作的未来,公共政策,哲学,人类文明的长期未来感兴趣的读者.\n\n你得到的东西\n\n一个数码书包在购买后通过Gumroad作为ZIP下载提供. 这是一款数字产品,不会运送任何实物书籍。\n\n作者: Emad Alshayeb\n\n出版商:HALL OF Greatness出版\n\n一本关于我们仍然拥有的选择的书,\n\n探索五波堆积\n\n这个标题是AI AGE的一部分——五部曲的完整合唱 出版业. 继续探索人工智能系统、工作、数字力量、人类价值和人类未来的相关视角。 发现完整的\"五书集\".\n\n美国\n\n最后的FRONTIER会死 威尼格·斯克特巴伦·里斯肯堡垒史克,门施利切·德·格塞尔沙夫特利切·韦兰特尔通 索维·恩特谢通根,会死 祖昆夫特·德·克宁 Sachbuch in englischer Sprache als digiters ZIP-E-Book. (原始内容存档于2018-09-29) (英语).\n\nsuchbegriffe:KI und Gesellschaft, Risiken künstlicher Intelligenz, KI-Ethik, Zukunft der Menschheit. 中国植物物种信息数据库.\n\nहिन्दी最后的决战उन्नत कृत्रिम बुद्धिमत्ता के कम दिखाई देने वाले जोखिमों, मानवीय और सामाजिक जिम्मेदारी तथा सभ्यता के भविष्य को आकार देने वाले निर्णयों की पड़ताल करती है। यह अंग्रेज़ी भाषा की नॉन-फिक्शन ई-बुक है और津巴布韦डिजिटल डाउनलोड के रूप में उपलब्ध है।\n\nखोज शब्द: एआई और समाज, कृत्रिम बुद्धिमत्ता के जोखिम, एआई नैतिकता, मानवता का भविष्य।\n\nবাংলা最后的决战উন্নত কৃত্রিম বুদ্ধিমত্তার কম দৃশ্যমান ঝুঁকি, মানবিক ও সামাজিক দায়িত্ব এবং সভ্যতার ভবিষ্যৎ গঠনে প্রভাব ফেলা সিদ্ধান্তগুলো বিশ্লেষণ করে। এটি ইংরেজি ভাষার নন-ফিকশন ই-বুক; ZIP 系统ডিজিটাল ডাউনলোড।\n\nঅনুসন্ধান শব্দ: এআই ও সমাজ, কৃত্রিম বুদ্ধিমত্তার ঝুঁকি, এআই নৈতিকতা, মানবতার ভবিষ্যৎ।",
       "category": "人类",
       "product_details": {
         "product_type": "数字电子书",
         "format": "ZIP 下载",
         "language": "联合国",
         "author": "埃玛德·阿尔沙伊贝",
-        "publisher": "伟大的出版协会",
-        "genre": "- AI、技术、道德和社会",
+        "publisher": "伟大的出版会",
+        "genre": "· AI、技术、道德和社会",
         "key_themes": "高级AI风险、道德和社会责任、技术力量、人的尊严和文明的未来",
-        "audience": "普通读者、学生、教育工作者、专业人员和决策者"
+        "audience": "一般读者、学生、教育工作者、专业人员和决策者"
       },
       "title": "THE FINAL FRONTIER | AI & Future of Humanity Ebook",
       "_source_hash": "abb1326288c1835a7c3995c88763df80266a887c6a12b5a3ee1a4c26094b5fa1",
       "_translation_status": "machine-generated-unreviewed"
     },
-    "THEROYALDIGITALEXPERIENCE": {
-      "summary": "一个协调的豪华智能手机定制集:12个壁纸、60个PNG/SVG图标、静态部件艺术品、屏幕概念和双语指南。",
-      "full_description": "数字\n\n(原始内容存档于2018-09-21) (英语). Royal Digital Experience is eine agestimte Premium-Kollektion zur individuelen Gestaltung des Smartphone-Bildschirms. Enthalten sind 12 Wallpaper, 60 PNG-/SVG-App-Icons, 6 Statische Widget-Grafiken, 3 布局- Konzepttafeln sowie Anleitungen auf Englisch und Arabisch. (原始内容存档于2018-09-29). Die Sammlung bietet drei abgestimte Stilrichtungen: Royal Gold, Obsidian Gold und Champagne.Digitaler ZIP-Download; die Einrichtung hängt vom Gerät, Betriebsystem und Launger ab. 维基百科中的相关条目: 维基语录链接:名人名言 - 文学作品 - 谚语 - 谚语 - 谚语 - 谚语 - 谚语 - 谚语 Die Widget-Grafiken sind statisch und keine interaktiven Widgets. 中国植物物种信息数据库. 中国植物物种信息数据库.\n\nSuchbegriffe:智能手机设计,汉代Hintergrundbilder,App Icons PNG SVG,豪华汉代Anpassung.\n\nहिन्दी皇家数字经验स्मार्टफोन स्क्रीन को एक सुंदर और समन्वित रूप देने वाला प्रीमियम डिजिटल संग्रह है।इसमें第12条वॉलपेपर,60名巴布亚新几内亚人/特别志愿人员ऐप आइकन第6项स्थिर विजेट आर्टवर्क、 3 个होम- 怎么样?स्क्रीन लेआउट कॉन्सेप्ट और अंग्रेज़ी व अरबी में गाइड शामिल हैं।तीन शैली विकल्प हैं: 皇家黄金, Obsidian 黄金और香槟(ZIP)डिजिटल डाउनलोड।सेटअप डिवाइस, (中文).ऑपरेटिंग सिस्टम और लॉन्चर पर निर्भर करता है।विजेट चित्र स्थिर हैं, (中文).इंटरैक्टिव विजेट नहीं।\n\nखोज शब्द编号 :स्मार्टफोन थीम, (中文).मोबाइल वॉलपेपर, PNG SVG 软件ऐप आइकन, (中文).फोन कस्टमाइज़ेशन।\n\nবাংলা皇家数字经验স্মার্টফোনের স্ক্রিনকে সমন্বিত ও আভিজাত্যপূর্ণভাবে সাজানোর একটি প্রিমিয়াম ডিজিটাল সংগ্রহ।এতে রয়েছে১২টি ওয়ালপেপার时,টি巴布亚新几内亚/政府অ্যাপ আইকন时,টি স্থির উইজেট আর্টওয়ার্ক时,টি হোম- 怎么样?স্ক্রিন লেআউট ধারণা এবং ইংরেজি ও আরবি নির্দেশিকা।তিনটি স্টাইল: 皇家黄金, Obsidian 黄金ও香槟(ZIP)ডিজিটাল ডাউনলোড।সেটআপ ডিভাইস, (中文).অপারেটিং সিস্টেম ও লঞ্চারের ওপর নির্ভরশীল।উইজেটের ছবিগুলো স্থির, (中文).ইন্টারঅ্যাকটিভ উইজেট নয়।\n\nঅনুসন্ধান শব্দ编号 :স্মার্টফোন থিম, (中文).মোবাইল ওয়ালপেপার, PNG SVG 软件অ্যাপ আইকন, (中文).ফোন কাস্টমাইজেশন।",
-      "category": "优雅",
-      "product_details": {
-        "wallpapers": "· PNG + JPG",
-        "app_icons": "60个图标 ^ PNG + SVG",
-        "widget_artwork": "6个固定面板",
-        "home_screen_concepts": "3个视觉板",
-        "guides": "英语+阿拉伯语",
-        "license": "个人用途"
-      },
-      "title": "THE ROYAL DIGITAL EXPERIENCE — Signature Collection",
-      "_source_hash": "4b23dce29b7d16e1891b878616b2573459fee22f4eca3cf52db951f71e64fd69",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "AIMASTERYACADEMYCourse01": {
-      "summary": "كتاب تعليمي عربي شامل في أساسيات الذكاء الاصطناعي وتطبيقاته ومستقبله- 10个فصول。 。 。 。",
-      "full_description": "AI Mastery ACADEMY——01号课程\n\nمدخل إلى الذكاء الاصطناعي والعالم الذكي从AI 基础到自主智能系统\n\nابدأ رحلتك لفهم الذكاء الاصطناعي من أساسه العلمي إلى تطبيقاته الواقعية وآفاقه المستقبلية。 。 。 。يقدم هذا الكتاب مساراً تعليمياً عربياً منظماً يشرح المفاهيم والتقنيات والبيانات والأنظمة الذكية،مع التوقف عند قدراتها وحدودها والمسؤولية الأخلاقية في استخدامها。 。 。 。\n\nماذا ستتعلم؟\n\nفهم مفهوم الذكاء الاصطناعي وتطوره التاريخي。 。 。 。\n\nالتمييز بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق。 。 。 。\n\nالتعرف إلى الذكاء الرمزي والذكاء القائم على البيانات وتمثيل المعرفة。 。 。 。\n\nفهم المكونات الأساسية لأنظمة الذكاء الاصطناعي ودورة عملها。 。 。 。\n\nمعرفة دور البيانات في تدريب الأنظمة الذكية وتقييمها。 。 。 。\n\nتقييم قدرات الذكاء الاصطناعي وحدوده。 。 。 。\n\nاستكشاف تطبيقاته في قطاعات الحياة والعمل。 。 。 。\n\nفهم قضايا الثقة والمسؤولية والأخلاقيات。 。 。 。\n\nاستشراف مسارات تطور الذكاء الاصطناعي والعالم الذكي。 。 。 。\n\nمحتويات الكتاب- 10个فصول\n\nما الذكاء الاصطناعي؟\n\nرحلة تطور الذكاء الاصطناعي。 。 。 。\n\nالعلاقة بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق。 。 。 。\n\nالذكاء الرمزي والذكاء القائم على البيانات。 。 。 。\n\nكيف تعمل أنظمة الذكاء الاصطناعي؟\n\nالبيانات ودورها في بناء الذكاء الاصطناعي。 。 。 。\n\nقدرات الذكاء الاصطناعي وحدوده。 。 。 。\n\nتطبيقات الذكاء الاصطناعي في العالم الحقيقي。 。 。 。\n\nالإنسان والذكاء الاصطناعي编号 :المسؤولية والثقة والأخلاق。 。 。 。\n\nنحو العالم الذكي ومستقبل الذكاء الاصطناعي。 。 。 。\n\nمعلومات المنتج\n\nاللغة编号 :العربية。 。 。 。\n\nالتسليم الرقمي编号 :ملف埃普鲁比واحد قابل للتنزيل。 。 。 。\n\nالإصدار:v3.1——科学与编辑评论.\n\nالمؤلف: EMAD AlSHAYEB(英语:EMAD AlSHAYEB).\n\nالناشر万岁。\n\nمناسب للقراءة الذاتية والتعلم المنظم لكل من يريد بناء فهم تأسيسي للذكاء الاصطناعي وتطبيقاته وتحدياته。 。 。 。\n\nهذا المنتج كتاب رقمي بصيغة乌干达وليس دورة فيديو أو شهادة مهنية。 。 。 。لا يوجد شحن مادي。 。 。 。",
-      "category": "全球",
-      "product_details": {
-        "language": "阿拉伯语",
-        "format": "EPUB 数字书",
-        "chapters": "10个",
-        "edition": "v3.1——科学与编辑评论.",
-        "delivery": "即时数字下载"
-      },
-      "title": "AI MASTERY ACADEMY — Course 01 | مدخل إلى الذكاء الاصطناعي والعالم الذكي",
-      "_source_hash": "c59fdf1759c056d8fae82bc20095625f76e1e26ed040ec5ff5f338b7bb175bd7",
-      "_translation_status": "machine-generated-unreviewed"
-    },
-    "AIMASTERYACADEMY": {
-      "summary": "برنامج تعليمي عربي ذاتيّ الدراسة يأخذك من المفاهيم الأساسية للذكاء الاصطناعي إلى فهم تطبيقاته وتقنياته。 。 。 。",
-      "full_description": "AI Mastery 学院\n\nالمسار التأسيسي للذكاء الاصطناعي. . . . . .برنامج تعلّم عربي\n\nبرنامج تعليمي رقمي باللغة العربية صُمّم ليمنح المتعلم أساساً واضحاً ومنظماً لفهم الذكاء الاصطناعي،وتطوره،ومفاهيمه وتقنياته،وكيفية توظيفه في العالم الحقيقي。 。 。 。\n\nماذا ستتعلم في هذا البرنامج؟\n\nفهم مفهوم الذكاء الاصطناعي ومجالاته الأساسية。 。 。 。\n\nالتعرف إلى المراحل الرئيسية في تطور الذكاء الاصطناعي。 。 。 。\n\nالتمييز بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق。 。 。 。\n\nاستيعاب الفرق بين الذكاء الاصطناعي الرمزي والأنظمة القائمة على التعلّم。 。 。 。\n\nفهم كيفية تعلّم الآلات من البيانات。 。 。 。\n\nالتعرف إلى الخوارزميات والنماذج وكيف تنتج التنبؤات。 。 。 。\n\nفهم تقييم النماذج من حيث الدقة والموثوقية والقدرة على التعميم。 。 。 。\n\nاستكشاف الشبكات العصبية والتعلّم العميق。 。 。 。\n\nلمن هذا البرنامج؟\n\nللمهتمين بالتقنية والطلاب وصنّاع المحتوى والمهنيين وكل من يرغب في بناء معرفة تأسيسية بالذكاء الاصطناعي باللغة العربية،دون افتراض خبرة تقنية متقدمة。 。 。 。\n\nطريقة التعلّم والتسليم\n\nمادة تعليمية رقمية ذاتية الدراسة،تُقدَّم في صورة كتاب إلكتروني باللغة العربية يمكن قراءته وفق وتيرتك الخاصة。 。 。 。لا يتضمن هذا المنتج دروس فيديو أو شهادة مهنية أو اعتماداً أكاديمياً。 。 。 。\n\nاللغة编号 :العربية\n\nالمؤلف: EMAD AlSHAYEB (英语).\n\nالناشر伟大的希望\n\nالسعر: 6.99 (中文(简体) ).دولار أمريكي\n\nابدأ رحلتك المعرفية لفهم الذكاء الاصطناعي،من المبادئ إلى النماذج والتطبيقات。 。 。 。",
-      "category": "全球",
-      "product_details": {},
-      "title": "AI MASTERY ACADEMY — المسار التأسيسي للذكاء الاصطناعي | برنامج تعلّم عربي",
-      "_source_hash": "64ea7caa36ed1708c858c8b79ecfac2c82498faaeea166d314d7d69bab72ac84",
-      "_translation_status": "machine-generated-unreviewed"
-    },
     "THECRIMSONGESTURE": {
-      "summary": "一种表现性、最小化的墨水画,带有引人注目的刻画手势——以多种印刷格式作为完整的可打印壁画包。",
-      "full_description": "圣诞老人的故事\n\n研究运动,约束,以及表现对比.\n\n艺术\n\nCRIMSON GESTURE 汇集了低度描述的纸状地面的静态特征和以鲜明的折痕为重的扫射墨水手势的能量. 它的最小化存在使它适合当代的室内,创意工作室,办公室,以及深思熟虑的整理空间.\n\n你会收到什么\n\n您的购买包括一个可下载的 ZIP 包, 包含:\n\n• 19份经过认真准备的JPEG打印文件。\n\n• 多种印刷比例:2:3、3、4、4、5和11:14。\n\n• 国际标准化组织纸张格式:A4、A3、A2和A1。\n\n• 英文PDF印刷指南,并附有实际准备和印刷建议。\n\n· 列出包括的文件和格式的包件。\n\n缩放\n\nJPEG文件的编写有300个DPI打印元数据,并进行了优化,以方便家用或专业印刷. 艺术品来源于一个 1024× 1536 像素源; 重新大小创建格式专用的打印文件,但不添加原始图像细节 。 为了取得最佳效果, 请选择一个适合源艺术作品的打印大小, 请您的打印提供者在制作一个非常大的打印之前审查文件 。\n\n对于色彩管理的专业打印,请请您的打印提供者使用ICC配置来处理任何用于其特定打印机和纸张的CMYK转换. 除非打印提供者要求,否则不要应用通用的 CMYK 转换 。\n\n如何运作\n\n1. 完成你的购买。\n\n2. 从您的 Gumroad 收件或库中下载 ZIP 包。\n\n3. 提取您设备上的 ZIP 文件 。\n\n4个选择最适合框架或打印尺寸的格式。\n\n5. 在家或通过你所喜欢的专业印刷服务印刷。\n\n自由主义\n\n您的购买为购买者颁发个人使用许可证。 你可以为自己的家或工作室印刷艺术品,也可以创造个人礼物。不得转售、重新分配、分享、分版或商业利用数字文件,也不得将艺术品当作自己的作品。 不包括实物打印、帧或装运的物品。\n\n伟大之旅的说明\n\n谢谢你支持独立数字艺术. 我们希望CRIMSON GESTURE给你的空间带来独特的表达和平衡感.",
+      "summary": "具有出人意料的克立姆森手势的能表现的、最小化的墨水画——以多种印刷格式作为完整的可打印壁画包提供。",
+      "full_description": "圣诞老人的故事\n\n研究运动、约束和表现对比\n\n艺术\n\nCRIMSON GESTURE将一个被低估了的纸状地块的静态特征和被鲜明的克林松标记所突出的被打得一团糟的墨水手势所激发出的力量汇集在一起. 它的最小化存在使得它适合当代的室内,创意工作室,办公室,以及深思熟虑的地盘.\n\n你会收到什么\n\n您的购买包括一个可下载的 ZIP 包, 包含:\n\n• 19个经过认真准备的JPEG打印文件。\n\n• 多种印刷比例:2:3、3:4、4:5和11:14。\n\n• 国际标准化组织文件格式:A4、A3、A2和A1。\n\n• 英文PDF印刷指南,提供实际准备和印刷咨询。\n\n• 列出包括的文件和格式的一揽子清单。\n\n缩放\n\nJPEG文件用300个DPI打印元数据编写,并优化后便于家用或专业印刷. 艺术作品起源于一个 1024× 1536 像素源;再大小创建出特定格式的打印文件,但不添加原始图像细节. 为了取得最佳效果, 请选择一个与源艺术相适应的打印大小, 请您的打印提供者在生成一个非常大的打印之前审查文件 。\n\n对于色彩管理的专业打印,请您的打印提供者使用ICC配置来处理任何用于其特定的打印机和纸张的CMYK转换. 除非打印提供者要求,否则不要应用通用的 CMYK 转换 。\n\n如何运作\n\n1. 完成购买。\n\n2. 从您的 Gumroad 收据或库中下载 ZIP 包 。\n\n3. 提取您设备上的 ZIP 文件 。\n\n4.四.选择最适合您框架或打印尺寸的格式。\n\n5. 在家或通过你所喜欢的专业印刷服务印刷。\n\n自由主义\n\n您的购买为购买者颁发个人使用许可证。 你可以为自己的家或工作室印刷艺术品,也可以制作个人礼物。不得转售、再分配、分享、分版或商业开发数字文件,也不得将艺术品当作自己的作品。 不包括实物打印、相框或已发运的物品。\n\n万事大吉的说明\n\n谢谢你支持独立数字艺术. 我们希望CRIMSON GESTURE为你的空间带来一种独特的表达和平衡感.",
       "category": "人类",
       "product_details": {
         "product_type": "数字可打印墙壁艺术",
-        "included_files": "19 JPEG 打印文件 + PDF 打印指南 + 软件包显示",
-        "print_formats": "2:3,3,4,4,5,11:14,A4,A3,A2,A1",
+        "included_files": "19个 JPEG 打印文件 + PDF 打印指南 + 软件包显示",
+        "print_formats": "2:3,3:4,4:5,11:14,A4,A3,A2,A1",
         "file_delivery": "一个可下载的 ZIP 软件包",
-        "license": "仅供个人使用;不转售或重新分配",
+        "license": "仅供个人使用;不转售或再分配",
         "physical_item": "没有发送物理打印或框架"
       },
       "title": "THE CRIMSON GESTURE",
       "_source_hash": "46c63184c8f03d155212274a21995138dec7bb66a2a08bee62c960a03e6167ef",
       "_translation_status": "machine-generated-unreviewed"
     },
+    "pepue": {
+      "summary": "一个富有意义的金树般的活生生的活生生的作品, 颂扬力量、成长和韧性。 即时数字下载.",
+      "full_description": "哥伦布卡车 机动车\n\n永恒地庆祝力量,更新,以及静静地保持根基的力量. 金树 — — 坚韧之根 — — 将一棵茂盛的树的象征意义带入了精致的装饰艺术中 — — 这是在成长中寻找美丽、在艰难的季节中寻找勇气和在每一个新的开端中充满希望的邀请。\n\n这幅画为那些值得更多装饰的空间所创造, 成为客厅、卧室、办公室、阅读角落和创意空间的深思熟虑的焦点。 其被自然启发的主题和金色视觉人物补充了当代,现代,优雅的内景.\n\n你的数字用途\n\n一个可以下载的数字ZIP捆绑 与这个艺术品有关。\n\n通过您的 Gumroad 购买库提供数字服务。\n\n不运送任何实物艺术品、相框或印刷品。\n\n如何享受你的艺术\n\n购买后下载 ZIP 文件, 提取其内容, 在打印前审查包含的文件 。 为了取得最佳效果,在订购大字报之前,选择一个有声誉的印刷商并索取证明.选择适合您的空间和首选的显示样式的纸张并补齐 。\n\n个人-美国自由\n\n你的购买是用于个人的非商业用途。 你可以在私人空间打印和展示这些艺术品,并将实物打印作为礼物。 您不得转售、分享、重新分配、分版、上传或以其他方式向他人提供数字文件。不允许商业用途、商品和转售。 所有版权和知识产权仍归艺术家/权利持有人所有。\n\n根入坚固. 逐季而长.\n\n感谢你们支持独立数字艺术与伟大之堂。",
+      "category": "人类",
+      "product_details": {
+        "product_type": "数字可打印墙壁艺术",
+        "delivery": "即时数字下载",
+        "file_package": "ZIP 数字捆绑",
+        "license": "个人、非商业用途"
+      },
+      "title": "The Golden Tree – Roots of Resilience",
+      "_source_hash": "87b1cd6ab618644d5202017e556a62f60a0d95bbc8f98b0d6b3e9bbbc5fb33eb",
+      "_translation_status": "machine-generated-unreviewed"
+    },
     "DesertCopperTheGoldenEmbrace": {
-      "summary": "温铜荒漠抽象艺术下载. 包括5个JPG,5个PDF,一个打印指南,以及个人使用许可证.",
-      "full_description": "沙漠铜 - 金色的拥抱 是一种温暖的当代抽象的艺术 灵感来自沙漠沙丘 流淌的青铜形式 还有精美的青铜器、象牙和深层咖啡\n\n给卧室,客厅,办公室,阅读角落,或者创造空间带来一个平静的,土质的焦点. 这是数字下载;不会运送任何实物艺术品或帧。\n\n你得到的东西\n\n购买后下载一个名为Desert Copper Premium Buyer Bundle.zip的ZIP文件. 内部有:\n\n5 JPG 打印文件在 5 个方面- ratio 选项中.\n\n5个匹配PDF打印文件(每个比例一个).\n\n购买者指南和印刷质量报告,并附有文件信息和印刷指导.\n\n个人使用许可证\n\n开始这里的指示。\n\n打印格式和建议大小\n\n2:3比例——最高4×6英寸.\n\n3:4比例——最高4×5.33英寸.\n\n4:5比例——最高4×5英寸.\n\n11:14比例——最高为4×5.09英寸.\n\nISO A比率——最高为A6.\n\n重要的印刷说明:艺术品来自1024×1536像素来源。 这些文件包括300个PPI打印元数据,但这并没有产生额外的本土图像细节. 对于最干净的结果,要遵循上面推荐的小打印尺寸. 较大的指纹可能出现软的或像素的.文件是 RGB; 您的打印提供者可以使用自己的打印机和纸张配置来转换它们. 屏幕和印刷的颜色可以不同.\n\n如何运作\n\n完成你的购买。\n\n从 Gumroad 收件或库下载 ZIP 文件 。\n\n提取设备上的 ZIP 。\n\n选择匹配您首选框架比例的 JPG 或 PDF 并遵循包含的引导 。\n\n许可证\n\n仅限个人使用.你可以为自己的家印刷艺术品 或者把身体印作为个人礼物 不得转售、分享、再分配、分版、上传或商业利用数字文件,不得在按需打印产品中使用,也不得将艺术品当作自己的作品。\n\n仅限数字产品:不运送实物.由于数字下载的性质,请在购买前审查内容和打印大小指导.",
+      "summary": "暖铜荒地抽象艺术下载. 包括5个JPG,5个PDF,1个平面指南,以及个人使用许可证.",
+      "full_description": "沙漠铜 -- -- 金绣花是一部温暖而当代的抽象艺术作品,由沙漠沙丘所启发,流出出出青铜形式,并被精炼出一束青铜,象牙和深层咖啡.\n\n给卧室、客厅、办公室、阅读角落 或创造空间带来一个平静的 土生土长的焦点 这是一个数字下载;不会运送任何实物艺术品或相框。\n\n你得到的东西\n\n购买后下载一个名为 Desert Copper Premium Buyer Bundle.zip的ZIP文件. 内部有:\n\n5 JPG 打印文件,以5个方面- ratio选项进行.\n\n5个匹配PDF打印文件(每个比例一个).\n\n采购人指南和印刷质量报告并附有文件信息和印刷指导.\n\n个人使用许可证\n\n开始这里的指示。\n\n打印格式和建议大小\n\n2:3比例——最高为4×6英寸.\n\n3:4比例——最高为4×5.33英寸.\n\n4:5比例——最高为4×5英寸.\n\n11:14比例——最高为4×5.09英寸.\n\nISO A比率——最高为A6.\n\n重要的印刷说明:艺术品来自1024×1536像素来源。 这些文件包括了300个PPI打印元数据,但这并没有产生额外的本土图像细节. 对于最干净的结果,要遵循上面推荐的小打印尺寸. 较大的指纹可能出现软或像素.文件是 RGB; 您的打印提供者可以使用自己的打印机和纸张配置文件进行转换 。 屏幕和印刷的颜色可能有所不同。\n\n如何运作\n\n完成你的购买。\n\n从 Gumroad 收据或库中下载 ZIP 文件 。\n\n提取您的设备上的 ZIP 。\n\n选择匹配您首选框架比例的 JPG 或 PDF 并遵循包含的指南 。\n\n许可证\n\n仅限个人使用.你可以为自己的家印刷艺术品 或者作为个人礼物赠送实物 不得转售、分享、再分配、分版、上传或商业利用数字文件,不得在点印产品中使用,也不得将艺术品当作自己的作品。\n\n仅提供数字产品:不运送实物.由于数字下载的性质,请在购买前审查内容和打印大小指导.",
       "category": "人类",
       "product_details": {
         "delivery": "一个可下载的 ZIP 软件包",
@@ -1334,12 +301,12 @@
       "_translation_status": "machine-generated-unreviewed"
     },
     "SUNLITCOURTYARD": {
-      "summary": "一种沉静的地中海庭院精美的印刷品,用温暖的三角形,金色的石块和圆柱形的圆柱.",
-      "full_description": "SUNLIT COURTYARD在一座古老的日光石庭院内捕捉了静静的思绪时刻. 温暖的特拉科塔拱门,雕塑几何阴影,一棵时间悠久的橄榄树和身穿深厚的坚硬长袍的孤独人物,创造了一种静态,温暖和永恒的地中海美丽的气氛.\n\n设计为优雅的可印刷墙壁艺术,用于客厅,卧室,办公室,阅读空间和周到的室内装饰.\n\n里面写着什么\n\n19个高品质的RGB JPEG打印文件贯穿五个格式家庭:2:3,3,4,4,5,11:14和ISO A系列.\n\n打印大小选项包括4×6至24×36英寸,选择了3:4和4:5格式,11×14英寸,以及A4,A3,A2和A1.\n\n附有印刷说明和个人使用许可证的英文买方指南。\n\n包单列出每个文件的确切像素尺寸和有效的采样分辨率.\n\n重要印章资料\n\n艺术来源为1024×1536像素. 所提供的文件保存完整的组成而不裁剪.对于2:3以外的格式,艺术品按比例配置,必要时配有静静的暖式画布扩展。 有效的打印分辨率因实际打印大小而异;其记录在包含的指南和表单中。 300 DPI 元数据仅是一个打印-工作流程的大小引用,并不产生额外的源细节.大格式的指纹最好从适当的距离来看;请在选择大小之前先审查所述的决议。\n\n画画\n\n下载 ZIP, 选择匹配您帧比例的文件, 并要求您的打印提供者在不自动裁剪的情况下保存完整图像 。 对于色临界输出,您的打印实验室应当使用自己的打印机和纸张ICC配置处理RGB到CMYK转换.纸张,墨水和显示校准可能影响最终的颜色.\n\n自由和交付\n\n这是数字下载。 不运送任何实物打印或帧。 您的购买包括非专属的,不可转让的个人使用许可证。 您可以打印您个人空间的艺术品 并保存合理的备份副本。不允许将数字文件转让、重新分配、共享、分许可和商业使用。\n\n发现艺术 启示空间 让墙变得美丽\n\n伟大的大会堂",
+      "summary": "平地地中海庭院以暖地取出精美的活字印刷品,金石和平地取出平地取出.",
+      "full_description": "SUNLIT COURTYARD捕捉了古老被晒出地外的石头庭院内一个静静的思考时刻. 温暖的地铁花拱,雕塑几何相间的影子,一棵已久的橄榄树和身穿深层克林森长袍的孤独人物,创造了一种静态,温暖和永恒的地中海美人的气氛.\n\n被设计为优雅可印刷的墙壁艺术,用于客厅,卧室,办公室,阅读空间和周到的室内装饰.\n\n包含什么\n\n19个高品质的RGB JPEG打印文件跨越了5个格式家庭:2:3,3:4,4:5,11:14和ISO A系列.\n\n打印大小选项包括:4×6至24×36英寸,所选格式为:3:4和4:5;11×14英寸;A4,A3,A2和A1.\n\n附有印刷说明和个人使用许可证的英文买方指南。\n\n包单列出每个文件的精确像素尺寸和有效的采样分辨率.\n\n重要材料\n\n艺术品来源为1024×1536像素. 所提供的文件保留了完整的组成而不裁剪.对于2:3以外的格式,艺术作品在需要时按比例配有静静的取暖口的画布扩展. 有效打印分辨率因实际打印大小而异;其记录在包含的指南和表单中. 300 DPI 元数据仅是一个打印-工作流程的分量参考,并不产生额外的源细节.大格式的指纹最好从适当的距离查看;请在选择大小之前先审查所声明的决议.\n\n喷出\n\n下载 ZIP, 选择符合您框架比例的文件, 并请求您的打印提供者在不自动裁剪的情况下保存完整图像 。 对于色彩临界输出,您的打印实验室应当使用自己的打印机和相纸ICC配置处理RGB到CMYK转换.纸张,墨水和显示校正可能会影响最终的颜色.\n\n自由和交付\n\n这是一个数字下载。 不运送任何实物打印或相框。 您的购买包括非独家,不可转让的个人使用许可证。 你可以自己打印作品 并保存合理的备份副本。不得转让,再分配,共享,分批许可和商用数字文件.\n\n发现艺术 灵感空间 让墙变得美丽\n\n伟大的大会堂",
       "category": "遗产",
       "product_details": {
         "delivery": "1 ZIP 下载",
-        "included_files": "19 JPEG 打印文件 + PDF 买家指南 + 显示",
+        "included_files": "19 JPEG 打印文件 + PDF 购买方指南 + 显示",
         "print_formats": "2:3、3、4、4、5、11:14和ISO A",
         "source_artwork": "1024×1536 像素",
         "license": "仅限个人使用"
@@ -1349,8 +316,8 @@
       "_translation_status": "machine-generated-unreviewed"
     },
     "AffiliateContentOperatingSystemProEdition": {
-      "summary": "用于内容规划、附属服务、佣金和创建工作流程的连接的Notion指令中心。",
-      "full_description": "将您的内容和附属工作流程带入一个有组织的工作空间。\n\n附属和内容操作系统——Pro Edition是创作者,独立出版商和附属营销商的一个实用的Notion工作空间,他们希望有一个更清晰的方法来规划内容,组织要约,监测佣金,并保持可重复的过程近在眼前.\n\n您的工作空间包括:\n\n指令Dashboard:导航操作系统的中心起点.\n\n思想与内容管道:通过研究,起草,设计,排期,出版,归档,组织思想和移动工作.\n\n附属设施:保留附属程序、提议、链接、条件和状况信息。\n\n收入和支付跟踪:记录佣金、兑换、货币和支付进度。\n\nSOPs & Swipe 文件:收集可重复的程序和可重复使用的工作参考文献.\n\n双语购买者指南:建立和使用工作空间的指导,包括其公式和工作流程。\n\n为实用的每日工作流程设计\n\n开始于指令Dashboard,然后随你计划进入四个连接的数据库,发布,管理报价,并记录收入.调整工作空间以适应您自己的过程和首选的报告习惯 。\n\n你得到的东西\n\n一个可下载的ZIP买家软件包,用于附属和内容操作系统——Pro版.\n\n许可证和重要资料\n\n个人使用。 不允许重新分配、转售、重新确认或分享模板或其内容。\n\n这是一个组织性的工作空间。它不保证子公司的接受、交通、转换、佣金或收入。\n\n货币转换不是自动的. 按照您自己的报告方法输入和审查数值。\n\n这种产品不是财务、税务、法律或投资咨询。\n\n要使用“Notion”工作空间,需要有一个“Notion”账户和互联网接入。",
+      "summary": "一个连接的内容规划、附属服务、佣金和创建工作流程的Notion指令中心。",
+      "full_description": "将你的内容和附属工作流程带入一个有组织的工作空间.\n\n附属和内容操作系统——Pro Edition是一个实用的Notion工作空间,供创作者,独立出版商,以及附属营销商使用,他们希望有更清晰的方法来规划内容,组织报价,监控佣金,并保持可重复的流程相近.\n\n您的工作空间包括\n\n指令Dashboard:导航您操作系统的中心起点.\n\n思想与内容管道:通过研究,起草,设计,调度,出版,归档,组织思想并移动工作.\n\n附属设施:保留附属方案、提议、链接、条款和地位信息。\n\n收入和支付跟踪:记录佣金、转换、货币和支付进度。\n\nSOPs & Swipe 文件:收集可重复的程序和可重复使用的工作参考文献.\n\n双语购买者指南:建立和使用工作空间的指导,包括其公式和工作流程。\n\n为实用的每日工作流程所设计\n\n从Dashboard司令部开始,然后按计划进入四个相连的数据库,发布,管理报价,并记录收入.调整工作空间以适应您自己的过程和首选的报告习惯 。\n\n你得到的东西\n\n附属和内容操作系统-Pro版的可下载的ZIP买入软件包.\n\n许可证和重要信息\n\n个人使用。 不允许重新分配、转售、重新确认或分享模板或其内容。\n\n这是一个组织性的工作空间。它不保证附属方案的接受、交通、转换、佣金或收入。\n\n货币转换不是自动的。 按照您自己的报告方法输入和审查数值。\n\n这种产品不是财务、税务、法律或投资咨询。\n\n要使用“逗号”工作空间,需要有一个逗号账户和互联网接入。",
       "category": "全球",
       "product_details": {},
       "title": "Affiliate & Content Operating System — Pro Edition",
@@ -1360,12 +327,12 @@
   },
   "ebooks": {
     "isbsay": {
-      "title": "艾波尔游戏",
+      "title": "爱的游戏",
       "subtitle": "• 旅游",
-      "strapline": "重新塑造新情报时代的力量实用指南.",
-      "overview": "人工智能正在重新塑造经济增长、企业竞争、人们工作、信息流通以及国家施加影响的方式。 但头条新闻很少能解释这些变化背后的系统。 这本书将人工智能数据、模型、计算和基础设施的基础与它们对市场、职业、机构和社会的影响联系起来。它探讨围绕信任、安全、责任和人类贡献的机会和困难问题。 目的是实际理解:帮助读者认识到正在发生的变化,提出更好的问题,作出更明智的选择。",
+      "strapline": "重塑新情报时代的力量实用指南.",
+      "overview": "人工智能正在重新塑造经济增长、企业竞争、人们工作、信息流通和国家施加影响的方式。 但头条新闻很少解释这些变化背后的系统。 这本书将人工智能数据、模型、计算和基础设施的基础与它们对市场、职业、机构和社会的影响联系起来。它探索了围绕信任、安全、责任和人类贡献的机会和困难问题。 目的是实际理解:帮助读者认识到正在发生的变化,提出更好的问题,并作出更明智的选择。",
       "explore": [
-        "AI驱动经济的兴起和加速收养的力量.",
+        "AI驱动经济的崛起和加速收养的力量.",
         "现代AI系统如何工作、学习和产出。",
         "AI背后的数据,芯片,计算能力,和基础设施.",
         "全球竞争与不断变化的技术影响平衡。",
@@ -1373,98 +340,98 @@
         "信息完整性,安全性,信任性,限制性,权利性,责任性使用."
       ],
       "takeaways": [
-        "一个清晰、易懂的词汇,",
+        "一个清晰的,可以使用的词汇来理解今天的AI转变.",
         "评估大赦国际对工作、商业和社会的影响的框架。",
-        "评价可靠性、安全性、问责制和负责任使用方面的更好问题。",
-        "AI准备游戏本,将理解转化为下一步的实用步骤."
+        "为评价可靠性、安全性、问责制和负责任的使用提出更好的问题。",
+        "AI准备游戏手册,将理解转化为下一步的实际步骤."
       ],
       "audience": "读者、学生、专业人士、企业家、商界领袖、教育家和决策者,",
       "format": "PDF + EPUB",
       "structure": "12章 + AI 准备游戏本",
       "delivery": "包含9个客户文件的 ZIP 下载",
       "package": [
-        "THE AI POWER GAME.pdf——PDF格式的数字书.",
-        "THE AI POWER GAME.epub – 兼容的电子阅读器和读取应用的可重排版本.",
-        "BUYER GUIDE.md——下载和使用指导.",
-        "个人 USE LICENSE.md——个人使用权限和条件.",
-        "PRODUCT INFORMATION.md——版本和产品信息.",
-        "READING AND ACTION GUIDE.md——反思与应用的配套指南.",
-        "(原始内容存档于2017-09-26). AI READINESS CHECLIST.md——实用准备状态核对表.",
-        "欢迎 AND THANK YOU.MD——出版社的贺词.",
+        "THE AI POWER GAME.pdf-以PDF格式提供的数字书.",
+        "THE AI POWER GAME.epub – 兼容的电子阅读器和读取应用的可回放版.",
+        "BUYER GUIDE.md-下载和使用指导.",
+        "个人 USE LICENSE.md-个人使用权限和条件.",
+        "PRODUCT INFORMATION.md-版本和产品信息.",
+        "READING AND ACTION GUIDE.md——一个反思和应用的配套指南.",
+        "(原始内容存档于2013-10-12). AI READINESS CHECLIST.md-实用准备状态核对表.",
+        "欢迎 AND THANK YOU.MD-出版社的贺词.",
         "SHA256SUMS.txt——核查文件完整性的校验和."
       ],
-      "cta": "了解势力. 做出明智的选择。 准备下一步行动",
+      "cta": "体会出力. 做出明智的选择。 准备下一步行动",
       "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c",
       "_translation_status": "machine-generated-unreviewed"
     },
     "qsznm": {
-      "title": "艾尔布莱克盒",
+      "title": "艾尔·布莱克盒",
       "subtitle": "了解人工智能背后的隐藏系统",
-      "strapline": "超越答案视之. 审查大赦国际背后的制度、证据和限制。",
-      "overview": "人工智能系统可能听起来很确定,但对如何生成答案却视而不见。 AI BLACK BOX探索了流利输出与真正理解之间的这一差距. 它研究了模型如何得到训练,数据和计算基础设施如何塑造其能力,哪些基准和解释能够——而且不能——告诉我们,哪里会出现偏见、不确定性和自信的错误。它还审议了涉及人工智能代理、授权、迅速注射和人员监督的更新挑战。 读者在有理由依赖人工智能系统时,可以质疑业绩索赔并进行评估。",
+      "strapline": "观于后答. 审查大赦国际背后的系统、证据和限制。",
+      "overview": "人工智能系统可能听起来很确定,但对如何生成答案却几乎不显眼。 AI BLACK BOX探索了流利出品与真正理解之间的差距. 报告审查了模型如何得到培训、数据和计算基础设施如何塑造其能力、哪些基准和解释能够——而且不能——告诉我们以及哪里会出现偏见、不确定性和自信错误。报告还审议了涉及人工智能代理、授权、迅速注射和人类监督的更新挑战。 读者在有理由依赖人工智能系统时,可以质疑业绩要求并进行评估。",
       "explore": [
-        "不透明度和透明度:AI系统揭示、隐藏和难以知道的内容。",
-        "模型,培训数据,模式学习,和概括.",
+        "透明度和透明度:AI系统所揭示的,隐藏的,以及难以知晓的.",
+        "模式,培训数据,模式学习,并概括.",
         "芯片,计算资源,数据,以及AI背后的基础设施.",
         "基准、评价、可靠性和履约索赔的限度。",
-        "可解释性和可解释性,以及哪些解释不能证实。",
-        "偏见,不确定性,自信错误,AI代理,权限,即时注射,以及人类监督."
+        "可解释性和可解释性,以及哪些解释无法证实。",
+        "偏见,不确定性,自信错误,AI代理,权限,即时注射,以及人类的监督."
       ],
       "takeaways": [
-        "不同形式的AI不透明词汇更清晰.",
+        "对于不同形式的AI不透明,词汇更为清晰.",
         "更深入地了解模型如何学习和产生产出。",
         "评估基准、业绩索赔和大赦国际解释的关键工具。",
         "对偏见、不确定性、代理许可和问责制的实际认识。"
       ],
-      "audience": "学生,教育者,专业人士,管理者,开发者,决策者,以及好奇的读者,想要理解和质疑AI而不需要成为机器学习专家.",
+      "audience": "学生,教育者,专业人士,管理者,开发者,决策者,以及好奇的读者,他们想要理解和质疑AI,而不需要成为机器学习专家.",
       "format": "数字 ZIP 软件包",
       "structure": "12个章节",
       "delivery": "通过 Gumroad 即时数字下载",
       "package": [],
-      "cta": "超越AI说。 了解其系统能够、也不能显示什么。",
+      "cta": "超越AI说。 了解它的系统能够、也不能显示什么。",
       "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39",
       "_translation_status": "machine-generated-unreviewed"
     },
     "wdwtbf": {
       "title": "人性测试",
-      "subtitle": "人类能否在超级智能时代仍为人类?.",
-      "strapline": "以人为中心的对价值观的调查不能取代技术。",
-      "overview": "随着人工智能能力增强,中心问题不仅仅是机器能做什么. 随着技术力量的扩大,人们必须维护这一点。 人性测试研究了塑造有意义的人类生活的价值观:尊严、身份、意识、情感、关系、关爱、隐私、自由以及选择能力。它考虑了这些价值观如何因能力日益增强的系统而受到挑战,以及个人、机构和社会可以做些什么,使人类福祉和作用成为决定未来的核心。",
+      "subtitle": "超智能时代\"人类\"能否仍为人类?.",
+      "strapline": "对价值观的以人为中心的调查绝不能取代技术。",
+      "overview": "随着人工智能能力增强,中心问题不仅仅是机器能做什么. 随着技术力量的扩大,人们必须维护这一点。 人性测试研究塑造有意义的人类生活的价值观:尊严、身份、意识、情感、关系、关怀、隐私、自由以及选择能力。报告审议了这些价值观如何受到能力日益增强的系统的挑战,以及个人、机构和社会如何将人类福祉和作用置于未来决策的中心。",
       "explore": [
         "人类的价值、尊严和进步的意义。",
         "身份、自我、记忆和个人叙事",
-        "意识、情感、同情心 以及外向证据的极限",
-        "爱情、关系、关爱和归属",
+        "意识 情感 同情心 以及外向证据的极限",
+        "爱情、感情、关爱和归属",
         "隐私、监视、自由、自主和人机",
-        "教育,后代,工作,不平等,人权,以及由超级智能塑造的可能的未来."
+        "教育,后世,工作,不平等,人权,以及由超智能塑造的可能的未来."
       ],
       "takeaways": [
         "区分机器能力和人的价值的框架。",
-        "更清楚地了解日益有能力的大赦国际提出的道德问题。",
+        "对日益有能力的大赦国际提出的道德问题有更明确的看法。",
         "更深入地了解隐私、自由、尊严和机构为何需要保护。",
         "以人为本的问题适用于技术、机构和公共政策。"
       ],
-      "audience": "关心AI、伦理、哲学、人权、教育、社会政策以及人类机构未来的读者,包括学生、教育工作者、专业人员和决策者。",
+      "audience": "关心AI、伦理、哲学、人权、教育、社会政策和人类机构未来的读者,包括学生、教育工作者、专业人员和决策者。",
       "format": "数字 ZIP 软件包",
       "structure": "15个章节",
       "delivery": "通过 Gumroad 即时数字下载",
       "package": [],
-      "cta": "审视应该保护哪些进展,哪些进展必须仍然是深刻的人性。",
+      "cta": "审查应当保护哪些进展,哪些进展必须仍然是深刻的人性。",
       "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203",
       "_translation_status": "machine-generated-unreviewed"
     },
     "ylxtub": {
-      "title": "阿尔戈丽姆·埃姆斯",
-      "subtitle": "谁控制着我们的世界?",
-      "strapline": "调查算法动力背后的基础设施和机构.",
-      "overview": "人工智能也是权力的基础设施. 其影响在于数据,半导体,计算能力,云平台,能量,资本,以及管理获取这些数据的规则. ALGORITHM EMPIRE遵循这些基础来审查谁拥有,控制,并依赖于塑造数字世界的系统.它把技术集中与经济竞争、国家安全、数字主权、监视和公共问责制联系起来。 该书不把AI视为孤立的发明,而是询问对其基础基础设施的控制会如何影响国家、机构、企业和日常生活。",
+      "title": "阿尔戈里特姆·埃姆斯",
+      "subtitle": "谁控制着控制我们世界的情报?",
+      "strapline": "对算法动力背后的基础设施和机构进行调查.",
+      "overview": "人工智能也是权力的基础设施. 它的影响取决于数据,半导体,计算能力,云平台,能量,资本,以及管理获取这些数据的规则. ALGORITHM EMPIRE遵循这些基础来检查谁拥有,控制,并依赖于塑造数字世界的系统.它把技术集中与经济竞争、国家安全、数字主权、监视和公共问责联系起来。 该书不把AI视为孤立的发明,而是询问对其基本基础设施的控制会如何影响国家、机构、企业和日常生活。",
       "explore": [
-        "作为战略资源的算法动力和数据的基础.",
+        "算法动力和数据作为战略资源的基础.",
         "半导体、计算能力、云基础设施、数据中心和能源。",
         "平台,集中影响,推荐制度,公众关注.",
-        "监督、自动决定、网络力量、安全和战略弱点。",
+        "监督、自动决策、网络力量、安全和战略弱点。",
         "全球竞争、技术依赖和数字主权。",
-        "治理、自由、问责制和塑造技术力量的规则。"
+        "治理、自由、问责制和决定技术力量的规则。"
       ],
       "takeaways": [
         "支持现代AI的基础设施地图.",
@@ -1472,27 +439,27 @@
         "审查技术依赖和数字主权的框架。",
         "关于治理、网络安全、监测和问责制的知情问题。"
       ],
-      "audience": "学生、商界领袖、教育工作者、决策者、技术专业人员和对AI、地缘政治、技术政策、网络安全、经济学和国际竞争感兴趣的读者。",
+      "audience": "学生,商界领袖,教育家,决策者,技术专业人士,以及对AI,地缘政治,技术政策,网络安全,经济学和国际竞争感兴趣的读者.",
       "format": "数字 ZIP 软件包",
       "structure": "15个章节",
       "delivery": "通过 Gumroad 即时数字下载",
       "package": [],
-      "cta": "跟着基础设施走 悟其威势. 问如何是定法.",
+      "cta": "跟着基础设施走 识取能. 问由谁定出道.",
       "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460",
       "_translation_status": "machine-generated-unreviewed"
     },
     "qccitx": {
       "title": "最后一个工作",
       "subtitle": "AI将如何转变工作-人类必须做什么",
-      "strapline": "对工作、工人和公平过渡背后的选择进行明目张胆的审查。",
-      "overview": "大赦国际正在改变人们所执行的任务、雇主对技能的重视和组织的结构。 但是,无论是大规模失业还是无劳的繁荣,都不能可靠地描述接下来会发生什么。 最后一份工作将任务自动化与关于整个职业的主张分开,并研究技术如何重塑生产力、工作质量、工资、机会和不平等。它考虑了工人、雇主、教育工作者、企业和政府面临的选择,以及能够支持公平过渡的政策和实际对策,使人们保持尊严、发言权和机会。",
+      "strapline": "对工作、工人和公平过渡背后的选择进行清晰的审视。",
+      "overview": "大赦国际正在改变人们执行的任务、雇主对技能的重视以及组织的结构。 但是,无论是大规模失业还是无所事事的繁荣,都不能可靠地描述接下来会发生什么。 最后一份工作将任务自动化与关于整个职业的要求分开,并审查技术如何重塑生产力、工作质量、工资、机会和不平等。它考虑了工人、雇主、教育工作者、企业和政府面临的选择,以及能够支持公平过渡的政策和实际对策,使人们能够保持尊严、发言权和机会。",
       "explore": [
-        "为什么一个工作不仅仅是一个任务清单——为什么任务暴露不是对失业的预测.",
-        "从自动化向协作的转变及其背后的组织选择。",
+        "为何工作不仅仅是一份任务清单,",
+        "从自动化向合作的转变及其背后的组织选择。",
         "改变职业、生产力、技能、恢复技能和教育。",
-        "AI 同事、代理人、委托的任务以及人类判断的持续作用。",
+        "AI 同事,代理人,委托的任务,以及人类判断的持续作用.",
         "小企业、创业、收养障碍和技术依赖。",
-        "计算管理、工作场所监测、工人的发言权、隐私、问责制和公平就业。"
+        "算术管理、工作场所监测、工人声音、隐私、问责制和公平就业。"
       ],
       "takeaways": [
         "一个更精确的思考自动化和就业预测的方法.",
@@ -1500,7 +467,7 @@
         "工人、雇主、教育工作者和决策者的实际观点。",
         "以人为中心的负责任收养和公平工作场所保障标准。"
       ],
-      "audience": "工人、学生、求职者、教育工作者、雇主、管理人员、企业家、决策者和读者关注就业、经济变革、工作场所权利以及人类贡献的未来。",
+      "audience": "工人、学生、求职者、教育工作者、雇主、管理人员、企业家、决策者和读者关注就业、经济变革、工作场所权利和人类贡献的未来。",
       "format": "数字 ZIP 软件包",
       "structure": "15个章节",
       "delivery": "通过 Gumroad 即时数字下载",
@@ -1512,36 +479,351 @@
     "wydjxz": {
       "title": "AI时代",
       "subtitle": "完整的五波堆积",
-      "strapline": "五根本经. 一个连接在人工智能时代的旅程.",
-      "overview": "AI AGE汇集了五本互补的书籍,对人工智能和围绕人工智能的选择形成更广泛的视角. 该集从AI的基金会和隐藏工作转向它对人类价值观、全球技术力量基础设施和工作未来的影响。每卷都接近同一转变的不同部分;它们共同将技术发展与经济、社会、道德和体制问题联系起来。 对于任何想要的不只是孤立的头条新闻,",
+      "strapline": "出五部基本书. 一个连接在人工智能时代的旅程.",
+      "overview": "AI AGE汇集了五本互补的书籍,对人工智能及其周围的选择形成了更广阔的视野. 该集从大赦国际的基金会和隐藏工作转向它对人类价值观、全球技术力量基础设施和工作前途的影响。每一卷都接近同一转变的不同部分;它们共同将技术发展同经济、社会、道德和体制问题联系起来。 对于任何想要的不只是孤立的头条新闻,",
       "explore": [
         "AI Power Game——了解新情报时代的基础和后果.",
-        "AI BLACK BOX——审查隐藏系统,评价,可解释性,以及监督.",
-        "人性测试——考虑尊严、身份、隐私、自由和人性。",
+        "AI BLACK BOX——检查隐藏的系统,评价,可解释性和监督性.",
+        "人性测试——考虑尊严、身份、隐私、自由和人性机构。",
         "ALGORITHM EMPIRE——调查数据,芯片,平台,基础设施和数字动力.",
         "最后的工作——探索改变工作、技能、生产力和以人为中心的公平过渡。"
       ],
       "takeaways": [
-        "5种相关的观点,而不是AI的单一狭义观点.",
-        "超越杂音,恐惧和简单化的预测的平衡理解.",
-        "技术、经济学、社会、道德和治理之间的联系。",
+        "5个相关的观点,而不是AI的单一狭义观点.",
+        "平衡的理解超越了杂音,恐惧,和简单化的预测.",
+        "技术、经济、社会、道德和治理之间的联系。",
         "个人、组织、教育和公共政策决定的问题和框架。"
       ],
-      "audience": "学生、专业人员、教育工作者、企业家、商界领袖、技术从业者、决策者和好奇读者寻求对AI及其后果的广泛、以人为本的理解。",
+      "audience": "学生、专业人员、教育工作者、企业家、商界领袖、技术工作者、决策者和好奇读者寻求对AI及其后果的广泛、以人为本的理解。",
       "format": "五书数字收藏",
       "structure": "5本完整书籍",
-      "delivery": "通过您的 Gumroad 购买库, 数字化地访问这五个标题",
+      "delivery": "通过您的 Gumroad 购买库以数字方式访问这五个标题",
       "package": [],
-      "cta": "阅读AI的系统,权力,人的意义,以及未来的相关故事.",
+      "cta": "阅读AI的系统,权力,人的意义,和未来等相关的故事.",
       "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d",
       "_translation_status": "machine-generated-unreviewed"
     }
   },
   "_partial_product_errors": [
     {
+      "product": "oubirh",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE ART OF ELEGANCE & SERENITY\\n\\nSix Works of Timeless Beauty.\\n\\nA refin'"
+    },
+    {
+      "product": "hqpird",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'EGYPTIAN & COPTIC HERITAGE\\n\\nThe Soul of a Civilization.\\n\\nA curated col'"
+    },
+    {
+      "product": "THEARTOFSTILLNESS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A contemplative digital artwork celebrating quiet, balance, and the re'"
+    },
+    {
+      "product": "GEOMETRYOFELEGANCE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'GEOMETRY OF ELEGANCE\\n\\nA refined digital artwork exploring geometric ba'"
+    },
+    {
+      "product": "CITIESOFTOMORROW",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'CITIES OF TOMORROW\\n\\nA visionary digital artwork imagining future citie'"
+    },
+    {
+      "product": "NATURESMAJESTY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for \"NATURE'S MAJESTY\\n\\nA digital artwork celebrating the timeless beauty, s\""
+    },
+    {
+      "product": "MEDITERRANEANDREAMS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'MEDITERRANEAN DREAMS\\n\\nA digital artwork inspired by Mediterranean atmo'"
+    },
+    {
+      "product": "SILENTHORIZONS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'SILENT HORIZONS\\n\\nThe Beauty of Stillness\\n\\nWhere Nature Whispers and th'"
+    },
+    {
+      "product": "nxkxyq",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'BEYOND THE UNIVERSE\\n\\nWhere Imagination Meets Infinity\\n\\nA Journey Beyon'"
+    },
+    {
+      "product": "TheGoldenVeilofSerenity",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GOLDEN VEIL OF SERENITY\\n\\nAn elegant digital artwork combining gold'"
+    },
+    {
       "product": "gkwadk",
       "section": "product",
       "reason": "Unsafe/empty translation returned for 'THE HAND THAT HOLDS TOMORROW\\n\\nA symbolic digital artwork about care, r'"
+    },
+    {
+      "product": "THEGOLDENTHREADOFHUMANITY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GOLDEN THREAD OF HUMANITY\\n\\nA symbolic digital artwork celebrating '"
+    },
+    {
+      "product": "ROOTSOFTENDERNESS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'ROOTS OF TENDERNESS\\n\\nA gentle digital artwork celebrating tenderness, '"
+    },
+    {
+      "product": "AURELLE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'AURELLE\\n\\nAn elegant digital artwork created to bring a refined sense o'"
+    },
+    {
+      "product": "THEARTOFINNERPEACE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE ART OF INNER PEACE\\n\\nA contemplative digital artwork inspired by ca'"
+    },
+    {
+      "product": "SERENITY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'SERENITY\\n\\nA peaceful digital artwork expressing simplicity, calm, and '"
+    },
+    {
+      "product": "THETREETHATREFUSEDTODIE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE TREE THAT REFUSED TO DIE\\n\\nA powerful symbolic digital artwork abou'"
+    },
+    {
+      "product": "bctcdz",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE LIGHT WE LEAVE EACH OTHER\\n\\nA heartfelt digital artwork about kindn'"
+    },
+    {
+      "product": "msuzc",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A STAIRWAY OF HANDS\\n\\nA symbolic digital artwork celebrating solidarity'"
+    },
+    {
+      "product": "THELEGACYOFGENERATIONS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE LEGACY OF GENERATIONS\\n\\nA meaningful digital artwork celebrating fa'"
+    },
+    {
+      "product": "TheMediterraneanMuse",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE MEDITERRANEAN MUSE\\n\\nA digital artwork inspired by Mediterranean be'"
+    },
+    {
+      "product": "LastCryofEarth",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'LAST CRY OF EARTH 🌏\\n\\nWhen the planet cries, humanity must listen. When'"
+    },
+    {
+      "product": "TheGoldenGaze",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GOLDEN GAZE\\n\\nAn expressive digital artwork built around presence, '"
+    },
+    {
+      "product": "TheQueenOfTheNile",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE QUEEN OF THE NILE\\n\\nA regal digital artwork inspired by the majesty'"
+    },
+    {
+      "product": "TheCopticSoulofEgypt",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE COPTIC SOUL OF EGYPT\\n\\nA cultural digital artwork celebrating the s'"
+    },
+    {
+      "product": "THENILESETERNALGRACE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for \"THE NILE'S ETERNAL GRACE\\n\\nA digital artwork inspired by the timeless p\""
+    },
+    {
+      "product": "xvccaj",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'GLOBAL ART & IMAGINATION\\n\\nSix Artworks. Limitless Worlds.\\n\\nA curated d'"
+    },
+    {
+      "product": "THECLOCKMAKERSDREAM",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for \"THE CLOCKMAKER'S DREAM\\n\\nAn imaginative digital artwork inspired by tim\""
+    },
+    {
+      "product": "TheFirstLight",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE FIRST LIGHT\\n\\nA hopeful digital artwork celebrating beginnings, pos'"
+    },
+    {
+      "product": "APRAYERFORTOMORROW",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A PRAYER FOR TOMORROW\\n\\nA reflective digital artwork expressing hope, f'"
+    },
+    {
+      "product": "THECOURAGETOBEGINAGAIN",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE COURAGE TO BEGIN AGAIN\\n\\nAn inspiring digital artwork about resilie'"
+    },
+    {
+      "product": "AWORLDBUILTONKINDNESS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A WORLD BUILT ON KINDNESS\\n\\nAn uplifting digital artwork imagining a wo'"
+    },
+    {
+      "product": "THELASTEMBRACE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE LAST EMBRACE\\n\\nA deeply moving digital artwork honoring love, tende'"
+    },
+    {
+      "product": "THETREEOFFAITH",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE TREE OF FAITH\\n\\nA symbolic digital artwork exploring faith, patienc'"
+    },
+    {
+      "product": "PLANTINGTOMORROW",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'PLANTING TOMORROW\\n\\nAn inspiring digital artwork about nurturing possib'"
+    },
+    {
+      "product": "THEBRIDGEOFHOPE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE BRIDGE OF HOPE\\n\\nA symbolic digital artwork about connection, coura'"
+    },
+    {
+      "product": "AWORLDBLESSEDWITHPEACE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A WORLD BLESSED WITH PEACE\\n\\nA peaceful digital artwork expressing harm'"
+    },
+    {
+      "product": "THEDOOROFMERCY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE DOOR OF MERCY\\n\\nA New Beginning Is Possible.\\n\\nAn ancient stone door'"
+    },
+    {
+      "product": "THEGIFTOFANOTHERDAY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GIFT OF ANOTHER DAY\\n\\nA reflective digital artwork celebrating grat'"
+    },
+    {
+      "product": "THEWORLDWEPRAYFOR",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE WORLD WE PRAY FOR\\n\\nA hopeful digital artwork expressing a shared l'"
+    },
+    {
+      "product": "THELASTLIBRARYOFHUMANITY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE LAST LIBRARY OF HUMANITY\\n\\nA visionary digital artwork reflecting t'"
+    },
+    {
+      "product": "THEARCHITECTUREOFSILENCE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE ARCHITECTURE OF SILENCE\\n\\nA contemplative digital artwork exploring'"
+    },
+    {
+      "product": "lgrqvk",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GARDEN OF IMPOSSIBLE FLOWERS\\n\\nA fantastical digital artwork celebr'"
+    },
+    {
+      "product": "bdtgaq",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'JAZZ AFTER MIDNIGHT\\n\\nA mood-rich digital artwork inspired by the atmos'"
+    },
+    {
+      "product": "THEHANDSTHATHEALTHEWORLD",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE HANDS THAT HEAL THE WORLD\\n\\nA meaningful digital artwork honoring c'"
+    },
+    {
+      "product": "WHENHUMANITYBECOMESONE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'WHEN HUMANITY BECOMES ONE\\n\\nA universal digital artwork celebrating uni'"
+    },
+    {
+      "product": "THEGUARDIANSOFTOMORROW",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GUARDIANS OF TOMORROW\\n\\nAn inspiring digital artwork honoring those'"
+    },
+    {
+      "product": "ATHOUSANDHEARTSONEHOPE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A THOUSAND HEARTS, ONE HOPE\\n\\nA symbolic digital artwork celebrating sh'"
+    },
+    {
+      "product": "THESILENTHEROES",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE SILENT HEROES\\n\\nA tribute in digital art to quiet courage, unseen s'"
+    },
+    {
+      "product": "THEBRIDGEOFATHOUSANDSOULS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE BRIDGE OF A THOUSAND SOULS\\n\\nA symbolic digital artwork about human'"
+    },
+    {
+      "product": "THELIGHTBETWEENGENERATIONS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE LIGHT BETWEEN GENERATIONS\\n\\nA meaningful digital artwork celebratin'"
+    },
+    {
+      "product": "wcgqob",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE GUIDING STAR\\n\\nA symbolic digital artwork about direction, hope, an'"
+    },
+    {
+      "product": "ROOTEDINLIGHT",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'ROOTED IN LIGHT\\n\\nA symbolic digital artwork about hope, inner strength'"
+    },
+    {
+      "product": "THEPATHOFGRACE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE PATH OF GRACE\\n\\nA contemplative digital artwork inspired by grace, '"
+    },
+    {
+      "product": "WHEREHOPETAKESROOT",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'WHERE HOPE TAKES ROOT\\n\\nA hopeful digital artwork celebrating resilienc'"
+    },
+    {
+      "product": "BEYONDTHESILENCE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'BEYOND THE SILENCE\\n\\nA reflective digital artwork about what remains un'"
+    },
+    {
+      "product": "WHERETHEEARTHREMEMBERS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'WHERE THE EARTH REMEMBERS\\n\\nA nature-inspired digital artwork reflectin'"
+    },
+    {
+      "product": "AZUREWHISPER",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'AZURE WHISPER\\n\\nA serene digital artwork inspired by the quiet beauty o'"
+    },
+    {
+      "product": "ALEGACYINOURHANDS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'A LEGACY IN OUR HANDS\\n\\nA thoughtful digital artwork about responsibili'"
+    },
+    {
+      "product": "THEQUIETEMBRACE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE QUIET EMBRACE\\n\\nA gentle digital artwork expressing comfort, closen'"
+    },
+    {
+      "product": "THERISEOFKINDNESS",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE RISE OF KINDNESS\\n\\nAn uplifting reminder that kindness is not weakn'"
+    },
+    {
+      "product": "THESANCTUARYOFLOVE",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'THE SANCTUARY OF LOVE\\n\\nA visual invitation to imagine love as refuge—a'"
+    },
+    {
+      "product": "HARMONYINMOTION",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'HARMONY IN MOTION\\n\\nAn artistic reflection on balance and harmony—not a'"
+    },
+    {
+      "product": "EMBRACEOFETERNITY",
+      "section": "product",
+      "reason": "Unsafe/empty translation returned for 'EMBRACE OF ETERNITY\\n\\nA timeless reflection on enduring love, connectio'"
     },
     {
       "product": "4KLuxuryWallpapersCustomAppIcons",
@@ -1549,9 +831,19 @@
       "reason": "Unsafe/empty translation returned for 'Give your phone a refined, coordinated look.\\n\\nBring a touch of quiet l'"
     },
     {
-      "product": "pepue",
+      "product": "THEROYALDIGITALEXPERIENCE",
       "section": "product",
-      "reason": "Translated product copy failed minimum completeness checks."
+      "reason": "Unsafe/empty translation returned for 'DEUTSCH\\n\\nTHE ROYAL DIGITAL EXPERIENCE ist eine abgestimmte Premium-Kol'"
+    },
+    {
+      "product": "AIMASTERYACADEMYCourse01",
+      "section": "product",
+      "reason": "summary remained identical to English source."
+    },
+    {
+      "product": "AIMASTERYACADEMY",
+      "section": "product",
+      "reason": "summary remained identical to English source."
     }
   ],
   "_batch_status": "partial"
