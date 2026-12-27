@@ -149,8 +149,41 @@ def _has_latin_letters(text: str) -> bool:
 
 def _is_unchanged_text(source: str, translated: str) -> bool:
     """Detect copy that is identical apart from whitespace/case differences."""
-    normalize = lambda value: re.sub(r"\s+", " ", value).strip().casefold()
+    normalize = lambda value: re.sub(r"\\s+", " ", value).strip().casefold()
     return normalize(source) == normalize(translated)
+
+
+def _extract_latin_prose(text: str) -> str:
+    """Extract only unprotected Latin-script prose from a mixed-script field.
+
+    Non-Latin source segments (including Arabic), markup, entities, URLs, and
+    emoji are preserved source content, not evidence of untranslated English.
+    """
+    spans = _protected_spans(text)
+    if not spans:
+        return text if _has_latin_letters(text) else ""
+    parts: list[str] = []
+    cursor = 0
+    for begin, finish in spans:
+        if begin > cursor:
+            segment = text[cursor:begin]
+            if _has_latin_letters(segment):
+                parts.append(segment)
+        cursor = finish
+    if cursor < len(text):
+        segment = text[cursor:]
+        if _has_latin_letters(segment):
+            parts.append(segment)
+    return "".join(parts)
+
+
+def _has_untranslated_latin_prose(source: str, translated: str) -> bool:
+    """Reject unchanged English prose without penalizing preserved Arabic."""
+    source_latin = _extract_latin_prose(source)
+    if not source_latin.strip():
+        return False
+    translated_latin = _extract_latin_prose(translated)
+    return _is_unchanged_text(source_latin, translated_latin)
 
 
 def translate_long_text(text: str, translator, language_code: str) -> str:
@@ -352,11 +385,26 @@ def main():
             translated_fields["_translation_status"] = "machine-generated-unreviewed"
             if not safe_text(translated_fields.get("summary"), 20) or not safe_text(translated_fields.get("full_description"), 40):
                 raise ValueError("Translated product copy failed minimum completeness checks.")
+            passthrough_fields = []
             for prose_field in ("summary", "full_description"):
                 source_copy = fields.get(prose_field)
                 translated_copy = translated_fields.get(prose_field)
-                if source_copy and _is_unchanged_text(str(source_copy), str(translated_copy or "")):
-                    raise ValueError(f"{prose_field} remained identical to English source.")
+                if not source_copy:
+                    continue
+                source_text = str(source_copy)
+                translated_text = str(translated_copy or "")
+                if _has_untranslated_latin_prose(source_text, translated_text):
+                    raise ValueError(
+                        f"{prose_field} retained unchanged English prose."
+                    )
+                if not _extract_latin_prose(source_text).strip() and _protected_spans(source_text):
+                    # This field is authored in a protected non-Latin script
+                    # (for example Arabic). Preserve it and disclose the
+                    # source-language passthrough instead of rejecting it as
+                    # untranslated English.
+                    passthrough_fields.append(prose_field)
+            if passthrough_fields:
+                translated_fields["_source_language_passthrough_fields"] = passthrough_fields
             products[permalink] = translated_fields
             print(f"[{index}/{len(published)}] {permalink}: product candidate", flush=True)
         except Exception as exc:
