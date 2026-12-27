@@ -1,131 +1,156 @@
 #!/usr/bin/env python3
-"""Build landing-only availability from explicitly editorially approved copy.
+"""Build landing-page language availability from the gallery's existing locales.
 
-Arabic is read directly from locales/ar.json and is never modified. All other
-candidate locales live in landing-locales/. Machine-generated candidates are
-not buyer-visible until an editor marks UI and each product/ebook entry as
-editorially-reviewed after review.
+The shared locales/ directory is a read-only source. This script writes only
+landing-locales/languages.json and landing-locales/product-language-availability.json.
+Arabic availability is preserved from the existing landing manifest.
 """
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
-import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LANDING = ROOT / "landing-locales"
-REGISTRY = json.loads((LANDING / "languages.json").read_text(encoding="utf-8"))
+SOURCE_REGISTRY = json.loads((ROOT / "locales" / "languages.json").read_text(encoding="utf-8"))
 CATALOG = json.loads((ROOT / "catalog-data.json").read_text(encoding="utf-8"))
-EBOOKS = json.loads((ROOT / "ebook-copy.json").read_text(encoding="utf-8"))
-UI_SOURCE = (ROOT / "assets" / "i18n.js").read_text(encoding="utf-8")
-match = re.search(r"const M=(\{[\s\S]*?\});\nconst map=", UI_SOURCE)
-if not match:
-    raise SystemExit("Cannot locate canonical English UI dictionary.")
-EN_UI = json.loads(match.group(1)).get("en", {})
-REQUIRED_UI = {key: value for key, value in EN_UI.items() if key.startswith("landing")}
+OLD_MANIFEST_PATH = LANDING / "product-language-availability.json"
+OLD_MANIFEST = json.loads(OLD_MANIFEST_PATH.read_text(encoding="utf-8"))
+OLD_PRODUCTS = OLD_MANIFEST.get("products", {})
 
-def digest(value):
-    return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+REQUIRED_UI = (
+    "landingLanguage", "landingBuy", "landingDelivery", "landingStory",
+    "landingStoryHeading", "landingDetails", "landingDetailsHeading",
+    "landingPurchaseHeading",
+)
+EBOOK_REQUIRED = (
+    "title", "subtitle", "strapline", "overview", "audience",
+    "format", "structure", "delivery", "cta",
+)
+PRODUCT_REQUIRED = ("summary", "full_description")
 
-def safe(value, minimum):
+
+def load_locale(code: str) -> dict:
+    path = ROOT / "locales" / f"{code}.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    if not isinstance(data, dict):
+        return {}
+    ui = data.get("ui") or {}
+    if not all(isinstance(ui.get(key), str) and ui[key].strip() for key in REQUIRED_UI):
+        return {}
+    return data
+
+
+def entry_for(section: object, keys: list[str]) -> dict:
+    if not isinstance(section, dict):
+        return {}
+    for key in keys:
+        item = section.get(key)
+        if isinstance(item, dict):
+            return item
+    return {}
+
+
+def complete_entry(item: dict, is_ebook: bool) -> bool:
+    required = EBOOK_REQUIRED if is_ebook else PRODUCT_REQUIRED
+    if not all(isinstance(item.get(key), str) and item[key].strip() for key in required):
+        return False
+    if is_ebook:
+        return all(
+            isinstance(item.get(key), list) and len(item[key]) > 0
+            and all(isinstance(value, str) and value.strip() for value in item[key])
+            for key in ("explore", "takeaways", "package")
+        )
+    return True
+
+
+def build():
+    languages = []
+    locale_cache = {}
+    for language in SOURCE_REGISTRY.get("languages", []):
+        code = language.get("code")
+        if not code or language.get("available") is not True:
+            continue
+        if code == "en":
+            languages.append({
+                "code": "en", "name": language.get("name", "English"),
+                "rtl": False, "available": True,
+            })
+            continue
+        data = load_locale(code)
+        if not data:
+            continue
+        locale_cache[code] = data
+        languages.append({
+            "code": code, "name": language.get("name", code),
+            "rtl": bool(language.get("rtl", False)), "available": True,
+        })
+
+    if not languages or languages[0]["code"] != "en":
+        raise SystemExit("Gallery locale registry must provide English as the first fallback language.")
+
+    availability = {}
+    aliases = {}
+    published = [p for p in CATALOG.get("products", []) if p.get("published") is True]
+    for product in published:
+        permalink = product["permalink"]
+        keys = list(dict.fromkeys([permalink, *(product.get("permalink_aliases") or [])]))
+        aliases[permalink] = [key for key in keys if key != permalink]
+        is_ebook = product.get("content_type") == "ebook"
+        section = "ebooks" if is_ebook else "products"
+        codes = ["en"]
+
+        for language in languages:
+            code = language["code"]
+            if code == "en":
+                continue
+            if code == "ar":
+                # Keep the currently approved landing-page Arabic coverage intact.
+                if "ar" in OLD_PRODUCTS.get(permalink, []):
+                    codes.append("ar")
+                continue
+            data = locale_cache.get(code) or {}
+            item = entry_for(data.get(section), keys)
+            if item and complete_entry(item, is_ebook):
+                codes.append(code)
+        availability[permalink] = codes
+
     return (
-        isinstance(value, str) and minimum <= len(value.strip()) <= 12000
-        and "\ufffd" not in value
-        and not re.search(r"(.)\1{5,}", value, re.I)
-        and not re.search(r"add to wishlist|powered by gumroad|more from this creator|explore our collection|translation missing|lorem ipsum", value, re.I)
+        {"scope": "product landing pages only",
+         "source": "read-only locales/languages.json and locales/<code>.json",
+         "languages": languages},
+        {"version": 2, "products": availability, "aliases": aliases,
+         "notes": "Landing-page availability is derived from matching product/ebook entries in the shared gallery locales. English is the fallback. Arabic availability is preserved from the previous landing manifest; shared locale files are read-only."},
     )
 
-def find_entry(section, keys):
-    source = section if isinstance(section, dict) else {}
-    return next((source[key] for key in keys if isinstance(source.get(key), dict)), {})
 
-published = [p for p in CATALOG.get("products", []) if p.get("published") is True]
-availability = {}
-aliases = {}
-legacy_manifest = json.loads((ROOT / "locales" / "product-language-availability.json").read_text(encoding="utf-8"))
-legacy_products = legacy_manifest.get("products", {})
-cache = {}
-for product in published:
-    permalink = product["permalink"]
-    keys = list(dict.fromkeys([permalink, *(product.get("permalink_aliases") or [])]))
-    aliases[permalink] = [key for key in keys if key != permalink]
-    is_ebook = product.get("content_type") == "ebook"
-    ebook_key = next((key for key in keys if key in EBOOKS), None) if is_ebook else None
-    source_fields = {key: product.get(key) for key in ("summary", "full_description", "category") if product.get(key)}
-    source_fields["product_details"] = product.get("product_details") or {}
-    product_hash = digest(source_fields)
-    ebook_hash = digest(EBOOKS[ebook_key].get("en", {})) if ebook_key else None
-    codes = ["en"]
-    for language in REGISTRY.get("languages", []):
-        code = language.get("code")
-        if not code or code == "en" or language.get("available") is False:
-            continue
-        # Preserve established Arabic availability from the shared manifest.
-        # The Arabic locale and shared manifest are read-only inputs.
-        if code == "ar":
-            if "ar" in legacy_products.get(permalink, []):
-                codes.append("ar")
-            continue
-        if code not in cache:
-            path = ROOT / "landing-locales" / f"{code}.json"
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true",
+                        help="Check generated landing manifests without writing.")
+    args = parser.parse_args()
+    registry, manifest = build()
+    outputs = (
+        (LANDING / "languages.json", registry),
+        (LANDING / "product-language-availability.json", manifest),
+    )
+    for path, expected in outputs:
+        content = json.dumps(expected, ensure_ascii=False, indent=2) + "\n"
+        if args.check:
             try:
-                cache[code] = json.loads(path.read_text(encoding="utf-8"))
-            except (OSError, json.JSONDecodeError):
-                cache[code] = {}
-        data = cache[code]
-        ui = data.get("ui") or {}
-        ui_ok = (
-            data.get("_ui_reviewed") is True
-            and data.get("_ui_translation_status") == "editorially-reviewed"
-            and all(safe(ui.get(key), 2) and ui[key] != EN_UI.get(key) for key in REQUIRED_UI)
-            and data.get("_ui_source_hash") == digest(REQUIRED_UI)
-        )
-        if not ui_ok:
-            continue
-        if ebook_key:
-            item = find_entry(data.get("ebooks"), keys)
-            required = {"title": 1, "subtitle": 8, "strapline": 8, "overview": 80, "audience": 30, "cta": 8, "format": 8, "structure": 3, "delivery": 8}
-            content_ok = (
-                item.get("_source_hash") == ebook_hash
-                and item.get("_translation_status") == "editorially-reviewed"
-                and all(safe(item.get(field), minimum) for field, minimum in required.items())
-                and all(isinstance(item.get(field), list) and len(item[field]) == len(EBOOKS[ebook_key].get("en", {}).get(field, [])) and all(safe(v, 10) for v in item[field]) for field in ("explore", "takeaways", "package"))
-            )
+                actual = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                raise SystemExit(f"{path.name} is missing or invalid: {exc}")
+            if actual != expected:
+                raise SystemExit(f"{path.name} is stale; run this script without --check.")
         else:
-            item = find_entry(data.get("products"), keys)
-            content_ok = (
-                item.get("_source_hash") == product_hash
-                and item.get("_translation_status") == "editorially-reviewed"
-                and safe(item.get("summary"), 20)
-                and safe(item.get("full_description"), 40)
-                and safe(item.get("title"), 1)
-            )
-        if content_ok:
-            codes.append(code)
-    availability[permalink] = codes
+            path.write_text(content, encoding="utf-8")
+    print(f"Landing locale registry and availability generated for {len(registry['languages'])} exact language codes and {len(manifest['products'])} published pages.")
 
-result = {"version": 1, "products": availability, "aliases": aliases,
-          "notes": "Landing-page-only manifest. Only English and explicitly editorially-reviewed, source-matched translations are exposed. Arabic is read-only from locales/ar.json."}
-output = LANDING / "product-language-availability.json"
-content = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
-parser = argparse.ArgumentParser()
-parser.add_argument("--check", action="store_true", help="Fail if the checked-in manifest differs; do not write.")
-args = parser.parse_args()
-if args.check:
-    try:
-        current = json.loads(output.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise SystemExit(f"Landing locale availability manifest is missing or invalid: {exc}")
-    expected_products = set(availability)
-    if set((current.get("products") or {}).keys()) != expected_products:
-        raise SystemExit("Landing locale manifest product keys do not match the published catalog.")
-    if current.get("products") != availability:
-        raise SystemExit("Landing locale availability differs from the reviewed source-of-truth inputs.")
-    if current.get("aliases") != aliases:
-        raise SystemExit("Landing locale alias map differs from the published catalog.")
-    print(f"Landing locale manifest is current for {len(published)} products.")
-else:
-    output.write_text(content, encoding="utf-8")
-    print(f"Generated isolated landing locale manifest for {len(published)} products.")
+
+if __name__ == "__main__":
+    main()

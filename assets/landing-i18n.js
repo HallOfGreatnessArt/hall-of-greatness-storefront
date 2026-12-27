@@ -98,7 +98,7 @@ async function init(){
  async function apply(code){
   const version=++applyVersion;
   let lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");let data={};
-  if(lang!=="en"){try{const localePath=lang==="ar"?"locales/ar.json":"landing-locales/"+encodeURIComponent(lang)+".json";const r=await fetch(localeUrl(localePath),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale; falling back to English:",e);lang="en";data={};}}
+  if(lang!=="en"){try{const localePath="locales/"+encodeURIComponent(lang)+".json";const r=await fetch(localeUrl(localePath),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale; falling back to English:",e);lang="en";data={};}}
   if(version!==applyVersion)return;
   const restoreSelectors=[".eyebrow",".section h2",".section p","[data-hog-full-description]","[data-hog-product-details]","[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];
   restoreSelectors.forEach(selector=>document.querySelectorAll(selector).forEach(el=>{if(el.dataset.hogDefaultHtml===undefined)el.dataset.hogDefaultHtml=el.innerHTML;el.innerHTML=el.dataset.hogDefaultHtml;}));
@@ -117,7 +117,7 @@ async function init(){
    title:ebookCopy.title,title_ar:ebookCopy.title,subtitle:ebookCopy.subtitle,
    summary:ebookCopy.overview,full_description:ebookDescription,
    product_details:{format:ebookCopy.format,structure:ebookCopy.structure,delivery:ebookCopy.delivery}
-  }:{};
+  }:productCopy;
   const ui=data.ui||{};
   const setText=(selector,value)=>{const el=document.querySelector(selector);if(el&&value)el.textContent=value;};
   if(lang==="ar"){
