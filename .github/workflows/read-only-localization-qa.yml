@@ -12,6 +12,7 @@ on:
       - "assets/**"
       - "scripts/**"
       - "landing/**"
+      - "landing-locales/**"
       - "index.html"
       - "tests/**"
   pull_request:
@@ -65,6 +66,10 @@ jobs:
 
       - name: Validate landing-page JavaScript syntax
         run: node --check assets/landing-i18n.js
+      - name: Validate isolated landing translation scripts
+        run: |
+          python -m py_compile scripts/translate_landing_locales.py scripts/build_landing_locale_manifest.py
+          python scripts/build_landing_locale_manifest.py --check
 
       - name: Check Python script syntax
         run: python -m compileall -q scripts
