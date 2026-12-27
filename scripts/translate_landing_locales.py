@@ -123,7 +123,14 @@ def main():
         return result
 
     print(f"Translating {len(required_ui)} landing UI strings into {code}...", flush=True)
-    ui = {key: translate(value) for key, value in required_ui.items()}
+    # Argos may leave very short, all-caps UI labels unchanged. Keep narrowly
+    # scoped, explicit fallbacks for verified labels rather than accepting
+    # English text as if it were translated.
+    ui_overrides = {
+        "es": {"landingReaderValue": "VALOR PARA EL LECTOR"},
+    }
+    locale_overrides = ui_overrides.get(code, {})
+    ui = {key: locale_overrides.get(key) or translate(value) for key, value in required_ui.items()}
     bad_ui = [key for key, value in ui.items() if value.strip() == required_ui[key].strip()]
     if bad_ui:
         raise SystemExit(f"Untranslated UI strings detected: {bad_ui[:8]}")
