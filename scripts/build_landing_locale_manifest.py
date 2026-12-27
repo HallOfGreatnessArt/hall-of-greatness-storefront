@@ -114,9 +114,17 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--check", action="store_true", help="Fail if the checked-in manifest differs; do not write.")
 args = parser.parse_args()
 if args.check:
-    current = output.read_text(encoding="utf-8")
-    if current != content:
-        raise SystemExit("Landing locale availability manifest is stale; regenerate it with this script.")
+    try:
+        current = json.loads(output.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Landing locale availability manifest is missing or invalid: {exc}")
+    expected_products = set(availability)
+    if set((current.get("products") or {}).keys()) != expected_products:
+        raise SystemExit("Landing locale manifest product keys do not match the published catalog.")
+    if current.get("products") != availability:
+        raise SystemExit("Landing locale availability differs from the reviewed source-of-truth inputs.")
+    if current.get("aliases") != aliases:
+        raise SystemExit("Landing locale alias map differs from the published catalog.")
     print(f"Landing locale manifest is current for {len(published)} products.")
 else:
     output.write_text(content, encoding="utf-8")
