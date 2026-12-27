@@ -44,7 +44,9 @@ def find_entry(section, keys):
 published = [p for p in CATALOG.get("products", []) if p.get("published") is True]
 availability = {}
 aliases = {}
-cache = {"ar": json.loads((ROOT / "locales" / "ar.json").read_text(encoding="utf-8"))}
+legacy_manifest = json.loads((ROOT / "locales" / "product-language-availability.json").read_text(encoding="utf-8"))
+legacy_products = legacy_manifest.get("products", {})
+cache = {}
 for product in published:
     permalink = product["permalink"]
     keys = list(dict.fromkeys([permalink, *(product.get("permalink_aliases") or [])]))
@@ -59,6 +61,12 @@ for product in published:
     for language in REGISTRY.get("languages", []):
         code = language.get("code")
         if not code or code == "en" or language.get("available") is False:
+            continue
+        # Preserve established Arabic availability from the shared manifest.
+        # The Arabic locale and shared manifest are read-only inputs.
+        if code == "ar":
+            if "ar" in legacy_products.get(permalink, []):
+                codes.append("ar")
             continue
         if code not in cache:
             path = ROOT / "landing-locales" / f"{code}.json"
