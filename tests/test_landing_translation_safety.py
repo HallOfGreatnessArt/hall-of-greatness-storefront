@@ -105,6 +105,22 @@ class TranslationSafetyTests(unittest.TestCase):
     def test_unchanged_prose_detection_ignores_whitespace_and_case(self):
         self.assertTrue(MODULE._is_unchanged_text("Original\n copy", " original copy "))
         self.assertFalse(MODULE._is_unchanged_text("Original copy", "Translated copy"))
+    def test_arabic_only_source_is_not_misclassified_as_unchanged_english(self):
+        source = "عمل فني رقمي يحتفي بالهدوء والتوازن"
+        self.assertEqual(MODULE._extract_latin_prose(source), "")
+        self.assertFalse(MODULE._has_untranslated_latin_prose(source, source))
+
+    def test_mixed_arabic_and_english_checks_only_english_prose(self):
+        source = "THE ART OF STILLNESS\\nعمل فني رقمي يحتفي بالهدوء"
+        translated = "EL ARTE DE LA QUIETUD\\nعمل فني رقمي يحتفي بالهدوء"
+        self.assertFalse(MODULE._has_untranslated_latin_prose(source, translated))
+        self.assertTrue(MODULE._has_untranslated_latin_prose(source, source))
+
+    def test_arabic_source_segments_are_excluded_from_latin_quality_comparison(self):
+        source = "Original English copy — النص العربي الأصلي"
+        translated = "Texto traducido — النص العربي الأصلي"
+        self.assertFalse(MODULE._has_untranslated_latin_prose(source, translated))
+
 
     def test_single_unbroken_token_is_not_corrupted(self):
         source = "X" * 500
