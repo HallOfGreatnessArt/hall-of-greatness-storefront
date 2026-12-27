@@ -271,6 +271,7 @@ jobs:
           PY
           python scripts/build_landing_locale_manifest.py
           python scripts/build_landing_locale_manifest.py --check
+          python tests/test_landing_gallery_locale_reuse.py
           mkdir -p _site
           cp index.html preview.html catalog-data.json robots.txt sitemap.xml privacy.html terms.html contact.html _site/
           cp -R assets locales _site/
