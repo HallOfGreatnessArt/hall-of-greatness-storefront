@@ -149,7 +149,7 @@ def main():
         fields = {key: product.get(key) for key in ("summary", "full_description", "category") if product.get(key)}
         fields["product_details"] = product.get("product_details") or {}
         translated_fields = translate_tree(fields, translate)
-        translated_fields["title"] = translate(product.get("name") or permalink)
+        translated_fields["title"] = product.get("name") or permalink  # Preserve official product title verbatim
         translated_fields["_source_hash"] = digest(fields)
         translated_fields["_translation_status"] = "machine-generated-unreviewed"
         if not safe_text(translated_fields.get("summary"), 20) or not safe_text(translated_fields.get("full_description"), 40):
