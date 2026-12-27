@@ -89,7 +89,7 @@ def _protected_spans(text: str) -> list[tuple[int, int]]:
     spans = [
         (match.start(), match.end())
         for match in re.finditer(
-            r"<!--[\\s\\S]*?-->|<[^>]+>|&(?:#[0-9]+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);|https?://[^\\s<>]+",
+            r"<!--[\s\S]*?-->|<[^>]+>|&(?:#[0-9]+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);|https?://[^\s<>]+",
             text,
         )
     ]
@@ -262,7 +262,7 @@ def main():
     # scoped, explicit fallbacks for verified labels rather than accepting
     # English text as if it were translated.
     ui_overrides = {
-        "es": {"landingReaderValue": "VALOR PARA EL LECTOR"},
+        "es": {"landingReaderValue": "VALOR PARA EL LECTOR", "landingEdition": "EDICIÓN Y ENTREGA"},
         "hi": {"landingReaderValue": "पाठक के लिए मूल्य"},
         "id": {
             "landingDetails": "DETAIL PRODUK",
