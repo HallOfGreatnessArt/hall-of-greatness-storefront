@@ -97,8 +97,8 @@ async function init(){
  const auto=()=>{for(const l of (navigator.languages||[navigator.language||"en"])){const exact=registry.find(x=>x.code.toLowerCase()===l.toLowerCase());if(exact)return exact.code;const base=l.split("-")[0];const match=registry.find(x=>x.code===base);if(match)return match.code;}return "en";};
  async function apply(code){
   const version=++applyVersion;
-  const lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");let data={};
-  if(lang!=="en"){try{const localePath=lang==="ar"?"locales/ar.json":"landing-locales/"+encodeURIComponent(lang)+".json";const r=await fetch(localeUrl(localePath),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale:",e);}}
+  let lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");let data={};
+  if(lang!=="en"){try{const localePath=lang==="ar"?"locales/ar.json":"landing-locales/"+encodeURIComponent(lang)+".json";const r=await fetch(localeUrl(localePath),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale; falling back to English:",e);lang="en";data={};}}
   if(version!==applyVersion)return;
   const restoreSelectors=[".eyebrow",".section h2",".section p","[data-hog-full-description]","[data-hog-product-details]","[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];
   restoreSelectors.forEach(selector=>document.querySelectorAll(selector).forEach(el=>{if(el.dataset.hogDefaultHtml===undefined)el.dataset.hogDefaultHtml=el.innerHTML;el.innerHTML=el.dataset.hogDefaultHtml;}));
@@ -242,7 +242,7 @@ async function init(){
   }
   const navLabels=lang==="ar"?{gallery:"العودة إلى المعرض",buyer:"تجربة المشتري",story:"قصة العمل الفني"}:{gallery:"Explore Gallery",buyer:"Buyer Experience",story:"Artwork Story"};
   document.querySelectorAll("[data-hog-nav]").forEach(el=>{const key=el.dataset.hogNav;if(navLabels[key])el.textContent=navLabels[key];});
-  if(select)select.value=code;
+  if(select)select.value=lang;
   document.documentElement.dataset.languageReady=lang;
  }
  const initial=(saved&&saved!=="auto")?(registry.some(x=>x.code===saved)?saved:"en"):"auto";
