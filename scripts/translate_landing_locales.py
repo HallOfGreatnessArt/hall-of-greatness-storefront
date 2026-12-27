@@ -12,6 +12,7 @@ import hashlib
 import json
 import re
 import time
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,83 +54,136 @@ def assign_path(target, path, value):
     current[path[-1]] = value
 
 def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
-    """Split long copy at paragraph/sentence boundaries without losing whitespace."""
-    parts = re.split(r"(\\n\\s*\\n|\\n|\n\s*\n|\n|(?<=[.!?。！？])\s+)", text)
+    """Split at sentence/word boundaries while preserving every source character."""
+    if len(text) <= limit:
+        return [text]
+    sentence_parts = re.split(r"(?<=[.!?。！？])(?=\s)|(?<=\n)", text)
     chunks: list[str] = []
     current = ""
-    for part in parts:
-        if not part:
-            continue
-        if len(current) + len(part) > limit and current:
-            chunks.append(current)
-            current = ""
-        if len(part) > limit:
-            for word in re.split(r"(\s+)", part):
-                if len(current) + len(word) > limit and current:
-                    chunks.append(current)
-                    current = ""
-                current += word
-        else:
-            current += part
+
+    def add_piece(piece: str) -> None:
+        nonlocal current
+        if len(piece) <= limit:
+            if current and len(current) + len(piece) > limit:
+                chunks.append(current)
+                current = ""
+            current += piece
+            return
+        # A long sentence/paragraph is split at whitespace. A single unbroken
+        # token may exceed the limit; it is kept intact rather than corrupted.
+        for token in re.findall(r"\S+\s*|\s+", piece):
+            if current and len(current) + len(token) > limit:
+                chunks.append(current)
+                current = ""
+            current += token
+
+    for part in sentence_parts:
+        add_piece(part)
     if current:
         chunks.append(current)
     return chunks or [text]
 
 
+def _protected_spans(text: str) -> list[tuple[int, int]]:
+    """Find markup, entities, URLs, non-Latin words, and emoji without placeholders."""
+    spans = [
+        (match.start(), match.end())
+        for match in re.finditer(
+            r"<!--[\\s\\S]*?-->|<[^>]+>|&(?:#[0-9]+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);|https?://[^\\s<>]+",
+            text,
+        )
+    ]
+
+    # Protect non-Latin letters and their combining marks as exact source text.
+    # Unicode names are used instead of a short hard-coded list of scripts.
+    index = 0
+    while index < len(text):
+        char = text[index]
+        category = unicodedata.category(char)
+        name = unicodedata.name(char, "")
+        is_non_latin_letter = category.startswith("L") and "LATIN" not in name
+        is_symbol_or_emoji = category in {"So", "Sk"} or char in {"\u200d", "\ufe0e", "\ufe0f"}
+        if is_non_latin_letter or is_symbol_or_emoji:
+            begin = index
+            index += 1
+            while index < len(text):
+                next_char = text[index]
+                next_category = unicodedata.category(next_char)
+                next_name = unicodedata.name(next_char, "")
+                attached_mark = next_category.startswith("M")
+                next_non_latin = next_category.startswith("L") and "LATIN" not in next_name
+                next_symbol = next_category in {"So", "Sk"} or next_char in {"\u200d", "\ufe0e", "\ufe0f"}
+                if attached_mark or next_non_latin or next_symbol:
+                    index += 1
+                else:
+                    break
+            spans.append((begin, index))
+        else:
+            index += 1
+
+    if not spans:
+        return []
+    spans.sort()
+    merged: list[list[int]] = []
+    for begin, finish in spans:
+        if merged and begin <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], finish)
+        else:
+            merged.append([begin, finish])
+    return [(begin, finish) for begin, finish in merged]
+
+
 def translate_long_text(text: str, translator, language_code: str) -> str:
-    """Translate English chunks while preserving markup, entities, URLs, emoji and non-Latin source text."""
+    """Translate only ordinary text segments; never send protected source to Argos."""
     if not text.strip():
         return text
-    protected: list[str] = []
-    patterns = [
-        r"<!--[\s\S]*?-->",
-        r"<[^>]+>",
-        r"&(?:#[0-9]+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);",
-        r"https?://[^\s<>]+",
-        r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+",
-        r"[\u0980-\u09FF]+",
-        r"[\u0900-\u097F]+",
-        r"[\u0A00-\u0DFF]+",
-        r"[\u0E00-\u0EFF]+",
-        r"[\u1100-\u11FF\u3130-\u318F\uA960-\uA97F\uAC00-\uD7AF]+",
-        r"[\u3040-\u30FF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\u9FFF]+",
-        r"[\U0001F300-\U0001FAFF]",
-    ]
-    combined = re.compile("|".join(f"(?:{p})" for p in patterns))
-    def protect(match):
-        token = f" HOGPROTECTTOKEN{len(protected)}END "
-        protected.append(match.group(0))
-        return token
-    prepared = combined.sub(protect, text)
+
+    def translate_segment(segment: str) -> str:
+        if not segment.strip():
+            return segment
+        output: list[str] = []
+        for chunk in split_translation_chunks(segment):
+            if not chunk.strip():
+                output.append(chunk)
+                continue
+            translated = None
+            last_error = None
+            for attempt in range(3):
+                try:
+                    translated = translator.translate(chunk)
+                    if isinstance(translated, str) and translated.strip():
+                        break
+                    last_error = ValueError("Argos returned an empty translation")
+                except Exception as exc:
+                    last_error = exc
+                if attempt < 2:
+                    time.sleep(2 ** attempt)
+            if not isinstance(translated, str) or not translated.strip():
+                raise ValueError(
+                    f"Unsafe/empty translation for {language_code} after 3 attempts: "
+                    f"{chunk[:70]!r}; {last_error}"
+                )
+            output.append(translated)
+        return "".join(output)
+
+    spans = _protected_spans(text)
+    if not spans:
+        return translate_segment(text)
+
     output: list[str] = []
-    for chunk in split_translation_chunks(prepared):
-        if not chunk.strip() or re.fullmatch(r"\s+", chunk):
-            output.append(chunk)
-            continue
-        translated = None
-        last_error = None
-        for attempt in range(3):
-            try:
-                translated = translator.translate(chunk)
-                if isinstance(translated, str) and translated.strip():
-                    break
-                last_error = ValueError("Argos returned an empty translation")
-            except Exception as exc:
-                last_error = exc
-            if attempt < 2:
-                time.sleep(2 ** attempt)
-        if not isinstance(translated, str) or not translated.strip():
-            raise ValueError(f"Unsafe/empty translation for {language_code} after 3 attempts: {chunk[:70]!r}; {last_error}")
-        for index in range(len(protected)):
-            token = f"HOGPROTECTTOKEN{index}END"
-            if token in chunk and token not in translated:
-                raise ValueError(f"Argos altered protected source token {index} for {language_code}.")
-        output.append(translated)
+    cursor = 0
+    for begin, finish in spans:
+        if begin > cursor:
+            output.append(translate_segment(text[cursor:begin]))
+        # Protected content is appended byte-for-byte/codepoint-for-codepoint;
+        # it is never submitted to the translation engine.
+        output.append(text[begin:finish])
+        cursor = finish
+    if cursor < len(text):
+        output.append(translate_segment(text[cursor:]))
     result = "".join(output)
-    for index, original in enumerate(protected):
-        result = result.replace(f"HOGPROTECTTOKEN{index}END", original)
-    if re.search(r"HOGPROTECTTOKEN\d+END", result):
-        raise ValueError(f"Unrestored protected token in {language_code} output.")
+    if result == "":
+        raise ValueError(f"Empty reconstructed translation for {language_code}.")
     return result
 
 def translate_tree(value, translate):
