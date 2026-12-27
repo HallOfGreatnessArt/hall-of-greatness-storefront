@@ -54,7 +54,7 @@ def assign_path(target, path, value):
 
 def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
     """Split long copy at paragraph/sentence boundaries without losing whitespace."""
-    parts = re.split(r"(\\n\\s*\\n|\\n|(?<=[.!?。！？])\\s+)", text)
+    parts = re.split(r"(\n\s*\n|\n|(?<=[.!?。！？])\s+)", text)
     chunks: list[str] = []
     current = ""
     for part in parts:
@@ -64,7 +64,7 @@ def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
             chunks.append(current)
             current = ""
         if len(part) > limit:
-            for word in re.split(r"(\\s+)", part):
+            for word in re.split(r"(\s+)", part):
                 if len(current) + len(word) > limit and current:
                     chunks.append(current)
                     current = ""
@@ -81,7 +81,7 @@ def translate_long_text(text: str, translator, language_code: str) -> str:
     if not text.strip():
         return text
     protected: list[str] = []
-    token_pattern = re.compile(r"[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]+")
+    token_pattern = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+")
     def protect(match):
         token = f" HOGARABIC{len(protected)}TOKEN "
         protected.append(match.group(0))
@@ -89,7 +89,7 @@ def translate_long_text(text: str, translator, language_code: str) -> str:
     prepared = token_pattern.sub(protect, text)
     output: list[str] = []
     for chunk in split_translation_chunks(prepared):
-        if not chunk.strip() or re.fullmatch(r"\\s+", chunk):
+        if not chunk.strip() or re.fullmatch(r"\s+", chunk):
             output.append(chunk)
             continue
         translated = None
@@ -189,6 +189,26 @@ def main():
     # English text as if it were translated.
     ui_overrides = {
         "es": {"landingReaderValue": "VALOR PARA EL LECTOR"},
+        "de": {"landingMetaFormat": "Format"},
+        "fr": {"landingMetaStructure": "Structure", "landingMetaFormat": "Format"},
+        "hi": {"landingReaderValue": "पाठक के लिए मूल्य"},
+        "id": {
+            "landingDetails": "DETAIL PRODUK",
+            "landingSecureCheckout": "Pembayaran aman melalui Gumroad",
+            "landingMetaFormat": "Format",
+        },
+        "sv": {
+            "landingDetailPrinting": "Utskrift",
+            "landingMetaFormat": "Format",
+            "landingReaderValue": "LÄSVÄRDE",
+            "landingAudience": "AVSEDDA LÄSARE",
+        },
+        "tr": {
+            "landingBuy": "Satın al / indir",
+            "landingEditionHeading": "Baskı bilgileri",
+            "landingPackageHeading": "İçeriğe neler dahil",
+            "landingDetailStructure": "Kitap yapısı",
+        },
     }
     locale_overrides = ui_overrides.get(code, {})
     ui = {key: locale_overrides.get(key) or translate(value) for key, value in required_ui.items()}
