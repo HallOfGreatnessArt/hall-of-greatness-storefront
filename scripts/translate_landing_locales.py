@@ -77,16 +77,30 @@ def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
 
 
 def translate_long_text(text: str, translator, language_code: str) -> str:
-    """Translate smaller chunks, preserve embedded Arabic and retry transient model errors."""
+    """Translate English chunks while preserving markup, entities, URLs, emoji and non-Latin source text."""
     if not text.strip():
         return text
     protected: list[str] = []
-    token_pattern = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+")
+    patterns = [
+        r"<!--[\s\S]*?-->",
+        r"<[^>]+>",
+        r"&(?:#[0-9]+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);",
+        r"https?://[^\s<>]+",
+        r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+",
+        r"[\u0980-\u09FF]+",
+        r"[\u0900-\u097F]+",
+        r"[\u0A00-\u0DFF]+",
+        r"[\u0E00-\u0EFF]+",
+        r"[\u1100-\u11FF\u3130-\u318F\uA960-\uA97F\uAC00-\uD7AF]+",
+        r"[\u3040-\u30FF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\u9FFF]+",
+        r"[\u{1F300}-\u{1FAFF}]",
+    ]
+    combined = re.compile("|".join(f"(?:{p})" for p in patterns))
     def protect(match):
-        token = f" HOGARABIC{len(protected)}TOKEN "
+        token = f" HOGPROTECTTOKEN{len(protected)}END "
         protected.append(match.group(0))
         return token
-    prepared = token_pattern.sub(protect, text)
+    prepared = combined.sub(protect, text)
     output: list[str] = []
     for chunk in split_translation_chunks(prepared):
         if not chunk.strip() or re.fullmatch(r"\s+", chunk):
@@ -106,10 +120,16 @@ def translate_long_text(text: str, translator, language_code: str) -> str:
                 time.sleep(2 ** attempt)
         if not isinstance(translated, str) or not translated.strip():
             raise ValueError(f"Unsafe/empty translation for {language_code} after 3 attempts: {chunk[:70]!r}; {last_error}")
+        for index in range(len(protected)):
+            token = f"HOGPROTECTTOKEN{index}END"
+            if token in chunk and token not in translated:
+                raise ValueError(f"Argos altered protected source token {index} for {language_code}.")
         output.append(translated)
     result = "".join(output)
     for index, original in enumerate(protected):
-        result = result.replace(f"HOGARABIC{index}TOKEN", original)
+        result = result.replace(f"HOGPROTECTTOKEN{index}END", original)
+    if re.search(r"HOGPROTECTTOKEN\d+END", result):
+        raise ValueError(f"Unrestored protected token in {language_code} output.")
     return result
 
 def translate_tree(value, translate):
