@@ -149,7 +149,7 @@ def _has_latin_letters(text: str) -> bool:
 
 def _is_unchanged_text(source: str, translated: str) -> bool:
     """Detect copy that is identical apart from whitespace/case differences."""
-    normalize = lambda value: re.sub(r"\\s+", " ", value).strip().casefold()
+    normalize = lambda value: re.sub(r"\s+", " ", value).strip().casefold()
     return normalize(source) == normalize(translated)
 
 
