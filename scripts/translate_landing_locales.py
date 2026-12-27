@@ -189,13 +189,10 @@ def main():
     # English text as if it were translated.
     ui_overrides = {
         "es": {"landingReaderValue": "VALOR PARA EL LECTOR"},
-        "de": {"landingMetaFormat": "Format"},
-        "fr": {"landingMetaStructure": "Structure", "landingMetaFormat": "Format"},
         "hi": {"landingReaderValue": "पाठक के लिए मूल्य"},
         "id": {
             "landingDetails": "DETAIL PRODUK",
             "landingSecureCheckout": "Pembayaran aman melalui Gumroad",
-            "landingMetaFormat": "Format",
         },
         "sv": {
             "landingDetailPrinting": "Utskrift",
@@ -212,7 +209,18 @@ def main():
     }
     locale_overrides = ui_overrides.get(code, {})
     ui = {key: locale_overrides.get(key) or translate(value) for key, value in required_ui.items()}
-    bad_ui = [key for key, value in ui.items() if value.strip() == required_ui[key].strip()]
+    # A few short international cognates are legitimately identical across
+    # languages; exempt only those verified labels from the unchanged-text gate.
+    accepted_cognates = {
+        "de": {"landingMetaFormat"},
+        "fr": {"landingMetaFormat", "landingMetaStructure"},
+        "id": {"landingMetaFormat"},
+        "sv": {"landingMetaFormat"},
+    }.get(code, set())
+    bad_ui = [
+        key for key, value in ui.items()
+        if value.strip() == required_ui[key].strip() and key not in accepted_cognates
+    ]
     if bad_ui:
         raise SystemExit(f"Untranslated UI strings detected: {bad_ui[:8]}")
 
