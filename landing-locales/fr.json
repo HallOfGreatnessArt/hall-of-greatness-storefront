@@ -1,0 +1,1223 @@
+{
+  "_locale_code": "fr",
+  "_translation_engine": "Argos Translate (open-source, offline model)",
+  "_translation_status": "machine-generated-unreviewed",
+  "_ui_reviewed": false,
+  "_ui_translation_status": "machine-generated-unreviewed",
+  "_ui_source_hash": "acf484a37f28e9db88f8982e147a23a1181a687be3ba72b7c09e57763d225d8f",
+  "ui": {
+    "landingLanguage": "Choisir la langue",
+    "landingBuy": "Acheter / télécharger",
+    "landingDelivery": "Livraison numérique instantanée après achat. Consultez les détails du produit avant la commande.",
+    "landingStory": "L'histoire",
+    "landingStoryHeading": "L'histoire derrière ce travail",
+    "landingDetails": "DÉTAILS DU PRODUIT",
+    "landingDetailsHeading": "Ce qui est inclus et que savoir",
+    "landingRelated": "EXPLORER PLUS",
+    "landingRelatedHeading": "En savoir plus sur HALL OF GREATNESS",
+    "landingPurchase": "Faites-le à vous.",
+    "landingPurchaseHeading": "Apportez ce travail dans votre monde.",
+    "landingReadMore": "Lire l'histoire complète",
+    "landingSecureCheckout": "Paiement sécurisé par Gumroad",
+    "landingDigitalOnly": "Produit numérique uniquement · Aucun article physique ne sera expédié",
+    "landingDetailProductType": "Type de produit",
+    "landingDetailDelivery": "Livraison numérique",
+    "landingDetailPhysical": "Objet physique",
+    "landingDetailPrinting": "Impression",
+    "landingDetailUsage": "Utilisation et licence",
+    "landingDetailFiles": "Fichiers inclus",
+    "landingDetailCollection": "Sommaire",
+    "landingMetaAuthor": "Auteur",
+    "landingMetaPublisher": "Éditeur",
+    "landingMetaLanguage": "Langue du livre",
+    "landingMetaStructure": "Structure",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Livraison",
+    "landingReaderValue": "VALEUR DU LECTEUR",
+    "landingReaderValueHeading": "Ce que vous gagnerez à lire",
+    "landingAudience": "LECTEURS INTENDUS",
+    "landingAudienceHeading": "Pour qui est ce livre ?",
+    "landingEdition": "ÉDITION ET LIVRAISON",
+    "landingEditionHeading": "Informations sur l'édition",
+    "landingPackage": "VOTRE TÉLÉCHARGER",
+    "landingPackageHeading": "Ce qui est inclus",
+    "landingCollection": "LA COLLECTE",
+    "landingCollectionHeading": "Explorez la collection complète",
+    "landingContinue": "Poursuivez votre lecture",
+    "landingTrust": "Paiement sécurisé par Gumroad · Livraison numérique",
+    "landingDetailStructure": "Structure du livre"
+  },
+  "products": {
+    "oubirh": {
+      "summary": "Six œuvres digitales raffinées alliant accents dorés, formes paisibles, abstraction élégante et harmonie visuelle.",
+      "full_description": "L'ART DE L'ÉLÉGANCE ET DE LA SÉRÉNITÉ\n\nSix œuvres de beauté intemporelle.\n\nUne collection raffinée d'œuvres numériques réunissant des formes gracieuses, de l'or lumineux, des sujets contemplatifs et des compositions abstraites élégantes.\n\nLES SIX ARTS\n\nL'art de la paix intérieure\n\nLe Veil d'Or de la Sérénité\n\nAUTRE\n\nSérénité\n\nL'Art du Stillness\n\nLe gaz d'or\n\nOÙ DÉPLACER\n\nConçu pour compléter les chambres, les salons, les bureaux, les hôtels de charme, les coins lecture et les intérieurs contemporains sophistiqués.\n\nCOLLECTE D'ART NUMÉRIQUE\n\nEnsemble numérique offrant un accès à six œuvres d'art distinctes. Téléchargez les fichiers inclus via Gumroad et vérifiez les spécifications des fichiers et les termes d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié. Les couleurs imprimées peuvent varier de l'écran.\n\nChoisissez l'élégance. Embrassez la sérénité. Redéfinissez votre espace.\n\nHALL OF GREATness — Élever des espaces par l'art.\n\nDEUTSCH\n\nL'ART D'ÉLEGANCE & SÉRÉNITÉ vereint sechs digitale Kunstwerke mit golden Akzenten, ruhige Formen, plus élégant Abstraktion und visualer Harmonie. Ein digitales Kunstpaket mit sechs séparés Werken.\n\nSuchbegriffe: élégant Wandkunst, doré Kunstdrucke, abstrakte Kunst, moderne Wohnkultur.\n\nहिन्दी\n\nL'ART DE L'ELÉGANCE ET DE LA SÉRÉNITÉ छह डिजिटल कलाकृतियों का संग्रह है , जिसमें सुनहरे रंग , शांत आकृतियाँ , सुंदर अमूर्त डिज़ाइन और दृश्य दृश्य संतुलनशामिल हैं।\n\nखोज शब्द : सुरुचिपूर्ण वॉल आर्ट , गोल्डन आर्ट प्रिंट , अमूर्त कला , आधुनिक घर सजावट।\n\nবাংলা\n\nL'ART DE L'ÉLÉGANCE ET DE LA SÉRÉNITÉ ছয়টি ডিজিটাল শিল্পকর্মের সংগ্রহ , যেখানে সোনালি আভা , শান্ত রূপ , মার্জিত বিমূর্ত নকশা এবং দৃশ্যগত সামঞ্জস্য সামঞ্জস্য রয়েছে।\n\nঅনুসন্ধান শব্দ : মার্জিত দেয়াল শিল্প , সোনালি আর্ট প্রিন্ট , বিমূর্ত শিল্প , আধুনিক ঘর সাজানো ।",
+      "category": "Recouvrement",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "physical_item": "Aucune impression physique ou cadre ne sera expédié",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Veuillez suivre les conditions d'utilisation incluses avec le téléchargement"
+      },
+      "title": "THE ART OF ELEGANCE & SERENITY",
+      "_source_hash": "3dab0fdd299464465df1cebc222c510b28c13a9f985a32487d7809b70448018c",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "wdtvt": {
+      "summary": "Dix œuvres numériques explorant la compassion, la résilience, la connexion humaine et l'espoir – une collection significative pour les espaces réfléchis.",
+      "full_description": "LA LÉGALITÉ HUMANITAIRE\n\nDix Oeuvres. Un Message Universel.\n\nUne collection de dix œuvres numériques originales célébrant la compassion, la dignité, la résilience, l'amour et les liens qui relient l'humanité à travers les générations et les frontières.\n\nLES DIX ARTS\n\nDernier cri de la Terre\n\nUn escalier des mains\n\nLe fil d'or de l'humanité\n\nLa main qui tient demain\n\nUn lien au-delà des mots\n\nL'héritage des générations\n\nLa lumière que nous nous laissons\n\nUn refuge d'amour\n\nRacines de tendresse\n\nL'arbre qui a refusé de mourir\n\nOÙ DÉPLACER\n\nCréer un mur de galerie coordonné ou afficher des œuvres individuelles dans les salons, bureaux, studios, hôtels, espaces éducatifs et intérieurs culturels.\n\nCOLLECTE D'ART NUMÉRIQUE\n\nEnsemble numérique offrant un accès à dix œuvres d'art distinctes.Téléchargez les fichiers inclus via Gumroad et examinez les spécifications et les conditions d'utilisation des fichiers avant d'imprimer. Aucune impression physique ou cadre ne sera expédié. Les couleurs imprimées peuvent varier de l'écran.\n\nApportez l'héritage de l'humanité dans votre espace.\n\nHALL OF GREATness — Art qui parle à l'humanité.\n\nDEUTSCH\n\nLA LÉGALITÉ HUMAINE umfasst zehn digitale Kunstwerke über Mitgefühl, Würde, Widerstandskraft, menschliche Verbundenheit und Hoffnung. Eine digitale Sammlung mit zehn séparé Werken zum Herunterladen.\n\nTelbegriffe: Kunst über Menschlichkeit, inspirierende Wandkunst, Mitgefühl, Hoffnung, digitale Kunstsammlung.\n\nहिन्दी\n\nLA LÉGACIE HUMAINE दस डिजिटल कलाकृतियों का संग्रह है , जो करुणा , गरिमा , संघर्ष से उबरने की शक्ति , मानवीय जुड़ाव औरआशा को दर्शाता है।\n\nखोज शब्द : मानवता पर कला , प्रेरणादायक वॉल आर्ट , करुणा , आशा , डिजिटल कला संग्रह।\n\nবাংলা\n\nLA LÉGACIE HUMAINE দশটি ডিজিটাল শিল্পকর্মের সংগ্রহ , যেখানে সহমর্মিতা , মর্যাদা , ঘুরে দাঁড়ানোর শক্তি , মানবিক সংযোগ এবং আশার কথা তুলে ধরাহয়েছে ।\n\nঅনুসন্ধান শব্দ : মানবতার শিল্প , অনুপ্রেরণামূলক দেয়াল শিল্প , সহমর্মিতা , আশা , ডিজিটাল শিল্প সংগ্রহ ।",
+      "category": "Recouvrement",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "physical_item": "Aucune impression physique ou cadre ne sera expédié",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Veuillez suivre les conditions d'utilisation incluses avec le téléchargement"
+      },
+      "title": "THE HUMANITY LEGACY",
+      "_source_hash": "d93397fe1212c93b72ee2ab08ac5bfff185ae41a8888e43642012a52d7891014",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEARTOFSTILLNESS": {
+      "summary": "Une œuvre numérique contemplative célébrant le calme, l'équilibre et la beauté réparatrice du calme. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "L'ART DE LA COMPÉTENCE\n\nUne œuvre numérique contemplative célébrant le calme, l'équilibre et la beauté réparatrice du calme.\n\nCréée pour ceux qui apprécient l'expression visuelle réfléchie, cette œuvre numérique imprimable apporte son atmosphère distinctive dans votre maison, bureau, studio ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nDonnez à votre espace une histoire visuelle digne de vivre avec.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nL'ART DE STILLNESS est une œuvre numérique pour des intérieurs contemporains réfléchis. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nआधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति। इसे डाउनलोड करके प्रिंट किया जा सकताहै ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nL'ART DE LA STILLENCE আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনো ভৌত পণ্যপাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans L'ART D'ÉLEGANCE & SÉRÉNITÉ . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE ART OF STILLNESS",
+      "_source_hash": "3d5bcd0534a6b58bebf568af0f01491608b2bbad5e471594f3025d58ce140496",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "GEOMETRYOFELEGANCE": {
+      "summary": "Une œuvre numérique raffinée qui explore l'équilibre géométrique, la structure gracieuse et la beauté de la forme élégante. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "GÉOMÉTRIE D'ELÉGANCE\n\nUne œuvre numérique raffinée qui explore l'équilibre géométrique, la structure gracieuse et la beauté de la forme élégante.\n\nCréée pour ceux qui apprécient l'expression visuelle réfléchie, cette œuvre numérique imprimable apporte son atmosphère distinctive dans votre maison, bureau, studio ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nDonnez à votre espace une histoire visuelle digne de vivre avec.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nGEOMETRY OF ELEGANCE ist ein œuvre numérique inspirée par l'élégance, les formes raffinées et le luxe serein. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nSuchbegriffe: élégant Wandkunst, luxe Kunstdrucke, moderne Dekoration.\n\nहिन्दी\n\nGEOMETRY OF ELEGANCE सुरुचिपूर्ण रूपों और शांत विलासिता से प्रेरित डिजिटल कलाकृति। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nGEOMETRY OF ELEGANCE মার্জিত রূপ ও শান্ত বিলাসিতার ভাবনা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans GLOBAL ART & IMAGINATION . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "GEOMETRY OF ELEGANCE",
+      "_source_hash": "2457d26ea8d65c94b20af4d97ebaec5699f4cf6fb9095dfce3b37ce1c5a16f71",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "CITIESOFTOMORROW": {
+      "summary": "Une œuvre d'art numérique visionnaire imaginant de futures villes où l'innovation, l'architecture et l'imagination humaine se rencontrent. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "VILLES DE TOMORROW\n\nUne œuvre d'art numérique visionnaire imaginant de futures villes où l'innovation, l'architecture et l'imagination humaine se rencontrent.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nVILLES DE TOMORROW Où l'innovation rencontre l'imagination et l'art numérique pour des intérieurs contemporains réfléchis. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nVILLES DE TOMORROW Où l'innovation rencontre l'imagination आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति। इसे डाउनलोड करके प्रिंट किया जासकता है ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nVILLES DE TOMORROW Où l'innovation rencontre l'imagination আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনো ভৌতপণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans GLOBAL ART & IMAGINATION . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Mondial",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "CITIES OF TOMORROW Where Innovation Meets Imagination",
+      "_source_hash": "18608cd91b34dc7328fba1a039a17239efbbd68d677feb1e07e66e7a5a937397",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "NATURESMAJESTY": {
+      "summary": "Une œuvre numérique célébrant la beauté intemporelle, l'échelle et la puissance tranquille du monde naturel. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "MAJESTÉ DE LA NATURE\n\nUne œuvre numérique célébrant la beauté intemporelle, l'échelle et la puissance tranquille du monde naturel.\n\nCréée pour ceux qui apprécient l'expression visuelle réfléchie, cette œuvre numérique imprimable apporte son atmosphère distinctive dans votre maison, bureau, studio ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nDonnez à votre espace une histoire visuelle digne de vivre avec.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nMAJESTÉ DE LA NATURE La beauté intemporelle de la nature est une œuvre numérique inspirée de la nature, de la croissance et de la beauté du monde naturel. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nNaturkunst, Botanische Wandkunst, Natur Kunstdruck.\n\nहिन्दी\n\nMAJESTÉ DE LA NATURE La beauté intemporelle de la nature प्रकृति , विकास और प्राकृतिक दुनिया की सुंदरता से प्रेरित डिजिटल कला। डाउनलोड करके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nMAJESTÉ DE LA NATURE La beauté intemporelle de la nature প্রকৃতি , বিকাশ এবং প্রাকৃতিক জগতের সৌন্দর্য থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans GLOBAL ART & IMAGINATION . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Mondial",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "NATURE'S MAJESTY The Timeless Beauty of Nature",
+      "_source_hash": "0d165a9a30ea7499e7ea2ba5a1986893ce4d269cf13d0f8b3dfadaab40f04a72",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "SILENTHORIZONS": {
+      "summary": "SILENT HORIZONS comprend un paquet d'acheteurs ZIP, un guide d'impression PDF et un fichier texte START HERE. Le nom de fichier ZIP se réfère à \"The SILENT HEROES\" ; confirmer l'identité de l'œuvre en utilisant START HERE et le contenu du paquet. Vérifiez les dimensions fournies avant l'impression. Téléchargement numérique seulement; aucune impression physique ou cadre n'est expédié.",
+      "full_description": "HORIZONS SILENTS\n\nLa beauté du Stillness\n\nOù la nature et l'âme trouvent la paix\n\nApportez la beauté époustouflante de la nature dans votre environnement avec Silent Horizons, un paysage enchanteur inspiré par l'harmonie paisible des montagnes, de l'eau et de la lumière dorée du matin.\n\nCette composition captivante capture un magnifique lac de montagne au lever du soleil, où les pics enneigés s'élèvent au-dessus de couches délicates de brouillard dérivant, tandis que les premiers rayons dorés du soleil illuminent l'horizon.\n\nUn arbre à feuilles persistantes magnifiquement sculpté se tient gracieusement parmi les rochers naturels et le feuillage vibrant, créant un point focal frappant contre le majestueux paysage de montagne.Ci-dessous, le lac cristallin reflète le soleil chaud, mélangeant des nuances de turquoise, d'émeraude profonde et d'or brillant en un chef-d'œuvre naturel envoûtant.\n\nChaque détail évoque un sentiment de tranquillité, de renouveau et de connexion avec le monde naturel.\n\nPlus qu'une impression de paysage, Silent Horizons est une évasion visuelle, un rappel pour ralentir, respirer profondément et apprécier la beauté extraordinaire du moment présent.\n\nPourquoi tu aimeras cette pièce\n\nÉlégance inspirée de la nature : Une combinaison à couper le souffle de montagnes, d'eau, de forêts et de soleil.\n\nAtmospheric Beauty: La brume douce du matin et la lumière dorée radieuse créent une profondeur remarquable.\n\nCouleurs harmonieuses : riche turquoise, vert émeraude, or chaud et tons naturels terreux.\n\nAppel intemporel : Un paysage sophistiqué qui complète les intérieurs contemporains et classiques.\n\nConnexion émotionnelle : Inspire la paix, l'équilibre, l'optimisme et une appréciation renouvelée de la nature.\n\n🏡 POUR\n\nSalons et chambres à coucher paisibles intérieurs.\n\nHôtels de luxe et stations de montagne.\n\nCentres de bien-être, spas et espaces de détente.\n\nBureaux de direction et zones d'accueil professionnelles.\n\nCafés, restaurants et boutiques d'accueil.\n\nMaisons de vacances et intérieurs d'inspiration naturelle.\n\nUn cadeau réfléchi pour les amoureux de la nature et du paysage.\n\nCE QUE VOTRE GUMROAD TÉLÉCHARGE\n\nL'EMBALLAGE SILENT HEROES BUYER PACKAGE (ZIP)\n\nImprimer  et Télécharger Guide (PDF)\n\nHÈRE DE START (TXT)\n\nClarification du nom de fichier : Le nom de fichier ZIP se réfère à -L'HÉROS SILENT, alors que ce produit est intitulé -L'HORIZONS SILENT. Veuillez inspecter START HERE et le contenu ZIP pour confirmer l'identité de l'œuvre avant d'imprimer.\n\nINFORMATIONS\n\nLa liste actuelle n'établit pas les dimensions du pixel de l'oeuvre ni un ensemble vérifié de tailles d'impression.Vérifiez le fichier d'oeuvres d'art et le guide inclus avant de commander une impression. Demandez à votre fournisseur d'impression d'examiner le dossier et une preuve. Aucune impression physique ou cadre ne sera expédié.\n\nLICENCE\n\nSuivez la licence incluse dans le paquet téléchargé. Ne revendez, redistribuez ou partagez les fichiers que si cette licence le permet expressément.\n\nLaissez le lever de soleil doré, les eaux paisibles et les montagnes majestueuses transformer vos murs en une fenêtre de sérénité.\n\nSILENT HORIZONS — Découvrez l'art du Stillness.\n\nART IMPRIMER ET DÉTAILS DE RECHERCHE\n\nDécouvrez ce SILENT HORIZONS . impression d'art numérique pour l'art mural imprimable, décoration maison distinctive, et intérieurs conçus avec soin.Une œuvre téléchargeable pour l'affichage personnel, avec des options d'impression choisies pour convenir au fichier fourni et à votre espace.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez les fichiers clients numériques joints à cette liste via Gumroad. Examiner les spécifications du fichier fourni et la licence avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nChoisissez Télécharger pour apporter l'histoire de cette œuvre dans votre espace.\n\nDEUTSCH\n\nSILENT HORIZONS est une œuvre numérique pour des intérieurs contemporains réfléchis. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nSILENT HORIZONS आधुनिक और विचारशील स्थानों के लिए बनाई गई डिजिटल कलाकृति। इसे डाउनलोड करके प्रिंट किया जा सकता सकता है; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nSILENT HORIZONS আধুনিক ও রুচিশীল পরিবেশের জন্য তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনো ভৌত পণ্যপাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nTÉLÉCHARGEMENT IMPORTANT ET DÉTAILS D'IMPORTATION\n\nVotre téléchargement Gumroad liste actuellement trois fichiers : THE SILENT HEROES BUYER PACKAGE (ZIP) , Printing and Download Guide (PDF) , et START HERE (TXT) . Le nom de fichier ZIP contient le nom de \"LE SILENT HEROES\", alors que ce produit est intitulé \"LE SILENT HORIZONS\". Veuillez ouvrir START HERE et examiner attentivement le contenu de l'emballage pour confirmer le fichier d'art avant d'imprimer.\n\nAucune dimension d'impression spécifique n'est garantie par la liste des produits. Vérifiez les dimensions réelles du pixel et le guide d'impression inclus avant de sélectionner une taille d'impression. Demandez à votre fournisseur d'impression d'examiner d'abord le dossier et une preuve. Aucune impression physique ou cadre ne sera expédié.\n\nUtilisez l'œuvre uniquement conformément à la licence incluse dans votre achat.Ne revendez, redistribuez ou partagez les fichiers numériques que si la licence incluse le permet expressément.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "included_files": "Paquet client ZIP + guide d'impression PDF + START HERE TXT",
+        "package_filename_note": "Le nom de fichier ZIP se réfère à \"The SILENT HEROES\" ; vérifier l'identité de l'œuvre en START HERE et le contenu du paquet",
+        "printing": "Vérifiez les dimensions fournies avant de choisir une taille d'impression",
+        "physical_item": "Aucune impression physique ou cadre ne sera expédié",
+        "usage": "Suivez les termes de licence inclus avec le téléchargement"
+      },
+      "title": "SILENT HORIZONS",
+      "_source_hash": "2d4af764b78c2f8bdfe7bfac3023e751432a07c9b46e61bb47434e2909c544f0",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "GOLDENFLOW": {
+      "summary": "Une œuvre abstraite inspirée du marbre en charbon de bois, ivoire, crème et or lumineux. Comprend un paquet d'œuvres d'art ZIP numérique, un guide d'impression PDF séparé et un fichier START HERE. Téléchargement numérique seulement; licence d'utilisation personnelle.",
+      "full_description": "HALL OF GREATness · ART & DECOR\n\nFLUX D'OR\n\nL'art du luxe intemporel\n\nLà où l'élégance déborde les frontières.\n\nApportez un sens raffiné du mouvement et du luxe calme à votre espace avec GOLDEN FLOW , une œuvre abstraite contemporaine inspirée par la beauté naturelle du marbre et l'éclat durable de l'or.\n\nLes formes fluides de charbon noir, ivoire doux et crème chaude rencontrent des veines dorées lumineuses.Le contraste de l'obscurité et de la lumière crée profondeur, fluidité et harmonie visuelle sans accaparer la pièce.\n\nL'ARTORQUE\n\nGOLDEN FLOW est conçu pour les intérieurs qui valorisent l'équilibre, le caractère et la sophistication sous-estimée. Sa palette riche et sobre complète à la fois les espaces minimalistes modernes et les décors plus luxueux.\n\nPOURQUOI IL EST\n\nMouvement inspiré par le marbre : Les formes fluides organiques créent un sens distinctif de la profondeur.\n\nÉlégants accents dorés : Les détails dorés ajoutent chaleur et raffinement visuel.\n\nPalette intemporelle : Le charbon de bois, l'ivoire, la crème et l'or travaillent magnifiquement sur une gamme d'intérieurs.\n\nPrésence polyvalente : Un accent considéré pour les espaces contemporains et d'inspiration classique.\n\nOÙ IL SOIT\n\nSalons et chambres\n\nBureaux administratifs et zones d'accueil\n\nHôtels et intérieurs d'accueil\n\nRestaurants, cafés et salons\n\nProjets de design d'intérieur et espaces de style réfléchi\n\nCe que vous recevrez\n\nVotre achat est un téléchargement numérique. Le paquet client actuel comprend:\n\nUn paquet ZIP contenant les fichiers d'œuvres numériques\n\nUn guide d'impression et de calibrage PDF séparé\n\nUn fichier texte START HERE avec téléchargement et utilisation des conseils\n\nINFORMATIONS\n\nOrientation artistique: 2:3 portrait.\n\nDimensions d'impression indiquées:\n\n4 × 6 pouces\n\n8 × 12 pouces\n\n12 × 18 pouces\n\n16 × 24 pouces\n\n20 × 30 pouces\n\nVeuillez consulter les fichiers fournis et le guide d'impression avant de choisir une taille d'impression. Pour obtenir de meilleurs résultats, utilisez un service d'impression de bonne réputation et un papier mat, satiné ou fin. La qualité réelle de sortie dépend du fichier, de l'imprimante et du papier fournis.\n\nIMPORTANT DE SAVOIR\n\nC'est un produit numérique. Aucune impression physique ou cadre ne sera expédié.\n\nLes couleurs peuvent varier légèrement entre les écrans, les imprimantes et les types de papier.\n\nLa licence incluse est pour un usage personnel et non commercial.\n\nL'affichage commercial dans les hôtels, les bureaux, les cafés, les restaurants ou autres lieux commerciaux nécessite une licence commerciale appropriée.\n\nLes fichiers numériques ne peuvent pas être revendus, redistribués ou partagés.\n\nFAIRE DE L'ESPACE POUR L'ART TEMPORAIRE\n\nLaissez les formes fluides, les accents d'or chaud et le contraste équilibré de GOLDEN FLOW apporter une touche de finition distinctive à vos murs.\n\nFLUX D'OR — Une déclaration d'élégance. Une célébration de l'art.\n\nHALL DE GRANDS\n\nDécouvrez l'art. Inspirez les espaces. Faites des murs magnifiques.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Image imprimable numérique",
+        "print_ratio": "Portrait 2:3",
+        "listed_print_sizes": "4 × 6, 8 × 12, 12 × 18, 16 × 24 et 20 × 30 pouces",
+        "included_guide": "Guide PDF d'impression et de calibrage",
+        "usage": "Licence d'utilisation personnelle; l'affichage commercial nécessite une licence commerciale appropriée",
+        "delivery": "Téléchargement numérique instantané via Gumroad",
+        "physical_shipment": "Aucune impression physique ou cadre ne sera expédié"
+      },
+      "title": "GOLDEN FLOW The Art of Timeless Luxury",
+      "_source_hash": "2392e02504784b023dc733c2ae136f9c9c4fb2f90a0d8c27e20d034731ed5230",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "AShelterofLove": {
+      "summary": "Une tendre œuvre numérique célébrant l'amour comme un lieu de sécurité, de compassion, de chaleur et d'appartenance. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "UN RISQUE D'AMOUR\n\nUne tendre œuvre numérique célébrant l'amour comme un lieu de sécurité, de compassion, de chaleur et d'appartenance.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nA Shelter of Love ist ein digitales Kunstwerk über Liebe, Nähe und die Wärme menschlicher oder tierischer Verbundenheit. Téléchargement numérique; kein physischer Artikel wird versendet.\n\nComme Kunst über Liebe, Verbundenheit, bedeutungsvolle Wanddekoration.\n\nहिन्दी\n\nA Shelter of Love प्रेम , अपनत्व और गहरे संबंधों पर आधारित डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें ; कोई भौतिक वस्तुनहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nA Shelter of Love ভালোবাসা , আপনত্ব এবং গভীর সম্পর্কের ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nDÉCOUVREZ LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est également disponible dans le cadre de THE HUMANITY LEGACY . Explorez la collection complète pour une expérience visuelle plus large.",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "A Shelter of Love ♥",
+      "_source_hash": "66bde15abce5183fc242da62f6a3639bb7ffdd4fea2bc6678effe030de66b7d3",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "etqsav": {
+      "summary": "Une œuvre digitale de rêve inspirée par la beauté céleste, l'émerveillement éclairé par la lune et un jardin imaginaire au-delà de l'ordinaire. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA GARDE CÉLESTIQUE\n\nUne œuvre digitale de rêve inspirée par la beauté céleste, l'émerveillement éclairé par la lune et un jardin imaginaire au-delà de l'ordinaire.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nLe Jardin Céleste – Une Danse Sous la Lune ist ein digitales Kunstwerk, inspiriert von kosmischer Schönheit, Sternen und der Weite des Universums. Téléchargement numérique; kein physischer Artikel wird versendet.\n\nTelbegriffe: Weltraumkunst, kosmische Wandkunst, Galaxie Kunstdruck.\n\nहिन्दी\n\nLe jardin céleste – une danse sous la lune ब्रह्मांड , तारों और आकाशीय सुंदरता से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nLe jardin céleste – une danse sous la lune মহাবিশ্ব , নক্ষত্র এবং মহাজাগতিক সৌন্দর্য থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans GLOBAL ART & IMAGINATION . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "The Celestial Garden – A Dance Beneath the Moon",
+      "_source_hash": "ff627cc793ac33e75d278c1c264822566755b30595e60cb8abc6bd07e5709416",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "TheGoldenVeilofSerenity": {
+      "summary": "Une œuvre d'art numérique élégante combinant raffinement doré avec un sentiment de calme, d'équilibre et de beauté tranquille. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE VEIL D'OR DE LA SÉRÉNITÉ\n\nUne œuvre d'art numérique élégante combinant raffinement doré avec un sentiment de calme, d'équilibre et de beauté tranquille.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nLE VEIL GOLDEN DE LA SÉRÉNITÉ ist ein digitales Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. Téléchargement numérique; kein physischer Artikel wird versendet.\n\nSuchbegriffe: élégant Wandkunst, golde Kunstdrucke, ruhige Wohndekoration.\n\nहिन्दी\n\nLE VEIL DE SÉRÉNITÉ सुंदरता , शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nLE VÊTEMENT DE SÉRÉNITÉ সৌন্দর্য , প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans L'ART D'ÉLEGANCE & SÉRÉNITÉ . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE GOLDEN VEIL OF SERENITY",
+      "_source_hash": "a5f1963aeb1dfebc03f0ccb13f729b66b1a802584c0862d2958363458d1b993d",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEGOLDENTHREADOFHUMANITY": {
+      "summary": "Une collection numérique symbolique d'art mural célébrant l'unité, la compassion et l'humanité partagée. Comprend 19 mises en page d'impression JPEG organisées dans cinq familles de tailles, l'oeuvre originale et un guide d'impression et d'utilisation personnelle de l'acheteur. Téléchargement numérique instantané; aucun objet physique expédié.",
+      "full_description": "LA THÈME D'OR DE L'HUMANITÉ\n\nUne œuvre numérique symbolique qui célèbre les liens, la compassion et la dignité commune qui nous unissent tous.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre imprimable apporte une déclaration visuelle réfléchie aux salons, chambres, coins lecture, studios, bureaux et intérieurs soigneusement conçus.\n\nVOTRE EMBALLAGE DIGITAL ÉLEVÉ\n\nVotre téléchargement comprend 19 fichiers d'impression RGB JPEG organisés dans cinq familles de formats, l'œuvre originale fournie et un guide d'achat PDF avec des instructions d'impression et une licence d'utilisation personnelle.\n\nRapport 2:3: 4×6, 6×9, 8×12, 12×18, 16×24, 20×30, 24×36 en\n\nRapport 3:4: 6×8, 9×12, 12×16, 18×24 en\n\nTaux 4:5: 4×5, 8×10, 16×20 en\n\nFormat 11:14: 11×14 en\n\nSérie A ISO: A4, A3, A2, A1\n\nLa composition complète est conservée. Pour les formats autres que le rapport initial 2:3, l'œuvre est centrée sur une toile de charbon de bois de sorte qu'aucune partie de la composition n'est intentionnellement cultivée ou étirée.\n\nPRINT IMPORTANT ET NOTE DE RÉSOLUTION\n\nL'oeuvre originale fournie est de 1024 × 1536 pixels. Les 19 mises en page imprimées sont des toiles de sortie rééchantillonnées marquées à 300 DPI.Le rééchantillonnage modifie les dimensions de sortie et les métadonnées d'impression; il ne crée pas d'autres détails d'image originaux ou natifs 300-DPI. Les dimensions d'impression plus petites fourniront généralement des résultats apparents plus nets; les impressions grand format peuvent sembler plus douces à distance de vision rapprochée. Veuillez consulter le guide inclus et demander une preuve à votre fournisseur d'impression avant de commander un gros imprimé.\n\nCe que vous recevrez\n\n19 tirages JPEG organisés par famille de tailles.\n\nL'œuvre originale fournie 1024 × 1536 pixels.\n\nUn guide de l'acheteur en format PDF avec la liste des tailles, le guide d'impression, la divulgation de la résolution source et la licence d'utilisation personnelle.\n\nUn manifeste de fichier et un fichier de \"Read Me First\".\n\nUTILISATION PERSONNELLE ET LIVRAISON\n\nCeci est un téléchargement numérique instantané. Aucun imprimé physique, cadre ou accessoires ne sera expédié.Votre achat accorde une licence d'utilisation personnelle et non commerciale telle que détaillée dans le PDF inclus. Vous pouvez imprimer des copies pour vos propres espaces personnels et donner une impression physique comme cadeau personnel. Vous ne pouvez pas revendre, partager, redistribuer, sous-licencer, ou rendre les fichiers numériques accessibles à d'autres, ou les utiliser commercialement sans autorisation écrite séparée.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nLA THÈME OBLIGATOIRE DE L'HUMANITÉ ist ein digitales Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik.Téléchargement numérique; kein physischer Artikel wird versendet.\n\nSuchbegriffe: élégant Wandkunst, golde Kunstdrucke, ruhige Wohndekoration.\n\nहिन्दी\n\nLA CROISSANCE DE L'HUMANITÉ सुंदरता, शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nL'সৌন্দর্য , প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nDÉCOUVREZ LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est également disponible dans le cadre de THE HUMANITY LEGACY . Explorez la collection complète pour une expérience visuelle plus large.",
+      "category": "Humanité",
+      "product_details": {
+        "package": "19 RGB Mises en page d'impression JPEG + création originale + PDF guide acheteur",
+        "print_formats": "2:3, 3:4, 4:5, 11:14, et la série A ISO",
+        "source_resolution": "Oeuvre originale: 1024 × 1536 pixels",
+        "print_metadata": "Mises en page des sorties marquées à 300 DPI; le rééchantillonnage n'ajoute pas de détail original",
+        "delivery": "Téléchargement instantané de ZIP numérique",
+        "license": "Usage personnel et non commercial; termes complets en PDF inclus",
+        "physical_item": "Aucune impression physique ou cadre expédié"
+      },
+      "title": "THE GOLDEN THREAD OF HUMANITY",
+      "_source_hash": "26b8e082910ddc5043f68cb94a4a1759c6edf3e2d1d95094b494dc5ce8881095",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "AURELLE": {
+      "summary": "Une œuvre numérique élégante créée pour apporter un sens raffiné de la beauté, de la grâce et de la sophistication dorée à un espace. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "AUTRE\n\nUne œuvre numérique élégante créée pour apporter un sens raffiné de la beauté, de la grâce et de la sophistication dorée à un espace.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nAURELLE ist ein digitales Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. Téléchargement numérique; kein physischer Artikel wird versendet.\n\nSuchbegriffe: élégant Wandkunst, golde Kunstdrucke, ruhige Wohndekoration.\n\nहिन्दी\n\nAURELLE सुंदरता , शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nAUTRELLE সৌন্দর্য , প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans L'ART D'ÉLEGANCE & SÉRÉNITÉ . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "AURELLE 👑",
+      "_source_hash": "0c384493af854f65c5bab063c58021d148f69d09056a22d46c31c9304143f9cd",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEARTOFINNERPEACE": {
+      "summary": "Une œuvre digitale contemplative inspirée par le calme, l'équilibre et le travail tranquille de trouver la paix à l'intérieur. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "L'ART DE LA PAIX INTÉRIEURE\n\nUne œuvre digitale contemplative inspirée par le calme, l'équilibre et le travail tranquille de trouver la paix à l'intérieur.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nL'ART DE LA PAIX INTÉRIEURE ein digitales Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. Téléchargement numérique; kein physischer Artikel wird versendet.\n\nSuchbegriffe: élégant Wandkunst, golde Kunstdrucke, ruhige Wohndekoration.\n\nहिन्दी\n\nL'ART DE LA PAIX INTÉRIEURE सुंदरता , शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nL'ART DE LA PAIX INTÉRIEURE সৌন্দর্য, প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans L'ART D'ÉLEGANCE & SÉRÉNITÉ . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE ART OF INNER PEACE",
+      "_source_hash": "8c206370b1e3338eb2ce6f3535d792f06fb50070863c184d4a984c337ce791c3",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "SERENITY": {
+      "summary": "Une œuvre numérique paisible exprimant la simplicité, le calme et la beauté d'un moment de repos. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "SÉRÉNITÉ\n\nUne œuvre numérique paisible exprimant la simplicité, le calme et la beauté d'un moment de repos.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nSERENITY ist ein digitales Kunstwerk, inspiriert von Eleganz, Ruhe und zeitloser Ästhetik. Téléchargement numérique; kein physischer Artikel wird versendet.\n\nSuchbegriffe: élégant Wandkunst, golde Kunstdrucke, ruhige Wohndekoration.\n\nहिन्दी\n\nSÉRÉNITÉ सुंदरता , शांति और कालातीत सौंदर्य से प्रेरित डिजिटल कलाकृति है। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nSÉRÉNITÉ সৌন্দর্য , প্রশান্তি এবং চিরন্তন নান্দনিকতা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans L'ART D'ÉLEGANCE & SÉRÉNITÉ . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "SERENITY 🤍",
+      "_source_hash": "96a28459e2dc1b9ea5c8a1d0e35043fa2b48dfd1bf462c3b5f3486d64e3a94f6",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THETREETHATREFUSEDTODIE": {
+      "summary": "Une puissante œuvre numérique symbolique sur la résilience, la survie et la détermination à grandir malgré les difficultés. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE TRÈGE QUI REFUSE À LA VIE\n\nUne puissante œuvre numérique symbolique sur la résilience, la survie et la détermination à grandir malgré les difficultés.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nLE TROIS REFUS DE DIE ist ein digitales Kunstwerk für eine persönliche und stilvolle Raumgestaltung. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nLE TRÈGE QUI EST REFUSÉ À DIE एक डिजिटल कलाकृति है , जिसे घर या कार्यस्थल में सजावट के लिए डाउनलोड करके प्रिंट किया जासकता है। कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nLE TRÈGE QUI EST REFUSÉ À DIE একটি ডিজিটাল শিল্পকর্ম , যা ঘর বা কর্মস্থল সাজানোর জন্য ডাউনলোড করে প্রিন্ট করা যায় । কোনো কোনো ভৌতপণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans LA LÉGALITÉ HUMANITAIRE . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE TREE THAT REFUSED TO DIE",
+      "_source_hash": "5c629332330d1832ecfd2e4ec763d4dd21866c4097e9703823ba3f3b291446e0",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "TheMediterraneanMuse": {
+      "summary": "Une œuvre d'art numérique inspirée par la beauté méditerranéenne, l'atmosphère côtière et la rencontre intemporelle de la culture et de l'imagination. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA MUSÉE MEDITERRANÉENNE\n\nUne œuvre d'art numérique inspirée par la beauté méditerranéenne, l'atmosphère côtière et la rencontre intemporelle de la culture et de l'imagination.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nLa Méditerranée Muse ist ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Télécharger zum Ausdrucken; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoration.\n\nहिन्दी\n\nLa Muse méditerranéenne मानवीय जुड़ाव , स्मृति और आशा पर आधारित डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें ; कोई भौतिक वस्तुनहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nLa Muse méditerranéenne মানবিক সংযোগ , স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans GLOBAL ART & IMAGINATION . Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "The Mediterranean Muse",
+      "_source_hash": "7228f445f796142eef74b83c1dd9816602cbb0d539c0f42f41ef81c30a687ee1",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "TheQueenOfTheNile": {
+      "summary": "Une œuvre numérique régale inspirée de la majesté du Nil et du symbolisme durable du patrimoine égyptien. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA REINE DU NILI\n\nUne œuvre numérique régale inspirée de la majesté du Nil et du symbolisme durable du patrimoine égyptien.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nLa Reine du Nil ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Télécharger zum Ausdrucken; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoration.\n\nहिन्दी\n\nLa Reine du Nil मानवीय जुड़ाव , स्मृति और आशा पर आधारित डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें ; कोई भौतिक वस्तुनहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nLa Reine du Nil মানবিক সংযোগ , স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans le PATRIMOINE EGYPTIEN & COPTIC. Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Patrimoine",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "The Queen Of The Nile 👑",
+      "_source_hash": "c37ad1354c7dfcd7deccaee1e015b3690cc558b3310c546d1b65011e78efc749",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "TheCopticSoulofEgypt": {
+      "summary": "Une œuvre culturelle numérique célébrant la mémoire spirituelle, l'identité et le patrimoine durable de l'Égypte copte. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE SOULE COPTIQUE DE L'ÉGYPTE\n\nUne œuvre culturelle numérique célébrant la mémoire spirituelle, l'identité et le patrimoine durable de l'Égypte copte.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nL'âme copte de l'Egypte ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Télécharger zum Ausdrucken; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoration.\n\nहिन्दी\n\nL'âme copte d'Égypte मानवीय जुड़ाव , स्मृति और आशा पर आधारित डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें ; कोई भौतिक वस्तुनहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nL'âme copte d'Egypte মানবিক সংযোগ , স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans le PATRIMOINE EGYPTIEN & COPTIC. Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Patrimoine",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "The Coptic Soul of Egypt",
+      "_source_hash": "2629ba0bd542a39d5e439ffc82ce6a3999cf59d5f292add0c8860528974c8d89",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "ABONDBEYONDWORDS": {
+      "summary": "Une œuvre numérique sincère exprimant l'amour inconditionnel et les connexions qui n'ont pas besoin de mots. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "UN BOND BEYOND\n\nUne œuvre numérique sincère exprimant l'amour inconditionnel et les connexions qui n'ont pas besoin de mots.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nUN BOND BEYOND La beauté de l'amour inconditionnel est l'œuvre numérique qui célèbre l'amour, la connexion et la chaleur humaine. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nTelbegriffe: Liebeskunst, Wandkunst über Verbundenheit, bedeutungsvolle Dekoration.\n\nहिन्दी\n\nA BOND BEYOND WORDS The Beauty of Unconditional Love प्रेम , संबंध और मानवीय अपनत्व का उत्सव मनाती डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nA BOND BEYOND WORDS The Beauty of Unconditional Love ভালোবাসা , সম্পর্ক এবং মানবিক উষ্ণতা উদযাপন করে এই ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nDÉCOUVREZ LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est également disponible dans le cadre de THE HUMANITY LEGACY .Explorez la collection complète pour une expérience visuelle plus large.",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "A BOND BEYOND WORDS The Beauty of Unconditional Love",
+      "_source_hash": "32bbdbb6364b25b078bcfeaf293d488e70d37458ead956cfb8a7dc075e972ed7",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "xvccaj": {
+      "summary": "Une collection digitale à six œuvres couvrant la beauté céleste, les villes futures, la nature, l'inspiration méditerranéenne et le design élégant.",
+      "full_description": "ART ET IMAGINATION MONDIALES\n\nSix oeuvres. Des mondes sans limites.\n\nUne collection d'art numérique curée célébrant l'imagination par la beauté céleste, l'architecture visionnaire, la nature, l'inspiration méditerranéenne et la géométrie raffinée.\n\nLES SIX ARTS\n\nLe Jardin Céleste\n\nVilles de demain\n\nLa Majesté de la nature\n\nRêves méditerranéens\n\nLa Muse méditerranéenne\n\nGéométrie d'élégance\n\nOÙ DÉPLACER\n\nUne collection polyvalente pour les espaces de vie, bureaux, studios, intérieurs d'accueil et environnements créatifs. Affichez les œuvres ensemble ou individuellement.\n\nCOLLECTE D'ART NUMÉRIQUE\n\nEnsemble numérique contenant l'accès à six œuvres d'art distinctes. Téléchargez les fichiers inclus via Gumroad et examinez leurs spécifications et conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.Les couleurs imprimées peuvent varier de l'écran.\n\nDécouvrez l'art sans frontières. Laissez l'imagination façonner votre monde.\n\nHALL OF GREATNESS — Art sans frontières.\n\nDEUTSCH\n\nGLOBAL ART & IMAGINATION ist eine digitale Sammlung aus sechs Kunstwerken zu Kosmos, Zukunftsstädten, Natur, méditerraner Inspiration und eleganteem Design. Sechs separate digitale Kunstwerke zum Herunterladen; kine physischen Drucke.\n\nSuchbegriffe: numérique Kunstsammlung, Wandkunst zum Ausdrucken, moderne Kunstdrucke, Naturkunst.\n\nहिन्दी\n\nGLOBAL ART & IMAGINATION छह डिजिटल कलाकृतियों का संग्रह है , जिसमें अंतरिक्ष , भविष्य के शहर , प्रकृति , भूमध्यसागरीय प्रेरणा और सुरुचिपूर्ण सुरुचिपूर्ण डिज़ाइनशामिल हैं। छह अलग - अलग डिजिटल कलाकृतियाँ डाउनलोड के लिए उपलब्ध हैं।\n\nखोज शब्द : डिजिटल कला संग्रह , प्रिंटेबल वॉल आर्ट , आधुनिक कला , प्रकृति कला।\n\nবাংলা\n\nGLOBAL ART & IMAGINATION ছয়টি ডিজিটাল শিল্পকর্মের সংগ্রহ — মহাকাশ , ভবিষ্যতের শহর , প্রকৃতি , ভূমধ্যসাগরীয় অনুপ্রেরণা এবং মার্জিত নকশা নিয়ে । ছয়টি ছয়টি আলাদাডিজিটাল কাজ ডাউনলোড করা যাবে ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল শিল্প সংগ্রহ , প্রিন্টযোগ্য ওয়াল আর্ট , আধুনিক শিল্প , প্রকৃতির শিল্প ।",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "physical_item": "Aucune impression physique ou cadre ne sera expédié",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Veuillez suivre les conditions d'utilisation incluses avec le téléchargement"
+      },
+      "title": "GLOBAL ART & IMAGINATION | Six-Work Digital Art Bundle",
+      "_source_hash": "69baff6849384033375aef57dc58dc9023d5edc79f8b6527776f2b9a42e1301b",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "EternalEgypt": {
+      "summary": "Une œuvre numérique célébrant l'esprit intemporel, l'histoire et la grandeur culturelle de l'Égypte antique. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "EGYPTE ETERNAL\n\nUne œuvre numérique célébrant l'esprit intemporel, l'histoire et la grandeur culturelle de l'Égypte antique.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte un message visuel distinctif dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEGYPTE ETERNAL L'esprit intemporel d'une civilisation ancienne est une œuvre numérique inspirée de l'histoire, du patrimoine et de la mémoire culturelle égyptienne. Digitaler Télécharger zum Ausdrucken und Austellen; kein physischer Artikel wird versendet.\n\nTelbegriffe: ägyptische Kunst, ägyptisches Erbe, historische Wandkunst.\n\nहिन्दी\n\nEGYPTE ETERNAL L'esprit intemporel d'une civilisation ancienne मिस्र के इतिहास , विरासत और सांस्कृतिक स्मृति से प्रेरित डिजिटल कलाकृति। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nEGYPTE ETERNAL L'esprit intemporel d'une civilisation ancienne মিশরের ইতিহাস , ঐতিহ্য ও সাংস্কৃতিক স্মৃতি থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।\n\nEXPLORER LA COLLECTE D'ART COMPLÈTE\n\nCette œuvre est incluse dans le PATRIMOINE EGYPTIEN & COPTIC. Découvrez la collection complète de HALL OF GREATNESS.",
+      "category": "Patrimoine",
+      "product_details": {
+        "product_type": "Téléchargement d'oeuvres d'art numériques",
+        "delivery": "Téléchargement numérique instantané après achat",
+        "printing": "Imprimez les fichiers fournis avec votre fournisseur d'impression préféré; vérifiez les dimensions incluses avant de choisir une taille",
+        "usage": "Suivez les termes d'utilisation personnelle et autres conditions de licence inclus avec le téléchargement",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "ETERNAL EGYPT The Timeless Spirit of an Ancient Civilization",
+      "_source_hash": "288c011d1b84a491e4005eb7aed9fbc41cd3d262d4eb730971b48caffc9ea3b3",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THECLOCKMAKERSDREAM": {
+      "summary": "Une œuvre digitale imaginative inspirée par le temps, l'artisanat, la précision et les rêves cachés à chaque instant. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE CLOCKMAKER\n\nUne œuvre digitale imaginative inspirée par le temps, l'artisanat, la précision et les rêves cachés à chaque instant.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte une atmosphère visuelle distinctive et un thème réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad. Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin fantasievolles digitales Kunstwerk, inspiriert von Zeit, Handwerkskunst, Präzision und den Träumen in jedem Augenblick. Digitaler Kunstdruck zum Télécharger.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nसमय , शिल्पकला , सटीकता और हर पल में छिपे सपनों से प्रेरित कल्पनाशील डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nসময় , কারুশিল্প , নিখুঁততা এবং প্রতিটি মুহূর্তে লুকিয়ে থাকা স্বপ্ন থেকে অনুপ্রাণিত কল্পনাময় ডিজিটাল শিল্পকর্ম ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement instantané de ZIP",
+        "included_file": "Le pack client du Clockmaker's Dream",
+        "physical_shipping": "Aucun — produit numérique seulement",
+        "suggested_display": "Étude, bureau à domicile, bibliothèque, studio de lecture ou de création",
+        "printing": "Choisissez une taille d'impression qui préserve les proportions de l'œuvre originale",
+        "license": "Affichage personnel seulement; aucune revente ou redistribution",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE CLOCKMAKER'S DREAM",
+      "_source_hash": "12fff2960f2c8371ba88f5238c963aae11d2d52f979e42bb52ffd404b278e4fa",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "APRAYERFORTOMORROW": {
+      "summary": "Une œuvre numérique réfléchissante exprimant l'espoir, la foi et un désir sincère pour un avenir plus brillant. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "Une prière pour demain\n\nUne œuvre numérique réfléchissante exprimant l'espoir, la foi et un désir sincère pour un avenir plus brillant.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin besinnliches digitales Kunstwerk über Hoffnung, Glauben und den Wunsch nach einem Helleren Morgen. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nआशा , विश्वास और उज्ज्वल भविष्य की कामना व्यक्त करने वाली चिंतनशील डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें ; कोईभौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nআশা , বিশ্বাস এবং উজ্জ্বল আগামীর প্রার্থনা প্রকাশ করে এই চিন্তাশীল ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ;কোনো ভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান शब्द : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "A PRAYER FOR TOMORROW",
+      "_source_hash": "e5818dd20d3f14b7f11dc80e920f79ae2ff9e1373a8f61daf04ff8479d1ee8b7",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THECOURAGETOBEGINAGAIN": {
+      "summary": "Une œuvre numérique inspirante sur la résilience, les secondes chances et le courage de recommencer. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE COURAGE DE BEGIN AGAIN\n\nUne œuvre numérique inspirante sur la résilience, les secondes chances et le courage de recommencer.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin inspirierendes digitales Kunstwerk über Widerstandskraft, zweite Chancen und den Mut zum Neuanfang. Digitaler Télécharger zum Ausdrucken.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nधैर्य , दूसरे अवसर और फिर से शुरुआत करने के साहस पर आधारित प्रेरक डिजिटल कलाकृति। डाउनलोड करके प्रिंटकरें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nঘুরে দাঁড়ানোর শক্তি , দ্বিতীয় সুযোগ এবং নতুন করে শুরু করার সাহস নিয়ে তৈরি অনুপ্রেরণামূলক ডিজিটাল শিল্পকর্ম ।\n\nঅনুসন্ধান शब्द : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Mondial",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE COURAGE TO BEGIN AGAIN",
+      "_source_hash": "8dca61d8ba9f6c69d0691081f573f893c66444a3195fcb85a272f81d9f8dd923",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "AWORLDBUILTONKINDNESS": {
+      "summary": "Une œuvre d'art numérique édifiante imaginant un monde façonné par la compassion, la générosité et les actes quotidiens de bonté. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "UN BÂTIMENT MONDIAL SUR LA CONNAISSANCE\n\nUne œuvre d'art numérique édifiante imaginant un monde façonné par la compassion, la générosité et les actes quotidiens de bonté.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin aufbauendes digitales Kunstwerk über Mitgefühl, Großzügigkeit und alltägliche Gesten der Freundlichkeit. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nकरुणा , उदारता और रोज़मर्रा की दयालुता से बनी दुनिया की कल्पना करने वाली प्रेरक डिजिटल कलाकृति। डाउनलोड करकेप्रिंट करें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nসহমর্মিতা , উদারতা এবং প্রতিদিনের ছোট ছোট সদয় কাজ দিয়ে গড়া পৃথিবীর কল্পনা নিয়ে তৈরি অনুপ্রেরণামূলক ডিজিটাল শিল্পকর্ম শিল্পকর্ম ।\n\nঅনুসন্ধান शब्द : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Un paquet ZIP téléchargeable attaché à ce produit",
+        "print_guidance": "Examiner le guide de l'acheteur pour les formats pris en charge et les formats d'impression recommandés",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "A WORLD BUILT ON KINDNESS",
+      "_source_hash": "e76e9bd9f18e9286542ccd1b69cbbcc7fecda3b3ab54530c1f5334ddb90effd4",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THELASTEMBRACE": {
+      "summary": "Une œuvre numérique profondément émouvante qui honore l'amour, la tendresse, la mémoire et la puissance durable d'une étreinte finale. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA DERNIÈRE EMBRACE\n\nUne œuvre numérique profondément émouvante qui honore l'amour, la tendresse, la mémoire et la puissance durable d'une étreinte finale.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin bewegendes digitales Kunstwerk über Liebe, Zärtlichkeit, Erinnerung und die bleibende Kraft einer letzten Umarmung. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nप्रेम , कोमलता , स्मृति और अंतिम आलिंगन की स्थायी भावना को समर्पित भावुक डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nভালোবাসা , কোমলতা , স্মৃতি এবং শেষ আলিঙ্গনের চিরস্থায়ী অনুভূতিকে সম্মান জানানো আবেগঘন ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট প্রিন্ট করাযায় ।\n\nঅনুসন্ধান शब्द : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE LAST EMBRACE",
+      "_source_hash": "6159b6fa34dee57588b9e0c8e2c6787b550776738882b367d23b5b77efff2388",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THETREEOFFAITH": {
+      "summary": "Une œuvre numérique symbolique explorant la foi, la patience et la force qui se développe à partir de racines profondément ancrées. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE TRÉE DE LA FOI\n\nUne œuvre numérique symbolique explorant la foi, la patience et la force qui se développe à partir de racines profondément ancrées.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin symbolisches digitales Kunstwerk über Glauben, Geduld und die Stärke, die aus tiefen Wurzeln wächst. Digitaler Télécharger zum Ausdrucken.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nआस्था , धैर्य और गहरी जड़ों से मिलने वाली शक्ति पर आधारित प्रतीकात्मक डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nবিশ্বাস , ধৈর্য এবং গভীর শিকড় থেকে জন্ম নেওয়া শক্তি নিয়ে তৈরি প্রতীকী ডিজিটাল শিল্পকর্ম । ডাউনলোড করে করে প্রিন্টকরা যায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE TREE OF FAITH",
+      "_source_hash": "71543028403deb01b366480ef30a4efacbe4e786e8a32c39b81adb10cb5dd49a",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "PLANTINGTOMORROW": {
+      "summary": "Une œuvre numérique inspirante sur l'éducation des possibilités aujourd'hui et la création d'un avenir meilleur pour les générations à venir. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "PLANIFICATION DE MORRE\n\nUne œuvre numérique inspirante sur l'éducation des possibilités aujourd'hui et la création d'un avenir meilleur pour les générations à venir.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin inspirierendes digitales Kunstwerk über das Fördern neuer Möglichkeiten und eine bessere Zukunft für kommende Generationen. Digitaler Télécharger zum Ausdrucken.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nआज संभावनाओं को पोषित करके आने वाली पीढ़ियों के लिए बेहतर भविष्य बनाने पर आधारित प्रेरक डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nআজ সম্ভাবনাকে লালন করে আগামী প্রজন্মের জন্য সুন্দর ভবিষ্যৎ গড়ার অনুপ্রেরণামূলক ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করাযায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Un paquet ZIP téléchargeable attaché à ce produit",
+        "print_guidance": "Examiner le guide de l'acheteur pour les formats pris en charge et les formats d'impression recommandés",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "PLANTING TOMORROW",
+      "_source_hash": "2edd7682048c9ae8abc4eb3b07acd14924e41ee9058554ce70217c8829d1d3ec",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEBRIDGEOFHOPE": {
+      "summary": "Une œuvre numérique symbolique sur la connexion, le courage et la construction d'un chemin vers un avenir plus prometteur. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "L'ESPACE\n\nUne œuvre numérique symbolique sur la connexion, le courage et la construction d'un chemin vers un avenir plus prometteur.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin symbolisches digitales Kunstwerk über Verbundenheit, Mut und den gemeinsamen Weg in eine hoffnungsvollere Zukunft. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nजुड़ाव , साहस और आशापूर्ण भविष्य की ओर रास्ता बनाने पर आधारित प्रतीकात्मक डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें ;कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nসংযোগ , সাহস এবং আশাব্যঞ্জক ভবিষ্যতের পথে এগিয়ে যাওয়ার প্রতীকী ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় যায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Un paquet ZIP téléchargeable attaché à ce produit",
+        "print_guidance": "Examiner le guide de l'acheteur pour les formats pris en charge et les formats d'impression recommandés",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE BRIDGE OF HOPE",
+      "_source_hash": "3d43c5dba490572a197064ea0a48b22b331fe32acda44df3a5521974c8ce3773",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "AWORLDBLESSEDWITHPEACE": {
+      "summary": "Une œuvre numérique pacifique exprimant l'harmonie, la compassion et l'espoir universel d'un monde sans conflit. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "UN MONDE BLANC AVEC LA PAIX\n\nUne œuvre numérique pacifique exprimant l'harmonie, la compassion et l'espoir universel d'un monde sans conflit.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin friedvolles digitales Kunstwerk über Harmonie, Mitgefühl und die universelle Hoffnung auf eine Welt ohne Konflikte. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nसद्भाव , करुणा और संघर्ष मुक्त दुनिया की सार्वभौमिक आशा को व्यक्त करने वाली शांतिपूर्ण डिजिटल कला। डाउनलोड करकेप्रिंट करें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nসম্প্রীতি , সহমর্মিতা এবং সংঘাতহীন পৃথিবীর সর্বজনীন আশা প্রকাশ করে এই শান্তিময় ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট প্রিন্ট করাযায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Un paquet ZIP téléchargeable attaché à ce produit",
+        "print_guidance": "Examiner le guide de l'acheteur pour les formats pris en charge et les formats d'impression recommandés",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "A WORLD BLESSED WITH PEACE",
+      "_source_hash": "ef71c837047ef770681f1fbb3a3a760b016c91bdc90f8bbb2230975cadd78058",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEDOOROFMERCY": {
+      "summary": "Une porte ouverte de lumière symbolise la miséricorde, le pardon et la possibilité de recommencer. Téléchargement numérique instantané; aucun objet physique expédié.",
+      "full_description": "LA PORTE DE MERCY\n\nUn nouveau départ est possible.\n\nUne ancienne porte en pierre s'ouvre à la lumière chaude. Une petite fleur pousse à son seuil, symbole tranquille d'espérance, de pardon et de renouveau.\n\nLE MENAGE\n\nUn rappel que la miséricorde et le courage de recommencer peuvent ouvrir des portes que nous pensions fermées.\n\nVOTRE TÉLÉCHARGER NUMÉRIQUE\n\nUn fichier ZIP contenant le paquet d'œuvres numériques. Télécharger après achat.Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout réfléchi aux chambres, coins lecture, bureaux et espaces personnels paisibles.\n\nHALL OF GREATNESS — Art qui donne un sens aux espaces dans lesquels nous vivons.\n\nDEUTSCH\n\nEin digitales Kunstwerk über Barmherzigkeit, Vergebung und die Möglichkeit eines Neuanfangs.Ein ZIP-Téléchargement mit dem digitalen Kunstpaket; kein physischer Druck oder Rahmen wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nदया , क्षमा और नई शुरुआत की संभावना पर आधारित डिजिटल कलाकृति। ZIP फ़ाइल में डिजिटल आर्ट पैकेज मिलेगा ; कोईभौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nদয়া , ক্ষমা এবং নতুন করে শুরু করার সম্ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ZIP ফাইলে ডিজিটাল আর্ট প্যাকেজ থাকবে ;কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Élégance",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Un paquet ZIP téléchargeable attaché à ce produit",
+        "print_guidance": "Examiner le guide de l'acheteur pour les formats pris en charge et les formats d'impression recommandés",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE DOOR OF MERCY",
+      "_source_hash": "855868b605b4f0e6e17e327747a055478740ae7f7cc6cfd08703039c8d3674c7",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEGIFTOFANOTHERDAY": {
+      "summary": "Une œuvre numérique réfléchissante célébrant la gratitude, la possibilité renouvelée et le cadeau tranquille d'une nouvelle journée. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE DON D'UN AUTRE JOUR\n\nUne œuvre numérique réfléchissante célébrant la gratitude, la possibilité renouvelée et le cadeau tranquille d'une nouvelle journée.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin besinnliches digitales Kunstwerk über Dankbarkeit, neue Möglichkeiten und das stlee Geschenk eines neuen Tages. Digitaler Télécharger zum Ausdrucken.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nकृतज्ञता , नई संभावनाओं और नए दिन के अनमोल उपहार का उत्सव मनाती चिंतनशील डिजिटल कलाकृति। डाउनलोड करके प्रिंटकरें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nকৃতজ্ঞতা , নতুন সম্ভাবনা এবং নতুন দিনের নীরব উপহার উদযাপন করে এই চিন্তাশীল ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্টকরা যায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Fichier ZIP téléchargeable via Gumroad",
+        "print_specifications": "Vérifiez les fichiers d'art fournis et le guide de l'acheteur pour les formats d'impression et les tailles applicables",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "THE GIFT OF ANOTHER DAY",
+      "_source_hash": "471421d9ea3d3ae00a939fe780c9485068fc5cab8d4c53531cb3e40287a5af82",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEWORLDWEPRAYFOR": {
+      "summary": "Une œuvre numérique pleine d'espoir exprimant un désir commun pour la paix, la compassion et un monde plus humain. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE MONDE POUR\n\nUne œuvre numérique pleine d'espoir exprimant un désir commun pour la paix, la compassion et un monde plus humain.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin hoffnungsvolles digitales Kunstwerk über den gemeinsamen Wunsch nach Frieden, Mitgefühl und einer menschlicheren Welt. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nशांति , करुणा और अधिक मानवीय दुनिया की साझा आशा को व्यक्त करने वाली डिजिटल कलाकृति। डाउनलोड करके प्रिंटकरें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nশান্তি , সহমর্মিতা এবং আরও মানবিক পৃথিবীর সম্মিলিত আকাঙ্ক্ষা প্রকাশ করে এই ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করাযায় ; কোনো ভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Fichier ZIP téléchargeable via Gumroad",
+        "print_specifications": "Vérifiez les fichiers d'art fournis et le guide de l'acheteur pour les formats d'impression et les tailles applicables",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "THE WORLD WE PRAY FOR",
+      "_source_hash": "9cc4469ac9cb2a6391acc4f9ead1038bd8e044f1b47fcb1165eec555ce0a887d",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "lgrqvk": {
+      "summary": "Une œuvre numérique fantastique qui célèbre l'imagination, l'émerveillement et la beauté des choses autrefois considérées impossibles. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA GARDE DES FLEURS IMPOSSIBLES\n\nUne œuvre numérique fantastique qui célèbre l'imagination, l'émerveillement et la beauté des choses autrefois considérées impossibles.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte une atmosphère visuelle distinctive et un thème réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad. Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin fantasievolles digitales Kunstwerk über Vorstellungskraft, Staunen und die Schönheit des einst Unmöglichen. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nकल्पनाशक्ति , आश्चर्य और कभी असंभव मानी गई चीज़ों की सुंदरता का उत्सव मनाती काल्पनिक डिजिटल कलाकृति।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nকল্পনা , বিস্ময় এবং একসময় অসম্ভব মনে হওয়া জিনিসের সৌন্দর্য উদযাপন করে এই কল্পনাময় ডিজিটাল শিল্পকর্ম ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Élégance",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "delivery": "Paquet client numérique attaché",
+        "physical_shipping": "Aucun — produit numérique seulement",
+        "suggested_display": "Salon, chambre, studio ou coin lecture",
+        "printing": "Préserver les proportions d'œuvres originales",
+        "license": "Affichage personnel uniquement",
+        "publication_status": "Liste numérique publiée; paquet joint",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE GARDEN OF IMPOSSIBLE FLOWERS",
+      "_source_hash": "b48fe24239ee3802243fe0c966a06bb92f51dafd532a217b39fe70618924f9e9",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEHANDSTHATHEALTHEWORLD": {
+      "summary": "Une œuvre numérique significative qui honore les soins, le service, la guérison et les mains qui aident à restaurer l'espoir. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LES HANDS QUI HEALENT LE MONDE\n\nUne œuvre numérique significative qui honore les soins, le service, la guérison et les mains qui aident à restaurer l'espoir.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte une atmosphère visuelle distinctive et un thème réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin bedeutungsvolles digitales Kunstwerk zu Fürsorge, Dienst, Heilung und den Händen, die Hoffnung zurückbringen. Digitaler Télécharger zum Ausdrucken.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nदेखभाल , सेवा , उपचार और आशा लौटाने वाले हाथों को सम्मानित करती अर्थपूर्ण डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nযত্ন , সেবা , আরোগ্য এবং আশাকে ফিরিয়ে আনা হাতগুলোর প্রতি শ্রদ্ধা জানানো অর্থবহ ডিজিটাল শিল্পকর্ম ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "format": "Oeuvres numériques de haute qualité",
+        "delivery": "Paquet client numérique attaché",
+        "use": "Impression et affichage personnels",
+        "price": "USD 5",
+        "publication_status": "Liste numérique publiée; paquet joint",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE HANDS THAT HEAL THE WORLD",
+      "_source_hash": "c2034d101618dcce789ad21317ad61b1c07e01060230d7896566521d0c474a50",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "WHENHUMANITYBECOMESONE": {
+      "summary": "Une œuvre numérique universelle qui célèbre l'unité, l'empathie et la possibilité de se tenir ensemble au-delà des frontières. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "QUAND L'HUMANITÉ EST UN\n\nUne œuvre numérique universelle qui célèbre l'unité, l'empathie et la possibilité de se tenir ensemble au-delà des frontières.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte une atmosphère visuelle distinctive et un thème réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad. Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin universelles numériques Kunstwerk über Einheit, Empathie und das Miteinander über alle Grenzen hinweg. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nएकता , सहानुभूति और सीमाओं से परे साथ खड़े होने की संभावना का उत्सव मनाती सार्वभौमिक डिजिटल कला। डाउनलोडकरके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nঐক্য , সহমর্মিতা এবং সব সীমানা পেরিয়ে একসঙ্গে দাঁড়ানোর সম্ভাবনা উদযাপন করে এই সর্বজনীন ডিজিটাল শিল্পকর্ম ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "WHEN HUMANITY BECOMES ONE",
+      "_source_hash": "de78279d3dee37d8cbd1fdacbff08d65f28b2eb87fc4c0081ae2ee65e319344f",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEGUARDIANSOFTOMORROW": {
+      "summary": "Une œuvre numérique inspirante qui honore ceux qui protègent, guident et nourrissent l'avenir pour les générations à venir. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LES GUARDIENS DE TOMORROW\n\nUne œuvre numérique inspirante qui honore ceux qui protègent, guident et nourrissent l'avenir pour les générations à venir.\n\nCréée pour ceux qui apprécient l'art avec signification, cette œuvre digitale imprimable apporte une atmosphère visuelle distinctive et un thème réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad. Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nConvient pour les salons, les chambres, les coins lecture, les bureaux, les studios et les intérieurs pensés.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin inspirierendes digitales Kunstwerk als Hommage an jene, die die Zukunft kommender Generationen schützen, begleiten und fördern. Téléchargement numérique.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nআগামী প্রজন্মের ভবিষ্যৎ রক্ষা পথনির্দেশ ও লালন করেন — এমন মানুষদের প্রতি অনুপ্রেরণামূলক ডিজিটাল শ্রদ্ধাঞ্জলি । ডাউনলোড করে প্রিন্টকরা যায় ।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nआने वाली पीढ़ियों के भविष्य की रक्षा , मार्गदर्शन और देखभाल करने वालों को समर्पित प्रेरक डिजिटल कलाकृति। डाउनलोडकरके प्रिंट करें।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE GUARDIANS OF TOMORROW",
+      "_source_hash": "407ee9ccb3f0490c4b1b89effffb5d12158d2f397f63908d47cccb2322e2e5e7",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THELIGHTBETWEENGENERATIONS": {
+      "summary": "Une œuvre numérique significative qui célèbre la sagesse, l'amour et les valeurs transmises d'une génération à l'autre. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA LUMIÈRE ENTRE LES GÉNÉRATIONS\n\nUne œuvre numérique significative qui célèbre la sagesse, l'amour et les valeurs transmises d'une génération à l'autre.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin bedeutungsvolles digitales Kunstwerk über Weisheit, Liebe und Werte, die von einer Generation zur nächsten weitergeben werden. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nएक पीढ़ी से दूसरी पीढ़ी तक पहुँचने वाले ज्ञान HOGPROTECTTOKEN9, प्रेम और मूल्यों का उत्सव मनाती अर्थपूर्ण डिजिटल डिजिटल कलाकृति।डाउनलोड करके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nএক প্রজন্ম থেকে পরবর্তী প্রজন্মে পৌঁছে যাওয়া জ্ঞান , ভালোবাসা ও মূল্যবোধ উদযাপন করে এই অর্থবহ ডিজিটাল শিল্পকর্ম ।\n\nঅনুসন্ধান शब्द : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique — fichiers joints à ce produit",
+        "print_guidance": "Passez en revue le guide de l'acheteur inclus et de préserver les proportions d'art original",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE LIGHT BETWEEN GENERATIONS",
+      "_source_hash": "a71bce9f58849441bd244936ba9848be4d32ac9ec829276ca097fb3868324151",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "wcgqob": {
+      "summary": "Une œuvre numérique symbolique sur la direction, l'espoir et la lumière qui nous aide à trouver notre chemin. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LA GUIDE\n\nUne œuvre numérique symbolique sur la direction, l'espoir et la lumière qui nous aide à trouver notre chemin.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin symbolissches digitales Kunstwerk über Orientierung, Hoffnung und das Licht, das uns den Weg weist. Digitaler Kunstdruck zum Herunterladen.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nদিকনির্দেশনা , আশা এবং পথ দেখানো আলোর প্রতীকী ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনো ভৌত পণ্যপাঠানো হবে না ।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nदिशा , आशा और रास्ता दिखाने वाली रोशनी पर आधारित प्रतीकात्मक डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें कोई कोई भौतिकवस्तु नहीं भेजी जाएगी।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "collection": "LA LUMIÈRE D'UN NOUVEAU NOMBRE – 2027",
+        "artwork_type": "Art mural imprimable numérique",
+        "delivery": "Un paquet ZIP téléchargeable attaché à ce produit",
+        "print_guidance": "Examiner le guide de l'acheteur pour les formats pris en charge et les formats d'impression recommandés",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié",
+        "license": "Suivez la licence incluse dans le paquet acheteur"
+      },
+      "title": "THE GUIDING STAR",
+      "_source_hash": "71a10e772a77233b0af650ce87119a3916fe8817c401e3f682d2dbbd6ab149d0",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "ROOTEDINLIGHT": {
+      "summary": "Une œuvre numérique symbolique sur l'espoir, la force intérieure et la recherche d'une source régulière de lumière. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "ROUTES EN LUMIÈRE\n\nUne œuvre numérique symbolique sur l'espoir, la force intérieure et la recherche d'une source régulière de lumière.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin symbolisches digitales Kunstwerk über Hoffnung, innere Stärke und eine beständige Quelle des Lichts. Digitaler Kunstdruck zum Herunterladen; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nआशा , आंतरिक शक्ति और जीवन में प्रकाश पाने की भावना पर आधारित प्रतीकात्मक डिजिटल कला। डाउनलोड करके प्रिंटकरें ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nআশা , অন্তরের শক্তি এবং আলোর স্থায়ী উৎস খুঁজে পাওয়ার ভাবনা নিয়ে তৈরি প্রতীকী ডিজিটাল শিল্পকর্ম । ডাউনলোড করেপ্রিন্ট করা যায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Image imprimable numérique",
+        "print_ratio": "2:3",
+        "print_options": "Quatre tailles haute résolution",
+        "included_guide": "Guide d'impression professionnel",
+        "licenses": "Documents à usage personnel et à usage commercial",
+        "delivery": "Téléchargement instantané de ZIP numérique",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "ROOTED IN LIGHT",
+      "_source_hash": "dcf20effe3ff68f7037dd1d7a36061b0bf5be688269013c031a09f077a65b743",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEPATHOFGRACE": {
+      "summary": "Une œuvre numérique contemplative inspirée par la grâce, la compassion et les choix qui façonnent une vie significative. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "LE PATHE DE LA GRACE\n\nUne œuvre numérique contemplative inspirée par la grâce, la compassion et les choix qui façonnent une vie significative.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin besinnliches digitales Kunstwerk, inspiriert von Anmut, Mitgefühl und den Entscheidungen eines erfüllten Lebens. Digitaler Télécharger zum Ausdrucken; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nकरुणा , सौम्यता और सार्थक जीवन के चुनावों से प्रेरित चिंतनशील डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें ; कोई भौतिकवस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nমর্যাদা , সহমর্মিতা এবং অর্থবহ জীবনের সিদ্ধান্ত থেকে অনুপ্রাণিত চিন্তাশীল ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Image imprimable numérique",
+        "print_ratio": "2:3",
+        "print_options": "Quatre tailles haute résolution",
+        "included_guide": "Guide d'impression professionnel",
+        "licenses": "Documents à usage personnel et à usage commercial",
+        "delivery": "Téléchargement instantané de ZIP numérique",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "THE PATH OF GRACE",
+      "_source_hash": "8de632f12ef107815b6d8b3f2ed9f2892171a47b4bf34f16ebf3e80bb70a446c",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "ALEGACYINOURHANDS": {
+      "summary": "Une œuvre numérique réfléchie sur la responsabilité, le patrimoine partagé et l'avenir confié à nos mains. Création numérique imprimable; aucun objet physique expédié.",
+      "full_description": "UNE LÉGALITÉ DANS NOTRE HANDS\n\nUne œuvre numérique réfléchie sur la responsabilité, le patrimoine partagé et l'avenir confié à nos mains.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin bedeutungsvolles digitales Kunstwerk über Verantwortung, gemeinsames Erbe und die Zukunft, die in unseren Händen liegt. Digitaler Télécharger zum Ausdrucken.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nजिम्मेदारी , साझा विरासत और हमारे हाथों में सौंपी गई भविष्य की जिम्मेदारी पर आधारित अर्थपूर्ण डिजिटल कलाकृति। डाउनलोडकरके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nদায়িত্ব , যৌথ ঐতিহ্য এবং আমাদের হাতে অর্পিত ভবিষ্যৎ নিয়ে তৈরি অর্থবহ ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করাযায় ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Image imprimable numérique",
+        "print_ratio": "2:3",
+        "print_options": "Quatre tailles haute résolution",
+        "included_guide": "Guide d'impression professionnel",
+        "licenses": "Documents à usage personnel et à usage commercial",
+        "delivery": "Téléchargement instantané de ZIP numérique",
+        "product_format": "Téléchargement d'œuvres d'art numériques; pas d'impression physique ou de cadre expédié"
+      },
+      "title": "A LEGACY IN OUR HANDS",
+      "_source_hash": "743b5d84060279889ad0fcb932313578fa7e54436cf6f1cff619b55792d97226",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEQUIETEMBRACE": {
+      "summary": "Une œuvre numérique douce exprimant confort, proximité, et la rassurance d'une étreinte bienveillante. Création numérique imprimable livrée en téléchargement ZIP. Le guide d'impression inclus explique les formats d'impression pris en charge et les tailles recommandées. Aucune impression physique ou cadre n'est expédié.",
+      "full_description": "L'EMBRACE QUITTE\n\nUne œuvre numérique douce exprimant confort, proximité, et la rassurance d'une étreinte bienveillante.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin sanftes digitales Kunstwerk über Geborgenheit, Nähe und den Trost einer liebevollen Umarmung. Digitaler Télécharger zum Ausdrucken; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nअपनापन , निकटता और स्नेहभरे आलिंगन के सुकून को व्यक्त करने वाली डिजिटल कलाकृति। डाउनलोड करके प्रिंट करें ; कोईभौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nনিরাপত্তা , ঘনিষ্ঠতা এবং স্নেহময় আলিঙ্গনের আশ্বাস নিয়ে তৈরি কোমল ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Mondial",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "file_delivery": "Un paquet ZIP téléchargeable",
+        "print_specifications": "Voir le guide d'impression inclus pour les ratios supportés et les tailles d'impression recommandées",
+        "resolution_guidance": "Suivez les tailles recommandées pour préserver la qualité de l'image",
+        "license": "Usage personnel seulement; voir licence incluse",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "THE QUIET EMBRACE",
+      "_source_hash": "eff4ea97cdd83070fbb14ec408e65a98544c3d837f160e4be7db7db97f0915f6",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEEMBRACEOFETERNITY": {
+      "summary": "Une œuvre numérique sincère exprimant la tendresse, l'amour durable et un lien qui se sent au-delà du temps. Création numérique imprimable livrée en téléchargement ZIP. Le guide d'impression inclus explique les formats d'impression pris en charge et les tailles recommandées. Aucune impression physique ou cadre n'est expédié.",
+      "full_description": "L'EMBRACE DE L'ÉTERNITÉ\n\nUne expression sincère d'amour, de tendresse et de la promesse réconfortante d'un lien qui se tient au-delà du temps.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nL'EMBRACE OF ETERNITY ist ein gefühlvolles digitales Kunstwerk über Zärtlichkeit, dauerhafte Liebe und die tröstliche Vorstellung einer Verbindung, die die Zeit überdauert. Digitaler Kunstdruck zum Herunterladen; kein physischer Druck oder Rahmen wird versendet.\n\nTelsbegriffe: romantische Wandkunst, Kunst über Zärtlichkeit, ewige Liebe, digitaler Kunstdruck.\n\nहिन्दी\n\nL'EMBRACE D'ÉTERNITÉ कोमलता , स्थायी प्रेम और समय से परे बने रहने वाले रिश्ते की सुकूनभरी भावना को व्यक्त करनेवाली भावपूर्ण डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें ; कोई भौतिक प्रिंट या फ़्रेम नहीं भेजा जाएगा।\n\nखोज शब्द : रोमांटिक वॉल आर्ट , कोमलता की कला , शाश्वत प्रेम , डिजिटल प्रिंट।\n\nবাংলা\n\nL'EMBRACE D'ÉTERNITÉ কোমলতা , স্থায়ী ভালোবাসা এবং সময়কে অতিক্রম করে টিকে থাকা সম্পর্কের সান্ত্বনাময় অনুভূতি প্রকাশ করে এমন আবেগঘন ডিজিটালশিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনো ভৌত প্রিন্ট বা ফ্রেম পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : রোমান্টিক দেয়াল শিল্প , কোমলতার শিল্প , চিরন্তন ভালোবাসা , ডিজিটাল আর্ট প্রিন্ট ।",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "file_delivery": "Un paquet ZIP téléchargeable",
+        "print_specifications": "Voir le guide d'impression inclus pour les ratios supportés et les tailles d'impression recommandées",
+        "resolution_guidance": "Suivez les tailles recommandées pour préserver la qualité de l'image",
+        "license": "Usage personnel seulement; voir licence incluse",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "THE EMBRACE OF ETERNITY",
+      "_source_hash": "b5606d22d86dc201fbfda2c1fcfc625933dd8349f6abbad6d1f042f15f61bb81",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "HARMONYINMOTION": {
+      "summary": "Une œuvre numérique reflétant l'harmonie, l'équilibre, le mouvement et la beauté de la coexistence. Création numérique imprimable livrée en téléchargement ZIP. Le guide d'impression inclus explique les formats d'impression pris en charge et les tailles recommandées. Aucune impression physique ou cadre n'est expédié.",
+      "full_description": "HARMONIE EN MOTION\n\nUne réflexion artistique sur l'équilibre et l'harmonie, non pas comme le calme, mais comme le rythme vivant du changement, du mouvement et de la coexistence.\n\nCréé pour ceux qui valorisent l'art avec un sens, cette œuvre digitale imprimable apporte un message visuel réfléchi dans votre maison, studio, bureau ou espace personnel.\n\nVOTRE ARRET DIGITAL\n\nAprès l'achat, téléchargez le paquet client numérique via Gumroad.Examinez les spécifications du fichier et les conditions d'utilisation avant d'imprimer. Aucune impression physique ou cadre ne sera expédié.\n\nINSPIRATION DE DÉPLACEMENT\n\nUn ajout significatif aux salons, chambres, coins lecture, bureaux, studios, et intérieurs soigneusement conçus.\n\nApportez son message dans votre espace – et laissez le sens rester avec vous.\n\nHALL OF GREATNESS — Art avec une âme. Un message sans frontières.\n\nDEUTSCH\n\nEin digitales Kunstwerk über Harmonie, Ausgewogenheit und die lebendige Bewegung des Miteinanders. Als digitaler Kunstdruck zum Herunterladen und Ausdrucken; kein physischer Artikel wird versendet.\n\nTelbegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, moderne Wohndekoration.\n\nहिन्दी\n\nसामंजस्य , संतुलन और साथ मिलकर आगे बढ़ने की भावना पर आधारित डिजिटल कलाकृति। इसे डाउनलोड करके प्रिंट कियाजा सकता है ; कोई भौतिक वस्तु नहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला , घर की सजावट।\n\nবাংলা\n\nসম্প্রীতি , ভারসাম্য এবং একসঙ্গে এগিয়ে চলার সৌন্দর্য নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প , ঘর সাজানো ।",
+      "category": "Mondial",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "file_delivery": "Un paquet ZIP téléchargeable",
+        "print_specifications": "Voir le guide d'impression inclus pour les ratios supportés et les tailles d'impression recommandées",
+        "resolution_guidance": "Suivez les tailles recommandées pour préserver la qualité de l'image",
+        "license": "Usage personnel seulement; voir licence incluse",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "HARMONY IN MOTION",
+      "_source_hash": "3dc059d60539436ec4b0a502d60c520a5e962a66534a81d22b93020f3cf0ced6",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "4KLuxuryWallpapersCustomAppIcons": {
+      "summary": "Un relooking numérique coordonné avec 20 fonds d'écran haute résolution, 50 icônes app PNG correspondantes, et un guide de configuration.",
+      "full_description": "Donnez à votre téléphone un look raffiné et coordonné.\n\nApportez une touche de luxe calme à votre écran quotidien avec une collection coordonnée de fonds d'écran de téléphone sombre, élégant et des icônes d'applications personnalisées. Conçu autour de tons riches, de détails géométriques et d'accents d'inspiration métallique, cet ensemble aide à créer un look propre et poli à travers votre maison et les écrans de verrouillage.\n\nQuoi inclus\n\n20 papiers peints en format PNG, chacun fourni à 1290 × 2796 pixels. La collection explore les palettes obsidienne noire, saphir de minuit, bourgogne, émeraude, charbon de bois et d'inspiration bronze, avec des designs sans texte qui laissent place à votre horloge et widgets.\n\n50 icônes d'applications personnalisées au format PNG, chacune fournie à 1024 × 1024 pixels, couvrant des applications essentielles de tous les jours, sociales, médiatiques, de productivité et liées à l'IA.\n\nConfiguration et guide d'utilisation avec des étapes pratiques pour télécharger les fichiers, appliquer des fonds d'écran et configurer des icônes personnalisées sur les appareils pris en charge.\n\nComment utiliser votre collection\n\nTélécharger les deux fichiers ZIP et les extraire sur votre appareil.\n\nChoisissez un fond d'écran et enregistrez-le dans votre bibliothèque de photos.\n\nAppliquer sur votre écran de verrouillage ou d'accueil.\n\nUtilisez le guide inclus pour configurer des icônes personnalisées.Sur iPhone, cela peut impliquer l'application Raccourcis ; les étapes Android dépendent de votre appareil, lanceur et options de personnalisation.\n\nFichiers et livraison\n\nVotre achat comprend deux téléchargements ZIP : un contenant la collection de papier peint et un contenant les icônes de l'application et le guide de configuration. Il s'agit d'un produit numérique; aucun article physique ne sera expédié. Les fichiers sont disponibles à télécharger après l'achat.\n\nLicence\n\nPour une utilisation personnelle uniquement sur vos propres appareils. Vous ne pouvez pas revendre, redistribuer, partager, sous-licencer ou télécharger les fichiers originaux, en tout ou en partie.\n\nVeuillez noter que les fichiers papier peint sont de 1290 × 2796 pixels. Ce sont des fonds d'écran portrait haute résolution, mais cette taille de pixel n'est pas la résolution standard 4K UHD. L'affichage des périphériques, les fonctions de personnalisation des icônes et les étapes de configuration peuvent varier selon le modèle et le système d'exploitation.\n\nDEUTSCH\n\nLuxury Phone Wallpapers & Custom App Icons bietet 20 hochauflösende Smartphone-Hintergrundbilder (1290 × 2796 Pixel), 50 passende PNG-App-Icons (1024 × 1024 Pixel) und eine Einrichtungsanleitung. Die zwei ZIP-Dateien sind für die persönliche Nutzung bestimmt. Die Anpassung hängt vom Gerät und Betriebssystem ab; die Wallpaper-Auflösung ist kein 4K-UHD-Format.\n\nSuchbegriffe: Handy Hintergrundbilder, Smartphone Fond d'écran, App Symbole, Handy Design.\n\nहिन्दी\n\nLuxury Phone Wallpapers & Custom App Icons में 20 हाई - रेज़ोल्यूशन मोबाइल वॉलपेपर (1290 × 2796 पिक्सेल ), 50 PNG ऐप आइकन (1024 × 1024 पिक्सेल ) और सेटअप गाइड शामिल हैं। दोZIP फ़ाइलें व्यक्तिगत उपयोग के लिए हैं। अनुकूलता डिवाइस और ऑपरेटिंग सिस्टम पर निर्भर करती है ; वॉलपेपर 4K UHD रिज़ॉल्यूशननहीं हैं।\n\nखोज शब्द : मोबाइल वॉलपेपर , स्मार्टफोन बैकग्राउंड , ऐप आइकन , फोन डिज़ाइन।\n\nবাংলা\n\nPapier peint de téléphone de luxe & App personnalisée Icônes প্যাকেজে রয়েছে ২০টি উচ্চ - রেজোলিউশনের মোবাইল ওয়ালপেপার ( ১২৯০ × ২৭৯৬ পিক্সেল), ৫০টি PNG অ্যাপ আইকন ( ১০২৪ × ১০২৪পিক্সেল ) এবং সেটআপ নির্দেশিকা । দুটি ZIP ফাইল ব্যক্তিগত ব্যবহারের জন্য । সামঞ্জস্য ডিভাইস ও অপারেটিং সিস্টেমের ওপর নির্ভরকরে ; ওয়ালপেপারগুলো 4K UHD রেজোলিউশন নয় ।\n\nঅনুসন্ধান শব্দ : মোবাইল ওয়ালপেপার , স্মার্টফোন ব্যাকগ্রাউন্ড , অ্যাপ আইকন , ফোন ডিজাইন ।",
+      "category": "Élégance",
+      "product_details": {
+        "wallpapers": "20 fichiers PNG · 1290 × 2796 px",
+        "custom_app_icons": "50 fichiers PNG · 1024 × 1024 px",
+        "delivery": "2 téléchargements ZIP",
+        "included_guide": "Instructions de configuration et d'utilisation",
+        "compatibility": "Options de personnalisation pour iPhone et Android pris en charge",
+        "license": "Usage personnel seulement"
+      },
+      "title": "Luxury Phone Wallpapers & Custom App Icons",
+      "_source_hash": "254a4aaf8e82b40b9ad105dec5255b68685668be2537bc857057cee49dc69fd1",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THEROYALDIGITALEXPERIENCE": {
+      "summary": "Une collection coordonnée de personnalisation de smartphone de luxe: 12 fonds d'écran, 60 icônes PNG/SVG, des images de widget statique, des concepts d'écran et des guides bilingues.",
+      "full_description": "DEUTSCH\n\nL'EXPÉRIENCE ROYALE DIGITALE ist eine abgestimmte Premium-Kollektion zur individuellen Gestaltung des Smartphone-Bildschirms. Enthalten sind 12 Fond d'écran, 60 PNG-/SVG-App-Icons, 6 statische Widget-Grafiken, 3 Layout-Konzepttafeln sowie Anleitungen auf Englisch und Arabisch. Die Sammlung bietet drei abgestimmte Stilrichtungen: Royal Gold, Obsidian Gold und Champagne.Digitaler ZIP-Download; die Einrichtung hängt vom Gerät, Betriebssystem und Launcher ab. Die Widget-Grafiken sind statisch und keine interaktiven Widgets.\n\nSuchbegriffe: Smartphone Design, Handy Hintergrundbilder, App Icons PNG SVG, luxe Handy Anpassung.\n\nहिन्दी\n\nL'EXPÉRIENCE DIGITALE ROYALE स्मार्टफोन स्क्रीन को एक सुंदर और समन्वित रूप देने वाला प्रीमियम डिजिटल संग्रह है। इसमें 12 वॉलपेपर , 60 PNG/SVGऐप आइकन , 6 स्थिर विजेट आर्टवर्क , 3 होम - स्क्रीन लेआउट कॉन्सेप्ट और अंग्रेज़ी व अरबी में गाइड शामिल हैं। हैं। तीनशैली विकल्प हैं : Or royal, Or obsidien और Champagne । ZIP डिजिटल डाउनलोड। सेटअप डिवाइस , ऑपरेटिंग सिस्टम और लॉन्चर पर निर्भर करताहै। विजेट चित्र स्थिर हैं , इंटरैक्टिव विजेट नहीं।\n\nखोज शब्द : स्मार्टफोन थीम , मोबाइल वॉलपेपर , PNG SVG ऐप आइकन , फोन कस्टमाइज़ेशन।\n\nবাংলা\n\nL'EXPÉRIENCE ROYALE NUMÉRIQUE স্মার্টফোনের স্ক্রিনকে সমন্বিত ও আভিজাত্যপূর্ণভাবে সাজানোর একটি প্রিমিয়াম ডিজিটাল সংগ্রহ । এতে রয়েছে ১২টি ওয়ালপেপার , ৬০টি PNG/SVGঅ্যাপ আইকন , ৬টি স্থির উইজেট আর্টওয়ার্ক , ৩টি হোম - স্ক্রিন লেআউট ধারণা এবং ইংরেজি ও আরবি নির্দেশিকা । তিনটিস্টাইল : Or royal, Or obsidien ও Champagne । ZIP ডিজিটাল ডাউনলোড । সেটআপ ডিভাইস , অপারেটিং সিস্টেম ও লঞ্চারের ওপর নির্ভরশীল । উইজেটেরছবিগুলো স্থির ইন্টারঅ্যাকটিভ উইজেট নয় ।\n\nঅনুসন্ধান শব্দ : স্মার্টফোন থিম , মোবাইল ওয়ালপেপার , PNG SVG অ্যাপ আইকন , ফোন কাস্টমাইজেশন ।",
+      "category": "Élégance",
+      "product_details": {
+        "wallpapers": "12 modèles · PNG + JPG",
+        "app_icons": "60 icônes · PNG + SVG",
+        "widget_artwork": "6 panneaux statiques",
+        "home_screen_concepts": "3 tableaux visuels",
+        "guides": "Anglais + arabe",
+        "license": "Usage personnel"
+      },
+      "title": "THE ROYAL DIGITAL EXPERIENCE — Signature Collection",
+      "_source_hash": "4b23dce29b7d16e1891b878616b2573459fee22f4eca3cf52db951f71e64fd69",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THECRIMSONGESTURE": {
+      "summary": "Une œuvre d'encre expressive et minimaliste avec un geste cramoisi frappant – livrée sous forme d'un ensemble d'art mural imprimable dans plusieurs formats d'impression.",
+      "full_description": "LA GESTURE DE LA CRIMSON\n\nUne étude sur le mouvement, la retenue et le contraste expressif.\n\nL'ARTORQUE\n\nLA GESTURE CRIMSON réunit le caractère tranquille d'un sol en papier sous-estimé et l'énergie d'un geste d'encre balayant, accentué par une marque distinctive pourpre. Sa présence minimaliste le rend adapté pour les intérieurs contemporains, les studios créatifs, les bureaux et les espaces soigneusement soignés.\n\nCe que vous recevrez\n\nVotre achat comprend un paquet ZIP téléchargeable contenant:\n\n• 19 fichiers d'impression JPEG soigneusement préparés.\n\n• Multiples proportions d'impression: 2:3, 3:4, 4:5 et 11:14.\n\n• Formats internationaux de papier ISO: A4, A3, A2 et A1.\n\n• Un guide d'impression PDF anglais avec des conseils pratiques de préparation et d'impression.\n\n• Un manifeste de paquet identifiant les fichiers et formats inclus.\n\nFICHIERS ET IMPRIMER\n\nLes fichiers JPEG sont préparés avec 300 métadonnées d'impression DPI et optimisés pour une impression pratique à domicile ou professionnelle. L'oeuvre provient d'une source de 1024 × 1536 pixels; le redimensionnement crée des fichiers d'impression spécifiques au format, mais n'ajoute pas de détail d'image original. Pour obtenir le meilleur résultat, choisissez une taille d'impression appropriée à l'œuvre d'art source et demandez à votre fournisseur d'impression d'examiner le fichier avant de produire une très grande impression.\n\nPour l'impression professionnelle gérée en couleurs, demandez à votre fournisseur d'impression de gérer toute conversion CMYK en utilisant le profil ICC pour leur imprimante et leur papier spécifiques. Ne pas appliquer une conversion CMYK générique à moins que votre fournisseur d'impression ne le demande.\n\nComment ça marche\n\n1. Remplissez votre achat.\n\n2. Téléchargez le paquet ZIP depuis votre reçu ou votre bibliothèque Gumroad.\n\n3. Extraire le fichier ZIP sur votre appareil.\n\n4.Choisissez le format qui correspond le mieux à vos dimensions de cadre ou d'impression.\n\n5. Imprimez à la maison ou grâce à votre service d'impression professionnel préféré.\n\nLICENCE\n\nVotre achat accorde une licence d'utilisation personnelle pour l'acheteur. Vous pouvez imprimer l'œuvre pour votre propre maison ou espace de travail et créer des cadeaux personnels.Vous ne pouvez pas revendre, redistribuer, partager, sous-licencer ou exploiter commercialement les fichiers numériques, ni revendiquer l'œuvre comme votre propre. Aucune impression physique, cadre ou article expédié n'est inclus.\n\nUne note de joie\n\nMerci de soutenir l'art numérique indépendant. Nous espérons que THE CRIMSON GESTURE apporte un sens distinctif d'expression et d'équilibre à votre espace.",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "included_files": "19 fichiers d'impression JPEG + guide d'impression PDF + manifeste d'emballage",
+        "print_formats": "2:3, 3:4, 4:5, 11:14, A4, A3, A2, A1",
+        "file_delivery": "Un paquet ZIP téléchargeable",
+        "license": "Usage personnel seulement; aucune revente ou redistribution",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "THE CRIMSON GESTURE",
+      "_source_hash": "46c63184c8f03d155212274a21995138dec7bb66a2a08bee62c960a03e6167ef",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "pepue": {
+      "summary": "Une œuvre imprimée d'inspiration dorée qui célèbre la force, la croissance et la résilience. Téléchargement numérique instantané.",
+      "full_description": "LE TRÉE D'OR – ROUTES DE RÉSILIENCE\n\nUne célébration intemporelle de la force, du renouveau et du pouvoir tranquille de rester enraciné. L'Arbre d'Or – Racines de Résilience apporte le symbolisme d'un arbre florissant dans une œuvre décorative raffinée – une invitation à trouver la beauté dans la croissance, le courage dans les saisons difficiles, et l'espoir dans chaque nouveau départ.\n\nCréée pour des espaces qui méritent plus que la décoration, cette œuvre fait un point focal réfléchi pour les salons, les chambres, les bureaux, les coins de lecture et les espaces créatifs. Son thème inspiré par la nature et son caractère visuel doré complètent les intérieurs contemporains, modernes et élégants.\n\nVOTRE PURCHASE NUMÉRIQUE\n\nUn paquet ZIP numérique téléchargeable associé à cette œuvre.\n\nLivraison numérique via votre bibliothèque d'achat Gumroad.\n\nAucune oeuvre d'art physique, cadre ou produit imprimé ne sera expédié.\n\nCOMMENT AMÉLIORER VOTRE ARTE\n\nTélécharger le fichier ZIP après l'achat, extraire son contenu, et examiner les fichiers inclus avant l'impression. Pour le meilleur résultat, choisissez un fournisseur d'impression de bonne réputation et demandez une preuve avant de commander une grande impression.Sélectionnez le papier et la finition qui conviennent à votre espace et style d'affichage préféré.\n\nLICENCE D'UTILISATION PERSONNELLE\n\nVotre achat est pour un usage personnel et non commercial. Vous pouvez imprimer et afficher l'œuvre dans vos propres espaces personnels et donner une impression physique comme cadeau. Vous ne pouvez pas revendre, partager, redistribuer, sous-licencer, télécharger, ou autrement rendre les fichiers numériques disponibles à d'autres.L'utilisation commerciale, les marchandises et la revente ne sont pas autorisées. Tous les droits d'auteur et de propriété intellectuelle restent à l'artiste / titulaire des droits.\n\nEnracine dans la force. Cultiver chaque saison.\n\nMerci de soutenir l'art numérique indépendant et Hall of Greatness .",
+      "category": "Humanité",
+      "product_details": {
+        "product_type": "Art mural imprimable numérique",
+        "delivery": "Téléchargement numérique instantané",
+        "file_package": "Paquet numérique ZIP",
+        "license": "Usage personnel et non commercial"
+      },
+      "title": "The Golden Tree – Roots of Resilience",
+      "_source_hash": "87b1cd6ab618644d5202017e556a62f60a0d95bbc8f98b0d6b3e9bbbc5fb33eb",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "DesertCopperTheGoldenEmbrace": {
+      "summary": "Un téléchargement d'art abstrait chaud cuivre-désert. Comprend 5 JPG, 5 PDF, un guide d'impression et une licence d'utilisation personnelle.",
+      "full_description": "Cuivre du désert – L'Embrace d'or est une œuvre abstraite contemporaine et chaleureuse inspirée par des dunes désertiques, des formes de cuivre qui coulent et une palette raffinée d'ocre, d'ivoire et d'espresso profond.\n\nApportez un point focal calme et terreux à une chambre, un salon, un bureau, un coin lecture ou un espace créatif. Il s'agit d'un téléchargement numérique; aucun dessin ou cadre physique ne sera expédié.\n\nCe que vous recevez\n\nAprès achat, téléchargez un fichier ZIP nommé Desert Copper Premium Acheteur Bundle.zip . À l'intérieur sont:\n\n5 fichiers d'impression JPG dans cinq options de ratio d'aspect.\n\n5 fichiers d'impression PDF correspondants (un pour chaque ratio).\n\nGuide de l'acheteur et rapport de qualité d'impression avec information sur les dossiers et conseils d'impression.\n\nLicence d'utilisation personnelle .\n\nCommencez ici les instructions.\n\nFormats d'impression et tailles recommandées\n\nRapport 2:3 — jusqu'à 4 × 6 po.\n\nRapport 3:4 — jusqu'à 4 × 5,33 po.\n\nRapport 4:5 — jusqu'à 4 × 5 po.\n\nRapport 11:14 — jusqu'à 4 × 5,09 po.\n\nRapport ISO A — jusqu'à A6.\n\nNote d'impression importante : L'œuvre est fournie à partir d'une source de 1024 × 1536 pixels. Les fichiers incluent 300 métadonnées d'impression PPI, mais cela ne crée pas de détails d'image native supplémentaires. Pour le résultat le plus propre, suivez les petites impressions recommandées ci-dessus. Des impressions plus larges peuvent paraître douces ou pixelisées.Les fichiers sont RGB; votre fournisseur d'impression peut les convertir en utilisant son propre profil papier et imprimante. L'écran et les couleurs imprimées peuvent varier.\n\nComment ça marche\n\nComplétez votre achat.\n\nTéléchargez le fichier ZIP depuis le reçu ou la bibliothèque Gumroad.\n\nExtraire le ZIP sur votre appareil.\n\nChoisissez le JPG ou PDF correspondant à votre ratio de cadre préféré et suivez le guide inclus.\n\nLicence\n\nUsage personnel seulement.Vous pouvez imprimer l'oeuvre pour votre propre maison ou donner une impression physique comme cadeau personnel. Vous ne pouvez pas revendre, partager, redistribuer, sous-licencer, télécharger ou exploiter commercialement les fichiers numériques, les utiliser dans les produits imprimés à la demande, ou revendiquer l'œuvre comme votre propre.\n\nProduit numérique seulement : aucun article physique ne sera expédié.En raison de la nature des téléchargements numériques, veuillez consulter le contenu et les directives de taille d'impression avant d'acheter.",
+      "category": "Humanité",
+      "product_details": {
+        "delivery": "Un paquet ZIP téléchargeable",
+        "included_files": "5 fichiers JPG + 5 fichiers PDF correspondants",
+        "aspect_ratios": "2:3, 3:4, 4:5, 11:14 et ISO A",
+        "print_size_guidance": "Utilisez le guide d'impression fourni pour sélectionner une taille appropriée à la résolution source",
+        "license": "Usage personnel seulement",
+        "physical_item": "Aucune impression physique ou cadre n'est expédié"
+      },
+      "title": "Desert Copper – The Golden Embrace",
+      "_source_hash": "805086420a9701baf1215fda50135f67e24f9fdeec36537cadae10380326002e",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "SUNLITCOURTYARD": {
+      "summary": "Une cour méditerranéenne sereine tirage d'art en terre cuite, pierre dorée et cramoisi contemplatif.",
+      "full_description": "SUNLIT COURTYARD capture un moment tranquille de contemplation dans une ancienne cour de pierre ensoleillée. Des arcs chauds en terre cuite, des ombres géométriques sculpturales, un olivier et une figure solitaire dans une robe pourpre profonde créent une atmosphère de calme, de chaleur et de beauté méditerranéenne intemporelle.\n\nConçu comme l'art mural imprimable élégant pour les salons, chambres, bureaux, espaces de lecture et intérieurs soignés.\n\nCe qui est inclus\n\n19 fichiers d'impression RGB JPEG de haute qualité dans cinq familles de formats: 2:3, 3:4, 4:5, 11:14 et la série A ISO.\n\nLes options de taille d'impression comprennent 4×6 à 24×36 pouces, les formats sélectionnés 3:4 et 4:5, 11×14 pouces, et A4, A3, A2 et A1.\n\nGuide acheteur anglais avec instructions d'impression et licence d'utilisation personnelle.\n\nmanifeste du paquet énumérant les dimensions exactes du pixel et la résolution d'échantillonnage efficace pour chaque fichier.\n\nINFORMATIONS IMPORTANTES SUR LES PRINT-RESOLUTIONS\n\nLa source de l'œuvre est 1024 × 1536 pixels. Les fichiers fournis conservent la composition complète sans recadrage.Pour les formats autres que 2:3, l'œuvre est proportionnellement équipée d'extensions de toiles à tons chauds, le cas échéant. La résolution efficace de l'impression varie selon la taille physique de l'impression; elle est documentée dans le guide et le manifeste inclus. Les 300 métadonnées DPI sont une référence de taille de flux d'impression seulement et ne créent pas de détails supplémentaires sur les sources.Les impressions grand format sont mieux vues à une distance appropriée; veuillez examiner la résolution indiquée avant de choisir une taille.\n\nIMPRIMER\n\nTéléchargez le ZIP, sélectionnez le fichier correspondant à votre ratio de cadre et demandez à votre fournisseur d'impression de préserver l'image complète sans recadrage automatique. Pour une sortie couleur-critique, votre laboratoire d'impression doit gérer la conversion RGB-to-CMYK en utilisant son propre profil d'imprimante et de papier ICC.L'étalonnage du papier, de l'encre et de l'affichage peut affecter les couleurs finales.\n\nLICENCE ET LIVRAISON\n\nC'est un téléchargement numérique. Aucune impression physique ou cadre ne sera expédié. Votre achat comprend une licence d'utilisation personnelle non exclusive et non transférable. Vous pouvez imprimer l'œuvre pour vos propres espaces personnels et conserver des copies de sauvegarde raisonnables.La revente, la redistribution, le partage, la sous-licence et l'utilisation commerciale des fichiers numériques ne sont pas autorisés.\n\nDécouvrez l'art. Inspirez les espaces. Faites des murs magnifiques.\n\nSalle de la grandeur",
+      "category": "Patrimoine",
+      "product_details": {
+        "delivery": "1 téléchargement ZIP",
+        "included_files": "19 fichiers d'impression JPEG + PDF guide acheteur + manifeste",
+        "print_formats": "2:3, 3:4, 4:5, 11:14 et ISO A",
+        "source_artwork": "1024 × 1536 pixels",
+        "license": "Usage personnel seulement"
+      },
+      "title": "SUNLIT COURTYARD",
+      "_source_hash": "be5e1ef8869faa9b1b0e7f680961a06b71c5cbbfdc6e2c910f5507bd83f71ec0",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "AffiliateContentOperatingSystemProEdition": {
+      "summary": "Un centre de commande Notion connecté pour la planification de contenu, les offres d'affiliation, les commissions et les workflows créateurs.",
+      "full_description": "Apportez votre contenu et votre flux de travail d'affiliation dans un espace de travail organisé.\n\nSystème d'exploitation Affiliate & Content — Pro Edition est un espace de travail pratique Notion pour les créateurs, les éditeurs indépendants et les annonceurs affiliés qui veulent une façon plus claire de planifier le contenu, organiser des offres, surveiller les commissions et garder les processus répétables à proximité.\n\nVotre espace de travail comprend\n\nTableau de bord de commande : un point de départ central pour naviguer dans votre système d'exploitation.\n\nIdées et contenu Pipeline : organiser des idées et déplacer le travail par la recherche, la rédaction, la conception, la programmation, l'édition et l'archivage.\n\nVault d'affiliation : organiser les programmes d'affiliation, les offres, les liens, les termes et les informations sur le statut.\n\nRevenu & Payout Tracker: enregistrer les commissions, les conversions, les devises et les progrès de paiement.\n\nSOPs & Swipe File: collecte des procédures répétables et des références de travail réutilisables.\n\nGuide d'achat bilingue : conseils pour la mise en place et l'utilisation de l'espace de travail, y compris ses formules et son déroulement.\n\nConçu pour un workflow quotidien pratique\n\nCommencez au tableau de bord de commande, puis passez dans les quatre bases de données connectées que vous planifiez, publiez, gérez les offres et enregistrez les revenus.Adaptez l'espace de travail à votre propre processus et à vos habitudes de rapport préférées.\n\nCe que vous recevez\n\nUn paquet d'acheteurs ZIP téléchargeable pour le système d'exploitation Affiliate & Content — Pro Edition .\n\nLicence et informations importantes\n\nUsage personnel seulement. La redistribution, la revente, la republication ou le partage du modèle ou de son contenu est interdit.\n\nC'est un espace de travail organisationnel.Il ne garantit pas l'acceptation du programme d'affiliation, le trafic, les conversions, les commissions ou les revenus.\n\nLa conversion de devises n'est pas automatique. Entrez et examinez les valeurs selon votre propre méthode de déclaration.\n\nCe produit n'est pas des conseils financiers, fiscaux, juridiques ou d'investissement.\n\nUn compte Notion et un accès Internet sont nécessaires pour utiliser l'espace de travail Notion.",
+      "category": "Mondial",
+      "product_details": {},
+      "title": "Affiliate & Content Operating System — Pro Edition",
+      "_source_hash": "037c1a7c71bba7e64c5936d3b6e35d1173c823b6b87a8486cca12d3fcb832a54",
+      "_translation_status": "machine-generated-unreviewed"
+    }
+  },
+  "ebooks": {
+    "isbsay": {
+      "title": "LE POUVOIR D'AI",
+      "subtitle": "COMPRENDRE • ADAPT • TRIVE",
+      "strapline": "Un guide pratique des forces remodelant la nouvelle ère de l'intelligence.",
+      "overview": "L'intelligence artificielle remodele la façon dont les économies se développent, les entreprises rivalisent, les gens travaillent, l'information circule et les nations exercent leur influence. Pourtant, les titres expliquent rarement les systèmes sous ces changements. Ce livre relie les fondements de l'IA – données, modèles, informatique et infrastructure – à leurs conséquences sur les marchés, les carrières, les institutions et la société.Elle explore à la fois les possibilités et les questions difficiles concernant la confiance, la sécurité, la responsabilité et la contribution humaine. L'objectif est la compréhension pratique : aider les lecteurs à reconnaître ce qui change, poser de meilleures questions et faire des choix plus éclairés.",
+      "explore": [
+        "L'essor de l'économie de l'IA et les forces qui accélèrent l'adoption.",
+        "Comment les systèmes d'IA modernes fonctionnent, apprennent et produisent des extrants.",
+        "Les données, les puces, la capacité de calcul et l'infrastructure derrière l'IA.",
+        "La concurrence mondiale et l'équilibre changeant de l'influence technologique.",
+        "Le travail, les compétences, les affaires et la valeur durable de la contribution humaine.",
+        "Intégrité de l'information, sécurité, confiance, limites, droits et utilisation responsable."
+      ],
+      "takeaways": [
+        "Un vocabulaire clair et accessible pour comprendre aujourd'hui la transformation de l'IA.",
+        "Un cadre pour évaluer les implications de l'IA pour le travail, les entreprises et la société.",
+        "Meilleures questions pour évaluer la fiabilité, la sécurité, la responsabilité et l'utilisation responsable.",
+        "Un Playbook de préparation à l'IA qui transforme la compréhension en prochaines étapes pratiques."
+      ],
+      "audience": "Les lecteurs, les étudiants, les professionnels, les entrepreneurs, les chefs d'entreprise, les éducateurs et les décideurs qui veulent comprendre l'impact de l'IA.",
+      "format": "PDF + EPUB",
+      "structure": "12 chapitres + Cahier de préparation à l'IA",
+      "delivery": "Un téléchargement ZIP contenant 9 fichiers clients",
+      "package": [
+        "THE AI POWER GAME.pdf — le livre numérique au format PDF.",
+        "THE AI POWER GAME.epub — une édition reflowable pour les lecteurs électroniques compatibles et les applications de lecture.",
+        "ACHETER GUIDE.md — conseils de téléchargement et d'utilisation.",
+        "PERSONNAL USE LICENSE.md — permissions et conditions d'utilisation personnelle.",
+        "PRODUCT INFORMATION.md — informations sur l'édition et le produit.",
+        "LECTURE AND ACTION GUIDE.md — guide d'accompagnement pour la réflexion et l'application.",
+        "AI READINESS CHECKLIST.md — une liste de contrôle pratique de préparation.",
+        "WELCOME AND THANK YOU.md — un message de l'éditeur.",
+        "SHA256SUMS.txt — somme de contrôle pour vérifier l'intégrité des fichiers."
+      ],
+      "cta": "Comprenez les forces. Faites des choix éclairés. Préparez-vous à ce qui vient ensuite.",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "qsznm": {
+      "title": "La boîte blanche",
+      "subtitle": "Comprendre les systèmes cachés derrière l'intelligence artificielle",
+      "strapline": "Regardez au-delà de la réponse. Examiner les systèmes, les preuves et les limites derrière l'IA.",
+      "overview": "Un système d'IA peut sembler certain tout en offrant peu de visibilité sur la façon dont sa réponse a été produite. L'AI BLACK BOX explore cet écart entre la production courante et la compréhension véritable. Il examine comment les modèles sont formés, comment les données et l'infrastructure informatique façonnent leurs capacités, quels repères et explications peuvent — et ne peuvent pas — nous dire, et où se produisent biais, incertitude et erreurs confiantes.Il examine également les nouveaux défis concernant les agents d'IA, les autorisations déléguées, l'injection rapide et la surveillance humaine. Les lecteurs sont équipés pour remettre en question les allégations de rendement et évaluer quand la confiance dans un système d'IA est justifiée.",
+      "explore": [
+        "Opacité et transparence : ce que les systèmes d'IA révèlent, cachent et rendent difficile à savoir.",
+        "Modèles, données de formation, apprentissage des modèles et généralisation.",
+        "Chips, ressources informatiques, données et infrastructure derrière l'IA.",
+        "Points de référence, évaluation, fiabilité et limites des demandes de prestations.",
+        "Explicabilité et interprétabilité — et ce que les explications ne peuvent établir.",
+        "Bizarre, incertitude, erreurs confiantes, agents d'IA, permissions, injection rapide et surveillance humaine."
+      ],
+      "takeaways": [
+        "Un vocabulaire plus clair pour différentes formes d'opacité de l'IA.",
+        "Une meilleure compréhension de la façon dont les modèles apprennent et génèrent des extrants.",
+        "Outils essentiels pour évaluer les repères, les allégations de rendement et les explications sur l'IA.",
+        "Connaissance pratique du biais, de l'incertitude, des autorisations des agents et de la responsabilité."
+      ],
+      "audience": "Étudiants, éducateurs, professionnels, gestionnaires, développeurs, décideurs et lecteurs curieux qui veulent comprendre et questionner l'IA sans avoir besoin d'être des spécialistes de l'apprentissage automatique.",
+      "format": "Paquet ZIP numérique",
+      "structure": "12 chapitres",
+      "delivery": "Téléchargement numérique instantané via Gumroad",
+      "package": [],
+      "cta": "Allez au-delà de ce que dit l'IA. Comprendre ce que ses systèmes peuvent — et ne peuvent pas — montrer.",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "wdwtbf": {
+      "title": "L'ESSAI D'HUMANITÉ",
+      "subtitle": "L'humanité peut-elle rester humaine à l'âge de la superintelligence?",
+      "strapline": "Une enquête centrée sur l'homme sur la technologie des valeurs ne doit pas être déplacée.",
+      "overview": "À mesure que l'intelligence artificielle devient plus capable, la question centrale n'est pas simplement ce que les machines pourront faire. C'est ce que les gens doivent préserver à mesure que le pouvoir technologique s'étend. L'ESSAI HUMANITAIRE examine les valeurs qui façonnent une vie humaine significative : la dignité, l'identité, la conscience, l'émotion, les relations, les soins, la vie privée, la liberté et la capacité de choisir.Elle examine comment ces valeurs peuvent être contestées par des systèmes de plus en plus capables et ce que les individus, les institutions et les sociétés peuvent faire pour maintenir le bien-être humain et l'organisme au centre des décisions concernant l'avenir.",
+      "explore": [
+        "La valeur humaine, la dignité et le sens du progrès.",
+        "Identité, soi, mémoire et récits personnels.",
+        "Conscience, émotion, empathie, et les limites de la preuve extérieure.",
+        "Amour, relations, soins et appartenance.",
+        "Vie privée, surveillance, liberté, autonomie et agence humaine.",
+        "Éducation, générations futures, travail, inégalités, droits de l'homme et avenirs possibles façonnés par la superintelligence."
+      ],
+      "takeaways": [
+        "Un cadre pour distinguer la capacité de la machine de la valeur humaine.",
+        "Une vision plus claire des questions éthiques soulevées par l'IA de plus en plus capable.",
+        "Une meilleure compréhension des raisons pour lesquelles la vie privée, la liberté, la dignité et l'organisme doivent être protégés.",
+        "Questions centrées sur l'homme à appliquer à la technologie, aux institutions et aux politiques publiques."
+      ],
+      "audience": "Les lecteurs s'intéressent à l'IA, à l'éthique, à la philosophie, aux droits de la personne, à l'éducation, à la politique sociale et à l'avenir de l'organisme humain, y compris les étudiants, les éducateurs, les professionnels et les décideurs.",
+      "format": "Paquet ZIP numérique",
+      "structure": "15 chapitres",
+      "delivery": "Téléchargement numérique instantané via Gumroad",
+      "package": [],
+      "cta": "Examinez les progrès à protéger et ceux qui doivent rester profondément humains.",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "ylxtub": {
+      "title": "L'EMPIRE D'ALGORITHME",
+      "subtitle": "Qui contrôle les renseignements qui contrôlent notre monde?",
+      "strapline": "Une enquête sur l'infrastructure et les institutions derrière le pouvoir algorithmique.",
+      "overview": "L'intelligence artificielle est aussi une infrastructure de puissance. Son influence repose sur les données, les semi-conducteurs, la capacité de calcul, les plateformes cloud, l'énergie, le capital et les règles qui régissent leur accès. L'EMPIRE D'ALGORITHM suit ces bases pour examiner qui possède, contrôle et dépend des systèmes qui façonnent le monde numérique.Il relie la concentration technologique à la concurrence économique, à la sécurité nationale, à la souveraineté numérique, à la surveillance et à la responsabilité publique. Plutôt que de traiter l'IA comme une invention isolée, le livre demande comment le contrôle de ses infrastructures sous-jacentes peut affecter les pays, les institutions, les entreprises et la vie quotidienne.",
+      "explore": [
+        "Les fondements de la puissance algorithmique et des données comme une ressource stratégique.",
+        "Semiconducteurs, capacité de calcul, infrastructure nuageuse, centres de données et énergie.",
+        "Plateformes, influence concentrée, systèmes de recommandation et attention du public.",
+        "Surveillance, décisions automatisées, cyberpuissance, sécurité et vulnérabilités stratégiques.",
+        "Concurrence mondiale, dépendance technologique et souveraineté numérique.",
+        "Gouvernance, liberté, responsabilité et règles qui façonnent le pouvoir technologique."
+      ],
+      "takeaways": [
+        "Une carte de l'infrastructure soutenant l'IA moderne.",
+        "Une compréhension de l'importance stratégique des données, des puces, de la capacité du cloud et des plateformes.",
+        "Un cadre pour examiner la dépendance technologique et la souveraineté numérique.",
+        "Questions éclairées sur la gouvernance, la cybersécurité, la surveillance et la responsabilisation."
+      ],
+      "audience": "Étudiants, chefs d'entreprise, éducateurs, décideurs, professionnels de la technologie et lecteurs intéressés par l'IA, la géopolitique, la politique technologique, la cybersécurité, l'économie et la concurrence internationale.",
+      "format": "Paquet ZIP numérique",
+      "structure": "15 chapitres",
+      "delivery": "Téléchargement numérique instantané via Gumroad",
+      "package": [],
+      "cta": "Suivez l'infrastructure. Comprenez le pouvoir. Questionner qui fixe les règles.",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "qccitx": {
+      "title": "LE DERNIER EMPLOI",
+      "subtitle": "Comment l'IA se transformera—et ce que les humains doivent faire",
+      "strapline": "Un examen clair du travail, des travailleurs et des choix derrière une transition équitable.",
+      "overview": "L'IA modifie les tâches que les gens accomplissent, les compétences que les employeurs valorisent et la structure des organisations. Mais ni la perte massive d'emplois ni la prospérité sans effort ne sont une description fiable de ce qui va suivre. LA DERNIÈRE EMPLOI sépare l'automatisation des tâches des revendications concernant des professions entières et examine comment la technologie peut remodeler la productivité, la qualité de l'emploi, les salaires, les possibilités et les inégalités.Il examine les choix auxquels sont confrontés les travailleurs, les employeurs, les éducateurs, les entreprises et les gouvernements, ainsi que les politiques et les réponses pratiques qui peuvent favoriser une transition équitable dans laquelle les gens conservent leur dignité, leur voix et leurs chances.",
+      "explore": [
+        "Pourquoi un emploi est plus qu'une liste de tâches – et pourquoi l'exposition à la tâche n'est pas une prévision de perte d'emploi.",
+        "Le passage de l'automatisation à la collaboration et les choix organisationnels qui la sous-tendent.",
+        "Changement des professions, de la productivité, des compétences, du recyclage et de l'éducation.",
+        "Collaborateurs, agents d'IA, tâches déléguées et rôle continu du jugement humain.",
+        "Petites entreprises, esprit d'entreprise, obstacles à l'adoption et dépendance technologique.",
+        "Gestion algorithmique, surveillance en milieu de travail, voix des travailleurs, protection de la vie privée, responsabilité et emploi équitable."
+      ],
+      "takeaways": [
+        "Une façon plus précise de penser l'automatisation et les prévisions de l'emploi.",
+        "Un cadre d'évaluation de la productivité et de demande des avantages.",
+        "Perspectives pratiques pour les travailleurs, les employeurs, les éducateurs et les décideurs.",
+        "Une norme axée sur l'homme pour une adoption responsable et des mesures de protection équitables en milieu de travail."
+      ],
+      "audience": "Les travailleurs, les étudiants, les demandeurs d'emploi, les éducateurs, les employeurs, les gestionnaires, les entrepreneurs, les décideurs et les lecteurs se préoccupent de l'emploi, du changement économique, des droits au travail et de l'avenir de la contribution humaine.",
+      "format": "Paquet ZIP numérique",
+      "structure": "15 chapitres",
+      "delivery": "Téléchargement numérique instantané via Gumroad",
+      "package": [],
+      "cta": "L'avenir du travail est un choix humain. Comprendre les forces – et aider à façonner le résultat.",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "wydjxz": {
+      "title": "L'ÂGE",
+      "subtitle": "LA COLLECTE COMPLÈTE DE CINQ BOIS",
+      "strapline": "Cinq livres essentiels. Un voyage connecté à travers l'ère de l'intelligence artificielle.",
+      "overview": "L'ÂGE d'IA réunit cinq livres complémentaires pour créer une vision plus large de l'intelligence artificielle et des choix qui l'entourent. La collection passe des fondements et du fonctionnement caché de l'IA à ses implications pour les valeurs humaines, l'infrastructure mondiale du pouvoir technologique et l'avenir du travail.Chaque volume aborde une partie différente de la même transformation; ensemble, ils relient les développements techniques aux questions économiques, sociales, éthiques et institutionnelles. Il s'agit d'un parcours de lecture structuré pour quiconque veut plus que des titres isolés ou une perspective unique sur l'IA.",
+      "explore": [
+        "LA POUVOIR D'AI — comprendre les fondements et les conséquences de la nouvelle ère de l'intelligence.",
+        "L'AI BLACK BOX — examiner les systèmes cachés, l'évaluation, l'explication et la surveillance.",
+        "L'ESSAI DE L'HUMANITÉ — considérez la dignité, l'identité, la vie privée, la liberté et l'organisme humain.",
+        "L'EMPIRE DE L'ALGORITHM — enquête sur les données, les puces, les plateformes, l'infrastructure et la puissance numérique.",
+        "LE DERNIER EMPLOI — explorer l'évolution du travail, des compétences, de la productivité et une transition équitable centrée sur l'homme."
+      ],
+      "takeaways": [
+        "Cinq perspectives connectées plutôt qu'une seule vision étroite de l'IA.",
+        "Une compréhension équilibrée au-delà des prédictions hype, peur et simpliste.",
+        "Liens entre technologie, économie, société, éthique et gouvernance.",
+        "Questions et cadres pour les décisions personnelles, organisationnelles, éducatives et de politique publique."
+      ],
+      "audience": "Les étudiants, les professionnels, les éducateurs, les entrepreneurs, les chefs d'entreprise, les praticiens de la technologie, les décideurs et les lecteurs curieux cherchent une compréhension large et humaine de l'IA et de ses conséquences.",
+      "format": "Collection numérique de cinq livres",
+      "structure": "5 livres complets",
+      "delivery": "Accès numérique aux cinq titres inclus via votre bibliothèque d'achat Gumroad",
+      "package": [],
+      "cta": "Lisez l'histoire connectée des systèmes, de la puissance, de la signification humaine et du futur.",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d",
+      "_translation_status": "machine-generated-unreviewed"
+    }
+  },
+  "_partial_product_errors": [
+    {
+      "product": "hqpird",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "MEDITERRANEANDREAMS",
+      "section": "product",
+      "reason": "Argos altered protected source token 1 for fr."
+    },
+    {
+      "product": "nxkxyq",
+      "section": "product",
+      "reason": "Argos altered protected source token 39 for fr."
+    },
+    {
+      "product": "gkwadk",
+      "section": "product",
+      "reason": "Argos altered protected source token 5 for fr."
+    },
+    {
+      "product": "ROOTSOFTENDERNESS",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "bctcdz",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "msuzc",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "THELEGACYOFGENERATIONS",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "LastCryofEarth",
+      "section": "product",
+      "reason": "Argos altered protected source token 19 for fr."
+    },
+    {
+      "product": "TheGoldenGaze",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "THENILESETERNALGRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 2 for fr."
+    },
+    {
+      "product": "TheFirstLight",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "AhlanRamadan",
+      "section": "product",
+      "reason": "Argos altered protected source token 19 for fr."
+    },
+    {
+      "product": "THELASTLIBRARYOFHUMANITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 18 for fr."
+    },
+    {
+      "product": "THEARCHITECTUREOFSILENCE",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "bdtgaq",
+      "section": "product",
+      "reason": "Argos altered protected source token 5 for fr."
+    },
+    {
+      "product": "ATHOUSANDHEARTSONEHOPE",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "THESILENTHEROES",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "THEBRIDGEOFATHOUSANDSOULS",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "WHEREHOPETAKESROOT",
+      "section": "product",
+      "reason": "Argos altered protected source token 5 for fr."
+    },
+    {
+      "product": "BEYONDTHESILENCE",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "WHERETHEEARTHREMEMBERS",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for fr."
+    },
+    {
+      "product": "AZUREWHISPER",
+      "section": "product",
+      "reason": "Argos altered protected source token 35 for fr."
+    },
+    {
+      "product": "THEGIFTOFLOVE",
+      "section": "product",
+      "reason": "Argos altered protected source token 5 for fr."
+    },
+    {
+      "product": "THERISEOFKINDNESS",
+      "section": "product",
+      "reason": "Argos altered protected source token 1 for fr."
+    },
+    {
+      "product": "THESANCTUARYOFLOVE",
+      "section": "product",
+      "reason": "Argos altered protected source token 4 for fr."
+    },
+    {
+      "product": "THEAWAKENINGOFGRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 1 for fr."
+    },
+    {
+      "product": "THEARTOFLIFTINGEACHOTHER",
+      "section": "product",
+      "reason": "Argos altered protected source token 18 for fr."
+    },
+    {
+      "product": "THEGOLDENTHREADOFCONNECTION",
+      "section": "product",
+      "reason": "Argos altered protected source token 47 for fr."
+    },
+    {
+      "product": "EMBRACEOFETERNITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 2 for fr."
+    },
+    {
+      "product": "TheFinalFrontier",
+      "section": "product",
+      "reason": "Argos altered protected source token 18 for fr."
+    },
+    {
+      "product": "AIMASTERYACADEMYCourse01",
+      "section": "product",
+      "reason": "Argos altered protected source token 19 for fr."
+    },
+    {
+      "product": "AIMASTERYACADEMY",
+      "section": "product",
+      "reason": "Argos altered protected source token 126 for fr."
+    }
+  ],
+  "_batch_status": "partial"
+}

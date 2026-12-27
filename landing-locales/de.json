@@ -1,0 +1,771 @@
+{
+  "_locale_code": "de",
+  "_translation_engine": "Argos Translate (open-source, offline model)",
+  "_translation_status": "machine-generated-unreviewed",
+  "_ui_reviewed": false,
+  "_ui_translation_status": "machine-generated-unreviewed",
+  "_ui_source_hash": "acf484a37f28e9db88f8982e147a23a1181a687be3ba72b7c09e57763d225d8f",
+  "ui": {
+    "landingLanguage": "Wählen Sie die Sprache",
+    "landingBuy": "Kaufen / Download",
+    "landingDelivery": "Sofortige digitale Lieferung nach dem Kauf. Überprüfen Sie die Produktdetails vor dem Checkout.",
+    "landingStory": "DIE GESCHICHTE",
+    "landingStoryHeading": "Die Geschichte hinter dieser Arbeit",
+    "landingDetails": "ANGABEN ZU DEN PRODUKTEN",
+    "landingDetailsHeading": "Was ist enthalten und was zu wissen",
+    "landingRelated": "ERWEITEREN MEHR",
+    "landingRelatedHeading": "Entdecken Sie mehr von Hall of Greatness",
+    "landingPurchase": "Machen Sie es Ihre",
+    "landingPurchaseHeading": "Bringe diese Arbeit in deine Welt.",
+    "landingReadMore": "Lesen Sie die ganze Geschichte",
+    "landingSecureCheckout": "Sicherer Checkout durch Gumroad",
+    "landingDigitalOnly": "Nur digitales Produkt · Kein physischer Artikel wird verschickt",
+    "landingDetailProductType": "Produkttyp",
+    "landingDetailDelivery": "Digitale Lieferung",
+    "landingDetailPhysical": "Physischer Posten",
+    "landingDetailPrinting": "Drucken",
+    "landingDetailUsage": "Nutzung und Lizenz",
+    "landingDetailFiles": "Inklusive Dateien",
+    "landingDetailCollection": "Sammlungsinhalt",
+    "landingMetaAuthor": "Autor",
+    "landingMetaPublisher": "Herausgeber",
+    "landingMetaLanguage": "Buchsprache",
+    "landingMetaStructure": "Struktur",
+    "landingMetaFormat": "Format",
+    "landingMetaDelivery": "Lieferung",
+    "landingReaderValue": "READERWERT",
+    "landingReaderValueHeading": "Was Sie vom Lesen gewinnen",
+    "landingAudience": "BEDINGTE READER",
+    "landingAudienceHeading": "Für wen ist dieses Buch?",
+    "landingEdition": "EDITION UND LIEFERUNG",
+    "landingEditionHeading": "Ausgabeinformationen",
+    "landingPackage": "IHR DOWNLOAD",
+    "landingPackageHeading": "Was ist enthalten",
+    "landingCollection": "DIE ERHEBUNG",
+    "landingCollectionHeading": "Entdecken Sie die komplette Sammlung",
+    "landingContinue": "BETÄTIGUNG IHRER LESUNG",
+    "landingTrust": "Sicherer Checkout durch Gumroad · Digitale Lieferung",
+    "landingDetailStructure": "Buchstruktur"
+  },
+  "products": {
+    "oubirh": {
+      "summary": "Sechs raffinierte digitale Kunstwerke kombinieren goldene Akzente, friedliche Formen, elegante Abstraktion und visuelle Harmonie.",
+      "full_description": "DIE ART DER ELEGANCE & SERENITY\n\nSechs Werke zeitloser Schönheit.\n\nEine raffinierte Sammlung digitaler Kunstwerke, die anmutige Formen, leuchtendes Gold, kontemplative Themen und elegante abstrakte Kompositionen zusammenführt.\n\nDIE sechs ARTIKEL\n\nDie Kunst des inneren Friedens\n\nDer goldene Schleier der Gelassenheit\n\nAURELLE\n\nGelassenheit\n\nDie Kunst der Stille\n\nDer goldene Blick\n\nANWENDUNG\n\nEntwickelt, um Schlafzimmer, Wohnzimmer, Büros, Boutique-Hotels, Leseecken und anspruchsvolle moderne Interieurs zu ergänzen.\n\nZUSAMMENFASSUNG DER DIGITALART\n\nDigitales Bundle bietet Zugang zu sechs separaten Kunstwerken. Laden Sie die enthaltenen Dateien über Gumroad herunter und prüfen Sie die Dateispezifikationen und Nutzungsbedingungen vor dem Drucken. Es werden keine physischen Drucke oder Rahmen versandt. Gedruckte Farben können vom Bildschirmbild abweichen.\n\nWählen Sie Eleganz. Umfassen Sie Gelassenheit. Definieren Sie Ihren Raum neu.\n\nHalle of Greatness - Räume durch Kunst erheben.\n\nDEUTSCH\n\nTHE ART OF ELEGANCE & SERENITY vereint sechs digitale Kunstwerke mit goldenen Akzenten, ruhigen Formen, eleganter Abstraktion und visueller Harmonie. Ein digitales Kunstpaket mit sechs separaten Werken.\n\nSolchebegriffe: elegante Wandkunst, goldene Kunstdrucke, abstrakte Kunst, moderne Wohnkultur.\n\nहिन्दी\n\nDIE ART DER ELEGANCE & SERENITY छह डिजिटल कलाकृतियों का संग्रह है , जिसमें सुनहरे रंग , शांत आकृतियाँ, सुंदर अमूर्त डिज़ाइन और दृश्य संतुलनशामिल हैं।\n\nखोज शब्द : सुरुचिपूर्ण वॉल आर्ट , गोल्डन आर्ट प्रिंट , अमूर्त कला, आधुनिक घर सजावट।\n\nবাংলা\n\nDIE ART DER ELEGANCE & SERENITY ছয়টি ডিজিটাল শিল্পকর্মের সংগ্রহ , যেখানে সোনালি আভা , শান্ত রূপ, মার্জিত বিমূর্ত নকশা এবং দৃশ্যগত সামঞ্জস্য রয়েছে।\n\nঅনুসন্ধান শব্দ : মার্জিত দেয়াল শিল্প , সোনালি আর্ট প্রিন্ট , বিমূর্ত শিল্প, আধুনিক ঘর সাজানো ।",
+      "category": "Sammlung",
+      "product_details": {
+        "product_type": "Digitales Kunstwerk Download",
+        "delivery": "Sofortiger digitaler Download nach Kauf",
+        "physical_item": "Kein physischer Druck oder Rahmen wird ausgeliefert",
+        "printing": "Drucken Sie die mitgelieferten Dateien mit Ihrem bevorzugten Druckanbieter; Überprüfen Sie die enthaltenen Abmessungen, bevor Sie eine Größe auswählen",
+        "usage": "Bitte beachten Sie die im Download enthaltenen Nutzungsbedingungen"
+      },
+      "title": "THE ART OF ELEGANCE & SERENITY",
+      "_source_hash": "3dab0fdd299464465df1cebc222c510b28c13a9f985a32487d7809b70448018c",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "GEOMETRYOFELEGANCE": {
+      "summary": "Ein raffiniertes digitales Kunstwerk, das das geometrische Gleichgewicht, die anmutige Struktur und die Schönheit der eleganten Form erforscht. Druckbare digitale Kunstwerke; kein physischer Gegenstand wird versandt.",
+      "full_description": "GEOMETRIE DER ELEGANZ\n\nEin raffiniertes digitales Kunstwerk, das das geometrische Gleichgewicht, die anmutige Struktur und die Schönheit der eleganten Form erforscht.\n\nErstellt für diejenigen, die durchdachten visuellen Ausdruck schätzen, bringt dieses druckbare digitale Kunstwerk seine unverwechselbare Atmosphäre in Ihr Zuhause, Büro, Studio oder persönlichen Raum.\n\nIHRE DIGITALARTWORK\n\nNach dem Kauf laden Sie das digitale Kundenpaket über Gumroad herunter.Überprüfen Sie die enthaltenen Dateispezifikationen und Nutzungsbedingungen vor dem Drucken. Kein physischer Druck oder Rahmen wird ausgeliefert.\n\nDISPLAY-INSPIRATION\n\nGeeignet für Wohnzimmer, Schlafzimmer, Leseecken, Büros, Studios und durchdacht gestaltete Innenräume.\n\nGeben Sie Ihrem Raum eine visuelle Geschichte, mit der es sich zu leben lohnt.\n\nHalle of Greatness - Kunst mit einer Seele. Eine Botschaft ohne Grenzen.\n\nDEUTSCH\n\nGEOMETRY OF ELEGANCE ist ein digitales Kunstwerk, inspiriert von Eleganz, raffinierten Formen und heiterem Luxus. Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet.\n\nSolchebegriffe: elegante Wandkunst, luxuriöse Kunstdrucke, moderne Dekoration.\n\nहिन्दी\n\nGEOMETRIE DER ELEGANCE सुरुचिपूर्ण रूपों और शांत विलासिता से प्रेरित डिजिटल कलाकृति। डिजिटल डाउनलोड।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला, घर की सजावट।\n\nবাংলা\n\nGEOMETRIE DER ELEGANCE মার্জিত রূপ ও শান্ত বিলাসিতার ভাবনা থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডিজিটাল ডাউনলোড ।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প, ঘর সাজানো ।\n\nENTWICKLUNG DER VOLLSTÄNDIGEN ART\n\nDieses Kunstwerk ist in GLOBAL ART & IMAGINATION enthalten. Entdecken Sie die vollständige kuratierte Kollektion von HALL OF GREATNESS.",
+      "category": "Eleganz",
+      "product_details": {
+        "product_type": "Digitales Kunstwerk Download",
+        "delivery": "Sofortiger digitaler Download nach Kauf",
+        "printing": "Drucken Sie die mitgelieferten Dateien mit Ihrem bevorzugten Druckanbieter; Überprüfen Sie die enthaltenen Abmessungen, bevor Sie eine Größe auswählen",
+        "usage": "Befolgen Sie die persönlichen Nutzungsbedingungen und andere Lizenzbedingungen, die im Download enthalten sind",
+        "product_format": "Download von digitalen Kunstwerken; kein physischer Druck oder Rahmen ausgeliefert"
+      },
+      "title": "GEOMETRY OF ELEGANCE",
+      "_source_hash": "2457d26ea8d65c94b20af4d97ebaec5699f4cf6fb9095dfce3b37ce1c5a16f71",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "NATURESMAJESTY": {
+      "summary": "Ein digitales Kunstwerk, das die zeitlose Schönheit, Größe und ruhige Kraft der natürlichen Welt feiert. Druckbare digitale Kunstwerke; kein physischer Gegenstand wird versandt.",
+      "full_description": "MAJESTIE DER NATUR\n\nEin digitales Kunstwerk, das die zeitlose Schönheit, Größe und ruhige Kraft der natürlichen Welt feiert.\n\nErstellt für diejenigen, die durchdachten visuellen Ausdruck schätzen, bringt dieses druckbare digitale Kunstwerk seine unverwechselbare Atmosphäre in Ihr Zuhause, Büro, Studio oder persönlichen Raum.\n\nIHRE DIGITALARTWORK\n\nNach dem Kauf laden Sie das digitale Kundenpaket über Gumroad herunter.Überprüfen Sie die enthaltenen Dateispezifikationen und Nutzungsbedingungen vor dem Drucken. Kein physischer Druck oder Rahmen wird ausgeliefert.\n\nDISPLAY-INSPIRATION\n\nGeeignet für Wohnzimmer, Schlafzimmer, Leseecken, Büros, Studios und durchdacht gestaltete Innenräume.\n\nGeben Sie Ihrem Raum eine visuelle Geschichte, mit der es sich zu leben lohnt.\n\nHalle of Greatness - Kunst mit einer Seele. Eine Botschaft ohne Grenzen.\n\nDEUTSCH\n\nMAJESTIE DER NATUR Die zeitlose Schönheit der Natur ist ein digitales Kunstwerk, inspiriert von Natur, Wachstum und der Schönheit der natürlichen Welt. Digitaler Download zum Ausdrucken und Ausstellen; kein physischer Artikel wird versendet.\n\nSolchebegriffe: Naturkunst, botanische Wandkunst, Natur Kunstdruck.\n\nहिन्दी\n\nMAJESTIE DER NATUR Die zeitlose Schönheit der Natur प्रकृति , विकास और प्राकृतिक दुनिया की सुंदरता से प्रेरित डिजिटल कला। डाउनलोड करके प्रिंट करें।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला, घर की सजावट।\n\nবাংলা\n\nMAJESTIE DER NATUR Die zeitlose Schönheit der Natur প্রকৃতি , বিকাশ এবং প্রাকৃতিক জগতের সৌন্দর্য থেকে অনুপ্রাণিত ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায়।\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প, ঘর সাজানো ।\n\nENTWICKLUNG DER VOLLSTÄNDIGEN ART\n\nDieses Kunstwerk ist in GLOBAL ART & IMAGINATION enthalten. Entdecken Sie die vollständige kuratierte Kollektion von HALL OF GREATNESS.",
+      "category": "Global",
+      "product_details": {
+        "product_type": "Digitales Kunstwerk Download",
+        "delivery": "Sofortiger digitaler Download nach Kauf",
+        "printing": "Drucken Sie die mitgelieferten Dateien mit Ihrem bevorzugten Druckanbieter; Überprüfen Sie die enthaltenen Abmessungen, bevor Sie eine Größe auswählen",
+        "usage": "Befolgen Sie die persönlichen Nutzungsbedingungen und andere Lizenzbedingungen, die im Download enthalten sind",
+        "product_format": "Download von digitalen Kunstwerken; kein physischer Druck oder Rahmen ausgeliefert"
+      },
+      "title": "NATURE'S MAJESTY The Timeless Beauty of Nature",
+      "_source_hash": "0d165a9a30ea7499e7ea2ba5a1986893ce4d269cf13d0f8b3dfadaab40f04a72",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "GOLDENFLOW": {
+      "summary": "Ein von Marmor inspiriertes abstraktes Kunstwerk in Holzkohle, Elfenbein, Creme und leuchtendem Gold. Enthält ein digitales ZIP-Kunstpaket, eine separate PDF-Druckanleitung und eine START HERE-Datei. Nur digitaler Download; Lizenz zur persönlichen Nutzung.",
+      "full_description": "HALL OF GREATNESS · KUNST & DECOR\n\nGOLDENER FLUSS\n\nDie Kunst des zeitlosen Luxus\n\nWo Eleganz über Grenzen hinaus fließt.\n\nBringen Sie ein raffiniertes Gefühl von Bewegung und ruhigem Luxus in Ihren Raum mit GOLDEN FLOW, einem zeitgenössischen abstrakten Kunstwerk, das von der natürlichen Schönheit von Marmor und der dauerhaften Brillanz von Gold inspiriert ist.\n\nFließende Formen von Holzkohle schwarz, weiches Elfenbein und warme Creme treffen auf leuchtende goldene Adern.Der Kontrast von Dunkelheit und Licht schafft Tiefe, Fluidität und visuelle Harmonie, ohne den Raum zu überwältigen.\n\nDER KUNST\n\nGOLDEN FLOW ist für Innenräume konzipiert, die Balance, Charakter und dezente Raffinesse schätzen. Seine reiche, aber zurückhaltende Palette ergänzt sowohl moderne minimalistische Räume als auch luxuriösere Umgebungen.\n\nWARUM SIND AUSSERHALB\n\nMarmor-inspirierte Bewegung: Organische fließende Formen erzeugen ein unverwechselbares Gefühl der Tiefe.\n\nElegante Goldakzente: Goldene Details fügen Wärme und visuelle Raffinesse hinzu.\n\nZeitlose Palette: Holzkohle, Elfenbein, Sahne und Gold wirken wunderschön in einer Reihe von Innenräumen.\n\nVielseitige Präsenz: Ein angesehener Akzent für zeitgenössische und klassisch inspirierte Räume.\n\nWO ER BELONGS\n\nWohnzimmer und Schlafzimmer\n\nGeschäftsstellen und Empfangsbereiche\n\nHotels und Gastfreundschaft Interieur\n\nRestaurants, Cafés und Lounges\n\nInnenarchitekturprojekte und durchdachte Räume\n\nWAS DU empfangst\n\nIhr Kauf ist ein digitaler Download. Das aktuelle Kundenpaket umfasst:\n\nEin ZIP-Paket mit den digitalen Grafikdateien\n\nEine separate PDF-Druck- und Größenanleitung\n\nEine START HERE Textdatei mit Download und Gebrauchsanleitung\n\nPRÜFINFORMATIONEN\n\nArtwork Orientierung: 2:3 Porträt.\n\nAufgeführte Druckabmessungen:\n\n4 × 6 Zoll\n\n8 × 12 Zoll\n\n12 × 18 Zoll\n\n16 × 24 Zoll\n\n20 × 30 Zoll\n\nBitte überprüfen Sie die mitgelieferten Dateien und die Druckanleitung, bevor Sie eine Druckgröße auswählen. Verwenden Sie für beste Ergebnisse einen seriösen Druckservice und hochwertiges mattes, satiniertes oder feines Papier. Die tatsächliche Ausgabequalität hängt von der mitgelieferten Datei, dem Drucker und dem Papier ab.\n\nWICHTIG WISSEN\n\nDies ist ein digitales Produkt. Kein physischer Druck oder Rahmen wird ausgeliefert.\n\nDie Farben können zwischen Bildschirmen, Druckern und Papiertypen leicht variieren.\n\nDie enthaltene Lizenz ist für den persönlichen, nicht-kommerziellen Gebrauch bestimmt.\n\nKommerzielle Ausstellung in Hotels, Büros, Cafés, Restaurants oder anderen Geschäftsräumen erfordert eine entsprechende kommerzielle Lizenz.\n\nDigitale Dateien dürfen nicht weiterverkauft, verteilt oder geteilt werden.\n\nMACHENRAUM FÜR DIE SCHWERPUNKT\n\nLassen Sie die fließenden Formen, die warmen Goldakzente und den ausgewogenen Kontrast von GOLDEN FLOW Ihren Wänden einen unverwechselbaren Abschluss verleihen.\n\nGOLDEN FLOW - Eine Erklärung der Eleganz. Eine Feier der Kunst.\n\nHALL VON GREATN\n\nEntdecken Sie Kunst. Inspire Spaces. Machen Sie Wände schön.",
+      "category": "Eleganz",
+      "product_details": {
+        "product_type": "Digital bedruckbares Kunstwerk",
+        "print_ratio": "2:3 Porträt",
+        "listed_print_sizes": "4 × 6, 8 × 12, 12 × 18, 16 × 24 und 20 × 30 Zoll",
+        "included_guide": "PDF Druck- und Größenanleitung",
+        "usage": "Lizenz für den persönlichen Gebrauch; kommerzielles Display erfordert eine entsprechende kommerzielle Lizenz",
+        "delivery": "Sofortiger digitaler Download über Gumroad",
+        "physical_shipment": "Kein physischer Druck oder Rahmen wird ausgeliefert"
+      },
+      "title": "GOLDEN FLOW The Art of Timeless Luxury",
+      "_source_hash": "2392e02504784b023dc733c2ae136f9c9c4fb2f90a0d8c27e20d034731ed5230",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THELEGACYOFGENERATIONS": {
+      "summary": "Ein bedeutungsvolles digitales Kunstwerk, das Familienbande, geerbte Weisheit und das Vermächtnis von einer Generation zur nächsten feiert. Druckbare digitale Kunstwerke; kein physischer Gegenstand wird versandt.",
+      "full_description": "DIE RECHTSVORSCHRIFTEN DER GENERATIONEN\n\nEin bedeutungsvolles digitales Kunstwerk, das Familienbande, geerbte Weisheit und das Vermächtnis von einer Generation zur nächsten feiert.\n\nDieses druckbare digitale Kunstwerk wurde für diejenigen geschaffen, die Kunst mit Bedeutung schätzen, und bringt eine unverwechselbare visuelle Botschaft in Ihr Zuhause, Ihr Studio, Ihr Büro oder Ihren persönlichen Raum.\n\nIHRE DIGITALARTWORK\n\nNach dem Kauf laden Sie das digitale Kundenpaket über Gumroad herunter.Überprüfen Sie die enthaltenen Dateispezifikationen und Nutzungsbedingungen vor dem Drucken. Kein physischer Druck oder Rahmen wird ausgeliefert.\n\nDISPLAY-INSPIRATION\n\nEine sinnvolle Ergänzung zu Wohnzimmern, Schlafzimmern, Leseecken, Büros, Studios und durchdachten Innenräumen.\n\nBringe seine Botschaft in deinen Raum - und lass die Bedeutung bei dir bleiben.\n\nHalle of Greatness - Kunst mit einer Seele. Eine Botschaft ohne Grenzen.\n\nDEUTSCH\n\nTHE LEGACY OF GENERATIONS ist ein digitales Kunstwerk über menschliche Verbundenheit, Erinnerung und Hoffnung. Digitaler Download zum Ausdrucken; kein physischer Artikel wird versendet.\n\nSolchebegriffe: digitale Wandkunst, Kunstdruck zum Ausdrucken, bedeutungsvolle Dekoration.\n\nहिन्दी\n\nDIE RECHTSACHE DER GENERATIONEN मानवीय जुड़ाव , स्मृति और आशा पर आधारित डिजिटल कलाकृति है। डाउनलोड करके प्रिंट करें ; कोई भौतिक वस्तुनहीं भेजी जाएगी।\n\nखोज शब्द : डिजिटल वॉल आर्ट , प्रिंटेबल कला, घर की सजावट।\n\nবাংলা\n\nDIE RECHTSACHE DER GENERATIONEN মানবিক সংযোগ , স্মৃতি এবং আশার ভাবনা নিয়ে তৈরি ডিজিটাল শিল্পকর্ম । ডাউনলোড করে প্রিন্ট করা যায় ; কোনোভৌত পণ্য পাঠানো হবে না । HOGPROTECTTOKEN\n\nঅনুসন্ধান শব্দ : ডিজিটাল ওয়াল আর্ট , প্রিন্টযোগ্য শিল্প, ঘর সাজানো ।\n\nDURCHFÜHRUNG DER VOLLSTÄNDIGEN ARTKOLLEKTION\n\nDieses Kunstwerk ist auch als Teil der HUMANITY LEGACY erhältlich. Entdecken Sie die komplette kuratierte Sammlung für ein breiteres visuelles Erlebnis.",
+      "category": "Menschlichkeit",
+      "product_details": {
+        "product_type": "Digitales Kunstwerk Download",
+        "delivery": "Sofortiger digitaler Download nach Kauf",
+        "printing": "Drucken Sie die mitgelieferten Dateien mit Ihrem bevorzugten Druckanbieter; Überprüfen Sie die enthaltenen Abmessungen, bevor Sie eine Größe auswählen",
+        "usage": "Befolgen Sie die persönlichen Nutzungsbedingungen und andere Lizenzbedingungen, die im Download enthalten sind",
+        "product_format": "Download von digitalen Kunstwerken; kein physischer Druck oder Rahmen ausgeliefert"
+      },
+      "title": "THE LEGACY OF GENERATIONS",
+      "_source_hash": "292c0616f5d59363ef49b83086811eeb3a35ffc47c8b048cee44df2fdbe13bf5",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "xvccaj": {
+      "summary": "Eine digitale Sammlung mit sechs Kunstwerken, die himmlische Schönheit, zukünftige Städte, Natur, mediterrane Inspiration und elegantes Design umfasst.",
+      "full_description": "GLOBAL ART & IMAGINATION\n\nSechs Kunstwerke. Grenzenlose Welten.\n\nEine kuratierte digitale Kunstsammlung, die die Fantasie durch himmlische Schönheit, visionäre Architektur, Natur, mediterrane Inspiration und raffinierte Geometrie feiert.\n\nDIE sechs ARTIKEL\n\nDer Celestial Garden\n\nStädte von morgen\n\nMajestät der Natur\n\nMittelmeerträume\n\nDie mediterrane Muse\n\nGeometrie der Eleganz\n\nANWENDUNG\n\nEine vielseitige Sammlung für Wohnräume, Büros, Studios, Gastfreundschaft Interieur und kreative Umgebungen. Zeigen Sie die Werke zusammen oder einzeln an.\n\nZUSAMMENFASSUNG DER DIGITALART\n\nDigitales Bundle mit Zugriff auf sechs separate Kunstwerke. Laden Sie die enthaltenen Dateien über Gumroad herunter und überprüfen Sie ihre Spezifikationen und Nutzungsbedingungen, bevor Sie drucken. Es werden keine physischen Drucke oder Rahmen versandt.Gedruckte Farben können vom Bildschirmbild abweichen.\n\nEntdecken Sie Kunst ohne Grenzen. Lass die Fantasie deine Welt formen.\n\nHalle of Greatness - Kunst ohne Grenzen.\n\nDEUTSCH\n\nGLOBAL ART & IMAGINATION ist eine digitale Sammlung aus sechs Kunstwerken zu Kosmos, Zukunftsstädten, Natur, mediterraner Inspiration und elegantem Design. Sechs separate digitale Kunstwerke zum Herunterladen; keine physische Drucke.\n\nSolchebegriffe: digitale Kunstsammlung, Wandkunst zum Ausdrucken, moderne Kunstdrucke, Naturkunst.\n\nहिन्दी\n\nGLOBALE ART & IMAGINATION छह डिजिटल कलाकृतियों का संग्रह है , जिसमें अंतरिक्ष , भविष्य के शहर , प्रकृति , भूमध्यसागरीय प्रेरणा और सुरुचिपूर्ण डिज़ाइनशामिल हैं। छह अलग अलग डिजिटल कलाकृतियाँ डाउनलोड के लिए उपलब्ध हैं।\n\nखोज शब्द : डिजिटल कला संग्रह , प्रिंटेबल वॉल आर्ट , आधुनिक कला, प्रकृति कला।\n\nবাংলা\n\nGLOBAL ART & IMAGINATION ছয়টি ডিজিটাল শিল্পকর্মের সংগ্রহ — মহাকাশ , ভবিষ্যতের শহর , প্রকৃতি , ভূমধ্যসাগরীয় অনুপ্রেরণা এবং মার্জিত নকশা নিয়ে । ছয়টি আলাদাডিজিটাল কাজ ডাউনলোড করা যাবে । HOGPROTECTTOKEN\n\nঅনুসন্ধান শব্দ : ডিজিটাল শিল্প সংগ্রহ , প্রিন্টযোগ্য ওয়াল আর্ট , আধুনিক শিল্প, প্রকৃতির শিল্প ।",
+      "category": "Eleganz",
+      "product_details": {
+        "product_type": "Digitales Kunstwerk Download",
+        "delivery": "Sofortiger digitaler Download nach Kauf",
+        "physical_item": "Kein physischer Druck oder Rahmen wird ausgeliefert",
+        "printing": "Drucken Sie die mitgelieferten Dateien mit Ihrem bevorzugten Druckanbieter; Überprüfen Sie die enthaltenen Abmessungen, bevor Sie eine Größe auswählen",
+        "usage": "Bitte beachten Sie die im Download enthaltenen Nutzungsbedingungen"
+      },
+      "title": "GLOBAL ART & IMAGINATION | Six-Work Digital Art Bundle",
+      "_source_hash": "69baff6849384033375aef57dc58dc9023d5edc79f8b6527776f2b9a42e1301b",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "THECRIMSONGESTURE": {
+      "summary": "Ein ausdrucksstarkes, minimalistisches Tintenkunstwerk mit einer markanten purpurnen Geste – als komplettes bedruckbares Wandkunstpaket in mehreren Druckformaten geliefert.",
+      "full_description": "DIE GRUNDLAGE\n\nEine Studie über Bewegung, Zurückhaltung und expressiven Kontrast.\n\nDER KUNST\n\nTHE CRIMSON GESTURE vereint den ruhigen Charakter eines dezenten papierartigen Bodens und die Energie einer geschwungenen Tintengeste, die durch eine unverwechselbare karminrote Markierung akzentuiert wird. Seine minimalistische Präsenz macht es geeignet für zeitgenössische Interieurs, kreative Studios, Büros und nachdenklich kuratierte Räume.\n\nWAS DU empfangst\n\nIhr Kauf enthält ein herunterladbares ZIP-Paket mit:\n\n• 19 sorgfältig vorbereitete JPEG-Druckdateien.\n\n• Mehrere Druckverhältnisse: 2:3, 3:4, 4:5 und 11:14.\n\n• Internationale ISO Papierformate: A4, A3, A2 und A1.\n\n• Eine englische PDF-Druckanleitung mit praktischen Vorbereitungs- und Druckhinweisen.\n\n• Ein Paketmanifest, das die enthaltenen Dateien und Formate identifiziert.\n\nDATEIEN UND PRINTIERUNG\n\nDie JPEG-Dateien werden mit 300 DPI-Druckmetadaten aufbereitet und für den komfortablen Heim- oder Profidruck optimiert. Das Kunstwerk stammt aus einer 1024 × 1536 Pixelquelle; die Größenänderung erzeugt formatspezifische Druckdateien, fügt jedoch keine Originalbilddetails hinzu. Wählen Sie für das beste Ergebnis eine Druckgröße, die dem Quellbild entspricht, und bitten Sie Ihren Druckanbieter, die Datei zu überprüfen, bevor Sie einen sehr großen Druck erstellen.\n\nFür den professionellen Farbdruck bitten Sie Ihren Druckanbieter, eine CMYK-Konvertierung mit dem ICC-Profil für seinen spezifischen Drucker und sein Papier durchzuführen. Wenden Sie keine generische CMYK-Konvertierung an, es sei denn, Ihr Druckanbieter verlangt dies.\n\nWIE SIE ARBEITEN\n\n1. Schließen Sie Ihren Kauf ab.\n\n2. Laden Sie das ZIP-Paket aus Ihrem Gumroad-Beleg oder Ihrer Bibliothek herunter.\n\n3. Extrahieren Sie die ZIP-Datei auf Ihrem Gerät.\n\n4.Wählen Sie das Format, das am besten zu Ihren Rahmen- oder Druckabmessungen passt.\n\n5. Drucken Sie zu Hause oder über Ihren bevorzugten professionellen Druckservice.\n\nLIZENZ\n\nIhr Kauf gewährt dem Käufer eine Lizenz zur persönlichen Nutzung. Sie können das Kunstwerk für Ihr eigenes Zuhause oder Ihren Arbeitsplatz drucken und persönliche Geschenke erstellen.Sie dürfen die digitalen Dateien nicht weiterverkaufen, weiterverteilen, teilen, unterlizenzieren oder kommerziell nutzen oder das Kunstwerk als Ihr eigenes beanspruchen. Es ist kein physischer Druck, Rahmen oder ausgelieferter Artikel enthalten.\n\nAKTION AUS DER GREATNESS-HALLE\n\nVielen Dank, dass Sie unabhängige digitale Kunst unterstützen. Wir hoffen, dass THE CRIMSON GESTURE einen unverwechselbaren Sinn für Ausdruck und Balance in Ihren Raum bringt.",
+      "category": "Menschlichkeit",
+      "product_details": {
+        "product_type": "Digital bedruckbare Wandkunst",
+        "included_files": "19 JPEG-Druckdateien + PDF-Druckanleitung + Packungsmanifest",
+        "print_formats": "2:3, 3:4, 4:5, 11:14, A4, A3, A2, A1",
+        "file_delivery": "Ein herunterladbares ZIP-Paket",
+        "license": "Nur für den persönlichen Gebrauch; kein Weiterverkauf oder Umverteilung",
+        "physical_item": "Kein physischer Druck oder Rahmen wird ausgeliefert"
+      },
+      "title": "THE CRIMSON GESTURE",
+      "_source_hash": "46c63184c8f03d155212274a21995138dec7bb66a2a08bee62c960a03e6167ef",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "pepue": {
+      "summary": "Ein bedeutungsvolles, vom Goldbaum inspiriertes druckbares Kunstwerk, das Stärke, Wachstum und Widerstandsfähigkeit feiert. Instant Digital Download.",
+      "full_description": "THE GOLDEN TREE – ROOTS OF RESILIENCE\n\nEine zeitlose Feier der Stärke, Erneuerung und der stillen Kraft, verwurzelt zu bleiben. Der Goldene Baum - Wurzeln der Resilienz bringt die Symbolik eines blühenden Baumes in ein raffiniertes dekoratives Kunstwerk - eine Einladung, Schönheit im Wachstum, Mut in schwierigen Jahreszeiten und Hoffnung in jedem neuen Anfang zu finden.\n\nGeschaffen für Räume, die mehr als Dekoration verdienen, bildet dieses Kunstwerk einen nachdenklichen Mittelpunkt für Wohnzimmer, Schlafzimmer, Büros, Leseecken und kreative Räume. Sein von der Natur inspiriertes Thema und sein goldener visueller Charakter ergänzen zeitgenössische, moderne und elegante Innenräume.\n\nIHR DIGITALKAUF\n\nEin herunterladbares digitales ZIP-Bundle, das mit diesem Kunstwerk verbunden ist.\n\nDigitale Lieferung durch Ihre Gumroad Kaufbibliothek.\n\nEs werden keine physischen Kunstwerke, Rahmen oder gedruckte Produkte ausgeliefert.\n\nWIE SIE IHRE ARBEITSWERKE GENEHMIGEN\n\nLaden Sie die ZIP-Datei nach dem Kauf herunter, extrahieren Sie ihren Inhalt und überprüfen Sie die enthaltenen Dateien vor dem Drucken. Um das beste Ergebnis zu erzielen, wählen Sie einen seriösen Druckanbieter und fragen Sie nach einem Nachweis, bevor Sie einen großen Druck bestellen.Wählen Sie Papier und Veredelung, die zu Ihrem Raum und Ihrem bevorzugten Display-Stil passen.\n\nPERSÖNLICHE VERWENDUNGSLIZENZ\n\nIhr Kauf ist für den persönlichen, nicht-kommerziellen Gebrauch. Sie können das Kunstwerk in Ihren persönlichen Räumen drucken und ausstellen und einen physischen Druck als Geschenk geben. Sie dürfen die digitalen Dateien nicht weiterverkaufen, teilen, weiterverteilen, unterlizenzieren, hochladen oder anderweitig anderen zur Verfügung stellen.Kommerzielle Nutzung, Waren und Wiederverkauf sind nicht erlaubt. Alle Urheberrechte und geistigen Eigentumsrechte verbleiben beim Künstler / Rechteinhaber.\n\nVerwurzelt in Stärke. Wachsen durch jede Saison.\n\nVielen Dank, dass Sie unabhängige digitale Kunst und Hall of Greatness unterstützen.",
+      "category": "Menschlichkeit",
+      "product_details": {
+        "product_type": "Digital bedruckbare Wandkunst",
+        "delivery": "Sofortiger digitaler Download",
+        "file_package": "ZIP Digital Bundle",
+        "license": "Persönliche, nicht kommerzielle Nutzung"
+      },
+      "title": "The Golden Tree – Roots of Resilience",
+      "_source_hash": "87b1cd6ab618644d5202017e556a62f60a0d95bbc8f98b0d6b3e9bbbc5fb33eb",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "DesertCopperTheGoldenEmbrace": {
+      "summary": "Ein warmes Kupfer-und-Wüste abstrakte Kunst Download. Enthält 5 JPGs, 5 PDFs, einen Printguide und eine Lizenz für den persönlichen Gebrauch.",
+      "full_description": "Wüstenkupfer — The Golden Embrace ist ein warmes, zeitgenössisches abstraktes Kunstwerk, inspiriert von Wüstendünen, fließenden Kupferformen und einer raffinierten Palette aus ockerfarbenem, elfenbeinfarbenem und tiefem Espresso.\n\nBringen Sie einen ruhigen, erdigen Mittelpunkt in ein Schlafzimmer, ein Wohnzimmer, ein Büro, eine Leseecke oder einen kreativen Raum. Dies ist ein digitaler Download; kein physisches Kunstwerk oder Rahmen wird ausgeliefert.\n\nWas Sie erhalten\n\nLaden Sie nach dem Kauf eine ZIP-Datei mit dem Namen Desert Copper Premium Buyer Bundle.zip herunter. Im Inneren sind:\n\n5 JPG-Druckdateien in fünf Seitenverhältnisoptionen.\n\n5 passende PDF-Druckdateien (eine für jedes Verhältnis).\n\nKäuferführer und druckqualitätsbericht mit dateiinformationen und druckanleitung.\n\nLizenz für den persönlichen Gebrauch.\n\nStarten Sie hier Anweisungen.\n\nDruckformate und empfohlene Größen\n\nVerhältnis 2:3 — bis zu 4 × 6 Zoll.\n\nVerhältnis 3:4 — bis zu 4 × 5,33 Zoll.\n\nVerhältnis 4:5 — bis zu 4 × 5 Zoll.\n\n11:14 Verhältnis — bis zu 4 × 5,09 in.\n\nVerhältnis ISO A — bis A6.\n\nWichtiger Druckhinweis: Das Kunstwerk wird aus einer 1024 × 1536 Pixelquelle geliefert. Die Dateien enthalten 300 PPI-Druckmetadaten, dies erzeugt jedoch kein zusätzliches natives Bilddetail. Für das sauberste Ergebnis folgen Sie den empfohlenen kleinen Druckgrößen oben. Größere Drucke können weich oder pixelig erscheinen.Dateien sind RGB; Ihr Druckanbieter kann sie mit seinem eigenen Drucker- und Papierprofil konvertieren. Bildschirm und gedruckte Farben können variieren.\n\nWie es funktioniert\n\nSchließen Sie Ihren Kauf ab.\n\nLaden Sie die ZIP-Datei aus der Gumroad Quittung oder Bibliothek herunter.\n\nExtrahieren Sie den ZIP auf Ihrem Gerät.\n\nWählen Sie das JPG oder PDF, das Ihrem bevorzugten Bildverhältnis entspricht, und folgen Sie dem enthaltenen Leitfaden.\n\nLizenz\n\nNur für den persönlichen Gebrauch.Sie können das Kunstwerk für Ihr eigenes Zuhause drucken oder einen physischen Druck als persönliches Geschenk geben. Sie dürfen die digitalen Dateien nicht weiterverkaufen, teilen, weiterverteilen, unterlizenzieren, hochladen oder kommerziell ausnutzen, sie in Print-on-Demand-Produkten verwenden oder das Kunstwerk als Ihr eigenes beanspruchen.\n\nNur digitales Produkt: Es wird kein physischer Artikel verschickt.Aufgrund der Art der digitalen Downloads lesen Sie bitte die Inhalte und die Anleitung in Druckgröße vor dem Kauf.",
+      "category": "Menschlichkeit",
+      "product_details": {
+        "delivery": "Ein herunterladbares ZIP-Paket",
+        "included_files": "5 JPG Dateien + 5 passende PDF Dateien",
+        "aspect_ratios": "2:3, 3:4, 4:5, 11:14 und ISO A",
+        "print_size_guidance": "Verwenden Sie die mitgelieferte Druckanleitung, um eine Größe auszuwählen, die der Quellauflösung entspricht",
+        "license": "Nur für den persönlichen Gebrauch",
+        "physical_item": "Kein physischer Druck oder Rahmen wird ausgeliefert"
+      },
+      "title": "Desert Copper – The Golden Embrace",
+      "_source_hash": "805086420a9701baf1215fda50135f67e24f9fdeec36537cadae10380326002e",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "SUNLITCOURTYARD": {
+      "summary": "Ein ruhiger mediterraner Innenhof Fine-Art-Druck in warmem Terrakotta, goldenem Stein und kontemplativem Purpurstein.",
+      "full_description": "SUNLIT COURTYARD fängt einen ruhigen Moment der Kontemplation in einem alten sonnenbeschienenen Steinhof ein. Warme Terrakottabögen, skulpturale geometrische Schatten, ein altertümlicher Olivenbaum und eine einsame Figur in einem tiefen purpurroten Gewand schaffen eine Atmosphäre der Stille, Wärme und zeitloser mediterraner Schönheit.\n\nEntworfen als elegante druckbare Wandkunst für Wohnzimmer, Schlafzimmer, Büros, Leseräume und durchdacht kuratierte Innenräume.\n\nWAS AUFGEFÜHRT WIRD\n\n19 hochwertige RGB JPEG-Druckdateien in fünf Formatfamilien: 2:3, 3:4, 4:5, 11:14 und ISO A-Serie.\n\nDruckgrößenoptionen umfassen 4 × 6 bis 24 × 36 Zoll, ausgewählte 3: 4 und 4: 5 Formate, 11 × 14 Zoll und A4, A3, A2 und A1.\n\nEnglischer Käuferführer mit Druckanweisungen und Lizenz für den persönlichen Gebrauch.\n\nPaketmanifest, das genaue Pixelabmessungen und eine effektive Abtastauflösung für jede Datei auflistet.\n\nWICHTIGE PRINT-RESOLUTIONSINFORMATIONEN\n\nDie Artwork-Quelle ist 1024 × 1536 Pixel. Die mitgelieferten Dateien bewahren die vollständige Zusammensetzung ohne Zuschneiden.Für andere Formate als 2:3 ist das Kunstwerk proportional mit leisen warm getönten Leinwandverlängerungen ausgestattet, wo dies erforderlich ist. Die effektive Druckauflösung variiert je nach physischer Druckgröße; sie ist im enthaltenen Handbuch und Manifest dokumentiert. Die 300 DPI-Metadaten sind nur eine Druck-Workflow-Dimensionierungsreferenz und erzeugen keine zusätzlichen Quelldetails.Großformatige Drucke werden am besten aus einer angemessenen Entfernung betrachtet; bitte überprüfen Sie die angegebene Auflösung, bevor Sie eine Größe auswählen.\n\nPRÜFUNG\n\nLaden Sie den ZIP herunter, wählen Sie die Datei aus, die Ihrem Bildverhältnis entspricht, und bitten Sie Ihren Druckanbieter, das vollständige Bild ohne automatisches Zuschneiden zu erhalten. Für eine farbkritische Ausgabe sollte Ihr Drucklabor die RGB-zu-CMYK-Konvertierung mit einem eigenen Drucker-Papier-ICC-Profil durchführen.Die Kalibrierung von Papier, Tinte und Display kann die endgültigen Farben beeinflussen.\n\nLIZENZ UND LIEFERUNG\n\nDies ist ein digitaler Download. Kein physischer Druck oder Rahmen wird ausgeliefert. Ihr Kauf beinhaltet eine nicht ausschließliche, nicht übertragbare Lizenz zur persönlichen Nutzung. Sie können das Kunstwerk für Ihre eigenen persönlichen Räume drucken und angemessene Sicherungskopien aufbewahren.Weiterverkauf, Weiterverbreitung, Weitergabe, Unterlizenzierung und kommerzielle Nutzung der digitalen Dateien sind nicht gestattet.\n\nEntdecken Sie Kunst. Inspire Spaces. Machen Sie Wände schön.\n\nHalle der Größe",
+      "category": "Erbe",
+      "product_details": {
+        "delivery": "1 ZIP Download",
+        "included_files": "19 JPEG-Druckdateien + PDF-Käuferführer + Manifest",
+        "print_formats": "2:3, 3:4, 4:5, 11:14 und ISO A",
+        "source_artwork": "1024 × 1536 Pixel",
+        "license": "Nur für den persönlichen Gebrauch"
+      },
+      "title": "SUNLIT COURTYARD",
+      "_source_hash": "be5e1ef8869faa9b1b0e7f680961a06b71c5cbbfdc6e2c910f5507bd83f71ec0",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "AffiliateContentOperatingSystemProEdition": {
+      "summary": "Eine verbundene Notion-Kommandozentrale für Content-Planung, Affiliate-Angebote, Provisionen und Creator-Workflows.",
+      "full_description": "Bringen Sie Ihren Content- und Affiliate-Workflow in einen organisierten Arbeitsbereich.\n\nAffiliate & Content Operating System - Pro Edition ist ein praktischer Notion-Arbeitsbereich für Entwickler, unabhängige Publisher und Affiliate-Vermarkter, die einen klareren Weg zur Planung von Inhalten, zur Organisation von Angeboten, zur Überwachung von Provisionen und zur Überwachung von wiederholbaren Prozessen wünschen.\n\nIhr Workspace beinhaltet\n\nCommand Dashboard: ein zentraler Ausgangspunkt für die Navigation Ihres Betriebssystems.\n\nIdeen & Content Pipeline: Ideen organisieren und Arbeit durch Forschung, Entwurf, Design, Planung, Veröffentlichung und Archivierung verschieben.\n\nAffiliate Vault: Halten Sie Affiliate-Programme, Angebote, Links, Bedingungen und Statusinformationen organisiert.\n\nRevenue & Payout Tracker: Rekordprovisionen, Umrechnungen, Währungen und Auszahlungsfortschritt.\n\nSOPs & Swipe File: Wiederholbare Prozeduren und wiederverwendbare Arbeitsreferenzen sammeln.\n\nBilingual Buyer Guide: Anleitung zum Einrichten und Verwenden des Arbeitsbereichs, einschließlich der Formeln und des Workflows.\n\nKonzipiert für einen praktischen täglichen Workflow\n\nBeginnen Sie am Command Dashboard und wechseln Sie dann in die vier verbundenen Datenbanken, während Sie Angebote planen, veröffentlichen, verwalten und Einnahmen aufzeichnen.Passen Sie den Arbeitsbereich an Ihre eigenen Prozesse und bevorzugten Berichtsgewohnheiten an.\n\nWas Sie erhalten\n\nEin herunterladbares ZIP-Käuferpaket für Affiliate & Content Operating System - Pro Edition.\n\nLizenz und wichtige Informationen\n\nNur für den persönlichen Gebrauch. Die Umverteilung, der Weiterverkauf, die Wiederveröffentlichung oder das Teilen der Vorlage oder ihres Inhalts ist nicht gestattet.\n\nDies ist ein organisatorischer Arbeitsbereich.Es garantiert keine Akzeptanz von Affiliate-Programmen, Traffic, Conversions, Provisionen oder Einnahmen.\n\nDie Währungsumrechnung erfolgt nicht automatisch. Geben und überprüfen Sie Werte nach Ihrer eigenen Berichtsmethode.\n\nDieses Produkt ist keine Finanz-, Steuer-, Rechts- oder Anlageberatung.\n\nEin Notion-Konto und ein Internetzugang sind erforderlich, um den Notion-Arbeitsbereich zu nutzen.",
+      "category": "Global",
+      "product_details": {},
+      "title": "Affiliate & Content Operating System — Pro Edition",
+      "_source_hash": "037c1a7c71bba7e64c5936d3b6e35d1173c823b6b87a8486cca12d3fcb832a54",
+      "_translation_status": "machine-generated-unreviewed"
+    }
+  },
+  "ebooks": {
+    "isbsay": {
+      "title": "DAS KI-KRAFTSPIEL",
+      "subtitle": "VERSTÄNDIGUNG • ANPASSUNG • THRIVE",
+      "strapline": "Ein praktischer Leitfaden für die Kräfte, die das neue Intelligenzzeitalter umgestalten.",
+      "overview": "Künstliche Intelligenz verändert, wie Volkswirtschaften wachsen, Unternehmen konkurrieren, Menschen arbeiten, Informationen zirkulieren und Nationen Einfluss ausüben. Doch die Schlagzeilen erklären selten die Systeme unter diesen Veränderungen. Dieses Buch verbindet die Grundlagen der KI - Daten, Modelle, Computer und Infrastruktur - mit ihren Konsequenzen für Märkte, Karrieren, Institutionen und die Gesellschaft.Es untersucht sowohl die Chancen als auch die schwierigen Fragen rund um Vertrauen, Sicherheit, Verantwortung und menschlichen Beitrag. Das Ziel ist praktisches Verständnis: den Lesern zu helfen, zu erkennen, was sich verändert, bessere Fragen zu stellen und fundiertere Entscheidungen zu treffen.",
+      "explore": [
+        "Der Aufstieg der KI-gesteuerten Wirtschaft und die Kräfte, die die Adoption beschleunigen.",
+        "Wie moderne KI-Systeme funktionieren, lernen und Outputs produzieren.",
+        "Die Daten, Chips, Rechenkapazität und Infrastruktur hinter AI.",
+        "Globaler Wettbewerb und das sich verändernde Gleichgewicht des technologischen Einflusses.",
+        "Arbeit, Fähigkeiten, Geschäft und der dauerhafte Wert des menschlichen Beitrags.",
+        "Informationsintegrität, Sicherheit, Vertrauen, Einschränkungen, Rechte und verantwortungsvoller Umgang."
+      ],
+      "takeaways": [
+        "Ein klares, zugängliches Vokabular zum Verständnis der heutigen KI-Transformation.",
+        "Ein Rahmen zur Bewertung der Auswirkungen von KI auf Arbeit, Wirtschaft und Gesellschaft.",
+        "Bessere Fragen zur Bewertung von Zuverlässigkeit, Sicherheit, Rechenschaftspflicht und verantwortungsvollem Umgang.",
+        "Ein AI Readiness Playbook, das Verständnis in praktische nächste Schritte verwandelt."
+      ],
+      "audience": "Leser, Studenten, Fachleute, Unternehmer, Führungskräfte, Pädagogen und Entscheidungsträger, die die Auswirkungen von KI verstehen möchten, ohne einen Programmierhintergrund zu benötigen.",
+      "format": "PDF + EPUB",
+      "structure": "12 Kapitel + AI Readiness Playbook",
+      "delivery": "Ein ZIP-Download mit 9 Kundendateien",
+      "package": [
+        "THE AI POWER GAME.pdf — das digitale Buch im PDF-Format.",
+        "THE AI POWER GAME.epub — eine reflowfähige Edition für kompatible E-Reader und Lese-Apps.",
+        "BUYER GUIDE.md — Download- und Nutzungsanleitung.",
+        "PERSONAL USE LICENSE.md — Berechtigungen und Bedingungen zur persönlichen Nutzung.",
+        "PRODUCT INFORMATION.md — Ausgabe und Produktinformationen.",
+        "READING AND ACTION GUIDE.md — eine Begleitanleitung für Reflexion und Anwendung.",
+        "AI READINESS CHECKLIST.md — eine praktische Bereitschafts-Checkliste.",
+        "WELCOME AND THANK YOU.md — eine Nachricht vom Verlag.",
+        "SHA256SUMS.txt — Prüfsummen zur Überprüfung der Dateiintegrität."
+      ],
+      "cta": "Verstehen Sie die Kräfte. Treffen Sie fundierte Entscheidungen. Bereite dich auf das vor, was als nächstes kommt.",
+      "_source_hash": "9b13744e8238739bac04b9bf1fbbb2a10702c93f2d4cbbd9a78d1a774ce0129c",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "qsznm": {
+      "title": "DIE AI BLACK BOX",
+      "subtitle": "Verstehen der versteckten Systeme hinter künstlicher Intelligenz",
+      "strapline": "Schauen Sie über die Antwort hinaus. Untersuchen Sie die Systeme, Beweise und Grenzen hinter AI.",
+      "overview": "Ein KI-System mag sicher klingen, während es wenig Transparenz darüber bietet, wie seine Antwort produziert wurde. THE AI BLACK BOX erforscht diese Lücke zwischen fließendem Output und echtem Verständnis. Es untersucht, wie Modelle trainiert werden, wie Daten und Computerinfrastruktur ihre Fähigkeiten gestalten, welche Benchmarks und Erklärungen uns sagen können und was nicht, und wo Verzerrungen, Unsicherheiten und zuversichtliche Fehler auftreten.Es berücksichtigt auch neuere Herausforderungen mit KI-Agenten, delegierten Berechtigungen, sofortiger Injektion und menschlicher Aufsicht. Die Leser sind in der Lage, Leistungsansprüche zu hinterfragen und zu beurteilen, wann die Abhängigkeit von einem KI-System gerechtfertigt ist.",
+      "explore": [
+        "Opacity und Transparenz: Was KI-Systeme enthüllen, verbergen und schwer zu wissen machen.",
+        "Modelle, Trainingsdaten, Musterlernen und Generalisierung.",
+        "Chips, Rechenressourcen, Daten und die Infrastruktur hinter KI.",
+        "Benchmarks, Bewertung, Zuverlässigkeit und die Grenzen von Leistungsansprüchen.",
+        "Erklärbarkeit und Interpretierbarkeit - und welche Erklärungen nicht festgelegt werden können.",
+        "Vorurteile, Unsicherheit, zuversichtliche Fehler, KI-Agenten, Berechtigungen, sofortige Injektion und menschliche Aufsicht."
+      ],
+      "takeaways": [
+        "Ein klareres Vokabular für verschiedene Formen der KI-Opazität.",
+        "Ein besseres Verständnis dafür, wie Modelle lernen und Outputs generieren.",
+        "Kritische Werkzeuge zur Bewertung von Benchmarks, Leistungsansprüchen und KI-Erklärungen.",
+        "Praktisches bewusstsein für bias, unsicherheit, agentenberechtigungen und rechenschaftspflicht."
+      ],
+      "audience": "Studenten, Pädagogen, Fachleute, Manager, Entwickler, politische Entscheidungsträger und neugierige Leser, die KI verstehen und hinterfragen möchten, ohne Spezialist für maschinelles Lernen zu sein.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "12 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "package": [],
+      "cta": "Gehe über das hinaus, was AI sagt. Verstehen Sie, was seine Systeme zeigen können - und was nicht.",
+      "_source_hash": "d33dda25964c8bb7599915f8217456fe27f065e1b939288f5f9e4358a68bcf39",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "wdwtbf": {
+      "title": "DIE MENSCHLICHE PRÜFUNG",
+      "subtitle": "Kann die Menschheit im Zeitalter der Superintelligenz menschlich bleiben?",
+      "strapline": "Eine menschenzentrierte Untersuchung der Wertetechnologie darf nicht verdrängen.",
+      "overview": "Da künstliche Intelligenz immer leistungsfähiger wird, ist die zentrale Frage nicht nur, was Maschinen tun können. Es ist das, was die Menschen bewahren müssen, wenn sich die technologische Macht ausdehnt. THE HUMANITY TEST untersucht die Werte, die ein sinnvolles menschliches Leben prägen: Würde, Identität, Bewusstsein, Emotion, Beziehungen, Fürsorge, Privatsphäre, Freiheit und die Fähigkeit zu wählen.Es wird untersucht, wie diese Werte durch zunehmend leistungsfähige Systeme herausgefordert werden können und was Einzelpersonen, Institutionen und Gesellschaften tun können, um das menschliche Wohlbefinden und die Handlungsfähigkeit im Mittelpunkt der Entscheidungen über die Zukunft zu halten.",
+      "explore": [
+        "Menschlicher Wert, Würde und die Bedeutung des Fortschritts.",
+        "Identität, Selbstheit, Erinnerung und persönliche Erzählungen.",
+        "Bewusstsein, Emotion, Empathie und die Grenzen äußerer Beweise.",
+        "Liebe, Beziehungen, Fürsorge und Zugehörigkeit.",
+        "Privatsphäre, Überwachung, Freiheit, Autonomie und menschliche Handlungsfähigkeit.",
+        "Bildung, zukünftige Generationen, Arbeit, Ungleichheit, Menschenrechte und mögliche Zukunftsperspektiven, die von Superintelligenz geprägt sind."
+      ],
+      "takeaways": [
+        "Ein Rahmen zur Unterscheidung der Maschinenfähigkeit vom menschlichen Wert.",
+        "Eine klarere Sicht auf die ethischen Fragen, die durch zunehmend fähige KI aufgeworfen werden.",
+        "Ein tieferes Verständnis dafür, warum Privatsphäre, Freiheit, Würde und Agentur Schutz erfordern.",
+        "Mensch-zentrierte Fragen für Technologie, Institutionen und öffentliche Politik."
+      ],
+      "audience": "Leser, die sich für KI, Ethik, Philosophie, Menschenrechte, Bildung, Sozialpolitik und die Zukunft menschlicher Handlungsfähigkeit interessieren - einschließlich Studenten, Pädagogen, Fachleuten und Entscheidungsträgern.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "15 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "package": [],
+      "cta": "Untersuchen Sie, was der Fortschritt schützen sollte - und was zutiefst menschlich bleiben muss.",
+      "_source_hash": "a40aaaf1381ee7143a313926501a5dd995f92a1f9d535968411fb243d851a203",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "ylxtub": {
+      "title": "DAS ALGORITH-EMPFÄNGER",
+      "subtitle": "Wer kontrolliert die Intelligenz, die unsere Welt kontrolliert?",
+      "strapline": "Eine Untersuchung der Infrastruktur und Institutionen hinter algorithmischer Macht.",
+      "overview": "Künstliche Intelligenz ist auch eine Infrastruktur der Macht. Sein Einfluss beruht auf Daten, Halbleitern, Rechenkapazität, Cloud-Plattformen, Energie, Kapital und den Regeln, die den Zugang zu ihnen regeln. THE ALGORITHM EMPIRE folgt diesen Grundlagen, um zu untersuchen, wer die Systeme besitzt, kontrolliert und abhängig ist, die die digitale Welt gestalten.Es verbindet technologische Konzentration mit wirtschaftlichem Wettbewerb, nationaler Sicherheit, digitaler Souveränität, Überwachung und öffentlicher Rechenschaftspflicht. Anstatt KI als isolierte Erfindung zu behandeln, fragt das Buch, wie die Kontrolle über die zugrunde liegende Infrastruktur Länder, Institutionen, Unternehmen und den Alltag beeinflussen kann.",
+      "explore": [
+        "Die Grundlagen der algorithmischen Macht und Daten als strategische Ressource.",
+        "Halbleiter, Rechenkapazität, Cloud-Infrastruktur, Rechenzentren und Energie.",
+        "Plattformen, konzentrierter Einfluss, Empfehlungssysteme und öffentliche Aufmerksamkeit.",
+        "Überwachung, automatisierte Entscheidungen, Cyber-Power, Sicherheit und strategische Schwachstellen.",
+        "Globaler Wettbewerb, technologische Abhängigkeit und digitale Souveränität.",
+        "Governance, Freiheit, Rechenschaftspflicht und die Regeln, die technologische Macht formen."
+      ],
+      "takeaways": [
+        "Eine Karte der Infrastruktur, die moderne KI unterstützt.",
+        "Ein Verständnis der strategischen Bedeutung von Daten, Chips, Cloud-Kapazität und Plattformen.",
+        "Ein Rahmen zur Untersuchung technologischer Abhängigkeit und digitaler Souveränität.",
+        "Informierte Fragen zu Governance, Cybersicherheit, Überwachung und Rechenschaftspflicht."
+      ],
+      "audience": "Studenten, Wirtschaftsführer, Pädagogen, politische Entscheidungsträger, Technologieexperten und Leser, die sich für KI, Geopolitik, Technologiepolitik, Cybersicherheit, Wirtschaft und internationalen Wettbewerb interessieren.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "15 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "package": [],
+      "cta": "Folgen Sie der Infrastruktur. Verstehen Sie die Macht. Frage, wer die Regeln festlegt.",
+      "_source_hash": "f30573f86c1682cb7309d8926eed5eb6947890793f5735e4a5d09a7707fac460",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "qccitx": {
+      "title": "DER LETZTE BEITRAG",
+      "subtitle": "Wie AI die Arbeit verändern wird - und was Menschen als nächstes tun müssen",
+      "strapline": "Eine klare untersuchung der arbeit, der arbeiter und der entscheidungen hinter einem fairen Übergang.",
+      "overview": "KI verändert die Aufgaben, die Menschen ausführen, die Fähigkeiten, die Arbeitgeber schätzen, und die Art und Weise, wie Organisationen strukturieren. Aber weder Massenarbeitsplatzverlust noch müheloser Wohlstand sind eine zuverlässige Beschreibung dessen, was als nächstes kommt. THE LAST JOB trennt Aufgabenautomatisierung von Behauptungen über ganze Berufe und untersucht, wie Technologie Produktivität, Arbeitsqualität, Löhne, Chancen und Ungleichheit verändern kann.Es berücksichtigt die Entscheidungen, denen sich Arbeitnehmer, Arbeitgeber, Pädagogen, Unternehmen und Regierungen gegenübersehen - und die Richtlinien und praktischen Antworten, die einen fairen Übergang unterstützen können, in dem die Menschen Würde, Stimme und Chancen behalten.",
+      "explore": [
+        "Warum ein Job mehr als eine Liste von Aufgaben ist - und warum Aufgabenexposition keine Prognose für den Verlust von Arbeitsplätzen ist.",
+        "Der Wechsel von der Automatisierung zur Zusammenarbeit und die organisatorischen Entscheidungen dahinter.",
+        "Ändern von Berufen, Produktivität, Fähigkeiten, Umschulung und Bildung.",
+        "KI-Mitarbeiter, Agenten, delegierte Aufgaben und die anhaltende Rolle des menschlichen Urteils.",
+        "Kleine Unternehmen, Unternehmertum, Adoptionsbarrieren und technologische Abhängigkeit.",
+        "Algorithmisches Management, Arbeitsplatzüberwachung, Arbeitnehmerstimme, Privatsphäre, Rechenschaftspflicht und faire Beschäftigung."
+      ],
+      "takeaways": [
+        "Eine genauere Art, über Automatisierungs- und Beschäftigungsprognosen nachzudenken.",
+        "Ein Rahmen für die Bewertung der Produktivität und die Frage, wer davon profitiert.",
+        "Praktische Perspektiven für Arbeitnehmer, Arbeitgeber, Erzieher und politische Entscheidungsträger.",
+        "Ein menschenzentrierter Standard für verantwortungsvolle Adoption und faire Arbeitsplatzsicherung."
+      ],
+      "audience": "Arbeitnehmer, Studenten, Arbeitssuchende, Pädagogen, Arbeitgeber, Manager, Unternehmer, politische Entscheidungsträger und Leser, die sich mit Beschäftigung, wirtschaftlichem Wandel, Arbeitnehmerrechten und der Zukunft des menschlichen Beitrags befassen.",
+      "format": "Digitales ZIP-Paket",
+      "structure": "15 Kapitel",
+      "delivery": "Sofortiger digitaler Download über Gumroad",
+      "package": [],
+      "cta": "Die Zukunft der Arbeit ist eine menschliche Entscheidung. Verstehen Sie die Kräfte - und helfen Sie, das Ergebnis zu gestalten.",
+      "_source_hash": "db904df13f0a5ee68aca723621b93cd9cfa4d0828880704f7588570f6b75a095",
+      "_translation_status": "machine-generated-unreviewed"
+    },
+    "wydjxz": {
+      "title": "DAS AI-AGE",
+      "subtitle": "VOLLSTÄNDIGE FÜNFBÜCHERKOLLEKTION",
+      "strapline": "Fünf wichtige Bücher. Eine verbundene Reise durch das Zeitalter der künstlichen Intelligenz.",
+      "overview": "THE AI AGE vereint fünf ergänzende Bücher, um eine breitere Sicht auf künstliche Intelligenz und die damit verbundenen Entscheidungen zu schaffen. Die Sammlung bewegt sich von den Grundlagen und verborgenen Funktionsweisen der KI zu ihren Auswirkungen auf menschliche Werte, die globale Infrastruktur der technologischen Macht und die Zukunft der Arbeit.Jeder Band nähert sich einem anderen Teil derselben Transformation; zusammen verbinden sie technische Entwicklungen mit wirtschaftlichen, sozialen, ethischen und institutionellen Fragen. Dies ist eine strukturierte Lesereise für alle, die mehr als isolierte Schlagzeilen oder eine einzige Perspektive auf KI wollen.",
+      "explore": [
+        "THE AI POWER GAME – verstehen Sie die Grundlagen und Konsequenzen des neuen Intelligenzzeitalters.",
+        "Die AI BLACK BOX - untersuchen Sie versteckte Systeme, Bewertung, Erklärbarkeit und Aufsicht.",
+        "DIE MENSCHLICHE PRÜFUNG - Betrachten Sie Würde, Identität, Privatsphäre, Freiheit und menschliche Handlungsfähigkeit.",
+        "THE ALGORITHM EMPIRE - untersuchen Sie Daten, Chips, Plattformen, Infrastruktur und digitale Energie.",
+        "THE LAST JOB - erkunden Sie wechselnde Arbeit, Fähigkeiten, Produktivität und einen fairen, auf den Menschen ausgerichteten Übergang."
+      ],
+      "takeaways": [
+        "Fünf verbundene Perspektiven statt einer einzigen engen Sicht auf KI.",
+        "Ein ausgewogenes Verständnis jenseits von Hype, Angst und vereinfachenden Vorhersagen.",
+        "Verbindungen zwischen Technologie, Wirtschaft, Gesellschaft, Ethik und Governance.",
+        "Fragen und Rahmenbedingungen für persönliche, organisatorische, pädagogische und politische Entscheidungen."
+      ],
+      "audience": "Studenten, Fachleute, Pädagogen, Unternehmer, Führungskräfte, Technologieexperten, politische Entscheidungsträger und neugierige Leser, die ein breites, menschenzentriertes Verständnis von KI und ihren Konsequenzen suchen.",
+      "format": "Fünf-Buch digitale Sammlung",
+      "structure": "5 komplette Bücher",
+      "delivery": "Digitaler Zugriff auf die fünf enthaltenen Titel über Ihre Gumroad-Kaufbibliothek",
+      "package": [],
+      "cta": "Lesen Sie die vernetzte Geschichte der KI-Systeme, Macht, menschliche Bedeutung und Zukunft.",
+      "_source_hash": "24cdd8b5dff1df2f92460171e309e83b1f7032f01d6343bb8a4b0466c2b5e58d",
+      "_translation_status": "machine-generated-unreviewed"
+    }
+  },
+  "_partial_product_errors": [
+    {
+      "product": "hqpird",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "wdtvt",
+      "section": "product",
+      "reason": "Argos altered protected source token 36 for de."
+    },
+    {
+      "product": "THEARTOFSTILLNESS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "CITIESOFTOMORROW",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "MEDITERRANEANDREAMS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "SILENTHORIZONS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "nxkxyq",
+      "section": "product",
+      "reason": "Argos altered protected source token 3 for de."
+    },
+    {
+      "product": "AShelterofLove",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "etqsav",
+      "section": "product",
+      "reason": "Argos altered protected source token 23 for de."
+    },
+    {
+      "product": "TheGoldenVeilofSerenity",
+      "section": "product",
+      "reason": "Argos altered protected source token 23 for de."
+    },
+    {
+      "product": "gkwadk",
+      "section": "product",
+      "reason": "Argos altered protected source token 36 for de."
+    },
+    {
+      "product": "THEGOLDENTHREADOFHUMANITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 23 for de."
+    },
+    {
+      "product": "ROOTSOFTENDERNESS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "AURELLE",
+      "section": "product",
+      "reason": "Argos altered protected source token 23 for de."
+    },
+    {
+      "product": "THEARTOFINNERPEACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 23 for de."
+    },
+    {
+      "product": "SERENITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 23 for de."
+    },
+    {
+      "product": "THETREETHATREFUSEDTODIE",
+      "section": "product",
+      "reason": "Argos altered protected source token 36 for de."
+    },
+    {
+      "product": "bctcdz",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "msuzc",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "TheMediterraneanMuse",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "LastCryofEarth",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "TheGoldenGaze",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "TheQueenOfTheNile",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "TheCopticSoulofEgypt",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "THENILESETERNALGRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "ABONDBEYONDWORDS",
+      "section": "product",
+      "reason": "Argos altered protected source token 11 for de."
+    },
+    {
+      "product": "EternalEgypt",
+      "section": "product",
+      "reason": "Argos altered protected source token 4 for de."
+    },
+    {
+      "product": "THECLOCKMAKERSDREAM",
+      "section": "product",
+      "reason": "Argos altered protected source token 29 for de."
+    },
+    {
+      "product": "TheFirstLight",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "APRAYERFORTOMORROW",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "AhlanRamadan",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THECOURAGETOBEGINAGAIN",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "AWORLDBUILTONKINDNESS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THELASTEMBRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THETREEOFFAITH",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "PLANTINGTOMORROW",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEBRIDGEOFHOPE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "AWORLDBLESSEDWITHPEACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 37 for de."
+    },
+    {
+      "product": "THEDOOROFMERCY",
+      "section": "product",
+      "reason": "Argos altered protected source token 36 for de."
+    },
+    {
+      "product": "THEGIFTOFANOTHERDAY",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEWORLDWEPRAYFOR",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THELASTLIBRARYOFHUMANITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEARCHITECTUREOFSILENCE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "lgrqvk",
+      "section": "product",
+      "reason": "Argos altered protected source token 27 for de."
+    },
+    {
+      "product": "bdtgaq",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEHANDSTHATHEALTHEWORLD",
+      "section": "product",
+      "reason": "Argos altered protected source token 29 for de."
+    },
+    {
+      "product": "WHENHUMANITYBECOMESONE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEGUARDIANSOFTOMORROW",
+      "section": "product",
+      "reason": "Argos altered protected source token 9 for de."
+    },
+    {
+      "product": "ATHOUSANDHEARTSONEHOPE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THESILENTHEROES",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEBRIDGEOFATHOUSANDSOULS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THELIGHTBETWEENGENERATIONS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "wcgqob",
+      "section": "product",
+      "reason": "Argos altered protected source token 43 for de."
+    },
+    {
+      "product": "ROOTEDINLIGHT",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEPATHOFGRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "WHEREHOPETAKESROOT",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "BEYONDTHESILENCE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "WHERETHEEARTHREMEMBERS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "AZUREWHISPER",
+      "section": "product",
+      "reason": "Argos altered protected source token 34 for de."
+    },
+    {
+      "product": "ALEGACYINOURHANDS",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEQUIETEMBRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEGIFTOFLOVE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THERISEOFKINDNESS",
+      "section": "product",
+      "reason": "Argos altered protected source token 1 for de."
+    },
+    {
+      "product": "THESANCTUARYOFLOVE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEEMBRACEOFETERNITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "HARMONYINMOTION",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEAWAKENINGOFGRACE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "THEARTOFLIFTINGEACHOTHER",
+      "section": "product",
+      "reason": "Argos altered protected source token 12 for de."
+    },
+    {
+      "product": "THEGOLDENTHREADOFCONNECTION",
+      "section": "product",
+      "reason": "Argos altered protected source token 12 for de."
+    },
+    {
+      "product": "EMBRACEOFETERNITY",
+      "section": "product",
+      "reason": "Argos altered protected source token 57 for de."
+    },
+    {
+      "product": "TheFinalFrontier",
+      "section": "product",
+      "reason": "Argos altered protected source token 58 for de."
+    },
+    {
+      "product": "4KLuxuryWallpapersCustomAppIcons",
+      "section": "product",
+      "reason": "Argos altered protected source token 74 for de."
+    },
+    {
+      "product": "THEROYALDIGITALEXPERIENCE",
+      "section": "product",
+      "reason": "Argos altered protected source token 13 for de."
+    },
+    {
+      "product": "AIMASTERYACADEMYCourse01",
+      "section": "product",
+      "reason": "Argos altered protected source token 134 for de."
+    },
+    {
+      "product": "AIMASTERYACADEMY",
+      "section": "product",
+      "reason": "Argos altered protected source token 19 for de."
+    }
+  ],
+  "_batch_status": "partial"
+}
