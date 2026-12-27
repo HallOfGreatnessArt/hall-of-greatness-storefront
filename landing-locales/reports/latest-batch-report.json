@@ -1,0 +1,114 @@
+{
+  "results": [
+    {
+      "language": "bn",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE HUMANITY LEGACY\\n\\nTen Artworks. One Universal Message.\\n\\nA collectio' "
+    },
+    {
+      "language": "de",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:02:42.688844374 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... Installing open-source Argos model en -> de... Translating 40 landing UI strings into de... 2026-12-27 12:02:44 WARNING: Language en package default expects mwt, which has been added Untranslated UI strings detected: ['landingMetaFormat'] "
+    },
+    {
+      "language": "es",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE HUMANITY LEGACY\\n\\nTen Artworks. One Universal Message.\\n\\nA collectio' "
+    },
+    {
+      "language": "fa",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE ART OF ELEGANCE & SERENITY\\n\\nSix Works of Timeless Beauty.\\n\\nA refin' "
+    },
+    {
+      "language": "fr",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:00:53.823795578 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... Installing open-source Argos model en -> fr... Translating 40 landing UI strings into fr... 2026-12-27 12:00:54 WARNING: Language en package default expects mwt, which has been added Untranslated UI strings detected: ['landingMetaStructure', 'landingMetaFormat'] "
+    },
+    {
+      "language": "hi",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:00:57.215466379 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... Installing open-source Argos model en -> hi... Translating 40 landing UI strings into hi... 2026-12-27 12:00:58 WARNING: Language en package default expects mwt, which has been added Untranslated UI strings detected: ['landingReaderValue'] "
+    },
+    {
+      "language": "id",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:02:48.974132014 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... Installing open-source Argos model en -> id... Translating 40 landing UI strings into id... 2026-12-27 12:02:50 WARNING: Language en package default expects mwt, which has been added Untranslated UI strings detected: ['landingDetails', 'landingSecureCheckout', 'landingMetaFormat'] "
+    },
+    {
+      "language": "it",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'GLOBAL ART & IMAGINATION\\n\\nSix Artworks. Limitless Worlds.\\n\\nA curated d' "
+    },
+    {
+      "language": "ja",
+      "status": "success",
+      "reason": "Candidate generated; editorial review is still required."
+    },
+    {
+      "language": "ko",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE HUMANITY LEGACY\\n\\nTen Artworks. One Universal Message.\\n\\nA collectio' "
+    },
+    {
+      "language": "nl",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'EGYPTIAN & COPTIC HERITAGE\\n\\nThe Soul of a Civilization.\\n\\nA curated col' "
+    },
+    {
+      "language": "pt-BR",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:08:38.126786709 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... No exact free Argos model en -> pt-BR. No candidate was written; the language remains English-only until a suitable model is available. "
+    },
+    {
+      "language": "pt",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'AI MASTERY ACADEMY — Course 01\\n\\nمدخل إلى الذكاء الاصطناعي والعالم الذك' "
+    },
+    {
+      "language": "ru",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE ART OF ELEGANCE & SERENITY\\n\\nSix Works of Timeless Beauty.\\n\\nA refin' "
+    },
+    {
+      "language": "sv",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:09:43.837583968 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... Installing open-source Argos model en -> sv... Translating 40 landing UI strings into sv... 2026-12-27 12:09:45 WARNING: Language en package default expects mwt, which has been added Untranslated UI strings detected: ['landingDetailPrinting', 'landingMetaFormat', 'landingReaderValue', 'landingAudience'] "
+    },
+    {
+      "language": "sw",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE ART OF ELEGANCE & SERENITY\\n\\nSix Works of Timeless Beauty.\\n\\nA refin' "
+    },
+    {
+      "language": "th",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'GEOMETRY OF ELEGANCE\\n\\nA refined digital artwork exploring geometric ba' "
+    },
+    {
+      "language": "tl",
+      "status": "success",
+      "reason": "Candidate generated; editorial review is still required."
+    },
+    {
+      "language": "tr",
+      "status": "failed",
+      "reason": "\u001b[0;93m2026-12-27 12:04:35.949474771 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... Installing open-source Argos model en -> tr... Translating 40 landing UI strings into tr... 2026-12-27 12:04:38 WARNING: Language en package default expects mwt, which has been added Untranslated UI strings detected: ['landingBuy', 'landingEditionHeading', 'landingPackageHeading', 'landingDetailStructure'] "
+    },
+    {
+      "language": "ur",
+      "status": "failed",
+      "reason": "                           ^^^^^^^^^^^^^^^^   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/stanza/pipeline/core.py\", line 208, in __init__     download_resources_json(self.dir,   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/stanza/resources/common.py\", line 459, in download_resources_json     request_file(   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/stanza/resources/common.py\", line 157, in request_file     download_file(url, temppath, proxies, raise_for_status)   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/stanza/resources/common.py\", line 121, in download_file     r.raise_for_status()   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status     raise HTTPError(http_error_msg, response=self) requests.exceptions.HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/stanfordnlp/stanza-resources/main/resources_1.10.0.json "
+    },
+    {
+      "language": "vi",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE ART OF ELEGANCE & SERENITY\\n\\nSix Works of Timeless Beauty.\\n\\nA refin' "
+    },
+    {
+      "language": "zh",
+      "status": "failed",
+      "reason": "Traceback (most recent call last):   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 198, in <module>     main()   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 158, in main     translated_fields = translate_tree(fields, translate)                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 57, in translate_tree     assign_path(result, path, translate(source))                               ^^^^^^^^^^^^^^^^^   File \"/home/runner/work/hall-of-greatness-storefront/hall-of-greatness-storefront/scripts/translate_landing_locales.py\", line 122, in translate     raise ValueError(f\"Unsafe/empty translation returned for {text[:70]!r}\") ValueError: Unsafe/empty translation returned for 'THE ART OF STILLNESS\\n\\nA contemplative digital artwork celebrating quie' "
+    }
+  ]
+}
