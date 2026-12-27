@@ -75,8 +75,8 @@ function setContentDirection(lang){
 async function init(){
  try{
   const [languageResponse, availabilityResponse]=await Promise.all([
-   fetch(localeUrl("locales/languages.json"),{cache:"no-store"}),
-   fetch(localeUrl("locales/product-language-availability.json"),{cache:"no-store"})
+   fetch(localeUrl("landing-locales/languages.json"),{cache:"no-store"}),
+   fetch(localeUrl("landing-locales/product-language-availability.json"),{cache:"no-store"})
   ]);
   if(!languageResponse.ok)throw new Error("Language registry HTTP "+languageResponse.status);
   if(!availabilityResponse.ok)throw new Error("Product language availability HTTP "+availabilityResponse.status);
@@ -98,7 +98,7 @@ async function init(){
  async function apply(code){
   const version=++applyVersion;
   const lang=code==="auto"?auto():(registry.some(x=>x.code===code)?code:"en");let data={};
-  if(lang!=="en"){try{const r=await fetch(localeUrl("locales/"+encodeURIComponent(lang)+".json"),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale:",e);}}
+  if(lang!=="en"){try{const localePath=lang==="ar"?"locales/ar.json":"landing-locales/"+encodeURIComponent(lang)+".json";const r=await fetch(localeUrl(localePath),{cache:"no-store"});if(!r.ok)throw new Error("Locale "+lang+" HTTP "+r.status);data=await r.json();}catch(e){console.error("HALL OF GREATNESS could not load the selected locale:",e);}}
   if(version!==applyVersion)return;
   const restoreSelectors=[".eyebrow",".section h2",".section p","[data-hog-full-description]","[data-hog-product-details]","[data-hog-title]","[data-hog-subtitle]","[data-hog-summary]","[data-hog-category]",".hero .btn",".closing .btn",".note",".price span","#full-description","#product-details","#reading-experience","#digital-delivery","#learning-experience","#course-access",".experience-points","#printing .eyebrow","#printing h2",".print-step b",".print-step p",".digital-reminder",".room-showcase .eyebrow",".room-showcase h2",".room-showcase .room-intro p",".closing h2",".closing p",".purchase-chip"];
   restoreSelectors.forEach(selector=>document.querySelectorAll(selector).forEach(el=>{if(el.dataset.hogDefaultHtml===undefined)el.dataset.hogDefaultHtml=el.innerHTML;el.innerHTML=el.dataset.hogDefaultHtml;}));
@@ -245,7 +245,7 @@ async function init(){
   if(select)select.value=code;
   document.documentElement.dataset.languageReady=lang;
  }
- const initial=(saved&&saved!=="auto"&&!registry.some(x=>x.code===saved))?"auto":(saved||"auto");
+ const initial=(saved&&saved!=="auto")?(registry.some(x=>x.code===saved)?saved:"en"):"auto";
  if(select)select.addEventListener("change",()=>{const v=select.value;try{if(v==="auto")localStorage.removeItem("hog-language");else localStorage.setItem("hog-language",v)}catch(e){}apply(v);});
  await apply(initial);
 }
