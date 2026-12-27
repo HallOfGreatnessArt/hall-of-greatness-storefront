@@ -78,7 +78,7 @@ class TranslationSafetyTests(unittest.TestCase):
                 return ""
 
         translator = EmptyOnCallTranslator()
-        for source in ("।\\n\\n", "২০", "  — …  ", "１２３"):
+        for source in ("।\n\n", "২০", "  — …  ", "１２３"):
             self.assertEqual(
                 MODULE.translate_long_text(source, translator, "ru"),
                 source,
@@ -103,7 +103,7 @@ class TranslationSafetyTests(unittest.TestCase):
         self.assertEqual(translator.calls, [])
 
     def test_unchanged_prose_detection_ignores_whitespace_and_case(self):
-        self.assertTrue(MODULE._is_unchanged_text("Original\\n copy", " original copy "))
+        self.assertTrue(MODULE._is_unchanged_text("Original\n copy", " original copy "))
         self.assertFalse(MODULE._is_unchanged_text("Original copy", "Translated copy"))
 
     def test_single_unbroken_token_is_not_corrupted(self):
