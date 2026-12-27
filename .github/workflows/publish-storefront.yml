@@ -33,6 +33,7 @@ on:
       - "scripts/test_storefront_quality_contract.py"
       - "scripts/test_live_sitemap.py"
       - "locales/**"
+      - "landing-locales/**"
       - "assets/i18n.js"
       - "assets/landing-i18n.js"
       - "cover-protection/**"
@@ -271,6 +272,7 @@ jobs:
           mkdir -p _site
           cp index.html preview.html catalog-data.json robots.txt sitemap.xml privacy.html terms.html contact.html _site/
           cp -R assets locales _site/
+          cp -R landing-locales _site/
           cp -R landing _site/
           cp -R publishing _site/
           cp -R products _site/
