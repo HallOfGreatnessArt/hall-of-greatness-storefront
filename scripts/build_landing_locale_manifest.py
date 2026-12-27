@@ -28,7 +28,7 @@ EBOOK_REQUIRED = (
     "title", "subtitle", "strapline", "overview", "audience",
     "format", "structure", "delivery", "cta",
 )
-PRODUCT_REQUIRED = ("title", "summary", "full_description")
+PRODUCT_REQUIRED = ("summary", "full_description")
 
 
 def load_locale(code: str) -> dict:
