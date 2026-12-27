@@ -269,6 +269,8 @@ jobs:
           assert "Sitemap: https://hallofgreatnessart.github.io/hall-of-greatness-storefront/sitemap.xml" in robots
           print(f"HTML/SEO/XML validation OK: homepage + {len(published)} landing pages; {len(locs)} sitemap URLs; {len(image_entries)} image entries.")
           PY
+          python scripts/build_landing_locale_manifest.py
+          python scripts/build_landing_locale_manifest.py --check
           mkdir -p _site
           cp index.html preview.html catalog-data.json robots.txt sitemap.xml privacy.html terms.html contact.html _site/
           cp -R assets locales _site/
