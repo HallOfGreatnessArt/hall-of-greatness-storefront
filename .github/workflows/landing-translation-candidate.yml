@@ -1,13 +1,15 @@
-name: Landing translation candidate (Argos, isolated)
+name: Landing translation candidates (batch, isolated)
 
 on:
   workflow_dispatch:
     inputs:
       language:
-        description: "Exact target locale code; pt-BR is not substituted with pt"
+        description: "Choose all 22 languages or run one exact locale"
         required: true
         type: choice
+        default: all
         options:
+          - all
           - zh
           - hi
           - es
@@ -35,37 +37,123 @@ permissions:
   contents: write
 
 jobs:
-  translate-candidate:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      languages: ${{ steps.set-matrix.outputs.languages }}
+    steps:
+      - id: set-matrix
+        env:
+          REQUESTED_LANGUAGE: ${{ inputs.language }}
+        run: |
+          if [ "$REQUESTED_LANGUAGE" = "all" ]; then
+            echo 'languages=["zh","hi","es","fr","bn","pt","ru","ur","id","de","ja","sw","tr","vi","ko","it","fa","th","tl","nl","pt-BR","sv"]' >> "$GITHUB_OUTPUT"
+          else
+            python -c 'import json,os; print("languages="+json.dumps([os.environ["REQUESTED_LANGUAGE"]]))' >> "$GITHUB_OUTPUT"
+          fi
+
+  translate:
+    needs: prepare
     runs-on: ubuntu-24.04
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        language: ${{ fromJSON(needs.prepare.outputs.languages) }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.ref_name }}
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install free open-source Argos Translate
+      - name: Install compatible Argos runtime
         run: |
-          # Install the compatible CPU PyTorch version first so Stanza's
-          # torch>=1.3 dependency is already satisfied when Argos is installed.
           python -m pip install "torch==2.5.1"
           python -m pip install --upgrade argostranslate
-          python -c "import torch; from packaging.version import Version; v=Version(torch.__version__.split('+')[0]); print(f'PyTorch {v}'); assert v < Version('2.6.0'), 'PyTorch must remain below 2.6 for the bundled Argos/Stanza model format'"
-      - name: Generate isolated translation candidate
-        run: python scripts/translate_landing_locales.py --language "${{ inputs.language }}"
-      - name: Validate landing-only availability logic
-        run: python scripts/build_landing_locale_manifest.py --check
-      - name: Commit candidate only (never publish it)
+          python -c "import torch; from packaging.version import Version; v=Version(torch.__version__.split('+')[0]); print(f'PyTorch {v}'); assert v < Version('2.6.0')"
+      - name: Generate language candidate without blocking other languages
+        id: generate
         env:
-          TARGET_LANGUAGE: ${{ inputs.language }}
+          TARGET_LANGUAGE: ${{ matrix.language }}
+        run: |
+          mkdir -p batch-output
+          set +e
+          python scripts/translate_landing_locales.py --language "$TARGET_LANGUAGE" > "batch-output/$TARGET_LANGUAGE.log" 2>&1
+          result=$?
+          set -e
+          if [ "$result" -eq 0 ] && [ -f "landing-locales/$TARGET_LANGUAGE.json" ]; then
+            status=success
+            reason="Candidate generated; editorial review is still required."
+            cp "landing-locales/$TARGET_LANGUAGE.json" "batch-output/$TARGET_LANGUAGE.json"
+          else
+            status=failed
+            reason="$(tail -n 12 "batch-output/$TARGET_LANGUAGE.log" | tr '\n' ' ' | cut -c1-1200)"
+            rm -f "landing-locales/$TARGET_LANGUAGE.json"
+          fi
+          printf '{"language":"%s","status":"%s","reason":%s}\n' "$TARGET_LANGUAGE" "$status" "$(python -c 'import json,sys; print(json.dumps(sys.argv[1]))' "$reason")" > "batch-output/report-$TARGET_LANGUAGE.json"
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+      - name: Upload candidate and diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: landing-translation-${{ matrix.language }}
+          path: batch-output/
+          if-no-files-found: error
+          retention-days: 30
+
+  report:
+    needs: translate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: landing-translation-*
+          path: batch-results
+          merge-multiple: true
+      - name: Assemble final report and collect candidates
+        run: |
+          python - <<'PY'
+          import json, pathlib, shutil
+          root = pathlib.Path("batch-results")
+          reports = sorted(root.glob("report-*.json"))
+          records = [json.loads(p.read_text(encoding="utf-8")) for p in reports]
+          out = pathlib.Path("landing-locales/reports")
+          out.mkdir(parents=True, exist_ok=True)
+          (out / "latest-batch-report.json").write_text(
+              json.dumps({"results": records}, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8")
+          for record in records:
+              code = record["language"]
+              candidate = root / f"{code}.json"
+              if record["status"] == "success" and candidate.exists():
+                  shutil.copy2(candidate, pathlib.Path("landing-locales") / f"{code}.json")
+          success = sum(r["status"] == "success" for r in records)
+          failed = len(records) - success
+          summary = ["## Landing translation batch report", "", f"- Successful candidates: **{success}**", f"- Unavailable/failed: **{failed}**", "", "| Language | Result | Details |", "|---|---|---|"]
+          for r in records:
+              summary.append(f"| {r['language']} | {r['status']} | {r['reason'].replace('|','/')} |")
+          pathlib.Path("batch-summary.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
+          print("\n".join(summary))
+          PY
+      - name: Validate manifest remains unchanged and safe
+        run: python scripts/build_landing_locale_manifest.py --check
+      - name: Commit candidates and report only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "landing-locales/${TARGET_LANGUAGE}.json"
+          git add landing-locales/*.json landing-locales/reports/latest-batch-report.json
           if git diff --cached --quiet; then
-            echo "No candidate changes to commit."
+            echo "No new candidates or report changes to commit."
           else
-            git commit -m "Add unreviewed landing translation candidate: ${TARGET_LANGUAGE}"
+            git commit -m "Add isolated landing translation batch candidates and report"
             git push
           fi
+      - name: Publish report in workflow summary
+        if: always()
+        run: cat batch-summary.md >> "$GITHUB_STEP_SUMMARY"
