@@ -54,7 +54,7 @@ def assign_path(target, path, value):
 
 def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
     """Split long copy at paragraph/sentence boundaries without losing whitespace."""
-    parts = re.split(r"(\n\s*\n|\n|(?<=[.!?。！？])\s+)", text)
+    parts = re.split(r"(\\n\\s*\\n|\\n|\n\s*\n|\n|(?<=[.!?。！？])\s+)", text)
     chunks: list[str] = []
     current = ""
     for part in parts:
