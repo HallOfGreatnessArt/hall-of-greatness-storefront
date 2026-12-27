@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import re
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -50,6 +51,66 @@ def assign_path(target, path, value):
     for key in path[:-1]:
         current = current[key]
     current[path[-1]] = value
+
+def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
+    """Split long copy at paragraph/sentence boundaries without losing whitespace."""
+    parts = re.split(r"(\\n\\s*\\n|\\n|\n\s*\n|\n|(?<=[.!?。！？])\s+)", text)
+    chunks: list[str] = []
+    current = ""
+    for part in parts:
+        if not part:
+            continue
+        if len(current) + len(part) > limit and current:
+            chunks.append(current)
+            current = ""
+        if len(part) > limit:
+            for word in re.split(r"(\s+)", part):
+                if len(current) + len(word) > limit and current:
+                    chunks.append(current)
+                    current = ""
+                current += word
+        else:
+            current += part
+    if current:
+        chunks.append(current)
+    return chunks or [text]
+
+
+def translate_long_text(text: str, translator, language_code: str) -> str:
+    """Translate smaller chunks, preserve embedded Arabic and retry transient model errors."""
+    if not text.strip():
+        return text
+    protected: list[str] = []
+    token_pattern = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+")
+    def protect(match):
+        token = f" HOGARABIC{len(protected)}TOKEN "
+        protected.append(match.group(0))
+        return token
+    prepared = token_pattern.sub(protect, text)
+    output: list[str] = []
+    for chunk in split_translation_chunks(prepared):
+        if not chunk.strip() or re.fullmatch(r"\s+", chunk):
+            output.append(chunk)
+            continue
+        translated = None
+        last_error = None
+        for attempt in range(3):
+            try:
+                translated = translator.translate(chunk)
+                if isinstance(translated, str) and translated.strip():
+                    break
+                last_error = ValueError("Argos returned an empty translation")
+            except Exception as exc:
+                last_error = exc
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+        if not isinstance(translated, str) or not translated.strip():
+            raise ValueError(f"Unsafe/empty translation for {language_code} after 3 attempts: {chunk[:70]!r}; {last_error}")
+        output.append(translated)
+    result = "".join(output)
+    for index, original in enumerate(protected):
+        result = result.replace(f"HOGARABIC{index}TOKEN", original)
+    return result
 
 def translate_tree(value, translate):
     result = json.loads(json.dumps(value, ensure_ascii=False))
@@ -116,7 +177,7 @@ def main():
     cache = {}
     def translate(text):
         if text not in cache:
-            cache[text] = translator.translate(text)
+            cache[text] = translate_long_text(text, translator, code)
         result = cache[text]
         if not safe_text(result, 1):
             raise ValueError(f"Unsafe/empty translation returned for {text[:70]!r}")
@@ -128,10 +189,38 @@ def main():
     # English text as if it were translated.
     ui_overrides = {
         "es": {"landingReaderValue": "VALOR PARA EL LECTOR"},
+        "hi": {"landingReaderValue": "पाठक के लिए मूल्य"},
+        "id": {
+            "landingDetails": "DETAIL PRODUK",
+            "landingSecureCheckout": "Pembayaran aman melalui Gumroad",
+        },
+        "sv": {
+            "landingDetailPrinting": "Utskrift",
+            "landingMetaFormat": "Format",
+            "landingReaderValue": "LÄSVÄRDE",
+            "landingAudience": "AVSEDDA LÄSARE",
+        },
+        "tr": {
+            "landingBuy": "Satın al / indir",
+            "landingEditionHeading": "Baskı bilgileri",
+            "landingPackageHeading": "İçeriğe neler dahil",
+            "landingDetailStructure": "Kitap yapısı",
+        },
     }
     locale_overrides = ui_overrides.get(code, {})
     ui = {key: locale_overrides.get(key) or translate(value) for key, value in required_ui.items()}
-    bad_ui = [key for key, value in ui.items() if value.strip() == required_ui[key].strip()]
+    # A few short international cognates are legitimately identical across
+    # languages; exempt only those verified labels from the unchanged-text gate.
+    accepted_cognates = {
+        "de": {"landingMetaFormat"},
+        "fr": {"landingMetaFormat", "landingMetaStructure"},
+        "id": {"landingMetaFormat"},
+        "sv": {"landingMetaFormat"},
+    }.get(code, set())
+    bad_ui = [
+        key for key, value in ui.items()
+        if value.strip() == required_ui[key].strip() and key not in accepted_cognates
+    ]
     if bad_ui:
         raise SystemExit(f"Untranslated UI strings detected: {bad_ui[:8]}")
 
