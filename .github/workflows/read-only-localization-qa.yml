@@ -12,6 +12,7 @@ on:
       - "assets/**"
       - "scripts/**"
       - "landing/**"
+      - "landing-locales/**"
       - "index.html"
       - "tests/**"
   pull_request:
