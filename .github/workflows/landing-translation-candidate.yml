@@ -84,9 +84,14 @@ jobs:
           result=$?
           set -e
           if [ "$result" -eq 0 ] && [ -f "landing-locales/$TARGET_LANGUAGE.json" ]; then
-            status=success
-            reason="Candidate generated; editorial review is still required."
             cp "landing-locales/$TARGET_LANGUAGE.json" "batch-output/$TARGET_LANGUAGE.json"
+            status=$(python -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8")).get("_batch_status","complete"))' "landing-locales/$TARGET_LANGUAGE.json")
+            if [ "$status" = "partial" ]; then
+              reason=$(python -c 'import json,sys; d=json.load(open(sys.argv[1],encoding="utf-8")); e=d.get("_partial_product_errors",[]); print("; ".join(x.get("product","?")+": "+x.get("reason","") for x in e)[:1200])' "landing-locales/$TARGET_LANGUAGE.json")
+            else
+              status=success
+              reason="All eligible product entries generated; editorial review is still required."
+            fi
           else
             status=failed
             reason="$(tail -n 12 "batch-output/$TARGET_LANGUAGE.log" | tr '\n' ' ' | cut -c1-1200)"
@@ -131,11 +136,12 @@ jobs:
           for record in records:
               code = record["language"]
               candidate = root / f"{code}.json"
-              if record["status"] == "success" and candidate.exists():
+              if record["status"] in ("success", "partial") and candidate.exists():
                   shutil.copy2(candidate, pathlib.Path("landing-locales") / f"{code}.json")
           success = sum(r["status"] == "success" for r in records)
-          failed = len(records) - success
-          summary = ["## Landing translation batch report", "", f"- Successful candidates: **{success}**", f"- Unavailable/failed: **{failed}**", "", "| Language | Result | Details |", "|---|---|---|"]
+          partial = sum(r["status"] == "partial" for r in records)
+          failed = sum(r["status"] == "failed" for r in records)
+          summary = ["## Landing translation batch report", "", f"- Complete candidates: **{success}**", f"- Partial candidates (some products skipped): **{partial}**", f"- Unavailable/failed languages: **{failed}**", "", "| Language | Result | Details |", "|---|---|---|"]
           for r in records:
               summary.append(f"| {r['language']} | {r['status']} | {r['reason'].replace('|','/')} |")
           pathlib.Path("batch-summary.md").write_text("\n".join(summary) + "\n", encoding="utf-8")

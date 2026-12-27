@@ -77,16 +77,30 @@ def split_translation_chunks(text: str, limit: int = 420) -> list[str]:
 
 
 def translate_long_text(text: str, translator, language_code: str) -> str:
-    """Translate smaller chunks, preserve embedded Arabic and retry transient model errors."""
+    """Translate English chunks while preserving markup, entities, URLs, emoji and non-Latin source text."""
     if not text.strip():
         return text
     protected: list[str] = []
-    token_pattern = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+")
+    patterns = [
+        r"<!--[\s\S]*?-->",
+        r"<[^>]+>",
+        r"&(?:#[0-9]+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);",
+        r"https?://[^\s<>]+",
+        r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+",
+        r"[\u0980-\u09FF]+",
+        r"[\u0900-\u097F]+",
+        r"[\u0A00-\u0DFF]+",
+        r"[\u0E00-\u0EFF]+",
+        r"[\u1100-\u11FF\u3130-\u318F\uA960-\uA97F\uAC00-\uD7AF]+",
+        r"[\u3040-\u30FF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\u9FFF]+",
+        r"[\U0001F300-\U0001FAFF]",
+    ]
+    combined = re.compile("|".join(f"(?:{p})" for p in patterns))
     def protect(match):
-        token = f" HOGARABIC{len(protected)}TOKEN "
+        token = f" HOGPROTECTTOKEN{len(protected)}END "
         protected.append(match.group(0))
         return token
-    prepared = token_pattern.sub(protect, text)
+    prepared = combined.sub(protect, text)
     output: list[str] = []
     for chunk in split_translation_chunks(prepared):
         if not chunk.strip() or re.fullmatch(r"\s+", chunk):
@@ -106,10 +120,16 @@ def translate_long_text(text: str, translator, language_code: str) -> str:
                 time.sleep(2 ** attempt)
         if not isinstance(translated, str) or not translated.strip():
             raise ValueError(f"Unsafe/empty translation for {language_code} after 3 attempts: {chunk[:70]!r}; {last_error}")
+        for index in range(len(protected)):
+            token = f"HOGPROTECTTOKEN{index}END"
+            if token in chunk and token not in translated:
+                raise ValueError(f"Argos altered protected source token {index} for {language_code}.")
         output.append(translated)
     result = "".join(output)
     for index, original in enumerate(protected):
-        result = result.replace(f"HOGARABIC{index}TOKEN", original)
+        result = result.replace(f"HOGPROTECTTOKEN{index}END", original)
+    if re.search(r"HOGPROTECTTOKEN\d+END", result):
+        raise ValueError(f"Unrestored protected token in {language_code} output.")
     return result
 
 def translate_tree(value, translate):
@@ -226,6 +246,7 @@ def main():
 
     products = {}
     ebooks = {}
+    product_errors = []
     published = [p for p in catalog.get("products", []) if p.get("published") is True]
     for index, product in enumerate(published, 1):
         permalink = product.get("permalink")
@@ -235,25 +256,33 @@ def main():
         ebook_key = next((key for key in aliases if key in ebook_copy), None) if product.get("content_type") == "ebook" else None
         if ebook_key:
             source_ebook = ebook_copy[ebook_key].get("en") or {}
-            translated_ebook = translate_tree(source_ebook, translate)
-            translated_ebook["_source_hash"] = digest(source_ebook)
-            translated_ebook["_translation_status"] = "machine-generated-unreviewed"
-            ebooks[ebook_key] = translated_ebook
-            print(f"[{index}/{len(published)}] {permalink}: ebook candidate", flush=True)
+            try:
+                translated_ebook = translate_tree(source_ebook, translate)
+                translated_ebook["_source_hash"] = digest(source_ebook)
+                translated_ebook["_translation_status"] = "machine-generated-unreviewed"
+                ebooks[ebook_key] = translated_ebook
+                print(f"[{index}/{len(published)}] {permalink}: ebook candidate", flush=True)
+            except Exception as exc:
+                product_errors.append({"product": permalink, "section": "ebook", "reason": str(exc)[:500]})
+                print(f"[{index}/{len(published)}] {permalink}: ebook skipped; {exc}", flush=True)
             continue
 
         fields = {key: product.get(key) for key in ("summary", "full_description", "category") if product.get(key)}
         fields["product_details"] = product.get("product_details") or {}
-        translated_fields = translate_tree(fields, translate)
-        translated_fields["title"] = product.get("name") or permalink  # Preserve official product title verbatim
-        translated_fields["_source_hash"] = digest(fields)
-        translated_fields["_translation_status"] = "machine-generated-unreviewed"
-        if not safe_text(translated_fields.get("summary"), 20) or not safe_text(translated_fields.get("full_description"), 40):
-            raise SystemExit(f"{code}/{permalink}: translated product copy failed minimum completeness checks.")
-        if translated_fields["summary"].strip() == str(fields.get("summary", "")).strip():
-            raise SystemExit(f"{code}/{permalink}: summary remained English.")
-        products[permalink] = translated_fields
-        print(f"[{index}/{len(published)}] {permalink}: product candidate", flush=True)
+        try:
+            translated_fields = translate_tree(fields, translate)
+            translated_fields["title"] = product.get("name") or permalink  # Preserve official product title verbatim
+            translated_fields["_source_hash"] = digest(fields)
+            translated_fields["_translation_status"] = "machine-generated-unreviewed"
+            if not safe_text(translated_fields.get("summary"), 20) or not safe_text(translated_fields.get("full_description"), 40):
+                raise ValueError("Translated product copy failed minimum completeness checks.")
+            if translated_fields["summary"].strip() == str(fields.get("summary", "")).strip():
+                raise ValueError("Summary remained identical to English source.")
+            products[permalink] = translated_fields
+            print(f"[{index}/{len(published)}] {permalink}: product candidate", flush=True)
+        except Exception as exc:
+            product_errors.append({"product": permalink, "section": "product", "reason": str(exc)[:500]})
+            print(f"[{index}/{len(published)}] {permalink}: product skipped; {exc}", flush=True)
 
     candidate = {
         "_locale_code": code,
@@ -265,6 +294,8 @@ def main():
         "ui": ui,
         "products": products,
         "ebooks": ebooks,
+        "_partial_product_errors": product_errors,
+        "_batch_status": "partial" if product_errors else "complete",
     }
     # Final structural QA before writing the candidate file.
     if set(ui) != set(required_ui):
@@ -279,7 +310,8 @@ def main():
     out_path.write_text(json.dumps(candidate, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Candidate saved: {out_path.relative_to(ROOT)}; "
-        f"{len(products)} artwork/product entries, {len(ebooks)} ebook entries. "
+        f"{len(products)} artwork/product entries, {len(ebooks)} ebook entries, "
+        f"{len(product_errors)} isolated product/ebook failures. "
         "NOT buyer-visible: editorial approval is still required."
     )
 
