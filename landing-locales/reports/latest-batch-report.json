@@ -7,73 +7,73 @@
     },
     {
       "language": "de",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "es",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "fa",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "fr",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "hi",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "id",
       "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: Unsafe/empty translation returned for 'AI MASTERY ACADEMY — Course 01\\n\\nمدخل إلى الذكاء الاصطناعي والعالم الذك'; AIMASTERYACADEMY: summary remained identical to English source."
+      "reason": "AIMASTERYACADEMYCourse01: Unsafe/empty translation returned for 'AI MASTERY ACADEMY — Course 01\\n\\nمدخل إلى الذكاء الاصطناعي والعالم الذك'"
     },
     {
       "language": "it",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "ja",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "ko",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "nl",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "pt-BR",
       "status": "failed",
-      "reason": "\u001b[0;93m2026-12-27 18:32:46.544432507 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... No exact free Argos model en -> pt-BR. No candidate was written; the language remains English-only until a suitable model is available. "
+      "reason": "\u001b[0;93m2026-12-27 19:26:54.312372309 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m Refreshing Argos Translate's free model index... No exact free Argos model en -> pt-BR. No candidate was written; the language remains English-only until a suitable model is available. "
     },
     {
       "language": "pt",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "ru",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "sv",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "sw",
@@ -87,23 +87,23 @@
     },
     {
       "language": "tl",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "tr",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "ur",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "vi",
-      "status": "partial",
-      "reason": "AIMASTERYACADEMYCourse01: summary remained identical to English source.; AIMASTERYACADEMY: summary remained identical to English source."
+      "status": "success",
+      "reason": "All eligible product entries generated; editorial review is still required."
     },
     {
       "language": "zh",
