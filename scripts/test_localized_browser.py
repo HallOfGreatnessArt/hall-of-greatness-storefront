@@ -208,7 +208,7 @@ def test_all_product_pages(browser):
 def test_published_site(browser):
     # Read after the build step: generate_landing_pages.py regenerates this manifest
     # from current, source-matched product translations before live QA runs.
-    product_languages = json.loads((ROOT / "locales/product-language-availability.json").read_text(encoding="utf-8"))["products"]
+    product_languages = json.loads((ROOT / "landing-locales/product-language-availability.json").read_text(encoding="utf-8"))["products"]
     page = browser.new_page(locale="en-US")
     page.on("pageerror", lambda error: print(f"LIVE PAGE ERROR: {error}"))
     page.on("requestfailed", lambda request: print(f"LIVE REQUEST FAILED: {request.url} :: {request.failure}"))
