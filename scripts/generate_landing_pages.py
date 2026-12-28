@@ -76,8 +76,63 @@ def render(product):
   <p>{bundle_intro}</p>
   <ul class="contents">{''.join(items)}</ul>
 </section>"""
-    subtitle = ("The complete five-book collection on artificial intelligence" if product.get("content_type") == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if product.get("content_type") == "ebook" else "An original digital artwork from HALL OF GREATNESS")
-    digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection." if product.get("content_type") == "ebook" else "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+    content_type = product.get("content_type", "art-decor")
+    is_ebook = content_type == "ebook"
+    is_course = content_type == "course"
+    is_digital = is_ebook or is_course
+    is_bundle = bool(product.get("is_bundle"))
+    if is_course:
+        subtitle = "A structured digital learning experience from HALL OF GREATNESS"
+        digital_note = "This is a digital course. No physical item will be shipped. After purchase, Gumroad provides access to the course materials included with this product. Please review the course details before purchase."
+        story_heading = "Course overview"
+        story_title = "A clear path from concepts to practical understanding."
+        story_support = "Explore the learning goals, topics, and course materials described below."
+        placement_heading = "Learning experience"
+        placement_title = "Learn at your own pace"
+        placement_copy = "A digital learning resource designed to support structured study and continued exploration."
+        closing_title = "Take the next step in your learning."
+        closing_copy = "Choose a learning experience that supports your goals and start building new skills."
+        footer_label = "Digital course · Access through Gumroad"
+        image_alt = f"{title} digital course cover"
+    elif is_ebook and is_bundle:
+        subtitle = "The complete five-book collection on artificial intelligence"
+        digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection."
+        story_heading = "Collection overview"
+        story_title = "Five books. One connected journey."
+        story_support = "Discover the ideas and perspectives brought together in this complete digital collection."
+        placement_heading = "A connected reading journey"
+        placement_title = "Five perspectives on the AI age"
+        placement_copy = "Explore the five individual books included in this collection and follow their connected themes."
+        closing_title = "Explore the complete collection."
+        closing_copy = "Bring five complementary perspectives on artificial intelligence into one reading journey."
+        footer_label = "Five-book digital collection · Instant access through Gumroad"
+        image_alt = f"{title} digital book collection cover"
+    elif is_ebook:
+        subtitle = "A digital book from HALL OF GREATNESS Publishing"
+        digital_note = "This is a digital ebook. No physical book will be shipped. After purchase, Gumroad provides access to the digital files included with this product. Please review the included file details and usage terms before purchase."
+        story_heading = "Book overview"
+        story_title = "Ideas worth exploring. Knowledge with purpose."
+        story_support = "Discover the subject, themes, and perspective developed throughout this book."
+        placement_heading = "About this book"
+        placement_title = "A focused reading experience"
+        placement_copy = "Explore the topics, chapter structure, and intended readership described in the product details."
+        closing_title = "Make room for new ideas."
+        closing_copy = "Choose a subject worth exploring and begin your next reading journey."
+        footer_label = "Digital ebook · Instant download through Gumroad"
+        image_alt = f"{title} digital book cover"
+    else:
+        subtitle = "An original digital artwork from HALL OF GREATNESS"
+        digital_note = "This is a digital artwork product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the digital files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+        story_heading = "The meaning behind the artwork"
+        story_title = "More than decoration. A feeling that stays."
+        story_support = "Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty."
+        placement_heading = "Where it belongs"
+        placement_title = "Art that finds its place"
+        placement_copy = USAGE.get(category, USAGE["Global"])
+        closing_title = "Let your space tell a story."
+        closing_copy = "Choose art that reflects what you value—and let its meaning live with you."
+        footer_label = "Digital artwork · Instant download through Gumroad"
+        image_alt = f"{title} digital artwork"
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -145,19 +200,19 @@ html[dir="rtl"] .closing{{text-align:center}}
 <header><a class="brand" href="../../index.html">HALL OF <span>GREATNESS</span></a><a class="back" href="../../index.html">← Return to the gallery</a></header>
 <main>
 <section class="hero"><div><div class="eyebrow">{esc(category)} · HALL OF GREATNESS</div><h1>{esc(title)}</h1><div class="sub">{esc(subtitle)}</div><p class="desc">{esc(summary)}</p>
-<div class="price">{money(product["price_usd"])} <span style="font:12px Arial;color:var(--muted)">· Digital download</span></div>
-<a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Explore &amp; Get the Artwork ↗</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
-<div class="art"><img src="{esc(cover)}" alt="{esc(title)} digital artwork" loading="eager" fetchpriority="high"></div></section>
-<section class="section"><div class="eyebrow">The meaning behind the artwork</div><h2>More than decoration. A feeling that stays.</h2><p>{esc(summary)}</p><p>Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty. Let this work become part of the atmosphere you create and the feeling you want your space to hold.</p></section>
-{f"""<section class="section" id="full-description" data-hog-full-description><div class="eyebrow">Complete artwork story</div><h2>Full product description</h2>{full_description_html or f"<p>{esc(summary)}</p>"}</section>"""}
+<div class="price">{money(product["price_usd"])} <span style="font:12px Arial;color:var(--muted)">· {"Digital learning" if is_course else "Digital book" if is_ebook else "Digital artwork"}</span></div>
+<a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{"Explore the Course ↗" if is_course else "Explore the E-Book ↗" if is_ebook else "Explore &amp; Get the Artwork ↗"}</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
+<div class="art"><img src="{esc(cover)}" alt="{esc(image_alt)}" loading="eager" fetchpriority="high"></div></section>
+<section class="section"><div class="eyebrow">{esc(story_heading)}</div><h2>{esc(story_title)}</h2><p>{esc(summary)}</p><p>{esc(story_support)}</p></section>
+{f"""<section class="section" id="full-description" data-hog-full-description><div class="eyebrow">{esc("Complete product overview" if is_digital else "Complete artwork story")}</div><h2>Full product description</h2>{full_description_html or f"<p>{esc(summary)}</p>"}</section>"""}
 {f"""<section class="section" id="product-details"><div class="eyebrow">What is included</div><h2>Product specifications</h2>{details_html}</section>""" if details_html else ""}
 {contents_html}
-<section class="section"><div class="eyebrow">Where it belongs</div><h2>Art that finds its place</h2><p>{esc(USAGE.get(category, USAGE["Global"]))}</p></section>
+<section class="section"><div class="eyebrow">{esc(placement_heading)}</div><h2>{esc(placement_title)}</h2><p>{esc(placement_copy)}</p></section>
 <section class="section"><div class="eyebrow">Before you purchase</div><h2>Digital download details</h2><p>{esc(digital_note)}</p></section>
-<section class="closing"><h2>Let your space tell a story.</h2><p>Choose art that reflects what you value—and let its meaning live with you.</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Get {esc(title)} ↗</a></section>
+<section class="closing"><h2>{esc(closing_title)}</h2><p>{esc(closing_copy)}</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{"Explore the course ↗" if is_course else "Get the e-book ↗" if is_ebook else "Get the artwork ↗"}</a></section>
 </main>
-<footer><span><strong>HALL OF GREATNESS</strong><br>Art with a Soul. A Message Without Borders.</span><span>Digital artwork · Instant download through Gumroad</span></footer>
-</div></body></html>'''
+<footer><span><strong>HALL OF GREATNESS</strong><br>{"Knowledge. Ideas. Discovery." if is_digital else "Art with a Soul. A Message Without Borders."}</span><span>{esc(footer_label)}</span></footer>
+</div><script src="../../assets/utm-attribution.js" defer></script></body></html>'''
 
 created = 0
 for product in CATALOG["products"]:
