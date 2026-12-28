@@ -49,7 +49,8 @@ for product in products:
     name = product["name"]
     expected_url = product["url"]
     expected_price = f'{float(product["price_usd"]):.2f}'
-    assert f'<title>{html.escape(name, quote=True)} | HALL OF GREATNESS</title>' in page, f"{name}: title mismatch"
+    title_match = re.search(r"<title>(.*?)</title>", page, re.S)
+    assert title_match and html.unescape(title_match.group(1)) == f"{name} | HALL OF GREATNESS", f"{name}: title mismatch"
     assert f'href="{BASE}{slug}/"' in page, f"{name}: canonical URL mismatch"
     assert f'href="{expected_url}"' in page, f"{name}: Gumroad checkout link mismatch"
     assert f'content="{expected_price}">' in page, f"{name}: price metadata mismatch"
