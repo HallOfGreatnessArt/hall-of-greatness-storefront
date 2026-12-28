@@ -68,6 +68,9 @@ for product in products:
     elif product.get("is_bundle"):
         assert BUNDLE_NOTE in page, f"{name}: five-book bundle notice mismatch"
         assert "five books" in page.lower(), f"{name}: bundle contents context missing"
+    elif product.get("permalink") == "AIMASTERYACADEMYCourse01":
+        assert "Your digital edition" in page, f"{name}: digital edition section missing"
+        assert "No physical book will be shipped." in page, f"{name}: ebook physical-delivery note missing"
     else:
         assert EBOOK_NOTE in page, f"{name}: ebook delivery notice mismatch"
         assert "No physical book will be shipped." in page, f"{name}: ebook physical-delivery note missing"
