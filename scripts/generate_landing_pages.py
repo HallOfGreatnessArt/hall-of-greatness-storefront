@@ -76,8 +76,63 @@ def render(product):
   <p>{bundle_intro}</p>
   <ul class="contents">{''.join(items)}</ul>
 </section>"""
-    subtitle = ("The complete five-book collection on artificial intelligence" if product.get("content_type") == "ebook" else "A curated collection of meaningful digital artworks") if is_bundle else ("A digital book from HALL OF GREATNESS" if product.get("content_type") == "ebook" else "An original digital artwork from HALL OF GREATNESS")
-    digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection." if product.get("content_type") == "ebook" else "This is a digital product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+    content_type = product.get("content_type", "art-decor")
+    is_ebook = content_type == "ebook"
+    is_course = content_type == "course"
+    is_digital = is_ebook or is_course
+    is_bundle = bool(product.get("is_bundle"))
+    if is_course:
+        subtitle = "A structured digital learning experience from HALL OF GREATNESS"
+        digital_note = "This is a digital course. No physical item will be shipped. After purchase, Gumroad provides access to the course materials included with this product. Please review the course details before purchase."
+        story_heading = "Course overview"
+        story_title = "A clear path from concepts to practical understanding."
+        story_support = "Explore the learning goals, topics, and course materials described below."
+        placement_heading = "Learning experience"
+        placement_title = "Learn at your own pace"
+        placement_copy = "A digital learning resource designed to support structured study and continued exploration."
+        closing_title = "Take the next step in your learning."
+        closing_copy = "Choose a learning experience that supports your goals and start building new skills."
+        footer_label = "Digital course · Access through Gumroad"
+        image_alt = f"{title} digital course cover"
+    elif is_ebook and is_bundle:
+        subtitle = "The complete five-book collection on artificial intelligence"
+        digital_note = "This is a digital book bundle. No physical books will be shipped. After purchase, access the five books and their included digital materials through your Gumroad library. Each title remains a separate product within the collection."
+        story_heading = "Collection overview"
+        story_title = "Five books. One connected journey."
+        story_support = "Discover the ideas and perspectives brought together in this complete digital collection."
+        placement_heading = "A connected reading journey"
+        placement_title = "Five perspectives on the AI age"
+        placement_copy = "Explore the five individual books included in this collection and follow their connected themes."
+        closing_title = "Explore the complete collection."
+        closing_copy = "Bring five complementary perspectives on artificial intelligence into one reading journey."
+        footer_label = "Five-book digital collection · Instant access through Gumroad"
+        image_alt = f"{title} digital book collection cover"
+    elif is_ebook:
+        subtitle = "A digital book from HALL OF GREATNESS Publishing"
+        digital_note = "This is a digital ebook. No physical book will be shipped. After purchase, Gumroad provides access to the digital files included with this product. Please review the included file details and usage terms before purchase."
+        story_heading = "Book overview"
+        story_title = "Ideas worth exploring. Knowledge with purpose."
+        story_support = "Discover the subject, themes, and perspective developed throughout this book."
+        placement_heading = "About this book"
+        placement_title = "A focused reading experience"
+        placement_copy = "Explore the topics, chapter structure, and intended readership described in the product details."
+        closing_title = "Make room for new ideas."
+        closing_copy = "Choose a subject worth exploring and begin your next reading journey."
+        footer_label = "Digital ebook · Instant download through Gumroad"
+        image_alt = f"{title} digital book cover"
+    else:
+        subtitle = "An original digital artwork from HALL OF GREATNESS"
+        digital_note = "This is a digital artwork product. No physical artwork or frame will be shipped. After purchase, Gumroad provides access to the digital files included with this product. Please review the supplied file specifications and license before printing or using the artwork."
+        story_heading = "The meaning behind the artwork"
+        story_title = "More than decoration. A feeling that stays."
+        story_support = "Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty."
+        placement_heading = "Where it belongs"
+        placement_title = "Art that finds its place"
+        placement_copy = USAGE.get(category, USAGE["Global"])
+        closing_title = "Let your space tell a story."
+        closing_copy = "Choose art that reflects what you value—and let its meaning live with you."
+        footer_label = "Digital artwork · Instant download through Gumroad"
+        image_alt = f"{title} digital artwork"
     return f'''<!doctype html>
 <html lang="en">
 <head>
