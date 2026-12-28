@@ -56,6 +56,7 @@ for product in products:
     assert f'content="{expected_price}">' in page, f"{name}: price metadata mismatch"
     assert 'data-hog-full-description' in page, f"{name}: full description section missing"
     assert "Complete product overview" in page, f"{name}: digital product story label missing"
+    assert "../../assets/utm-attribution.js" in page, f"{name}: campaign attribution script missing"
     assert "Complete artwork story" not in page, f"{name}: artwork-only story label remains"
     assert "No physical artwork or frame will be shipped." not in page, f"{name}: wrong physical-art disclaimer"
     assert "The meaning behind the artwork" not in page, f"{name}: artwork-only intro remains"
@@ -90,6 +91,7 @@ for marker in (
     'footer_label = "Digital course · Access through Gumroad"',
     'footer_label = "Digital ebook · Instant download through Gumroad"',
     'image_alt = f"{title} digital book cover"',
+    '<script src="../../assets/utm-attribution.js" defer></script>',
 ):
     assert marker in generator, f"Generator missing product-type rule: {marker}"
 
