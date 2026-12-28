@@ -212,7 +212,7 @@ html[dir="rtl"] .closing{{text-align:center}}
 <section class="closing"><h2>{esc(closing_title)}</h2><p>{esc(closing_copy)}</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{"Explore the course ↗" if is_course else "Get the e-book ↗" if is_ebook else "Get the artwork ↗"}</a></section>
 </main>
 <footer><span><strong>HALL OF GREATNESS</strong><br>{"Knowledge. Ideas. Discovery." if is_digital else "Art with a Soul. A Message Without Borders."}</span><span>{esc(footer_label)}</span></footer>
-</div></body></html>'''
+</div><script src="../../assets/utm-attribution.js" defer></script></body></html>'''
 
 created = 0
 for product in CATALOG["products"]:
