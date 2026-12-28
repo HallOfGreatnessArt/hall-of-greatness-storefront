@@ -49,6 +49,9 @@ jobs:
       - name: Validate HTML, SEO metadata, robots.txt and sitemap XML
         run: python scripts/validate_seo.py
 
+      - name: Audit indexability of all 92 product landing pages
+        run: python scripts/validate_landing_indexability.py
+
       - name: Validate existing locale files and Arabic content
         run: python scripts/validate_locales.py
 
