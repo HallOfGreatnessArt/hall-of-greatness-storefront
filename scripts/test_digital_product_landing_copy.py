@@ -4,6 +4,7 @@
 Checks published product metadata against the current static landing pages and
 guards against artwork-only copy leaking into books or courses.
 """
+import html
 import json
 import re
 from pathlib import Path
@@ -48,7 +49,7 @@ for product in products:
     name = product["name"]
     expected_url = product["url"]
     expected_price = f'{float(product["price_usd"]):.2f}'
-    assert f'<title>{name} | HALL OF GREATNESS</title>' in page, f"{name}: title mismatch"
+    assert f'<title>{html.escape(name, quote=True)} | HALL OF GREATNESS</title>' in page, f"{name}: title mismatch"
     assert f'href="{BASE}{slug}/"' in page, f"{name}: canonical URL mismatch"
     assert f'href="{expected_url}"' in page, f"{name}: Gumroad checkout link mismatch"
     assert f'content="{expected_price}">' in page, f"{name}: price metadata mismatch"
