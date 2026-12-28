@@ -240,7 +240,7 @@ async function init(){
    const heroButton=document.querySelector(".hero .btn");if(heroButton)heroButton.textContent="استكشف الدورة";
    const closingButton=document.querySelector(".closing .btn");if(closingButton)closingButton.textContent="ابدأ رحلة التعلم";
   }
-  const navLabels=lang==="ar"?{gallery:"العودة إلى المعرض",buyer:"تجربة المشتري",story:"قصة العمل الفني"}:{gallery:"Explore Gallery",buyer:"Buyer Experience",story:"Artwork Story"};
+  const navLabels=lang==="ar"?{gallery:"العودة إلى المعرض",buyer:"تجربة المشتري",story:"نظرة على المنتج"}:{gallery:"Explore Gallery",buyer:"Buyer Experience",story:"Product Story"};
   document.querySelectorAll("[data-hog-nav]").forEach(el=>{const key=el.dataset.hogNav;if(navLabels[key])el.textContent=navLabels[key];});
   if(select)select.value=lang;
   document.documentElement.dataset.languageReady=lang;
