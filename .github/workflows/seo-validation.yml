@@ -46,6 +46,7 @@ jobs:
           python scripts/generate_product_directory.py
           python scripts/generate_sitemap.py
           python scripts/validate_landing_pages.py
+          python scripts/test_digital_product_landing_copy.py
       - name: Validate HTML, SEO metadata, robots.txt and sitemap XML
         run: python scripts/validate_seo.py
 
