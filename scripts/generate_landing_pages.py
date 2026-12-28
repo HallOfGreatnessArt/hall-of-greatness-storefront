@@ -200,18 +200,18 @@ html[dir="rtl"] .closing{{text-align:center}}
 <header><a class="brand" href="../../index.html">HALL OF <span>GREATNESS</span></a><a class="back" href="../../index.html">← Return to the gallery</a></header>
 <main>
 <section class="hero"><div><div class="eyebrow">{esc(category)} · HALL OF GREATNESS</div><h1>{esc(title)}</h1><div class="sub">{esc(subtitle)}</div><p class="desc">{esc(summary)}</p>
-<div class="price">{money(product["price_usd"])} <span style="font:12px Arial;color:var(--muted)">· Digital download</span></div>
-<a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Explore &amp; Get the Artwork ↗</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
-<div class="art"><img src="{esc(cover)}" alt="{esc(title)} digital artwork" loading="eager" fetchpriority="high"></div></section>
-<section class="section"><div class="eyebrow">The meaning behind the artwork</div><h2>More than decoration. A feeling that stays.</h2><p>{esc(summary)}</p><p>Created for people who want their surroundings to reflect a story, a memory, a value, or a sense of beauty. Let this work become part of the atmosphere you create and the feeling you want your space to hold.</p></section>
-{f"""<section class="section" id="full-description" data-hog-full-description><div class="eyebrow">Complete artwork story</div><h2>Full product description</h2>{full_description_html or f"<p>{esc(summary)}</p>"}</section>"""}
+<div class="price">{money(product["price_usd"])} <span style="font:12px Arial;color:var(--muted)">· {"Digital learning" if is_course else "Digital book" if is_ebook else "Digital artwork"}</span></div>
+<a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{"Explore the Course ↗" if is_course else "Explore the E-Book ↗" if is_ebook else "Explore &amp; Get the Artwork ↗"}</a><p class="note">Secure checkout and digital delivery on Gumroad.</p></div>
+<div class="art"><img src="{esc(cover)}" alt="{esc(image_alt)}" loading="eager" fetchpriority="high"></div></section>
+<section class="section"><div class="eyebrow">{esc(story_heading)}</div><h2>{esc(story_title)}</h2><p>{esc(summary)}</p><p>{esc(story_support)}</p></section>
+{f"""<section class="section" id="full-description" data-hog-full-description><div class="eyebrow">{esc("Complete product overview" if is_digital else "Complete artwork story")}</div><h2>Full product description</h2>{full_description_html or f"<p>{esc(summary)}</p>"}</section>"""}
 {f"""<section class="section" id="product-details"><div class="eyebrow">What is included</div><h2>Product specifications</h2>{details_html}</section>""" if details_html else ""}
 {contents_html}
-<section class="section"><div class="eyebrow">Where it belongs</div><h2>Art that finds its place</h2><p>{esc(USAGE.get(category, USAGE["Global"]))}</p></section>
+<section class="section"><div class="eyebrow">{esc(placement_heading)}</div><h2>{esc(placement_title)}</h2><p>{esc(placement_copy)}</p></section>
 <section class="section"><div class="eyebrow">Before you purchase</div><h2>Digital download details</h2><p>{esc(digital_note)}</p></section>
-<section class="closing"><h2>Let your space tell a story.</h2><p>Choose art that reflects what you value—and let its meaning live with you.</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Get {esc(title)} ↗</a></section>
+<section class="closing"><h2>{esc(closing_title)}</h2><p>{esc(closing_copy)}</p><a class="btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{"Explore the course ↗" if is_course else "Get the e-book ↗" if is_ebook else "Get the artwork ↗"}</a></section>
 </main>
-<footer><span><strong>HALL OF GREATNESS</strong><br>Art with a Soul. A Message Without Borders.</span><span>Digital artwork · Instant download through Gumroad</span></footer>
+<footer><span><strong>HALL OF GREATNESS</strong><br>{"Knowledge. Ideas. Discovery." if is_digital else "Art with a Soul. A Message Without Borders."}</span><span>{esc(footer_label)}</span></footer>
 </div></body></html>'''
 
 created = 0
