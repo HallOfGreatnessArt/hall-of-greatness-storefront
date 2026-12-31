@@ -75,18 +75,20 @@ def main() -> None:
             check(package_visible == bool(english["package"]), f"{key}: package visibility does not match documented files")
             collection_visible = page.locator("#collectionSection").evaluate("(el) => !el.hidden")
             check(collection_visible == (key == "wydjxz"), f"{key}: collection section visibility mismatch")
-            bundle_product_id = GUMROAD_IDS["wydjxz"]
-            bundle = PRODUCTS_BY_ID.get(bundle_product_id)
-            check(bundle is not None, "Verified five-book collection is missing from the published catalogue")
-            check(bundle.get("is_bundle") is True, "Verified five-book collection is no longer marked as a bundle")
-            included = list(bundle["bundle_contents"])
-            if key in included:
-                included.remove(key)
-            missing_bundle_items = [item for item in included if item not in PRODUCTS_BY_PERMALINK]
-            check(not missing_bundle_items, f"Verified five-book collection has unknown component permalinks: {missing_bundle_items}")
-            expected_urls = sorted(PRODUCTS_BY_PERMALINK[item]["url"] for item in included)
-            actual_urls = sorted(page.locator("#bookLinks a").evaluate_all("(nodes) => nodes.map(a => a.href)"))
-            check(actual_urls == expected_urls, f"{key}: related-book links do not match the verified five-book bundle")
+            # The related-book list belongs only to the five-book collection page.
+            # Standalone ebook pages correctly hide the collection section and have no #bookLinks.
+            if key == "wydjxz":
+                bundle = product
+                check(bundle is not None, "Verified five-book collection is missing from the published catalogue")
+                check(bundle.get("is_bundle") is True, "Verified five-book collection is no longer marked as a bundle")
+                included = list(bundle["bundle_contents"])
+                missing_bundle_items = [item for item in included if item not in PRODUCTS_BY_PERMALINK]
+                check(not missing_bundle_items, f"Verified five-book collection has unknown component permalinks: {missing_bundle_items}")
+                expected_urls = sorted(PRODUCTS_BY_PERMALINK[item]["url"] for item in included)
+                actual_urls = sorted(page.locator("#bookLinks a").evaluate_all("(nodes) => nodes.map(a => a.href)"))
+                check(actual_urls == expected_urls, f"{key}: related-book links do not match the verified five-book bundle")
+            else:
+                check(page.locator("#bookLinks a").count() == 0, f"{key}: standalone ebook unexpectedly exposes collection-only related-book links")
 
             locale_options = page.locator("#lang").evaluate("(el) => Array.from(el.options).map(option => option.value)")
             check("ar" in locale_options, f"{key}: Arabic missing from validated e-book language options: {locale_options}")
