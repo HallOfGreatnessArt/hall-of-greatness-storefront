@@ -16,6 +16,14 @@ LANGUAGES = json.loads((ROOT / "locales/languages.json").read_text(encoding="utf
 GUMROAD_IDS = {"isbsay": "rY4PnUT0tfE7HwMU1-PUhw==", "qsznm": "79yd7jyexODACUFlHMtYzg==", "wdwtbf": "lercTJf7VOGMGJBFzBY5sw==", "ylxtub": "YUeb8io0HAxxwyJyGJcj_w==", "qccitx": "K6DM7xWtceYKQMShd7D07A==", "wydjxz": "qWtAJywZX6nv0urFCKus2Q=="}
 PRODUCTS_BY_ID = {p.get("product_id"): p for p in CATALOG["products"] if p.get("published") is True}
 PRODUCTS = {key: PRODUCTS_BY_ID.get(product_id) for key, product_id in GUMROAD_IDS.items()}
+# Bundle contents use Gumroad permalinks/aliases, not the six landing-page keys above.
+PRODUCTS_BY_PERMALINK = {
+    slug: product
+    for product in CATALOG["products"]
+    if product.get("published") is True
+    for slug in [product.get("permalink"), *(product.get("permalink_aliases") or [])]
+    if slug
+}
 EVIDENCE = ROOT / "ebook-landing-refresh-evidence" / "screenshots"
 EVIDENCE.mkdir(parents=True, exist_ok=True)
 
@@ -67,16 +75,20 @@ def main() -> None:
             check(package_visible == bool(english["package"]), f"{key}: package visibility does not match documented files")
             collection_visible = page.locator("#collectionSection").evaluate("(el) => !el.hidden")
             check(collection_visible == (key == "wydjxz"), f"{key}: collection section visibility mismatch")
-            bundle_product_id = GUMROAD_IDS["wydjxz"]
-            bundle = PRODUCTS_BY_ID.get(bundle_product_id)
-            check(bundle is not None, "Verified five-book collection is missing from the published catalogue")
-            check(bundle.get("is_bundle") is True, "Verified five-book collection is no longer marked as a bundle")
-            included = list(bundle["bundle_contents"])
-            if key in included:
-                included.remove(key)
-            expected_urls = sorted(PRODUCTS[item]["url"] for item in included)
-            actual_urls = sorted(page.locator("#bookLinks a").evaluate_all("(nodes) => nodes.map(a => a.href)"))
-            check(actual_urls == expected_urls, f"{key}: related-book links do not match the verified five-book bundle")
+            # The related-book list belongs only to the five-book collection page.
+            # Standalone ebook pages correctly hide the collection section and have no #bookLinks.
+            if key == "wydjxz":
+                bundle = product
+                check(bundle is not None, "Verified five-book collection is missing from the published catalogue")
+                check(bundle.get("is_bundle") is True, "Verified five-book collection is no longer marked as a bundle")
+                included = list(bundle["bundle_contents"])
+                missing_bundle_items = [item for item in included if item not in PRODUCTS_BY_PERMALINK]
+                check(not missing_bundle_items, f"Verified five-book collection has unknown component permalinks: {missing_bundle_items}")
+                expected_urls = sorted(PRODUCTS_BY_PERMALINK[item]["url"] for item in included)
+                actual_urls = sorted(page.locator("#bookLinks a").evaluate_all("(nodes) => nodes.map(a => a.href)"))
+                check(actual_urls == expected_urls, f"{key}: related-book links do not match the verified five-book bundle")
+            # Standalone pages retain the collection markup in the DOM but hide its parent section.
+            # The visibility assertion above is the correct contract; do not require zero descendant anchors.
 
             locale_options = page.locator("#lang").evaluate("(el) => Array.from(el.options).map(option => option.value)")
             check("ar" in locale_options, f"{key}: Arabic missing from validated e-book language options: {locale_options}")
